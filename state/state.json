@@ -2746,6 +2746,16 @@
         "summary": "Headline calls it a bewitching but uneven animated adventure, suggesting a mildly positive take despite flaws.",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZkRLVmJNd2NhNlB5cTd5OHdHRjc1RXRpQkUzeWpBOE5uT05FYUxxVmdtR2w3V3hiakM5RTZyZTN3UWtyNnlMUDJXVjMyc3o3N3BNeHRfMVFUQzdab045UEpKUzctTWFUc0puQ0U4RWp1Qm81MFlfNGNWalQ2bXRTa2VxSU9xazRCTTlyN0xLRVd1aFluVHFveUt0cm4tOGZ5QzRfYw?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-28T21:29:04+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "DiscussingFilm",
+        "rating": "",
+        "summary": "Headline calls it Disney's weakest outing in a strong animation year, suggesting a negative take; full text unavailable.",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DN2J0Nk5RZ3FrS0hFMlBtWk9HanM4ellOOC1rSjJPQ3FfaWZzVDh6TE1nbkdWVzdVSWNfc1FMMXFFR1l2di1ra2lYTXZCMGVweFR1VkhETVJ2MDJWRkR1OG9tUXZPYzNFR0puUFZwQUNhS0N2MnZMbmR4U2lFdw?oc=5",
+        "verdict": "rotten"
       }
     ],
     "how to rob a bank|2026": [
@@ -8611,6 +8621,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "focker in law|2026|https://movieweb.com/focker-in-law-rotten-tomatoes-score/": {
+      "at": "2026-11-28T21:29:02+00:00",
+      "status": "not_review"
+    },
     "focker in law|2026|https://movieweb.com/focker-in-law-rotten-tomatoes/": {
       "at": "2026-11-24T15:29:09+00:00",
       "status": "not_review"
@@ -10094,6 +10108,11 @@
     "hexed|2026|https://news.google.com/rss/articles/CBMifEFVX3lxTE5WMC1VUkM4NGhSZm9seXhSOXdubTBlUHBYQXpSbmUxZFJZblZxWFRnaHcwQUJRaUxaUFJucElrY2hJMUtnYm5WdFJkR1F6TDRQY2ozTTBnRTZVYjc2ZWJaUDZhVWVlYWtxdnJ2c05OaTRkeXZBVzRvTkZHU2Q?oc=5": {
       "at": "2026-11-25T11:30:00+00:00",
       "status": "not_review"
+    },
+    "hexed|2026|https://news.google.com/rss/articles/CBMifkFVX3lxTE9DN2J0Nk5RZ3FrS0hFMlBtWk9HanM4ellOOC1rSjJPQ3FfaWZzVDh6TE1nbkdWVzdVSWNfc1FMMXFFR1l2di1ra2lYTXZCMGVweFR1VkhETVJ2MDJWRkR1OG9tUXZPYzNFR0puUFZwQUNhS0N2MnZMbmR4U2lFdw?oc=5": {
+      "at": "2026-11-28T21:29:04+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "hexed|2026|https://news.google.com/rss/articles/CBMigAFBVV95cUxPNi1TaldyaWZrY2JPZWpOMGdIVHh4RllIWEpCY2JjQ2ZIRGpfSldfNktuZzJ3SF8xY1p3WGZYUkNvU2tXUWN3LVZ4MnVQZ1dCNEIyNVdnNkF1bi0zYjk4Z2E5MWxrMldzd1JzTS0ydnRxd2k2bUttYm9hMVhGWFlEdw?oc=5": {
       "at": "2026-11-24T19:29:17+00:00",
@@ -12461,6 +12480,10 @@
       "at": "2026-11-25T17:29:21+00:00",
       "status": "not_review"
     },
+    "the further mis adventures of cliff booth|2026|https://theplaylist.net/david-fincher-leonardo-dicaprio-cliff-booth-30-page-role-20261128/": {
+      "at": "2026-11-28T21:29:00+00:00",
+      "status": "not_review"
+    },
     "the further mis adventures of cliff booth|2026|https://theplaylist.net/david-fincher-says-brad-pitt-turned-down-his-scariest-movie-ever-the-two-may-make-an-animated-film-20261125/": {
       "at": "2026-11-25T20:29:03+00:00",
       "status": "not_review"
@@ -12502,6 +12525,10 @@
     },
     "the further mis adventures of cliff booth|2026|https://variety.com/2026/film/columns/cliff-booth-imax-limited-release-netflix-1236956318/": {
       "at": "2026-11-25T18:29:39+00:00",
+      "status": "not_review"
+    },
+    "the further mis adventures of cliff booth|2026|https://variety.com/2026/film/features/cliff-booth-costumes-elizabeth-debicki-brad-pitt-1236958542/": {
+      "at": "2026-11-28T21:28:58+00:00",
       "status": "not_review"
     },
     "the further mis adventures of cliff booth|2026|https://variety.com/2026/film/news/david-fincher-explains-ai-use-cliff-booth-1236958022/": {
