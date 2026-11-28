@@ -10352,6 +10352,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "hexed|2026|https://www.deepfocusreview.com/kare-11-hexed-and-paper-tiger/": {
+      "at": "2026-11-28T20:29:15+00:00",
+      "status": "not_review"
+    },
     "hexed|2026|https://www.deepfocusreview.com/reviews/hexed/": {
       "at": "2026-11-24T20:29:23+00:00",
       "status": "review",
@@ -10359,6 +10363,10 @@
     },
     "hexed|2026|https://www.denofgeek.com/movies/why-disney-got-in-its-witchy-era-with-hexed/": {
       "at": "2026-11-24T13:29:44+00:00",
+      "status": "not_review"
+    },
+    "hexed|2026|https://www.elnuevodia.com/entretenimiento/peliculas-series/notas/hexed-el-nuevo-mundo-magico-con-el-que-disney-anima-a-descubrirse-a-uno-mismo/": {
+      "at": "2026-11-28T20:29:10+00:00",
       "status": "not_review"
     },
     "hexed|2026|https://www.empireonline.com/movies/reviews/hexed/": {
@@ -12304,6 +12312,10 @@
     },
     "the further mis adventures of cliff booth|2026|https://screenrant.com/cliff-booth-sequel-once-upon-time-hollywood-wife-death-mystery/": {
       "at": "2026-11-23T17:22:58+00:00",
+      "status": "not_review"
+    },
+    "the further mis adventures of cliff booth|2026|https://screenrant.com/david-fincher-brad-pitt-fifth-movie-idea/": {
+      "at": "2026-11-28T20:29:13+00:00",
       "status": "not_review"
     },
     "the further mis adventures of cliff booth|2026|https://screenrant.com/david-fincher-cliff-booth-sequel-perfect-director-dark-side/": {
