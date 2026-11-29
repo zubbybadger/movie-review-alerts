@@ -295,3 +295,5 @@ sites:
   # Added 2026-11-28 by the daily sweep (reviews the bot never saw; watched through Google News).
   - https://news.google.com/rss/search?q=site:discussingfilm.net&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:cinefied.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-11-29 by the daily sweep (reviews the bot never saw; watched through Google News).
+  - https://news.google.com/rss/search?q=site:heyuguys.com&hl=en-US&gl=US&ceid=US:en
