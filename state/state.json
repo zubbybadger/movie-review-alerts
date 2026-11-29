@@ -1482,6 +1482,16 @@
         "summary": "Only the headline is available; 'A Comedy of Errors' hints the critic found the film's execution flawed.",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QSXVjNDFuVmwta01VM1R1V0NIbFhfcXJNcmlDSC1aY2pra09MQnlRT1RXY0RXTHJMZTlGN3lMUmZVdk1jSmpWNXFJN2JFZkd1Q196LTJabXR4Q3ZGdVc3Y2pKQQ?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-11-29T21:28:29+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "HeyUGuys",
+        "rating": "",
+        "summary": "Only the headline loaded, so the critic's opinion of the film cannot be determined from the page.",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LcUUwbi1sZTgxWFNZTFRMbUFONEZCSjVUNHR4UDF2Z3cxc0RpMjlEUkc3Tm56dHdmbDhzQkktUXAwNlVGTEhENkFhT2Z3czFGZ3BzeVpNVUJLZ9IBX0FVX3lxTFB2UHdJMElsaVp4a250UHc3dUxzSFlXUTlfeS11WXRhd1M2X3g4RkdiUVZmMUQtTU85MTFpM193SjRPeFY3U0JYUlZCTXlJSEtsYkRUaEhRSjk0dmFGb0lZ?oc=5",
+        "verdict": "rotten"
       }
     ],
     "godzilla minus zero|": [
@@ -2776,6 +2786,16 @@
         "summary": "Despite fine animation and a thoughtful mother-daughter core, the magical world is underdeveloped and the plot predictable and dull.",
         "url": "http://www.markreviewsmovies.com/reviews/H/hexed-2026.htm",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-11-29T21:28:24+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "HeyUGuys",
+        "rating": "",
+        "summary": "Only the headline loaded, so the critic's opinion is unknown; the verdict is a low-confidence guess.",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Rd3hYRlk0RlliV18wVE9uN3k4cE4xZzlaSFJneENJYkR2azlsbjNvdlNJNGVWQkRubmhIcGdzdVBscXZZR0ZDUGV2bkF6X0XSAVRBVV95cUxOWXp2U28tV3F2Qk11a285VXdSVnU1QXo3WjQxdS1oODd1Z19qTThla1NOS0FQY05PMkMyY0RISmdWc2lCVml4aEYtcmxxQm03WEhTV28?oc=5",
+        "verdict": "fresh"
       }
     ],
     "how to rob a bank|2026": [
@@ -5233,6 +5253,16 @@
         "rating": "3.5/5",
         "summary": "Brad Pitt is irresistible and the sequel is entertaining at times, though digressions, length and a weak ending dilute the Fincher-Tarantino mix.",
         "url": "https://algomasquecine.com/las-nuevas-desventuras-de-cliff-booth-fincher-y-tarantino-se-unen-con-brad-pitt-para-traer-de-regreso-a-cliff-booth/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-29T21:28:21+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "HeyUGuys",
+        "rating": "",
+        "summary": "Only the headline was available, so the critic's opinion cannot be determined; the verdict is a low-confidence guess.",
+        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5seklmVDVRcjR3TW9XUk5JTWhuMkl3dWp3eXczeC1fRGYydE1qUmk4eFEwN0s2alVkaHNzZ0RVTEpaTzlzeXp2azg1OF9sbUQxc0RmUzJUQXFQZXFfVGZXRVJfeGc3cWVGanNOSDU1OHZ1ZktaMXBmOFkwYkN3Q3PSAYQBQVVfeXFMT2p1UGNpbjM1RWpaRmJwanFZRmx0d2QyUUQ2ZWVxSXpFZVJJTFBjMFBiSEJqdzRJTTJ0X0M0dEVwV1V3ejJFX29WbGNIaDRWVHZuMFZMMllXd0ctY0xZME1WQ3N2akdqWkdwXzhyYjNaQ1MwLUVYVzhIaFJ0Q1piLVZnZHBG?oc=5",
         "verdict": "fresh"
       }
     ],
@@ -8731,6 +8761,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "focker in law|2026|https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LcUUwbi1sZTgxWFNZTFRMbUFONEZCSjVUNHR4UDF2Z3cxc0RpMjlEUkc3Tm56dHdmbDhzQkktUXAwNlVGTEhENkFhT2Z3czFGZ3BzeVpNVUJLZ9IBX0FVX3lxTFB2UHdJMElsaVp4a250UHc3dUxzSFlXUTlfeS11WXRhd1M2X3g4RkdiUVZmMUQtTU85MTFpM193SjRPeFY3U0JYUlZCTXlJSEtsYkRUaEhRSjk0dmFGb0lZ?oc=5": {
+      "at": "2026-11-29T21:28:29+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "focker in law|2026|https://news.google.com/rss/articles/CBMiWkFVX3lxTE5VZGxEVFU1c1J0OVdRbWtfNEZHalRTUzFQakFJeVF1Z0hiRVpCRmFael9lNy15enVWT1dub0tXanRfd05NZEJRZnN0N29od3hrenFDQ3piaE9ld9IBX0FVX3lxTE5YUjhMWjRRTzhoWDYyQ3IxQ0gzV2ExM0JqQVVzcjJTaUE1STBIWDhNSnZycGVwWmRUODZUSG9WR0ZTT3RrdEdjSFJfeExHQXMxQWM4YkZQN0VuVkktUnFr?oc=5": {
       "at": "2026-11-24T21:29:10+00:00",
       "status": "not_review"
@@ -8778,6 +8813,10 @@
       "at": "2026-11-24T14:02:36+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "focker in law|2026|https://news.google.com/rss/articles/CBMickFVX3lxTFBPYk1rSkE5QndjWjNiWF9zSVJkX1ktYkJhUXluc2FKblZja0oxWkhCVzh2OXBTQWVGR2pMQTlvci1rT1YtdTJtS2hHSXM0bzhHVEY5RWhZTnVEbENaakRNSWpyM1MwUXNPcnl5eHpxamxhd9IBd0FVX3lxTFB1OUVtTVJQNV9fbkE0bTBtcEplTEZ1SFdFdjEwcmVSbjNFcDJ0RUd2aXRYbnZXV3c2SV9DVDYzZHRzcDZfMS1hb05IUU94R3hwOWdnb0J4SUkxbFhPSEF0SWM5V3pRS3FtRkpGMlozVXFGbjFQeFRJ?oc=5": {
+      "at": "2026-11-29T21:28:27+00:00",
+      "status": "not_review"
     },
     "focker in law|2026|https://news.google.com/rss/articles/CBMidkFVX3lxTFBoWk9CWFk4VE5NNklrTksyQXdRdmZoYVlwY0w5dTVVZEtFS01TTXVDeGJWV01PdGhvbkxFdWIzODJ6R2N5NWRVeTlrSm0wMVZnNGdLTUhpcDB3Y0xPcW9IbTgwdjRJS1ZSR0otX2U5b0FRTTgyV3c?oc=5": {
       "at": "2026-11-26T08:41:57+00:00",
@@ -10177,6 +10216,11 @@
     "hexed|2026|https://movieweb.com/tag/movie/hexed-2026/": {
       "at": "2026-11-24T17:06:07+00:00",
       "status": "not_review"
+    },
+    "hexed|2026|https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Rd3hYRlk0RlliV18wVE9uN3k4cE4xZzlaSFJneENJYkR2azlsbjNvdlNJNGVWQkRubmhIcGdzdVBscXZZR0ZDUGV2bkF6X0XSAVRBVV95cUxOWXp2U28tV3F2Qk11a285VXdSVnU1QXo3WjQxdS1oODd1Z19qTThla1NOS0FQY05PMkMyY0RISmdWc2lCVml4aEYtcmxxQm03WEhTV28?oc=5": {
+      "at": "2026-11-29T21:28:24+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "hexed|2026|https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JUVVNVkIxcUJHd1VFVHA1QTAtTHRCd24wWndPSWUyMDBWbXNDOHFPVWNPdlpfZ2hIZ3pRUmxrOGtQOWVqdE9WYzYydXI2X3kxelHSAVdBVV95cUxPcERXMWFNODBhdUNNRDQtLTFBLXBKVGpzSWpKejBVUXJLMjZFUHJPdkJVYVJrY0ZEN2t2RV95ckJud3ZRUXk3ZUVzVWZaWHpmN3hVMk4wQUk?oc=5": {
       "at": "2026-11-25T15:29:51+00:00",
@@ -12202,6 +12246,10 @@
       "at": "2026-11-21T00:28:46+00:00",
       "status": "not_review"
     },
+    "the further mis adventures of cliff booth|2026|https://deadline.com/2026/11/david-fincher-why-leonardo-dicaprio-turned-down-cliff-booth-1237234962/": {
+      "at": "2026-11-29T21:28:17+00:00",
+      "status": "not_review"
+    },
     "the further mis adventures of cliff booth|2026|https://deadline.com/2026/11/indie-films-opening-thanksgiving-the-further-mis-adventures-of-cliff-booth-1237233498/": {
       "at": "2026-11-25T21:29:08+00:00",
       "status": "not_review"
@@ -12366,6 +12414,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "the further mis adventures of cliff booth|2026|https://news.google.com/rss/articles/CBMi7gFBVV95cUxPVmdpQVJaVEVJVUxsRmVoclN0STV2OGJ6NGFfWlh4SmpOOUNEbUQ5bm1vTnRYOWdNV01aX2xSZGdoeDI1WThfUlUteGRRYS1oTkVsdGZ1UzZVZ21TMl91RFBWT0EtTGl3RkVaVzU2eWZjRDdZMDA3cHphU0loay11dEFhMzZ3ZDJwaEhEemp4N2NoYmtCZ25aTldzb0RTM29PdWREcXo4T2o3Mm55N3E4UENXVzFpQ096QzEycV84WHBYRGZLQ3hBM2c0d3RwdEgxeUVnUFZuNFZKRG45ak56R0sxNU9RREVHQ0ZLelV3?oc=5": {
+      "at": "2026-11-29T21:28:19+00:00",
+      "status": "not_review"
+    },
     "the further mis adventures of cliff booth|2026|https://news.google.com/rss/articles/CBMi8gFBVV95cUxOMW1GLW5UNWtkdnZnc2lXaDUtam1QcmV2SWtXWjFSVGJORjNlRm1CNGJuUHU3SzdqQmVXNWFZT21JQTV5MVRpZWdEUnk1WWc1eEVadmFKWFh0ekVXVFVvbml5NlZzYzhJbmp2d1J0cG9kZEs2UGtiYUQ5OHBnMkp0Wi10c0FQU0htSm5EWmxzcVh5bGc5aHRVSTlZWDdSbnlFWGtOM2VoS3RCdWhSeFY4ZGxIbnJSdGVPdmhIZEtOYldNTzFQelA5aFg3X3RUU0NLeXo1d3gwazdtLXZBN0hKRTIyaFdRYnByaHB5RVVQNF9UZw?oc=5": {
       "at": "2026-11-27T21:29:14+00:00",
       "status": "review",
@@ -12421,6 +12473,11 @@
       "at": "2026-11-24T21:29:16+00:00",
       "status": "not_review"
     },
+    "the further mis adventures of cliff booth|2026|https://news.google.com/rss/articles/CBMif0FVX3lxTE5seklmVDVRcjR3TW9XUk5JTWhuMkl3dWp3eXczeC1fRGYydE1qUmk4eFEwN0s2alVkaHNzZ0RVTEpaTzlzeXp2azg1OF9sbUQxc0RmUzJUQXFQZXFfVGZXRVJfeGc3cWVGanNOSDU1OHZ1ZktaMXBmOFkwYkN3Q3PSAYQBQVVfeXFMT2p1UGNpbjM1RWpaRmJwanFZRmx0d2QyUUQ2ZWVxSXpFZVJJTFBjMFBiSEJqdzRJTTJ0X0M0dEVwV1V3ejJFX29WbGNIaDRWVHZuMFZMMllXd0ctY0xZME1WQ3N2akdqWkdwXzhyYjNaQ1MwLUVYVzhIaFJ0Q1piLVZnZHBG?oc=5": {
+      "at": "2026-11-29T21:28:21+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "the further mis adventures of cliff booth|2026|https://news.google.com/rss/articles/CBMifEFVX3lxTFBLQzlQQ2J2YnlRZVN4TzdLOGkzTVpGMU5hdGR6S1JjZzlsTmlVM3BsN2Q4VHItOS1sOEUtOTRjd3k4WTBjU0ZBRnFmTDFEZlFMbkI1d05Ud29VY3RfcHA3eUZrTVJSeE8wZ3VmYW5hbXJDM3p1T1hGc1hmcXY?oc=5": {
       "at": "2026-11-27T15:28:46+00:00",
       "status": "review",
@@ -12462,6 +12519,10 @@
       "at": "2026-11-19T15:29:11+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "the further mis adventures of cliff booth|2026|https://news.google.com/rss/articles/CBMiigFBVV95cUxQRHVtRHNRRWlPcERDQUFsZHI1bk81WjZWOVRpNExpMDRrQ1JOcmptYXVtR1NNUjJHT0VlbVZFSXoxZkNrSGlQdDFjX0lqT0xIaVl5YnVRcm1uNDZqSXFBZ3dINFNvY3dSUjEzNTNlemRHVURVTkFtY1FZbEtVTmtBSElVLWc5LTVWa2fSAY8BQVVfeXFMT2J3NDUteEV0LUNVd0lXdlM5RWdpMjRWaWloblZOQl81UVNvcWk2T2ZURjB2eGJyWjJEcG83T0dDUVVXdThJakdZWUlRYU1TSDNZNHd6Nm1wMEFid0o1T08weTdsQVdTc0Yya2lKTnZUSGotc3FSZTQ1MU9SZ09tVnNzQjFGU0JsNWhVdW1TT2M?oc=5": {
+      "at": "2026-11-29T21:28:30+00:00",
+      "status": "not_review"
     },
     "the further mis adventures of cliff booth|2026|https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVTRqX0hhYnVsRzBodHpfaXRRWUFHc0hQeVZPZk56VXFaSThyOVlISnVHZjhqOFBVYVJSVHRZXzZPTjNwSjAxZzdsQi1CcjNoaDFYbEpWUzhMZ18zU243cmhjam9zY0V5cElVUUZQYmFDTXFLNEVrNWN6cVJiRnVXLUtWQXkxdXE4UFRJ0gGQAUFVX3lxTFBzRnVLRk5tYzNCZ3VWbml2NlB4eHcwSE92RTdtNTVScEppTjVxYjdYWGtVWW9Wd2dkLUtpTzhKR3ZTNDNhU19UQy15RnNXWk5xT1p5SHRTcFNzd3hpaGlMYkpKLW9XcUM4cFNvLUpsMWR0T0tzMUxZWHlpbHhFUng4YTVGZ0xDaGFFZmE3Zlp0Uw?oc=5": {
       "at": "2026-11-25T21:29:17+00:00",
