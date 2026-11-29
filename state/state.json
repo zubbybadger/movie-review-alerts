@@ -5214,6 +5214,26 @@
         "summary": "Brad Pitt shines, but the clash between Fincher's and Tarantino's sensibilities and the episodic structure leave an uneven, underwhelming sequel.",
         "url": "https://www.cinemascomics.com/critica-las-nuevas-desventuras-cliff-booth/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-11-29T19:29:17+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Fort Worth Report",
+        "rating": "3/5",
+        "summary": "Fincher's style mismatches Tarantino's script, but Pitt and Debicki's chemistry, nostalgia, and colorful villains make it highly entertaining.",
+        "url": "https://fortworthreport.org/2026/11/29/the-further-mis-adventures-of-cliff-booth-review-tarantinos-dna-is-all-but-gone-but-pitt-and-debicki-are-fun-to-watch/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-29T19:29:20+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Algo M\u00e1s Que Cine",
+        "rating": "3.5/5",
+        "summary": "Brad Pitt is irresistible and the sequel is entertaining at times, though digressions, length and a weak ending dilute the Fincher-Tarantino mix.",
+        "url": "https://algomasquecine.com/las-nuevas-desventuras-de-cliff-booth-fincher-y-tarantino-se-unen-con-brad-pitt-para-traer-de-regreso-a-cliff-booth/",
+        "verdict": "fresh"
       }
     ],
     "the hunger games sunrise on the reaping|2026": [
@@ -8570,6 +8590,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "focker in law|2026|https://deadline.com/2026/11/box-office-global-hunger-games-focker-in-law-hexed-1237234899/": {
+      "at": "2026-11-29T19:29:22+00:00",
+      "status": "not_review"
+    },
     "focker in law|2026|https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/": {
       "at": "2026-11-25T16:03:31+00:00",
       "status": "not_review"
@@ -10038,6 +10062,10 @@
       "at": "2026-11-24T21:28:58+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "hexed|2026|https://deadline.com/2026/11/box-office-global-hunger-games-focker-in-law-hexed-1237234899/": {
+      "at": "2026-11-29T19:29:24+00:00",
+      "status": "not_review"
     },
     "hexed|2026|https://deadline.com/2026/11/box-office-hunger-games-hexed-focker-in-law-thanksgiving-1237233281/": {
       "at": "2026-11-25T16:03:33+00:00",
@@ -12085,6 +12113,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "the further mis adventures of cliff booth|2026|https://algomasquecine.com/las-nuevas-desventuras-de-cliff-booth-fincher-y-tarantino-se-unen-con-brad-pitt-para-traer-de-regreso-a-cliff-booth/": {
+      "at": "2026-11-29T19:29:20+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "the further mis adventures of cliff booth|2026|https://athomeinhollywood.com/2026/11/24/mis-adventures-of-cliff-booth/": {
       "at": "2026-11-24T22:30:29+00:00",
       "status": "review",
@@ -12245,6 +12278,11 @@
     "the further mis adventures of cliff booth|2026|https://flixchatter.net/2026/11/28/flixchatter-guest-review-the-further-mis-adventures-of-cliff-booth-tarantino-and-finchers-first-official-collab-makes-for-a-brilliant-spinoff/?share=twitter": {
       "at": "2026-11-29T01:29:58+00:00",
       "status": "duplicate"
+    },
+    "the further mis adventures of cliff booth|2026|https://fortworthreport.org/2026/11/29/the-further-mis-adventures-of-cliff-booth-review-tarantinos-dna-is-all-but-gone-but-pitt-and-debicki-are-fun-to-watch/": {
+      "at": "2026-11-29T19:29:17+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "the further mis adventures of cliff booth|2026|https://hipertextual.com/cine-television/trailer-final-las-nuevas-desventuras-de-cliff-booth-secuela-erase-una-vez-en-hollywood/": {
       "at": "2026-11-19T15:28:39+00:00",
