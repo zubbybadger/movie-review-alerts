@@ -2766,6 +2766,16 @@
         "summary": "Headline praises Hexed as a bold, original spell for Disney Animation, suggesting a positive take.",
         "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQmpxaGd3b2wyN1pPZVIwZ1lFdGJQX0dSaEtORDhTNVozMzdnWEh4WXZkNUlhQlFtVDRaR1ZQcDN2UWk0MDkyaElpckx3N1llakxZdW1IU2dtSDduT2UtcWg3U3RYejJHWUdTZzVJZEo2VXlzWTB5V0tUTzFOb0NKSnlxWjMwbExpUzdxYTBscw?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-29T17:29:08+00:00",
+        "confidence": "high",
+        "critic": "Mark Dujsik",
+        "outlet": "Mark Reviews Movies",
+        "rating": "",
+        "summary": "Despite fine animation and a thoughtful mother-daughter core, the magical world is underdeveloped and the plot predictable and dull.",
+        "url": "http://www.markreviewsmovies.com/reviews/H/hexed-2026.htm",
+        "verdict": "rotten"
       }
     ],
     "how to rob a bank|2026": [
@@ -8913,6 +8923,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "focker in law|2026|https://theplaylist.net/the-hunger-games-sunrise-on-the-reaping-takes-thanksgiving-focker-in-law-hexed-box-office-20261129/": {
+      "at": "2026-11-29T17:29:14+00:00",
+      "status": "not_review"
+    },
     "focker in law|2026|https://thirdcoastreview.com/film-tv/2026/11/27/review-focker-in-law": {
       "at": "2026-11-27T21:28:37+00:00",
       "status": "review",
@@ -9145,6 +9159,10 @@
     },
     "focker in law|2026|https://www.nytimes.com/2026/11/27/movies/focker-in-law-cast-gisondo-feldstein-franco.html": {
       "at": "2026-11-27T10:16:58+00:00",
+      "status": "not_review"
+    },
+    "focker in law|2026|https://www.polygon.com/hexed-opening-weekend-box-office/": {
+      "at": "2026-11-29T17:29:10+00:00",
       "status": "not_review"
     },
     "focker in law|2026|https://www.rogerebert.com/reviews/focker-in-law-ben-stiller-robert-de-niro-ariana-grande-movie-review-2026": {
@@ -9968,6 +9986,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "hexed|2026|http://www.markreviewsmovies.com/reviews/H/hexed-2026.htm": {
+      "at": "2026-11-29T17:29:08+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "hexed|2026|https://attractionsmagazine.com/disney-hexed-things-to-do-popcorn-drinks/": {
       "at": "2026-11-25T10:30:09+00:00",
       "status": "not_review"
@@ -10334,6 +10357,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "hexed|2026|https://theplaylist.net/the-hunger-games-sunrise-on-the-reaping-takes-thanksgiving-focker-in-law-hexed-box-office-20261129/": {
+      "at": "2026-11-29T17:29:16+00:00",
+      "status": "not_review"
+    },
     "hexed|2026|https://thirdcoastreview.com/film-tv/2026/11/20/interview-yvette-nicole-brown": {
       "at": "2026-11-21T16:05:07+00:00",
       "status": "not_review"
@@ -10560,6 +10587,10 @@
       "at": "2026-11-24T17:05:11+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "hexed|2026|https://www.polygon.com/hexed-opening-weekend-box-office/": {
+      "at": "2026-11-29T17:29:12+00:00",
+      "status": "not_review"
     },
     "hexed|2026|https://www.reelingreviews.com/reviews/hexed/": {
       "at": "2026-11-24T19:29:04+00:00",
@@ -12669,6 +12700,10 @@
       "at": "2026-11-23T23:29:27+00:00",
       "status": "not_review"
     },
+    "the further mis adventures of cliff booth|2026|https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/brad-pitt-needed-68-identical-shirts-for-cliff-booth-costume-designer-reveals-the-story-behind-his-and-elizabeth-debickis-70s-looks/articleshow/136261889.cms": {
+      "at": "2026-11-29T17:29:20+00:00",
+      "status": "not_review"
+    },
     "the further mis adventures of cliff booth|2026|https://variety.com/2026/artisans/features/cliff-booth-costumes-elizabeth-debicki-brad-pitt-1236958542/": {
       "at": "2026-11-28T18:20:10+00:00",
       "status": "not_review"
@@ -12761,6 +12796,10 @@
     },
     "the further mis adventures of cliff booth|2026|https://www.cbr.com/the-further-mis-adventures-of-cliff-booth-rotten-tomatoes-score/": {
       "at": "2026-11-19T21:29:14+00:00",
+      "status": "not_review"
+    },
+    "the further mis adventures of cliff booth|2026|https://www.cbr.com/the-further-mis-adventures-of-cliff-booth-seals-david-fincher-future/": {
+      "at": "2026-11-29T17:29:18+00:00",
       "status": "not_review"
     },
     "the further mis adventures of cliff booth|2026|https://www.cbr.com/the-further-misadventures-of-cliff-booth-review/": {
