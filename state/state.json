@@ -1492,6 +1492,16 @@
         "summary": "Only the headline loaded, so the critic's opinion of the film cannot be determined from the page.",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5LcUUwbi1sZTgxWFNZTFRMbUFONEZCSjVUNHR4UDF2Z3cxc0RpMjlEUkc3Tm56dHdmbDhzQkktUXAwNlVGTEhENkFhT2Z3czFGZ3BzeVpNVUJLZ9IBX0FVX3lxTFB2UHdJMElsaVp4a250UHc3dUxzSFlXUTlfeS11WXRhd1M2X3g4RkdiUVZmMUQtTU85MTFpM193SjRPeFY3U0JYUlZCTXlJSEtsYkRUaEhRSjk0dmFGb0lZ?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-11-29T23:28:29+00:00",
+        "confidence": "low",
+        "critic": "Lisa Johnson Mandell",
+        "outlet": "At Home in Hollywood",
+        "rating": "",
+        "summary": "Mildly recommends it as an okay franchise boost, lifted by Ariana Grande and Eduardo Franco, good for a smile though far from great.",
+        "url": "https://athomeinhollywood.com/2026/11/29/focker-in-law-review-hexed-review/",
+        "verdict": "fresh"
       }
     ],
     "godzilla minus zero|": [
@@ -2795,6 +2805,16 @@
         "rating": "",
         "summary": "Only the headline loaded, so the critic's opinion is unknown; the verdict is a low-confidence guess.",
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1Rd3hYRlk0RlliV18wVE9uN3k4cE4xZzlaSFJneENJYkR2azlsbjNvdlNJNGVWQkRubmhIcGdzdVBscXZZR0ZDUGV2bkF6X0XSAVRBVV95cUxOWXp2U28tV3F2Qk11a285VXdSVnU1QXo3WjQxdS1oODd1Z19qTThla1NOS0FQY05PMkMyY0RISmdWc2lCVml4aEYtcmxxQm03WEhTV28?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-29T23:28:31+00:00",
+        "confidence": "medium",
+        "critic": "Lisa Johnson Mandell",
+        "outlet": "At Home in Hollywood",
+        "rating": "",
+        "summary": "Not among Disney's finest, but strong voice cast, Walton Goggins' standout turn, and worthwhile themes make it a viable family outing.",
+        "url": "https://athomeinhollywood.com/2026/11/29/focker-in-law-review-hexed-review/",
         "verdict": "fresh"
       }
     ],
@@ -8562,6 +8582,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "focker in law|2026|https://athomeinhollywood.com/2026/11/29/focker-in-law-review-hexed-review/": {
+      "at": "2026-11-29T23:28:29+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "focker in law|2026|https://bgdailynews.com/2026/11/27/fockers-franchise-remains-uncomfortable-and-unfunny/": {
       "at": "2026-11-27T18:29:06+00:00",
       "status": "review",
@@ -10053,6 +10078,11 @@
       "at": "2026-11-29T17:29:08+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "hexed|2026|https://athomeinhollywood.com/2026/11/29/focker-in-law-review-hexed-review/": {
+      "at": "2026-11-29T23:28:31+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "hexed|2026|https://attractionsmagazine.com/disney-hexed-things-to-do-popcorn-drinks/": {
       "at": "2026-11-25T10:30:09+00:00",
@@ -12533,6 +12563,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "the further mis adventures of cliff booth|2026|https://news.google.com/rss/articles/CBMijgFBVV95cUxOLWxoZ2RKUTRHS1o3dTdnLXA5MXlxSkpRcHZvQXlfRnh5TUFmdy0zd0g1SWpCQ2NONjhWYVhnc2duZTRPRFg3U0E4MDRONWZXdWp3eTFacHJXeVRJdEhFZDhwTGoyUWVYRkxqVUNPbkxwaDF4c3NPbWxKRWwxN3J0TmRlWlZEN0Vtd1dvT1NR?oc=5": {
+      "at": "2026-11-29T23:28:36+00:00",
+      "status": "not_review"
+    },
     "the further mis adventures of cliff booth|2026|https://news.google.com/rss/articles/CBMikAFBVV95cUxNMDVXNmZoWHZhdjZGLW53dHlfMGlNNlZwRHpVa1hqUHc2YV9XbnBJN3FNYzdGOUdUMzFBbERjd0szRzZlOF9IYVE1SmlYc1N0ZzBYWUdJNWVFRk9VemdmLVEzYVh1ZTZxZWVuTmZWUjNQNktSOHl6UzVtdERkSmZRQWhnb1JpTEdsTXhSeGxDMWQ?oc=5": {
       "at": "2026-11-28T23:50:01+00:00",
       "status": "review",
@@ -12623,6 +12657,10 @@
     },
     "the further mis adventures of cliff booth|2026|https://screenrant.com/brad-pitt-further-misadventures-of-cliff-booth-imax-release-netflix-history/": {
       "at": "2026-11-25T12:30:07+00:00",
+      "status": "not_review"
+    },
+    "the further mis adventures of cliff booth|2026|https://screenrant.com/cliff-booth-movie-leonardo-dicaprio-rick-dalton-role-explained/": {
+      "at": "2026-11-29T23:28:33+00:00",
       "status": "not_review"
     },
     "the further mis adventures of cliff booth|2026|https://screenrant.com/cliff-booth-sequel-once-upon-time-hollywood-wife-death-mystery/": {
