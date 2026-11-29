@@ -5194,6 +5194,16 @@
         "summary": "Calls it a brilliant spinoff with standout performances, immersive '70s craft, and the best of Tarantino and Fincher; their favorite film of the year.",
         "url": "https://flixchatter.net/2026/11/28/flixchatter-guest-review-the-further-mis-adventures-of-cliff-booth-tarantino-and-finchers-first-official-collab-makes-for-a-brilliant-spinoff/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-29T16:29:40+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Cinemascomics",
+        "rating": "3/5",
+        "summary": "Brad Pitt shines, but the clash between Fincher's and Tarantino's sensibilities and the episodic structure leave an uneven, underwhelming sequel.",
+        "url": "https://www.cinemascomics.com/critica-las-nuevas-desventuras-cliff-booth/",
+        "verdict": "rotten"
       }
     ],
     "the hunger games sunrise on the reaping|2026": [
@@ -8812,6 +8822,10 @@
       "at": "2026-11-24T03:20:20+00:00",
       "status": "not_review"
     },
+    "focker in law|2026|https://screenrant.com/domestic-box-office-chart-report-focker-in-law-hexed-hunger-games-sunrise-on-the-reaping/": {
+      "at": "2026-11-29T16:29:42+00:00",
+      "status": "not_review"
+    },
     "focker in law|2026|https://screenrant.com/focker-in-law-ben-stiller-ending-explained-sequel-movie/": {
       "at": "2026-11-26T19:29:03+00:00",
       "status": "not_review"
@@ -8928,6 +8942,10 @@
     },
     "focker in law|2026|https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-hunger-games-thanksgiving-eve-focker-in-law-1236958999/": {
       "at": "2026-11-26T16:29:29+00:00",
+      "status": "not_review"
+    },
+    "focker in law|2026|https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/": {
+      "at": "2026-11-29T16:29:29+00:00",
       "status": "not_review"
     },
     "focker in law|2026|https://variety.com/2026/film/box-office/thanksgiving-box-office-projections-sunrise-on-the-reaping-focker-in-law-disney-hexed-1236956070/": {
@@ -9959,6 +9977,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "hexed|2026|https://boundingintocomics.com/movies/movie-news/disneys-hexed-heads-for-34m-thanksgiving-opening-barely-ahead-of-wish": {
+      "at": "2026-11-29T16:29:38+00:00",
+      "status": "not_review"
+    },
     "hexed|2026|https://boundingintocomics.com/movies/movie-news/disneys-hexed-review-hailee-steinfeld-film-is-hollow-joke-heavy-and-low-on-stakes": {
       "at": "2026-11-26T14:29:40+00:00",
       "status": "review",
@@ -10260,6 +10282,10 @@
       "at": "2026-11-25T18:29:45+00:00",
       "status": "not_review"
     },
+    "hexed|2026|https://screenrant.com/domestic-box-office-chart-report-focker-in-law-hexed-hunger-games-sunrise-on-the-reaping/": {
+      "at": "2026-11-29T16:29:44+00:00",
+      "status": "not_review"
+    },
     "hexed|2026|https://screenrant.com/hexed-disney-chosen-one-story-redefine-jared-bush/": {
       "at": "2026-11-21T18:53:21+00:00",
       "status": "not_review"
@@ -10323,6 +10349,10 @@
     },
     "hexed|2026|https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-hunger-games-prequel-hexed-previews-1236958028/": {
       "at": "2026-11-25T17:29:16+00:00",
+      "status": "not_review"
+    },
+    "hexed|2026|https://variety.com/2026/film/box-office/thanksgiving-box-office-hunger-games-sunrise-on-the-reaping-leads-focker-in-law-hexed-debut-1236960349/": {
+      "at": "2026-11-29T16:29:32+00:00",
       "status": "not_review"
     },
     "hexed|2026|https://variety.com/2026/film/box-office/thanksgiving-box-office-projections-sunrise-on-the-reaping-focker-in-law-disney-hexed-1236956070/": {
@@ -10492,6 +10522,10 @@
     },
     "hexed|2026|https://www.indiewire.com/features/animation/hexed-writers-directors-disney-animated-movie-1235230741/": {
       "at": "2026-11-26T19:28:59+00:00",
+      "status": "not_review"
+    },
+    "hexed|2026|https://www.indiewire.com/news/box-office/hexed-flops-disney-original-animation-struggles-1235231372/": {
+      "at": "2026-11-29T16:29:34+00:00",
       "status": "not_review"
     },
     "hexed|2026|https://www.kaplanvskaplan.com/new-releases/hexed/": {
@@ -12465,6 +12499,10 @@
       "at": "2026-11-20T01:28:48+00:00",
       "status": "not_review"
     },
+    "the further mis adventures of cliff booth|2026|https://screenrant.com/netflix-further-misadventures-of-cliff-booth-box-office-opening-weekend-domestic-result/": {
+      "at": "2026-11-29T16:29:46+00:00",
+      "status": "not_review"
+    },
     "the further mis adventures of cliff booth|2026|https://screenrant.com/netflix-the-further-misadventures-of-cliff-booth-rotten-tomatoes-score-brad-pitt-david-fincher-record/": {
       "at": "2026-11-19T18:59:34+00:00",
       "status": "not_review"
@@ -12743,6 +12781,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "the further mis adventures of cliff booth|2026|https://www.cinemascomics.com/critica-las-nuevas-desventuras-cliff-booth/": {
+      "at": "2026-11-29T16:29:40+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "the further mis adventures of cliff booth|2026|https://www.clarin.com/espectaculos/brad-pitt-actua-tarantino-escribe-david-fincher-dirige-nuevas-desventuras-cliff-booth-divertida-escabrosa-comedia-negra_0_DJEWnOg2R3.html": {
       "at": "2026-11-26T09:29:03+00:00",
       "status": "review",
@@ -12932,6 +12975,10 @@
     },
     "the further mis adventures of cliff booth|2026|https://www.indiewire.com/features/podcast/aaron-pierre-lanterns-dc-shakeup-starfighter-1235229615/": {
       "at": "2026-11-19T22:18:45+00:00",
+      "status": "not_review"
+    },
+    "the further mis adventures of cliff booth|2026|https://www.indiewire.com/news/box-office/cliff-booth-box-office-imax-release-did-netflix-mess-up-1235231368/": {
+      "at": "2026-11-29T16:29:36+00:00",
       "status": "not_review"
     },
     "the further mis adventures of cliff booth|2026|https://www.kaplanvskaplan.com/new-releases/further-mis-adventures-of-cliff-booth-the/": {
