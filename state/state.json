@@ -8365,12 +8365,20 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMiWkFVX3lxTFBCS2VYeklXZmFtNkh4eWFnZV9PUnFXdnRuSkNXeDVTZkVnbEJ0dWVsbHluOEp4SWs1UXFkRlNpX0kwb01Sc3FaSXpzT0dPMWVEcl9fUFBqMW94d9IBX0FVX3lxTE9lZUNTOVVtblhtbm1pNkxBZ25wVkdqbGtTZVQzM3BFT0lySjNObHdCM1VsenhVMVdGYnVQcndaY0RHb3NfNUgyekg5ZjI4NGFSZm5JRW9HUU41NlU3VFJn?oc=5": {
+      "at": "2026-11-30T17:29:36+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMijgFBVV95cUxNWGVtZ1A2WkV6X19tLXRqWnNUM2V6ejZFSjRST2JCam42UDFwSEdZUFdLY0s1cmx2LUtiZzhSX1RnN1R1Q2pQaWR1TGZUcHN2dURLekUwLU10QmlfOEJCbXFvZDRtN21obktMbVBtRlpBeHJUV2MzOTFzM1NMM2JRUEZrSXo1dzJYMVRadzln?oc=5": {
       "at": "2026-11-30T15:59:20+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMioAFBVV95cUxQUDJyZjMzc0Qycmk3c2JHdUZ5eUpxSHRkOVBrZ3NpVVZ1eElyZ1cwX1E2cjFvU24xZVJaNkhUampVanI5dkFlZDNZSlhIbWRhNnpHeWhZbTVJVC0yaDhIRTIxVDRCczloNFE3NXNOXzc4ZjFxbFZHRVF4Y3ZYOVVZdGFQdTZ1bkVkVHM2Z0J3eHdFRVQ4LUF1YS1xYWJJMnVU?oc=5": {
       "at": "2026-11-30T15:59:18+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://news.google.com/rss/articles/CBMirAFBVV95cUxQMERUZV84RjRkcEZHUGFpSDdROENtWS1hT2pBZzQtSmJxeUF3UnIwYzhYeXdGeEJFd05UNkdmSHRCN0NvZVA4eVJIVnYtS3JWcmstZEpxd3ZaSHMyYm1wN3gwQVJ2QTNBbHR6ajF2SWgyMzM2ektUNVFfNHBpMzlWS0ZUVkgyUnRSZVM0ZHM0cGJYOWU4MEl5VGowbDJrVnBzeHBFeGlsVUJqWDR5?oc=5": {
+      "at": "2026-11-30T17:29:34+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://nextbestpicture.com/artificial/": {
@@ -8417,6 +8425,10 @@
       "at": "2026-11-30T16:53:54+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "artificial|2026|https://theplaylist.net/artificial-teaser-yura-borisov-ilya-sutskever-luca-guadagnino-20261130/": {
+      "at": "2026-11-30T17:29:31+00:00",
+      "status": "not_review"
     },
     "artificial|2026|https://theplaylist.net/david-fincher-cliff-booth-ai-controversy-culture-war-20261126/": {
       "at": "2026-11-30T15:59:07+00:00",
@@ -8471,6 +8483,10 @@
     },
     "artificial|2026|https://www.cinefilia.blog/2026/10/una-chica-regresa-sola-a-casa-de-noche-2014-critica.html": {
       "at": "2026-11-30T16:01:47+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.comingsoon.net/movies/news/2233511-david-fincher-defends-brad-pitt-cliff-booth-movie-ai-usage": {
+      "at": "2026-11-30T17:29:32+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.denofgeek.com/movies/artificial-trailer-promises-the-social-network-for-ai-generation/": {
@@ -15921,6 +15937,10 @@
     },
     "violent night 2|2026|https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
       "at": "2026-11-30T15:04:04+00:00",
+      "status": "not_review"
+    },
+    "violent night 2|2026|https://screenanarchy.com/2026/11/opening-this-week-violent-night-2-santa-rediscovers-above-the-below-astronauts-at-sea-ray-gunn-priva.html": {
+      "at": "2026-11-30T17:29:28+00:00",
       "status": "not_review"
     },
     "wicker||http://www.markreviewsmovies.com/reviews/W/wicker.htm": {
