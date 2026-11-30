@@ -140,6 +140,286 @@
         "summary": "Praises Andrew Garfield's tremendous performance as Sam Altman in Guadagnino's devastating, scathing profile of the AI boss.",
         "url": "https://www.thetimes.com/culture/film/article/artificial-review-andrew-garfield-lrb2fts75",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:19+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Washington Square News",
+        "rating": "",
+        "summary": "Page content unavailable; the URL indicates an NYFF review of Artificial, but the critic's stance cannot be determined.",
+        "url": "https://nyunews.com/arts/filmtv/2026/10/16/nyff-artificial-film-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:21+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Blogcritics",
+        "rating": "",
+        "summary": "Calls it a superb, must-see film with a lucid script, magnificent ensemble acting, expert direction and a captivating Damon Albarn score.",
+        "url": "https://blogcritics.org/new-york-film-festival-2026-review-luca-guadagninos-superb-artificial-with-andrew-garfield/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:23+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Film Stage",
+        "rating": "",
+        "summary": "Despite a dry, plodding script, Garfield's uncanny Altman and Guadagnino's inventive direction make it worth watching.",
+        "url": "https://thefilmstage.com/nyff-review-artificial-takes-an-unsettling-look-at-our-dark-future/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:26+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "InReview Online",
+        "rating": "",
+        "summary": "Praises Guadagnino's perfectly suited aesthetic, Garfield's and Barinholtz's performances, and calls it possibly his best work.",
+        "url": "https://inreviewonline.com/2026/10/13/artificial-2026-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:28+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "In Session Film",
+        "rating": "",
+        "summary": "Strong performances and character insight, but Sorkin-esque dialogue, anonymity, and over-familiar message keep it from greatness.",
+        "url": "https://insessionfilm.com/movie-review-nyff-2026-artificial/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-11-30T16:53:31+00:00",
+        "confidence": "medium",
+        "critic": "Lex",
+        "outlet": "Movie Recs by Lex",
+        "rating": "",
+        "summary": "A well-crafted, unsettling film with a menacing Garfield and clever visual motifs, though it lacks bite and staying power.",
+        "url": "https://www.movierecsbylex.com/reviews/artificial",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:33+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Cinema Group",
+        "rating": "4.5/5",
+        "summary": "Darkly funny, unsettling OpenAI drama with an extraordinary Garfield performance; minor flaws of length and structure barely matter.",
+        "url": "https://thecinemagroup.co/2026/10/06/nyff-review-artificial-makes-sam-altman-cinemas-scariest-monster/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:37+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Moviegoer Journal",
+        "rating": "Excellent",
+        "summary": "A riveting, tonally masterful return to form for Guadagnino, anchored by Borisov and an electrifying Andrew Garfield as Sam Altman.",
+        "url": "https://themoviegoerjournal.substack.com/p/artificial-lff-review",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:40+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "IONCINEMA",
+        "rating": "3.5/5",
+        "summary": "A riotous, if overegged, thrill-ride with funny performances and inventive camerawork that captures the prescient danger of AI's rise.",
+        "url": "https://www.ioncinema.com/reviews/luca-guadagnino-artificial-movie-review",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:43+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Film Hounds",
+        "rating": "",
+        "summary": "A timely, urgent warning about unregulated generative AI, with strong performances, especially Garfield's, possibly among Guadagnino's best recent films.",
+        "url": "https://filmhounds.co.uk/2026/10/12/artificial-london-film-festival-2026-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:46+00:00",
+        "confidence": "medium",
+        "critic": "Alistair Ryder",
+        "outlet": "Vague Visages",
+        "rating": "",
+        "summary": "Despite structural and dialogue shortcomings next to The Social Network, Garfield's superb turn and sobering existential horror make it compelling.",
+        "url": "https://vaguevisages.com/2026/10/29/artificial-review-movie-film-amazon-apple-disney-hbo-max-hulu-luca-guadagnino/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:50+00:00",
+        "confidence": "high",
+        "critic": "Callum Ewing",
+        "outlet": "UK Film Review",
+        "rating": "",
+        "summary": "A return to form for Guadagnino: thrilling, frightening and timely, with outstanding performances from Garfield and Borisov despite dense jargon.",
+        "url": "https://www.ukfilmreview.co.uk/reviews/artificial",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:54+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The People's Movies",
+        "rating": "4/5",
+        "summary": "Guadagnino's silly, sprawling satire smartly mocks AI pioneers' self-seriousness while adding contradiction and ominous, uncanny dread.",
+        "url": "https://thepeoplesmovies.com/artificial-review-2026-bfi-london-film-festival/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:57+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Screen Rant",
+        "rating": "",
+        "summary": "Guadagnino masterfully builds tension and emotion, with a transformative Garfield performance, despite minor pacing issues and extraneous characters.",
+        "url": "https://screenrant.com/artificial-movie-review-london-film-festival-2026/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:53:59+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Blueprint Review",
+        "rating": "",
+        "summary": "Timely, gripping satire of OpenAI's boardroom coup with strong performances, though overlong and tonally uneven; critic was glad to be there.",
+        "url": "https://blueprintreview.co.uk/2026/10/artificial-london-film-festival-2026/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:54:02+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Screen Reflections",
+        "rating": "",
+        "summary": "A searing, funny satire of AI tech bros anchored by Borisov's moving Ilya and a career-best Garfield; entertaining and vital.",
+        "url": "https://www.screen-reflections.com/p/artificial-lff-2026-review",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:54:05+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "IndieWire",
+        "rating": "",
+        "summary": "Praises Garfield's nihilistic Altman and the film's darkly comic, bodily take on AI, despite a broad script and a weak third act.",
+        "url": "https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:54:08+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Movie Blog",
+        "rating": "",
+        "summary": "Despite uneven pacing and tone, Garfield and Borisov's outstanding performances and a sharp, darkly comic script make it an impressive, provocative film.",
+        "url": "https://www.themovieblog.com/2026/11/artificial-review-a-terrifyingly-brilliant-thriller/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:54:10+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Film-Book",
+        "rating": "",
+        "summary": "Only the headline is available: it calls the film an Oscar contender that packs a wallop, though it leaves a sour taste.",
+        "url": "https://film-book.com/film-review-artificial-2026-an-oscar-contender-that-packs-a-wallop-yet-also-leaves-a-sour-taste-behind/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:54:13+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "OutNow.CH",
+        "rating": "",
+        "summary": "A gripping, fast-paced Social Network successor with cool visuals, a strong score, and an exceptional ensemble led by Garfield and Borisov.",
+        "url": "https://outnow.ch/en/Movies/2026/Artificial/Review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:54:16+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Loud and Clear Reviews",
+        "rating": "",
+        "summary": "A meticulously crafted modern epic about tech hubris, with brilliant performances from Borisov and Garfield; one of the year's best films.",
+        "url": "https://loudandclearreviews.com/artificial-movie-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:54:19+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Slant Magazine",
+        "rating": "",
+        "summary": "Uneven and heavy-handed, but eerily funny and trenchant, with a terrifying finale and all-timer post-credits stinger that make it memorable.",
+        "url": "https://www.slantmagazine.com/film/artificial-review-andrew-garfield-luca-guadagnino/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:54:21+00:00",
+        "confidence": "high",
+        "critic": "Pete Hammond",
+        "outlet": "Deadline",
+        "rating": "",
+        "summary": "Garfield and Borisov give riveting performances in a frightening, timely OpenAI origin story the critic calls perhaps the year's most important movie.",
+        "url": "https://deadline.com/2026/10/artificial-review-andrew-garfield-is-chilling-as-sam-altman-in-luca-guadagninos-open-ai-origin-story-that-should-make-you-very-afraid-new-york-film-festival-1237146922/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:54:24+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Screen Daily",
+        "rating": "",
+        "summary": "Garfield entertains and Guadagnino adds style, but the shallow, caricatured screenplay offers little insight and feels too familiar.",
+        "url": "https://www.screendaily.com/reviews/artificial-review-andrew-garfield-impresses-as-openais-sam-altman-in-luca-guadagninos-surprisingly-toothless-ai-thriller/5221095.article",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-11-30T16:54:26+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Pajiba",
+        "rating": "",
+        "summary": "Only the URL is available; it suggests the film exposes the inner workings of Sam Altman's OpenAI, implying a possibly favorable take.",
+        "url": "https://www.pajiba.com/film_reviews/review-artificial-spills-the-guts-of-techcreep-sam-altmans-openai.php",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:54:29+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "High On Films",
+        "rating": "",
+        "summary": "Guadagnino's grotesque, prophetic satire of AI's self-appointed gods proves unsettling and effective, despite feeling like an instant period piece.",
+        "url": "https://www.highonfilms.com/artificial-2026-movie-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:54:31+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "PopMatters",
+        "rating": "",
+        "summary": "Compelling, urgent, entertaining tale anchored by Garfield's disturbing Altman, though not critical enough of its real-life subjects.",
+        "url": "https://www.popmatters.com/artificial-luca-guadagnino-bfi-lff",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:54:34+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Cineuropa",
+        "rating": "",
+        "summary": "Page content unavailable; headline indicates a Cineuropa review of Artificial, but the critic's stance cannot be determined.",
+        "url": "https://cineuropa.org/en/newsdetail/496546/",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -7970,6 +8250,16 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://blogcritics.org/new-york-film-festival-2026-review-luca-guadagninos-superb-artificial-with-andrew-garfield/": {
+      "at": "2026-11-30T16:53:21+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://blueprintreview.co.uk/2026/10/artificial-london-film-festival-2026/": {
+      "at": "2026-11-30T16:53:59+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://boundingintocomics.com/movies/movie-news/disney-ceo-josh-damaro-makes-ai-a-companywide-priority-hiring-ex-character-ai-chief-as-cto": {
       "at": "2026-11-30T15:58:07+00:00",
       "status": "not_review"
@@ -7982,6 +8272,16 @@
       "at": "2026-11-30T15:58:49+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://cineuropa.org/en/newsdetail/496546/": {
+      "at": "2026-11-30T16:54:34+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://deadline.com/2026/10/artificial-review-andrew-garfield-is-chilling-as-sam-altman-in-luca-guadagninos-open-ai-origin-story-that-should-make-you-very-afraid-new-york-film-festival-1237146922/": {
+      "at": "2026-11-30T16:54:21+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://elpais.com/chile/2026-11-23/patricia-rivadeneira-el-arte-se-hace-con-el-cuerpo-eso-es-algo-que-la-inteligencia-artificial-no-puede-hacer.html": {
       "at": "2026-11-30T16:01:43+00:00",
       "status": "not_review"
@@ -7989,6 +8289,16 @@
     "artificial|2026|https://everymoviehasalesson.com/blog/2026/10/movie-review-wicker": {
       "at": "2026-11-30T15:58:01+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://film-book.com/film-review-artificial-2026-an-oscar-contender-that-packs-a-wallop-yet-also-leaves-a-sour-taste-behind/": {
+      "at": "2026-11-30T16:54:10+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://filmhounds.co.uk/2026/10/12/artificial-london-film-festival-2026-review/": {
+      "at": "2026-11-30T16:53:43+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://hipertextual.com/cine-television/3-razones-para-ver-blade-runner-2099-con-hunter-schafer-de-euphoria/": {
       "at": "2026-11-30T15:58:11+00:00",
@@ -8001,6 +8311,20 @@
     "artificial|2026|https://hipertextual.com/inteligencia-artificial/cambio-gpt-6-2-agota-limite-mas-rapido/": {
       "at": "2026-11-30T15:58:13+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://indianexpress.com/section/technology/artificial-intelligence/": {
+      "at": "2026-11-30T16:53:17+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://inreviewonline.com/2026/10/13/artificial-2026-review/": {
+      "at": "2026-11-30T16:53:26+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://insessionfilm.com/movie-review-nyff-2026-artificial/": {
+      "at": "2026-11-30T16:53:28+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "artificial|2026|https://itsbetterinthedark.blogspot.com/2026/09/review-heart-of-beast.html": {
       "at": "2026-11-30T15:58:20+00:00",
@@ -8017,6 +8341,11 @@
     "artificial|2026|https://letraslibres.com/ciencia-y-tecnologia/donde-la-ia-trabaja-el-caso-almadia/25/11/2026/": {
       "at": "2026-11-30T15:58:26+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://loudandclearreviews.com/artificial-movie-review/": {
+      "at": "2026-11-30T16:54:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://mashable.com/category/artificial-intelligence": {
       "at": "2026-11-30T15:59:11+00:00",
@@ -8049,8 +8378,43 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://nyunews.com/arts/filmtv/2026/10/16/nyff-artificial-film-review/": {
+      "at": "2026-11-30T16:53:19+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://outnow.ch/en/Movies/2026/Artificial/Review/": {
+      "at": "2026-11-30T16:54:13+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://screenrant.com/artificial-movie-review-london-film-festival-2026/": {
+      "at": "2026-11-30T16:53:57+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://silverscreenriot.com/artificial-review/": {
       "at": "2026-11-30T15:57:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://thecinemagroup.co/2026/10/06/nyff-review-artificial-makes-sam-altman-cinemas-scariest-monster/": {
+      "at": "2026-11-30T16:53:33+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://thefilmstage.com/nyff-review-artificial-takes-an-unsettling-look-at-our-dark-future/": {
+      "at": "2026-11-30T16:53:23+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://themoviegoerjournal.substack.com/p/artificial-lff-review": {
+      "at": "2026-11-30T16:53:37+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://thepeoplesmovies.com/artificial-review-2026-bfi-london-film-festival/": {
+      "at": "2026-11-30T16:53:54+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -8064,6 +8428,11 @@
     },
     "artificial|2026|https://time.com/article/2026/10/06/artificial-review-andrew-garfield-sam-altman/": {
       "at": "2026-11-30T16:41:24+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://vaguevisages.com/2026/10/29/artificial-review-movie-film-amazon-apple-disney-hbo-max-hulu-luca-guadagnino/": {
+      "at": "2026-11-30T16:53:46+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -8112,6 +8481,11 @@
       "at": "2026-11-30T15:58:05+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.highonfilms.com/artificial-2026-movie-review/": {
+      "at": "2026-11-30T16:54:29+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://www.hollywoodintoto.com/crichton-saw-the-future-again-with-looker/?utm_source=rss&utm_medium=rss&utm_campaign=crichton-saw-the-future-again-with-looker": {
       "at": "2026-11-30T15:59:15+00:00",
       "status": "not_review"
@@ -8128,6 +8502,16 @@
     "artificial|2026|https://www.independent.co.uk/news/andy-burnham-donald-trump-london-g20-manchester-b3094035.html": {
       "at": "2026-11-30T16:29:30+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348/": {
+      "at": "2026-11-30T16:54:05+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.ioncinema.com/reviews/luca-guadagnino-artificial-movie-review": {
+      "at": "2026-11-30T16:53:40+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www.latimes.com/topic/artificial-intelligence": {
       "at": "2026-11-30T15:58:33+00:00",
@@ -8157,9 +8541,28 @@
       "at": "2026-11-30T16:01:27+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.movierecsbylex.com/reviews/artificial": {
+      "at": "2026-11-30T16:53:31+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.mullingmovies.com/2026/10/weekend-mullings-klara-and-sun-wicker.html": {
+      "at": "2026-11-30T16:53:14+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.npr.org/2026/11/27/nx-s1-6010507/avengers-doomsday-dune-part-three-artificial-jumanji-the-debut-movies-in-theaters": {
       "at": "2026-11-30T15:58:47+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.pajiba.com/film_reviews/review-artificial-spills-the-guts-of-techcreep-sam-altmans-openai.php": {
+      "at": "2026-11-30T16:54:26+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.popmatters.com/artificial-luca-guadagnino-bfi-lff": {
+      "at": "2026-11-30T16:54:31+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www.rediff.com/movies/review/visionquest-review-paul-bettany-and-james-spader-shine-in-marvels-underwhelming-series/20261014.htm": {
       "at": "2026-11-30T15:59:24+00:00",
@@ -8178,9 +8581,24 @@
       "at": "2026-11-30T16:01:25+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.screen-reflections.com/p/artificial-lff-2026-review": {
+      "at": "2026-11-30T16:54:02+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://www.screendaily.com/artificial-intelligence/12899.subject": {
       "at": "2026-11-30T15:59:02+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.screendaily.com/reviews/artificial-review-andrew-garfield-impresses-as-openais-sam-altman-in-luca-guadagninos-surprisingly-toothless-ai-thriller/5221095.article": {
+      "at": "2026-11-30T16:54:24+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "artificial|2026|https://www.slantmagazine.com/film/artificial-review-andrew-garfield-luca-guadagnino/": {
+      "at": "2026-11-30T16:54:19+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www.slantmagazine.com/film/artificial-trailer-andrew-garfield-yura-borisov-luca-guadagnino/": {
       "at": "2026-11-30T15:58:37+00:00",
@@ -8188,6 +8606,11 @@
     },
     "artificial|2026|https://www.telegraph.co.uk/films/2026/10/11/artificial-review-andrew-garfield/": {
       "at": "2026-11-30T16:41:02+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.themovieblog.com/2026/11/artificial-review-a-terrifyingly-brilliant-thriller/": {
+      "at": "2026-11-30T16:54:08+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -8202,6 +8625,11 @@
     },
     "artificial|2026|https://www.thewrap.com/creative-content/movies/artificial-review-new-york-film-festival/": {
       "at": "2026-11-30T16:41:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.ukfilmreview.co.uk/reviews/artificial": {
+      "at": "2026-11-30T16:53:50+00:00",
       "status": "review",
       "verdict": "fresh"
     },
