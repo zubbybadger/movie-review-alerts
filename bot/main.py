@@ -20,7 +20,8 @@ import yaml
 
 from . import notify
 from .analyzer import AnalysisError, Verdict, analyze
-from .sources import Candidate, Movie, clean_url, fetch_entries, find_candidates, make_client, normalize
+from .sources import (Candidate, Movie, clean_url, fetch_entries, find_candidates, make_client, normalize,
+                      review_page_candidates)
 
 log = logging.getLogger("bot")
 
@@ -41,7 +42,8 @@ DIGEST_THRESHOLD = 3
 def load_watchlist(path: Path = WATCHLIST) -> tuple[list[Movie], list[str]]:
     data = yaml.safe_load(path.read_text()) or {}
     movies = [
-        Movie(str(m["title"]), m.get("year"), tuple(str(a) for a in m.get("also_known_as") or []))
+        Movie(str(m["title"]), m.get("year"), tuple(str(a) for a in m.get("also_known_as") or []),
+              tuple(str(u) for u in m.get("review_pages") or []))
         for m in data.get("movies") or []
         if m.get("title")
     ]
@@ -155,6 +157,13 @@ def run() -> int:
             else:
                 log.info("%s: %d matching links", site, len(found))
                 candidates.extend(found)
+        for movie in movies:
+            for page in movie.review_pages:
+                try:
+                    candidates.extend(review_page_candidates(http, movie, page))
+                except httpx.HTTPError as exc:
+                    errors += 1
+                    log.warning("could not read review page %s: %s", page, exc)
 
         try:
             for cand in candidates:

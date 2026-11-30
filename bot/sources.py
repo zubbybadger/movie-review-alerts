@@ -33,6 +33,10 @@ class Movie:
     year: int | None = None
     # Other titles the movie goes by, e.g. its name on Spanish-language sites.
     aliases: tuple[str, ...] = ()
+    # Pages that list this movie's reviews (e.g. its Rotten Tomatoes or Metacritic
+    # critic-reviews page). Every outside link on them is a candidate review, which
+    # catches reviews that have already dropped off the outlets' own feeds.
+    review_pages: tuple[str, ...] = ()
 
     @property
     def key(self) -> str:
@@ -232,4 +236,43 @@ def find_candidates(client: httpx.Client, site: str, movies: list[Movie]) -> lis
                     ))
             elif mentions(movie, title) or mentions(movie, summary) or mentions(movie, _slug(url)):
                 found.setdefault((movie.key, url), Candidate(movie, url, title, summary, site))
+    return list(found.values())
+
+
+# Links on a review-listing page that are never reviews.
+_NOT_OUTLETS = (
+    "rottentomatoes.com", "metacritic.com", "facebook.com", "twitter.com", "x.com",
+    "instagram.com", "youtube.com", "tiktok.com", "pinterest.com", "reddit.com",
+    "linkedin.com", "threads.net", "bsky.app", "apple.com", "google.com", "amazon.com",
+    "fandango.com", "fandangoathome.com", "vudu.com", "imdb.com", "wikipedia.org",
+    "justwatch.com", "paramount.com", "cbsinteractive.com", "fandom.com", "flixster.com",
+)
+
+
+def review_page_candidates(client: httpx.Client, movie: Movie, page: str) -> list[Candidate]:
+    """Every outside link on a page that lists the movie's reviews, as candidates.
+
+    The text of the review card around each link (critic, outlet, quote) becomes
+    the candidate's summary, so a verdict is still possible when the outlet's own
+    page can't be loaded.
+    """
+    resp = _get(client, page)
+    soup = BeautifulSoup(resp.text, "html.parser")
+    found: dict[str, Candidate] = {}
+    for a in soup.find_all("a", href=True):
+        url = clean_url(urljoin(page, a["href"].strip()))
+        p = urlparse(url)
+        host = p.netloc.lower().removeprefix("www.")
+        if p.scheme not in ("http", "https") or not host or len(p.path.strip("/")) < 3:
+            continue
+        if any(host == d or host.endswith("." + d) for d in _NOT_OUTLETS) or url in found:
+            continue
+        card = a
+        for _ in range(4):
+            if card.parent is None or len(card.get_text(" ", strip=True)) >= 80:
+                break
+            card = card.parent
+        text = re.sub(r"\s+", " ", card.get_text(" ", strip=True))[:1500]
+        found[url] = Candidate(movie, url, f"{movie.title} review ({host})", text, page)
+    log.info("%s: %d outside links listed for %s", page, len(found), movie.label)
     return list(found.values())
