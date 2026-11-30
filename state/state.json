@@ -8531,6 +8531,10 @@
       "at": "2026-11-30T16:29:30+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.independent.co.uk/news/anthropic-claude-shares-chinese-san-francisco-b3094215.html": {
+      "at": "2026-11-30T23:28:40+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.independent.co.uk/news/world/americas/nvidia-chinese-china-american-singapore-b3094143.html": {
       "at": "2026-11-30T19:29:13+00:00",
       "status": "not_review"
@@ -8556,6 +8560,10 @@
       "at": "2026-11-30T16:53:40+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "artificial|2026|https://www.kget.com/studio17live/xero-highlights-how-ai-can-give-small-business-owners-more-time-back/": {
+      "at": "2026-11-30T23:28:42+00:00",
+      "status": "not_review"
     },
     "artificial|2026|https://www.latimes.com/topic/artificial-intelligence": {
       "at": "2026-11-30T15:58:33+00:00",
