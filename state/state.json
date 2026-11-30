@@ -30,6 +30,16 @@
         "summary": "Headline praises the film as both funny and terrifying in depicting the irresponsibility that could lead to AI doom.",
         "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQjZ4Qy1KZWtDcEo2MEJLOC1yLUwzV3drRWtTb2I2OFB5bjZlNDg0M0RtVE8wdkhWdHhNeGVpTHI1U2VkaGlsR3hNdGQ2aHdNeTJoTll3dW56aUQ3YXJHRVMtMXFBamxvbFNXMnFPcHJWRkxqRzVuX2szVGpteWZpd3llaTI3Y1hwYkNER2dSQ1doYW1ld1Y1QTJUb1Qyd3ZXcWZZOXdMYzg5TWtLT0FEUTNFZnFVclpCWVd2TnBHUzc1ZzFqV01Ha1h0UHJCSjYybzN3S3g5SHdCYVliTXNFYUcxQzFRR3NPb0E?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:29:33+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Cinefied",
+        "rating": "",
+        "summary": "Only the headline loaded, so the critic's opinion of the film cannot be determined.",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obGNOb1c3c1FXUFcwRUE1MFpaLURtUUJoQVpqXzdlek9kUzNuNzVvTnY1MTktR3ZIOFRVYnBIanVYTDAtQ2VYYzZBdDRGUWpHVmJoTE90bWRmVVE?oc=5",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -7912,6 +7922,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obGNOb1c3c1FXUFcwRUE1MFpaLURtUUJoQVpqXzdlek9kUzNuNzVvTnY1MTktR3ZIOFRVYnBIanVYTDAtQ2VYYzZBdDRGUWpHVmJoTE90bWRmVVE?oc=5": {
+      "at": "2026-11-30T16:29:33+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMijgFBVV95cUxNWGVtZ1A2WkV6X19tLXRqWnNUM2V6ejZFSjRST2JCam42UDFwSEdZUFdLY0s1cmx2LUtiZzhSX1RnN1R1Q2pQaWR1TGZUcHN2dURLekUwLU10QmlfOEJCbXFvZDRtN21obktMbVBtRlpBeHJUV2MzOTFzM1NMM2JRUEZrSXo1dzJYMVRadzln?oc=5": {
       "at": "2026-11-30T15:59:20+00:00",
       "status": "not_review"
@@ -7975,6 +7990,10 @@
     },
     "artificial|2026|https://www.hollywoodintoto.com/paper-tiger-review-driver-teller-johansson/?utm_source=rss&utm_medium=rss&utm_campaign=paper-tiger-review-driver-teller-johansson": {
       "at": "2026-11-30T15:59:13+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.independent.co.uk/news/andy-burnham-donald-trump-london-g20-manchester-b3094035.html": {
+      "at": "2026-11-30T16:29:30+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.latimes.com/topic/artificial-intelligence": {
