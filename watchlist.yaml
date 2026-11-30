@@ -9,6 +9,8 @@ movies:
     year: 2026
   - title: "Zero A.D."
     also_known_as: ["Zero A.D.: The Birth of Christ", "Zero AD: The Birth of Christ", "Zero AD", "Zero A. D."]
+  - title: "Artificial"
+    year: 2026
 
 # Review sites to watch. A homepage, a film/reviews section, or an RSS feed
 # all work. The bot finds the site's feed automatically when there is one,
