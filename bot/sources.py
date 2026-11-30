@@ -37,6 +37,8 @@ class Movie:
     # critic-reviews page). Every outside link on them is a candidate review, which
     # catches reviews that have already dropped off the outlets' own feeds.
     review_pages: tuple[str, ...] = ()
+    # Links to individual reviews to check directly (e.g. older ones found by search).
+    review_urls: tuple[str, ...] = ()
 
     @property
     def key(self) -> str:

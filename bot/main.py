@@ -43,7 +43,8 @@ def load_watchlist(path: Path = WATCHLIST) -> tuple[list[Movie], list[str]]:
     data = yaml.safe_load(path.read_text()) or {}
     movies = [
         Movie(str(m["title"]), m.get("year"), tuple(str(a) for a in m.get("also_known_as") or []),
-              tuple(str(u) for u in m.get("review_pages") or []))
+              tuple(str(u) for u in m.get("review_pages") or []),
+              tuple(str(u) for u in m.get("review_urls") or []))
         for m in data.get("movies") or []
         if m.get("title")
     ]
@@ -164,6 +165,10 @@ def run() -> int:
                 except httpx.HTTPError as exc:
                     errors += 1
                     log.warning("could not read review page %s: %s", page, exc)
+            for url in movie.review_urls:
+                url = clean_url(url.strip())
+                host = url.split("/")[2] if url.count("/") >= 2 else url
+                candidates.append(Candidate(movie, url, f"{movie.title} review ({host})", "", url))
 
         try:
             for cand in candidates:

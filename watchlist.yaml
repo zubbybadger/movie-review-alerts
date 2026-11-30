@@ -15,6 +15,36 @@ movies:
     review_pages:
       - https://www.rottentomatoes.com/m/artificial_2026/reviews
       - https://www.metacritic.com/movie/artificial/critic-reviews/
+    # review_urls: older reviews found by web search (2026-11-30), checked once each.
+    review_urls:
+      - https://nyunews.com/arts/filmtv/2026/10/16/nyff-artificial-film-review/
+      - https://blogcritics.org/new-york-film-festival-2026-review-luca-guadagninos-superb-artificial-with-andrew-garfield/
+      - https://thefilmstage.com/nyff-review-artificial-takes-an-unsettling-look-at-our-dark-future/
+      - https://inreviewonline.com/2026/10/13/artificial-2026-review/
+      - https://insessionfilm.com/movie-review-nyff-2026-artificial/
+      - https://www.movierecsbylex.com/reviews/artificial
+      - https://thecinemagroup.co/2026/10/06/nyff-review-artificial-makes-sam-altman-cinemas-scariest-monster/
+      - https://themoviegoerjournal.substack.com/p/artificial-lff-review
+      - https://www.ioncinema.com/reviews/luca-guadagnino-artificial-movie-review
+      - https://filmhounds.co.uk/2026/10/12/artificial-london-film-festival-2026-review/
+      - https://vaguevisages.com/2026/10/29/artificial-review-movie-film-amazon-apple-disney-hbo-max-hulu-luca-guadagnino/
+      - https://www.ukfilmreview.co.uk/reviews/artificial
+      - https://thepeoplesmovies.com/artificial-review-2026-bfi-london-film-festival/
+      - https://screenrant.com/artificial-movie-review-london-film-festival-2026/
+      - https://blueprintreview.co.uk/2026/10/artificial-london-film-festival-2026/
+      - https://www.screen-reflections.com/p/artificial-lff-2026-review
+      - https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348/
+      - https://www.themovieblog.com/2026/11/artificial-review-a-terrifyingly-brilliant-thriller/
+      - https://film-book.com/film-review-artificial-2026-an-oscar-contender-that-packs-a-wallop-yet-also-leaves-a-sour-taste-behind/
+      - https://outnow.ch/en/Movies/2026/Artificial/Review/
+      - https://loudandclearreviews.com/artificial-movie-review/
+      - https://www.slantmagazine.com/film/artificial-review-andrew-garfield-luca-guadagnino/
+      - https://deadline.com/2026/10/artificial-review-andrew-garfield-is-chilling-as-sam-altman-in-luca-guadagninos-open-ai-origin-story-that-should-make-you-very-afraid-new-york-film-festival-1237146922/
+      - https://www.screendaily.com/reviews/artificial-review-andrew-garfield-impresses-as-openais-sam-altman-in-luca-guadagninos-surprisingly-toothless-ai-thriller/5221095.article
+      - https://www.pajiba.com/film_reviews/review-artificial-spills-the-guts-of-techcreep-sam-altmans-openai.php
+      - https://www.highonfilms.com/artificial-2026-movie-review/
+      - https://www.popmatters.com/artificial-luca-guadagnino-bfi-lff
+      - https://cineuropa.org/en/newsdetail/496546/
 
 # Review sites to watch. A homepage, a film/reviews section, or an RSS feed
 # all work. The bot finds the site's feed automatically when there is one,
