@@ -1512,6 +1512,16 @@
         "summary": "A humorless, plodding sequel recycling stale jokes, undermined by a too-sensible new character and characters who never grow.",
         "url": "https://beyondthecineramadome.com/movie-reviews/focker-in-law-film-review",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-11-30T12:29:31+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Hindu",
+        "rating": "",
+        "summary": "Coasts on goodwill and De Niro-Stiller chemistry, with Ariana Grande's spirited performance adding a welcome jolt of energy.",
+        "url": "https://www.thehindu.com/entertainment/reviews/focker-in-law-movie-review-robert-de-niro-ariana-grande-ben-stiller-focker-in-law-review/article71755569.ece",
+        "verdict": "fresh"
       }
     ],
     "godzilla minus zero|": [
@@ -9277,6 +9287,10 @@
       "at": "2026-11-26T18:29:09+00:00",
       "status": "not_review"
     },
+    "focker in law|2026|https://www.screendaily.com/news/hunger-games-passes-400m-at-global-box-office-focker-in-law-hexed-open-near-50m/5222891.article": {
+      "at": "2026-11-30T12:29:26+00:00",
+      "status": "not_review"
+    },
     "focker in law|2026|https://www.screendaily.com/news/uk-ireland-box-office-preview-focker-in-law-hexed-lead-new-releases/5222844.article": {
       "at": "2026-11-27T10:17:00+00:00",
       "status": "not_review"
@@ -9313,6 +9327,11 @@
       "at": "2026-11-24T21:29:03+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "focker in law|2026|https://www.thehindu.com/entertainment/reviews/focker-in-law-movie-review-robert-de-niro-ariana-grande-ben-stiller-focker-in-law-review/article71755569.ece": {
+      "at": "2026-11-30T12:29:31+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "focker in law|2026|https://www.thetraverstake.com/featured/focker-in-law/": {
       "at": "2026-11-27T21:28:42+00:00",
@@ -10763,6 +10782,10 @@
       "at": "2026-11-26T12:29:29+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "hexed|2026|https://www.screendaily.com/news/hunger-games-passes-400m-at-global-box-office-focker-in-law-hexed-open-near-50m/5222891.article": {
+      "at": "2026-11-30T12:29:29+00:00",
+      "status": "not_review"
     },
     "hexed|2026|https://www.screendaily.com/news/uk-ireland-box-office-preview-focker-in-law-hexed-lead-new-releases/5222844.article": {
       "at": "2026-11-27T10:17:03+00:00",
