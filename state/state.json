@@ -40,6 +40,106 @@
         "summary": "Only the headline loaded, so the critic's opinion of the film cannot be determined.",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obGNOb1c3c1FXUFcwRUE1MFpaLURtUUJoQVpqXzdlek9kUzNuNzVvTnY1MTktR3ZIOFRVYnBIanVYTDAtQ2VYYzZBdDRGUWpHVmJoTE90bWRmVVE?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:41:02+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Telegraph",
+        "rating": "",
+        "summary": "A vigorous, terrifying thriller with a drum-tight script, vigilant direction, and chilling performances from Garfield and Borisov.",
+        "url": "https://www.telegraph.co.uk/films/2026/10/11/artificial-review-andrew-garfield/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:41:05+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Hollywood Reporter",
+        "rating": "",
+        "summary": "Ranks among Guadagnino's best: riveting, darkly funny and chilling, anchored by Borisov's tender performance and Garfield's charming villainy.",
+        "url": "https://www.hollywoodreporter.com/movies/movie-reviews/artificial-review-andrew-garfield-luca-guadagnino-open-ai-1236723005/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:41:07+00:00",
+        "confidence": "high",
+        "critic": "Owen Gleiberman",
+        "outlet": "Variety",
+        "rating": "",
+        "summary": "An enthralling, brilliant docudrama about AI's creation with sizzling performances, especially Yura Borisov, that's both inspiring and deeply chilling.",
+        "url": "https://variety.com/2026/film/reviews/artificial-review-andrew-garfield-luca-gaudagnino-1236898663/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:41:11+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "AwardsWatch",
+        "rating": "B+",
+        "summary": "A sharp, darkly funny Silicon Valley satire anchored by Garfield's diabolical Altman and Borisov's warm Ilya, despite some broad caricatures.",
+        "url": "https://awardswatch.com/artificial-review-andrew-garfield-is-diabolical-in-luca-guadagninos-spiky-silicon-valley-satire-b-nyff/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:41:14+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Daily Beast",
+        "rating": "",
+        "summary": "An engrossing, caustic A.I. origin story with a magnetic Borisov and rancid Garfield, despite tonal unevenness and a cartoonish Musk.",
+        "url": "https://www2.thedailybeast.com/obsessed/artificial-sam-altman-is-going-to-absolutely-hate-this-movie-about-him",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:41:16+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "TheWrap",
+        "rating": "",
+        "summary": "Guadagnino's stylish, funny, humane take on AI's rise, with a mesmerizing Garfield, outweighs occasional didacticism.",
+        "url": "https://www.thewrap.com/creative-content/movies/artificial-review-new-york-film-festival/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:41:19+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Next Best Picture",
+        "rating": "",
+        "summary": "A terrifyingly prescient, highly entertaining dark comedy with career-best work from Garfield, despite a rocky first act.",
+        "url": "https://nextbestpicture.com/artificial/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:41:22+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Rolling Stone",
+        "rating": "",
+        "summary": "A funny, terrifying 'cin\u00e9ma du doomscrolling' with a superb Yura Borisov performance, marking Guadagnino's strong return despite Garfield's divisive turn.",
+        "url": "https://www.rollingstone.com/tv-movies/tv-movie-reviews/artificial-review-andrew-garfield-sam-altman-1235636707/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:41:24+00:00",
+        "confidence": "high",
+        "critic": "Stephanie Zacharek",
+        "outlet": "Time",
+        "rating": "80",
+        "summary": "Guadagnino's exhilarating, muscular filmmaking lays out how we got here, even if its outlook is ultimately despairing.",
+        "url": "https://time.com/article/2026/10/06/artificial-review-andrew-garfield-sam-altman/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-11-30T16:41:26+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Times",
+        "rating": "",
+        "summary": "Praises Andrew Garfield's tremendous performance as Sam Altman in Guadagnino's devastating, scathing profile of the AI boss.",
+        "url": "https://www.thetimes.com/culture/film/article/artificial-review-andrew-garfield-lrb2fts75",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -7865,6 +7965,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://awardswatch.com/artificial-review-andrew-garfield-is-diabolical-in-luca-guadagninos-spiky-silicon-valley-satire-b-nyff/": {
+      "at": "2026-11-30T16:41:11+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://boundingintocomics.com/movies/movie-news/disney-ceo-josh-damaro-makes-ai-a-companywide-priority-hiring-ex-character-ai-chief-as-cto": {
       "at": "2026-11-30T15:58:07+00:00",
       "status": "not_review"
@@ -7917,6 +8022,10 @@
       "at": "2026-11-30T15:59:11+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://metacritichelp.zendesk.com/hc/en-us": {
+      "at": "2026-11-30T16:41:30+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMi6gFBVV95cUxNQjZ4Qy1KZWtDcEo2MEJLOC1yLUwzV3drRWtTb2I2OFB5bjZlNDg0M0RtVE8wdkhWdHhNeGVpTHI1U2VkaGlsR3hNdGQ2aHdNeTJoTll3dW56aUQ3YXJHRVMtMXFBamxvbFNXMnFPcHJWRkxqRzVuX2szVGpteWZpd3llaTI3Y1hwYkNER2dSQ1doYW1ld1Y1QTJUb1Qyd3ZXcWZZOXdMYzg5TWtLT0FEUTNFZnFVclpCWVd2TnBHUzc1ZzFqV01Ha1h0UHJCSjYybzN3S3g5SHdCYVliTXNFYUcxQzFRR3NPb0E?oc=5": {
       "at": "2026-11-30T15:59:22+00:00",
       "status": "review",
@@ -7935,6 +8044,11 @@
       "at": "2026-11-30T15:59:18+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://nextbestpicture.com/artificial/": {
+      "at": "2026-11-30T16:41:19+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://silverscreenriot.com/artificial-review/": {
       "at": "2026-11-30T15:57:56+00:00",
       "status": "review",
@@ -7947,6 +8061,16 @@
     "artificial|2026|https://theplaylist.net/david-fincher-cliff-booth-ai-hurting-cinema-controversy-20261128/": {
       "at": "2026-11-30T15:59:05+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://time.com/article/2026/10/06/artificial-review-andrew-garfield-sam-altman/": {
+      "at": "2026-11-30T16:41:24+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://variety.com/2026/film/reviews/artificial-review-andrew-garfield-luca-gaudagnino-1236898663/": {
+      "at": "2026-11-30T16:41:07+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www.aarp.org/personal-technology/artificial-intelligence/": {
       "at": "2026-11-30T15:58:24+00:00",
@@ -7972,6 +8096,10 @@
       "at": "2026-11-30T15:58:54+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.bostonglobe.com/2026/11/30/nation/trump-family-ties-nvidia/": {
+      "at": "2026-11-30T16:40:58+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.cinefilia.blog/2026/10/una-chica-regresa-sola-a-casa-de-noche-2014-critica.html": {
       "at": "2026-11-30T16:01:47+00:00",
       "status": "not_review"
@@ -7991,6 +8119,11 @@
     "artificial|2026|https://www.hollywoodintoto.com/paper-tiger-review-driver-teller-johansson/?utm_source=rss&utm_medium=rss&utm_campaign=paper-tiger-review-driver-teller-johansson": {
       "at": "2026-11-30T15:59:13+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.hollywoodreporter.com/movies/movie-reviews/artificial-review-andrew-garfield-luca-guadagnino-open-ai-1236723005/": {
+      "at": "2026-11-30T16:41:05+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www.independent.co.uk/news/andy-burnham-donald-trump-london-g20-manchester-b3094035.html": {
       "at": "2026-11-30T16:29:30+00:00",
@@ -8032,6 +8165,11 @@
       "at": "2026-11-30T15:59:24+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.rollingstone.com/tv-movies/tv-movie-reviews/artificial-review-andrew-garfield-sam-altman-1235636707/": {
+      "at": "2026-11-30T16:41:22+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://www.rottentomatoes.com/m/artificial_2026/reviews": {
       "at": "2026-11-30T16:01:23+00:00",
       "status": "not_review"
@@ -8048,8 +8186,27 @@
       "at": "2026-11-30T15:58:37+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.telegraph.co.uk/films/2026/10/11/artificial-review-andrew-garfield/": {
+      "at": "2026-11-30T16:41:02+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://www.thepitchkc.com/taika-waititis-klara-and-the-sun-is-charming-but-avoids-the-source-materials-darker-themes/": {
       "at": "2026-11-30T15:57:59+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.thetimes.com/culture/film/article/artificial-review-andrew-garfield-lrb2fts75": {
+      "at": "2026-11-30T16:41:26+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.thewrap.com/creative-content/movies/artificial-review-new-york-film-festival/": {
+      "at": "2026-11-30T16:41:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.versantprivacy.com/privacy": {
+      "at": "2026-11-30T16:41:00+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.vox.com/podcasts/507844/blue-mms-artificial-dye-kennedy-maha": {
@@ -8059,6 +8216,11 @@
     "artificial|2026|https://www.vulture.com/article/the-artificial-trailer-isnt-subtle-about-sam-altman.html": {
       "at": "2026-11-30T15:58:35+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www2.thedailybeast.com/obsessed/artificial-sam-altman-is-going-to-absolutely-hate-this-movie-about-him": {
+      "at": "2026-11-30T16:41:14+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "ebenezer|2026|http://www.markreviewsmovies.com/reviews/E/ebenezer.htm": {
       "at": "2026-11-13T05:38:25+00:00",
