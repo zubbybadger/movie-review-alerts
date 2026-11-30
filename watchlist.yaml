@@ -16,6 +16,10 @@ movies:
 # all work. The bot finds the site's feed automatically when there is one,
 # and otherwise scans the page for links that mention your movies.
 sites:
+  # TEMP 2026-11-30: one-off backfill of earlier Artificial reviews; remove after the run.
+  - https://www.rottentomatoes.com/m/artificial_2026/reviews
+  - https://www.rottentomatoes.com/m/artificial_2026/reviews?type=top_critics
+  - https://www.metacritic.com/movie/artificial/critic-reviews/
   - https://www.rogerebert.com/feed
   # The main feed above carries interviews and news but not reviews.
   - https://www.rogerebert.com/reviews/feed
