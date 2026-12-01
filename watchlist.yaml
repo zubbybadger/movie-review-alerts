@@ -9,6 +9,11 @@ movies:
     year: 2026
   - title: "Zero A.D."
     also_known_as: ["Zero A.D.: The Birth of Christ", "Zero AD: The Birth of Christ", "Zero AD", "Zero A. D."]
+    review_urls:
+      - https://behindthelensonline.net/site/reviews/movies/zero-a-d-the-birth-of-christ-review/
+      - https://thelatinoslant.com/movie-tv-reviews/zero-ad-movie-review/
+      - https://thepeachreview.com/2026/11/20/the-suspenseful-zero-a-d-the-birth-of-christ-gives-jesus-birth-a-new-look/
+      - https://www.joblo.com/zero-ad-the-birth-of-christ-review/
   - title: "Artificial"
     year: 2026
     # review_pages: pages listing this movie's reviews; every outside link on them is checked.
@@ -328,3 +333,7 @@ sites:
   - https://news.google.com/rss/search?q=site:cinefied.com&hl=en-US&gl=US&ceid=US:en
   # Added 2026-11-29 by the daily sweep (reviews the bot never saw; watched through Google News).
   - https://news.google.com/rss/search?q=site:heyuguys.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-01 by the daily sweep (Zero A.D. reviews the bot never saw; watched through Google News).
+  - https://news.google.com/rss/search?q=site:behindthelensonline.net&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thelatinoslant.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thepeachreview.com&hl=en-US&gl=US&ceid=US:en
