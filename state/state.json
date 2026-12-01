@@ -8609,6 +8609,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://www.hollywoodreporter.com/music/film-tv-music-news/damon-albarn-artificial-score-interview-1236766309/": {
+      "at": "2026-12-01T22:29:15+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.independent.co.uk/news/andy-burnham-donald-trump-london-g20-manchester-b3094035.html": {
       "at": "2026-11-30T16:29:30+00:00",
       "status": "not_review"
