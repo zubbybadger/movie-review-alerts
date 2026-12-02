@@ -8471,6 +8471,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://screenrant.com/isaac-asimov-i-robot-predicted-ai/": {
+      "at": "2026-12-02T12:28:58+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://silverscreenriot.com/artificial-review/": {
       "at": "2026-11-30T15:57:56+00:00",
       "status": "review",
@@ -16115,6 +16119,10 @@
     },
     "violent night 2|2026|https://www.comingsoon.net/movies/news/2235045-violent-night-3-promising-update-franchise-writers": {
       "at": "2026-12-01T20:55:43+00:00",
+      "status": "not_review"
+    },
+    "violent night 2|2026|https://www.comingsoon.net/movies/news/2235568-oceans-14-brad-pitt-george-clooney-filming-update-david-leitch": {
+      "at": "2026-12-02T12:29:01+00:00",
       "status": "not_review"
     },
     "violent night 2|2026|https://www.hollywoodreporter.com/movies/movie-news/david-harbour-santa-violent-night-2-spy-millie-bobby-brown-1236765829/": {
