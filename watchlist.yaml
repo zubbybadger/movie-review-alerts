@@ -7,6 +7,8 @@ movies:
   # also_known_as lists other titles a movie goes by (e.g. on Spanish-language sites).
   - title: "Violent Night 2"
     year: 2026
+    review_urls:
+      - https://www.heyuguys.com/violent-night-2-review/
   - title: "Zero A.D."
     also_known_as: ["Zero A.D.: The Birth of Christ", "Zero AD: The Birth of Christ", "Zero AD", "Zero A. D."]
     review_urls:
