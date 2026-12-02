@@ -7194,6 +7194,26 @@
         "summary": "A solid, funny sequel with visceral action, a strong supporting cast, and genuine heart; recommended as a bloody holiday double feature.",
         "url": "https://www.cbr.com/violent-night-2-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-02T17:29:23+00:00",
+        "confidence": "high",
+        "critic": "Simon Abrams",
+        "outlet": "The A.V. Club",
+        "rating": "",
+        "summary": "Clich\u00e9d characters, graceless action, chemistry-free romance and pandering cheese make it a lazy, unimaginative sequel despite Harbour's efforts.",
+        "url": "https://www.avclub.com/violent-night-2-review-david-harbour-christmas-action-comedy",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-02T17:29:26+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Time Out",
+        "rating": "",
+        "summary": "Harbour's warm Santa, Harris's scenery-chewing and cartoonishly inventive violence make it a fun antidote to schmaltzy Christmas fare.",
+        "url": "https://www.timeout.com/movies/violent-night-2-review",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16245,6 +16265,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "violent night 2|2026|https://www.avclub.com/violent-night-2-review-david-harbour-christmas-action-comedy": {
+      "at": "2026-12-02T17:29:23+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "violent night 2|2026|https://www.cbr.com/violent-night-2-review/": {
       "at": "2026-12-02T17:05:42+00:00",
       "status": "review",
@@ -16293,6 +16318,11 @@
     "violent night 2|2026|https://www.thepitchkc.com/interviewing-joe-pantoliano-about-teaming-up-with-santa-in-violent-night-2/": {
       "at": "2026-12-01T14:29:00+00:00",
       "status": "not_review"
+    },
+    "violent night 2|2026|https://www.timeout.com/movies/violent-night-2-review": {
+      "at": "2026-12-02T17:29:26+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "wicker||http://www.markreviewsmovies.com/reviews/W/wicker.htm": {
       "at": "2026-10-24T13:55:40+00:00",
