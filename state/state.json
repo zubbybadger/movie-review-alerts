@@ -7234,6 +7234,26 @@
         "summary": "A thematically incoherent, rarely funny sequel with indistinct action, tenuous character connections, and a weaker Harbour performance than the original.",
         "url": "https://www.indiewire.com/criticism/movies/violent-night-2-review-1235232511/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-02T20:44:06+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Miss Flicks",
+        "rating": "",
+        "summary": "Headline says the sequel lacks the original's magic, suggesting a disappointed take; only the listing text was available.",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPanVQMW83czV3LVdNMkoybnM2VmRDTFplZEQyNVBtX3NpbEp3cXpYNk1zNWpQRFFza0tTU1c4cGR1N2NnRE1oa1FaVEkzVXlWUVJ1cWhNMERtSGF6MEVYRDdxVWEySFFRZXlfMnVfVVluNEh6b1dyR2VIVFVnd1RfVU5xSVNmdHJyTjRB?oc=5",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-02T20:44:09+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Film Hounds",
+        "rating": "",
+        "summary": "Gleefully ups the violence and concept with Harbour and a fun Jared Harris, though it stays familiar and supporting characters are thin.",
+        "url": "https://filmhounds.co.uk/2026/12/02/violent-night-2-film-review/",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -8410,6 +8430,16 @@
         "summary": "Calls it a transcendent cinematic masterpiece, praising breathtaking cinematography, Deva Cassel's Mary, Caviezel's Herod, and Debney's score.",
         "url": "https://behindthelensonline.net/site/reviews/movies/zero-a-d-the-birth-of-christ-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-02T20:44:14+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Daily Beast",
+        "rating": "",
+        "summary": "A passive, emotionless retelling with misguided performances, gimmicky single takes, and unforgivable pacing; believers deserve better.",
+        "url": "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
+        "verdict": "rotten"
       }
     ]
   },
@@ -16261,6 +16291,15 @@
       "at": "2026-11-30T15:04:04+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://filmhounds.co.uk/2026/12/02/violent-night-2-film-review/": {
+      "at": "2026-12-02T20:44:09+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "violent night 2|2026|https://missflicks.com/2026/12/02/violent-night-2-review-lacks-the-originals-magic/": {
+      "at": "2026-12-02T20:44:11+00:00",
+      "status": "duplicate"
+    },
     "violent night 2|2026|https://movieweb.com/movie/violent-night-2/": {
       "at": "2026-12-02T17:05:39+00:00",
       "status": "not_review"
@@ -16281,6 +16320,11 @@
     "violent night 2|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BNnN3VlViQXZqY1VRMUdxXzdUM19IQUpsNndxQWtrbUlQV1Y1TGpyZjFHOTNmTnVlU3ZsUVBOSl8xcXRHWnZCNm9mZThhZlQwNEtKRzNZNTJKQ0ZGUXgxcWtxM1jSAWpBVV95cUxNenhJd3ZPTDVZc0VYZ3M5S1RFWWRiZElEMzN4dVZoZkhTM2ZIY1ZrTGxYQlY1akVxb24zUVljN3RVMG9kdkpiMUh4bFNSYkUxQkYxN043TEZFalpIT21PRHd3dFF3ODlPVFRR?oc=5": {
       "at": "2026-12-02T18:59:36+00:00",
       "status": "not_review"
+    },
+    "violent night 2|2026|https://news.google.com/rss/articles/CBMiiwFBVV95cUxPanVQMW83czV3LVdNMkoybnM2VmRDTFplZEQyNVBtX3NpbEp3cXpYNk1zNWpQRFFza0tTU1c4cGR1N2NnRE1oa1FaVEkzVXlWUVJ1cWhNMERtSGF6MEVYRDdxVWEySFFRZXlfMnVfVVluNEh6b1dyR2VIVFVnd1RfVU5xSVNmdHJyTjRB?oc=5": {
+      "at": "2026-12-02T20:44:06+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "violent night 2|2026|https://nextbestpicture.com/violent-night-2/": {
       "at": "2026-12-02T17:05:27+00:00",
@@ -16345,6 +16389,10 @@
     },
     "violent night 2|2026|https://www.comingsoon.net/movies/news/2236103-violent-night-2-reviews-bloody-gory-david-harbour-killer-santa-sequel": {
       "at": "2026-12-02T18:59:34+00:00",
+      "status": "not_review"
+    },
+    "violent night 2|2026|https://www.comingsoon.net/movies/news/2236241-violent-night-3-likely-second-movie-weekend-box-office-projections-revealed": {
+      "at": "2026-12-02T20:44:04+00:00",
       "status": "not_review"
     },
     "violent night 2|2026|https://www.comingsoon.net/movies/reviews/2235606-violent-night-2-review-david-harbour-christmas-movie": {
@@ -17371,6 +17419,11 @@
     "zero a d||https://www.joblo.com/zero-ad-the-birth-of-christ-review/": {
       "at": "2026-12-01T20:56:00+00:00",
       "status": "duplicate"
+    },
+    "zero a d||https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster": {
+      "at": "2026-12-02T20:44:14+00:00",
+      "status": "review",
+      "verdict": "rotten"
     }
   }
 }
