@@ -7214,6 +7214,16 @@
         "summary": "Harbour's warm Santa, Harris's scenery-chewing and cartoonishly inventive violence make it a fun antidote to schmaltzy Christmas fare.",
         "url": "https://www.timeout.com/movies/violent-night-2-review",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-02T18:59:38+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "HeyUGuys",
+        "rating": "",
+        "summary": "Harbour and a scene-stealing Jared Harris entertain, but an underwritten script and lack of fresh ideas leave the sequel feeling flat.",
+        "url": "https://www.heyuguys.com/violent-night-2-review/",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -8506,6 +8516,10 @@
     },
     "artificial|2026|https://letraslibres.com/ciencia-y-tecnologia/donde-la-ia-trabaja-el-caso-almadia/25/11/2026/": {
       "at": "2026-11-30T15:58:26+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://letraslibres.com/ciencia-y-tecnologia/el-aleteo-de-una-revolucion-invisible/02/12/2026/": {
+      "at": "2026-12-02T18:59:25+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://letraslibres.com/videos/las-promesas-de-la-ia-no-son-para-todos-anna-lagos/30/11/2026/": {
@@ -16242,6 +16256,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "violent night 2|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BNnN3VlViQXZqY1VRMUdxXzdUM19IQUpsNndxQWtrbUlQV1Y1TGpyZjFHOTNmTnVlU3ZsUVBOSl8xcXRHWnZCNm9mZThhZlQwNEtKRzNZNTJKQ0ZGUXgxcWtxM1jSAWpBVV95cUxNenhJd3ZPTDVZc0VYZ3M5S1RFWWRiZElEMzN4dVZoZkhTM2ZIY1ZrTGxYQlY1akVxb24zUVljN3RVMG9kdkpiMUh4bFNSYkUxQkYxN043TEZFalpIT21PRHd3dFF3ODlPVFRR?oc=5": {
+      "at": "2026-12-02T18:59:36+00:00",
+      "status": "not_review"
+    },
     "violent night 2|2026|https://nextbestpicture.com/violent-night-2/": {
       "at": "2026-12-02T17:05:27+00:00",
       "status": "review",
@@ -16253,6 +16271,10 @@
     },
     "violent night 2|2026|https://screenrant.com/violent-night-2-clint-eastwood-dirty-harry-movie-quote/": {
       "at": "2026-12-01T17:28:59+00:00",
+      "status": "not_review"
+    },
+    "violent night 2|2026|https://screenrant.com/violent-night-2-rotten-tomatoes-score/": {
+      "at": "2026-12-02T18:59:32+00:00",
       "status": "not_review"
     },
     "violent night 2|2026|https://thefutureoftheforce.com/2026/12/02/review-violent-night-2-2026/": {
@@ -16299,10 +16321,19 @@
       "at": "2026-12-02T12:29:01+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://www.comingsoon.net/movies/news/2236103-violent-night-2-reviews-bloody-gory-david-harbour-killer-santa-sequel": {
+      "at": "2026-12-02T18:59:34+00:00",
+      "status": "not_review"
+    },
     "violent night 2|2026|https://www.comingsoon.net/movies/reviews/2235606-violent-night-2-review-david-harbour-christmas-movie": {
       "at": "2026-12-02T17:05:29+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "violent night 2|2026|https://www.heyuguys.com/violent-night-2-review/": {
+      "at": "2026-12-02T18:59:38+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "violent night 2|2026|https://www.hollywoodreporter.com/movies/movie-news/david-harbour-santa-violent-night-2-spy-millie-bobby-brown-1236765829/": {
       "at": "2026-12-01T19:29:30+00:00",
