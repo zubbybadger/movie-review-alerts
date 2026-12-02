@@ -7104,6 +7104,98 @@
         "verdict": "fresh"
       }
     ],
+    "violent night 2|2026": [
+      {
+        "at": "2026-12-02T17:05:13+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Variety",
+        "rating": "",
+        "summary": "Overlong, sluggish sequel with flat characters and misplaced sentimentality; creative kills aside, it fails to commit to its nasty pleasures.",
+        "url": "https://variety.com/2026/film/reviews/violent-night-2-review-1236961768/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-02T17:05:16+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Polygon",
+        "rating": "",
+        "summary": "A near-perfect sequel blending bloody, creative kills, humor and heart, elevated by the inspired Santa-on-the-Naughty-List premise; minor supporting-character quibbles.",
+        "url": "https://www.polygon.com/violent-night-2-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-02T17:05:18+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Hollywood Reporter",
+        "rating": "",
+        "summary": "The novelty has worn off; flat humor, derivative plotting and tiresome gore outweigh Harbour's charm and Kristen Bell's too-brief spark.",
+        "url": "https://www.hollywoodreporter.com/movies/movie-reviews/violent-night-2-review-kristen-bell-david-harbour-1236766206/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-02T17:05:23+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Screen Daily",
+        "rating": "",
+        "summary": "A repetitive rehash of the original that runs out of steam, descending into hollow, mean-spirited nastiness despite Harbour's committed turn.",
+        "url": "https://www.screendaily.com/reviews/violent-night-2-review-david-harbour-returns-as-the-ultimate-bad-santa-in-hollow-action-sequel/5223005.article",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-02T17:05:27+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Next Best Picture",
+        "rating": "",
+        "summary": "Gleefully inventive, gory holiday action and a committed cast outweigh a cynical, self-contradicting redemption ending.",
+        "url": "https://nextbestpicture.com/violent-night-2/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-02T17:05:29+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "ComingSoon.net",
+        "rating": "6/10",
+        "summary": "Harbour's entertaining Santa and inventive gory action make it worthwhile, despite weaker pacing, villains, and supporting cast than the original.",
+        "url": "https://www.comingsoon.net/movies/reviews/2235606-violent-night-2-review-david-harbour-christmas-movie",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-02T17:05:32+00:00",
+        "confidence": "medium",
+        "critic": "Phil Roberts",
+        "outlet": "The Future of the Force",
+        "rating": "",
+        "summary": "Still brutally brilliant festive fun with Harbour and a great score, though slapstick tone and weaker villain make it a step down.",
+        "url": "https://thefutureoftheforce.com/2026/12/02/review-violent-night-2-2026/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-02T17:05:37+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "MovieWeb",
+        "rating": "",
+        "summary": "A messy, boring sequel with thin characters, a cartoonish villain, generic action and gross kills that squanders the original's appeal.",
+        "url": "https://movieweb.com/violent-night-2-review/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-02T17:05:42+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "CBR",
+        "rating": "",
+        "summary": "A solid, funny sequel with visceral action, a strong supporting cast, and genuine heart; recommended as a bloody holiday double feature.",
+        "url": "https://www.cbr.com/violent-night-2-review/",
+        "verdict": "fresh"
+      }
+    ],
     "wicker|": [
       {
         "at": "2026-10-24T13:55:38+00:00",
@@ -8324,6 +8416,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://deadline.com/2026/12/artificial-oscars-luca-guadagnino-yura-borisov-andrew-garfield-1237233518/": {
+      "at": "2026-12-02T17:05:20+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://deadline.com/2026/12/berlin-film-festival-ai-themed-thriller-zoma-leonie-benesch-1237237196/": {
       "at": "2026-12-02T10:29:38+00:00",
       "status": "not_review"
@@ -8441,6 +8537,10 @@
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMioAFBVV95cUxQUDJyZjMzc0Qycmk3c2JHdUZ5eUpxSHRkOVBrZ3NpVVZ1eElyZ1cwX1E2cjFvU24xZVJaNkhUampVanI5dkFlZDNZSlhIbWRhNnpHeWhZbTVJVC0yaDhIRTIxVDRCczloNFE3NXNOXzc4ZjFxbFZHRVF4Y3ZYOVVZdGFQdTZ1bkVkVHM2Z0J3eHdFRVQ4LUF1YS1xYWJJMnVU?oc=5": {
       "at": "2026-11-30T15:59:18+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://news.google.com/rss/articles/CBMiowFBVV95cUxNN1BWSDExS0s5WFZrWnpIcmpQU05yMmV4MzFjSTZHb2ZfU0RBdkRGWEdhWmRkUzVtNlVFRkcxajlZTFlmS25EbERrbnFibWVxNEVlVk9MbG92ZG96QlMxLXM5d0Q2M2hCeVI4S1RoY2V3ekdtcEJBd3Zrd0EyRHNSS2ZHamhLUjE4dnNjWE1LTkg2cURLU3ZfTk1iQTBTS1Y3WTdF?oc=5": {
+      "at": "2026-12-02T17:05:34+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMirAFBVV95cUxPQ0JBWXNCOE5XQ2lFSzZhQmlqdTdsZi1oMmJteEdyWGZKeVhiRVptcF9SNVQ2ZFdNbWNqWDVJZTBvU3BmZjlYRW1QanJWdVVORktPWmhkbzV2eVpjVXVMWjhBdVc2dmdQVEpPR3pTSDVtQ0FNbVVoVGN0N3Q2Zmp4TUFwbzlHZ0dKVzlpYklJX0pBNm5fb2FLbF9rcVByZldQQ29BNFVGSVYzejlK0gHAAUFVX3lxTE5RWVA4N1Exby0zQjNTSUtYZ0xmNnFxczlDM1FnTkdqQk9wNkNaTVlpVnhLVFNiRGdxYzdVblliV01YMDJVRzdxdnlDNnYtaXpuMFFKSWI2b2NxYkt3ZGViYzQ1THEtRlF2eDhRdzhEVkwtTG5nNnI0OFg5a1hERDlxWi0yczBJNmx2VGJVSXVvZnZtZXJaZlpyemNEdVYyU1JrSEVnS0dEWWRHNG5GZ1E1TzRMYlRyR1FrR0tWOVlXZg?oc=5": {
@@ -16109,6 +16209,20 @@
       "at": "2026-11-30T15:04:04+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://movieweb.com/movie/violent-night-2/": {
+      "at": "2026-12-02T17:05:39+00:00",
+      "status": "not_review"
+    },
+    "violent night 2|2026|https://movieweb.com/violent-night-2-review/": {
+      "at": "2026-12-02T17:05:37+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "violent night 2|2026|https://nextbestpicture.com/violent-night-2/": {
+      "at": "2026-12-02T17:05:27+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "violent night 2|2026|https://screenanarchy.com/2026/11/opening-this-week-violent-night-2-santa-rediscovers-above-the-below-astronauts-at-sea-ray-gunn-priva.html": {
       "at": "2026-11-30T17:29:28+00:00",
       "status": "not_review"
@@ -16117,9 +16231,24 @@
       "at": "2026-12-01T17:28:59+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://thefutureoftheforce.com/2026/12/02/review-violent-night-2-2026/": {
+      "at": "2026-12-02T17:05:32+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "violent night 2|2026|https://variety.com/2026/film/columns/oceans-14-director-david-leitch-four-months-to-shoot-1236962648/": {
       "at": "2026-12-01T23:29:47+00:00",
       "status": "not_review"
+    },
+    "violent night 2|2026|https://variety.com/2026/film/reviews/violent-night-2-review-1236961768/": {
+      "at": "2026-12-02T17:05:13+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.cbr.com/violent-night-2-review/": {
+      "at": "2026-12-02T17:05:42+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "violent night 2|2026|https://www.comingsoon.net/movies/features/2234914-violent-night-2-interview-pat-casey-josh-miller": {
       "at": "2026-12-01T18:29:09+00:00",
@@ -16137,9 +16266,29 @@
       "at": "2026-12-02T12:29:01+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://www.comingsoon.net/movies/reviews/2235606-violent-night-2-review-david-harbour-christmas-movie": {
+      "at": "2026-12-02T17:05:29+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "violent night 2|2026|https://www.hollywoodreporter.com/movies/movie-news/david-harbour-santa-violent-night-2-spy-millie-bobby-brown-1236765829/": {
       "at": "2026-12-01T19:29:30+00:00",
       "status": "not_review"
+    },
+    "violent night 2|2026|https://www.hollywoodreporter.com/movies/movie-reviews/violent-night-2-review-kristen-bell-david-harbour-1236766206/": {
+      "at": "2026-12-02T17:05:18+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.polygon.com/violent-night-2-review/": {
+      "at": "2026-12-02T17:05:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "violent night 2|2026|https://www.screendaily.com/reviews/violent-night-2-review-david-harbour-returns-as-the-ultimate-bad-santa-in-hollow-action-sequel/5223005.article": {
+      "at": "2026-12-02T17:05:23+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "violent night 2|2026|https://www.thepitchkc.com/interviewing-joe-pantoliano-about-teaming-up-with-santa-in-violent-night-2/": {
       "at": "2026-12-01T14:29:00+00:00",
