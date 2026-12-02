@@ -7224,6 +7224,16 @@
         "summary": "Harbour and a scene-stealing Jared Harris entertain, but an underwritten script and lack of fresh ideas leave the sequel feeling flat.",
         "url": "https://www.heyuguys.com/violent-night-2-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-02T20:29:38+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "IndieWire",
+        "rating": "",
+        "summary": "A thematically incoherent, rarely funny sequel with indistinct action, tenuous character connections, and a weaker Harbour performance than the original.",
+        "url": "https://www.indiewire.com/criticism/movies/violent-night-2-review-1235232511/",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -16264,6 +16274,10 @@
       "at": "2026-12-02T19:29:25+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://news.google.com/rss/articles/CBMiXEFVX3lxTE00bGdIQVdVSDRybnZzWUQ4aUVGLVpxZTBaMEpVLTI2RFAyMlJuWk05RHcwVnVaa19udmFNbklrdDU5XzNpalF1RW5RcEVzNVFwRGtkcUQ3Y3RnVUNU0gFiQVVfeXFMTl93OWJ4bmFWempnQUxzZ3l2ZzBkLUZfbG1Za3JvbWJiOVlvOGQ4R0diOUs2dy16bEtJOVZuOVRSZUZZZW1NcTdOWU42dzF1YV9uWUVCc2NQVWk4QS16SWRibEE?oc=5": {
+      "at": "2026-12-02T20:29:40+00:00",
+      "status": "duplicate"
+    },
     "violent night 2|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BNnN3VlViQXZqY1VRMUdxXzdUM19IQUpsNndxQWtrbUlQV1Y1TGpyZjFHOTNmTnVlU3ZsUVBOSl8xcXRHWnZCNm9mZThhZlQwNEtKRzNZNTJKQ0ZGUXgxcWtxM1jSAWpBVV95cUxNenhJd3ZPTDVZc0VYZ3M5S1RFWWRiZElEMzN4dVZoZkhTM2ZIY1ZrTGxYQlY1akVxb24zUVljN3RVMG9kdkpiMUh4bFNSYkUxQkYxN043TEZFalpIT21PRHd3dFF3ODlPVFRR?oc=5": {
       "at": "2026-12-02T18:59:36+00:00",
       "status": "not_review"
@@ -16349,6 +16363,11 @@
     },
     "violent night 2|2026|https://www.hollywoodreporter.com/movies/movie-reviews/violent-night-2-review-kristen-bell-david-harbour-1236766206/": {
       "at": "2026-12-02T17:05:18+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.indiewire.com/criticism/movies/violent-night-2-review-1235232511/": {
+      "at": "2026-12-02T20:29:38+00:00",
       "status": "review",
       "verdict": "rotten"
     },
