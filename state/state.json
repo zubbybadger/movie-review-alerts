@@ -420,6 +420,16 @@
         "summary": "Page content unavailable; headline indicates a Cineuropa review of Artificial, but the critic's stance cannot be determined.",
         "url": "https://cineuropa.org/en/newsdetail/496546/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-03T21:29:12+00:00",
+        "confidence": "medium",
+        "critic": "Rodrigo Perez",
+        "outlet": "The Playlist",
+        "rating": "B-",
+        "summary": "Funny, strange, engaging film with rich ideas and a superb Borisov, though tonally uneven and thin on Altman's characterization.",
+        "url": "https://theplaylist.net/artificial-review-luca-guadagnino-andrew-garfield-yura-borisov-20261006/",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -7414,6 +7424,36 @@
         "summary": "Creative, cleanly staged mall-set kills can't make up for thin characters, a phoned-in villain, and an ultimately forgettable sequel.",
         "url": "https://www.vulture.com/article/review-violent-night-2-is-as-forgettable-as-the-first-one.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-03T21:28:54+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Fortress of Solitude",
+        "rating": "2.5/5",
+        "summary": "Visceral gory action and strong Harbour and Harris performances can't offset sluggish stop-start pacing and an unearned, mellow finale.",
+        "url": "https://boundingintocomics.com/movies/movie-news/violent-night-2-review-david-harbours-santa-brings-the-gore-to-a-mall-but-the-pacing-drags",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-03T21:28:59+00:00",
+        "confidence": "high",
+        "critic": "Mark",
+        "outlet": "Movies With Mark",
+        "rating": "",
+        "summary": "Despite a thin, trope-heavy story and sidelined characters, the gleefully gory kills and brazen corny charm make it a tasty holiday treat.",
+        "url": "https://movieswithmark.com/violent-night-2-review/?utm_source=rss&utm_medium=rss&utm_campaign=violent-night-2-review",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-03T21:29:07+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Geek Vibes Nation",
+        "rating": "7.0/10",
+        "summary": "Harbour's deadpan, sincere performance and inventive holiday mayhem make it fiendishly entertaining despite stock characters and a padded runtime.",
+        "url": "https://geekvibesnation.com/violent-night-2-review",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -8600,6 +8640,16 @@
         "summary": "A passive, emotionless retelling with misguided performances, gimmicky single takes, and unforgivable pacing; believers deserve better.",
         "url": "https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-03T21:29:05+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "National Catholic Register",
+        "rating": "",
+        "summary": "Headline calls the film a masterful retelling of the Nativity; only the listing text was available.",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LQVQ5V0dCbU9FSUxfWHhxZXl3bU5aMEtjLW5nekx6QkZCSUtiZkpscTA5aktqZnktODZsTnUwZXhyOTNiU0FDRlpzVVpRVHBNQkNwdlJCeFdqX0xJLXNfYmFJMHBBRkk?oc=5",
+        "verdict": "fresh"
       }
     ]
   },
@@ -8838,6 +8888,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://theplaylist.net/artificial-review-luca-guadagnino-andrew-garfield-yura-borisov-20261006/": {
+      "at": "2026-12-03T21:29:12+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://theplaylist.net/artificial-teaser-yura-borisov-ilya-sutskever-luca-guadagnino-20261130/": {
       "at": "2026-11-30T17:29:31+00:00",
       "status": "not_review"
@@ -8943,6 +8998,10 @@
     },
     "artificial|2026|https://www.comingsoon.net/movies/news/2233511-david-fincher-defends-brad-pitt-cliff-booth-movie-ai-usage": {
       "at": "2026-11-30T17:29:32+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.comingsoon.net/movies/news/2237436-val-kilmer-young-ai-recreation-as-deep-as-the-grave-clip": {
+      "at": "2026-12-03T21:28:57+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.deccanherald.com/technology/artificial-intelligence/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption-4237186": {
@@ -16499,6 +16558,11 @@
       "at": "2026-10-30T18:07:59+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://boundingintocomics.com/movies/movie-news/violent-night-2-review-david-harbours-santa-brings-the-gore-to-a-mall-but-the-pacing-drags": {
+      "at": "2026-12-03T21:28:54+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "violent night 2|2026|https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
       "at": "2026-11-30T15:04:04+00:00",
       "status": "not_review"
@@ -16513,6 +16577,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "violent night 2|2026|https://geekvibesnation.com/violent-night-2-review": {
+      "at": "2026-12-03T21:29:07+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "violent night 2|2026|https://missflicks.com/2026/12/02/violent-night-2-review-lacks-the-originals-magic/": {
       "at": "2026-12-02T20:44:11+00:00",
       "status": "duplicate"
@@ -16521,6 +16590,15 @@
       "at": "2026-12-03T07:29:06+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "violent night 2|2026|https://movieswithmark.com/violent-night-2-review/": {
+      "at": "2026-12-03T21:29:02+00:00",
+      "status": "duplicate"
+    },
+    "violent night 2|2026|https://movieswithmark.com/violent-night-2-review/?utm_source=rss&utm_medium=rss&utm_campaign=violent-night-2-review": {
+      "at": "2026-12-03T21:28:59+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "violent night 2|2026|https://movieweb.com/movie/violent-night-2/": {
       "at": "2026-12-02T17:05:39+00:00",
@@ -17705,6 +17783,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "zero a d||https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LQVQ5V0dCbU9FSUxfWHhxZXl3bU5aMEtjLW5nekx6QkZCSUtiZkpscTA5aktqZnktODZsTnUwZXhyOTNiU0FDRlpzVVpRVHBNQkNwdlJCeFdqX0xJLXNfYmFJMHBBRkk?oc=5": {
+      "at": "2026-12-03T21:29:05+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "zero a d||https://news.google.com/rss/articles/CBMiaEFVX3lxTFA0RDZ2MVhOVWljaXpGNzBvcGxZWWlKeTd4QlJrN0JnUmItRzk4QTJoeUFjZkpJNnR1UV9lbGJoOGNublpnY3pLXzRBM3M1Ymxfb1lWdGtIRTByLXJobXh5QVlBRnlPMktQ0gFuQVVfeXFMUGtRcXJINGZ5NDNDSS1vZDJ1XzQ5N1NfQzE3aDgwcEo5WDJIc2pQaHNEQzFhZ0JXYWJJUDQzVERZSVJVQlppOFFUcGs5eVdxQWthbDd5SjdCM3RBSUw1bF9mWWoyaTVlRmdzNzlBbGc?oc=5": {
       "at": "2026-12-01T16:28:40+00:00",
       "status": "review",
@@ -17734,6 +17817,10 @@
     },
     "zero a d||https://www.joblo.com/zero-ad-the-birth-of-christ-review/": {
       "at": "2026-12-01T20:56:00+00:00",
+      "status": "duplicate"
+    },
+    "zero a d||https://www.ncregister.com/features/zero-a-d-film-review": {
+      "at": "2026-12-03T21:29:09+00:00",
       "status": "duplicate"
     },
     "zero a d||https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster": {
