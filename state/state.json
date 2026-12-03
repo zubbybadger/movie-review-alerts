@@ -7294,6 +7294,16 @@
         "summary": "Despite Harbour's winning performance and a strong final act, the sequel is clumsy, clich\u00e9-ridden, and its jokes mostly fall flat.",
         "url": "https://www.highonfilms.com/violent-night-2-2026-movie-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-03T10:29:01+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The New York Times",
+        "rating": "",
+        "summary": "Only a plot synopsis is available; the critic's opinion cannot be determined, so the verdict is a low-confidence guess.",
+        "url": "https://www.nytimes.com/2026/12/03/movies/violent-night-2-review.html",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16498,6 +16508,11 @@
       "at": "2026-12-02T20:29:38+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.nytimes.com/2026/12/03/movies/violent-night-2-review.html": {
+      "at": "2026-12-03T10:29:01+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "violent night 2|2026|https://www.polygon.com/violent-night-2-review/": {
       "at": "2026-12-02T17:05:16+00:00",
