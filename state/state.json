@@ -7274,6 +7274,16 @@
         "summary": "A dull, witless sequel with hollow new characters, boring violence, toothless jokes, and a bait-and-switch use of Kristen Bell.",
         "url": "https://culturemixonline.com/review-violent-night-2-starring-david-harbour-jared-harris-daniela-melchior-andrew-bachelor-joe-pantoliano-and-kristen-bell/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-03T07:29:06+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Movie Cricket",
+        "rating": "2/4",
+        "summary": "The sequel's sentimental 'meaning of Christmas' plot clashes with its bloody mayhem, leaving the film lost in mood swings.",
+        "url": "https://moviecricket.net/blog/2026/12/2/review-violent-night-2-makes-the-mistake-of-taking-its-predecessors-merry-violence-and-give-it-some-spirit-of-christmas-self-importance",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -16328,6 +16338,11 @@
     "violent night 2|2026|https://missflicks.com/2026/12/02/violent-night-2-review-lacks-the-originals-magic/": {
       "at": "2026-12-02T20:44:11+00:00",
       "status": "duplicate"
+    },
+    "violent night 2|2026|https://moviecricket.net/blog/2026/12/2/review-violent-night-2-makes-the-mistake-of-taking-its-predecessors-merry-violence-and-give-it-some-spirit-of-christmas-self-importance": {
+      "at": "2026-12-03T07:29:06+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "violent night 2|2026|https://movieweb.com/movie/violent-night-2/": {
       "at": "2026-12-02T17:05:39+00:00",
