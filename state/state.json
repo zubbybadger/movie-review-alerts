@@ -7364,6 +7364,16 @@
         "summary": "Only the headline is available; it says Santa's bloody return takes too long to get going, suggesting a mixed-to-negative take.",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhUTd1dmVoWkgzTENBdVNvYU8tY1g1WVROVU51QUwtZ0Rta1hIWjdyTFVMUHM3b3ZReW9IWWpyWFFVS2RLUkJoZy1jdFJsVW9CY0VPMHM0akvSAV5BVV95cUxOUnJJWXVUckRfY2dNb29XVG5JaHRVUlo3V3J1ZVJrdTQ1dzJPM0dwWkIzZ3JZWkZFZk5nbVNDNW9VVU1xSHhqaENvRldFWWFEV18xanNfLUhrUlphQ1Nn?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-03T15:29:24+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "RogerEbert.com",
+        "rating": "",
+        "summary": "The critic finds the sequel tonally confused, unable to decide whether it wants to be naughty or nice.",
+        "url": "https://www.rogerebert.com/reviews/violent-night-2-david-harbour-kristen-bell-movie-review-2026",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -16622,6 +16632,11 @@
       "at": "2026-12-02T17:05:16+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "violent night 2|2026|https://www.rogerebert.com/reviews/violent-night-2-david-harbour-kristen-bell-movie-review-2026": {
+      "at": "2026-12-03T15:29:24+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "violent night 2|2026|https://www.screendaily.com/reviews/violent-night-2-review-david-harbour-returns-as-the-ultimate-bad-santa-in-hollow-action-sequel/5223005.article": {
       "at": "2026-12-02T17:05:23+00:00",
