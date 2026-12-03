@@ -7304,6 +7304,16 @@
         "summary": "Only a plot synopsis is available; the critic's opinion cannot be determined, so the verdict is a low-confidence guess.",
         "url": "https://www.nytimes.com/2026/12/03/movies/violent-night-2-review.html",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-03T12:29:36+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "/Film",
+        "rating": "8/10",
+        "summary": "Harbour shines as Santa in a sequel that's both gleefully gory and genuinely wholesome, balancing brutal action with heartfelt holiday sentiment.",
+        "url": "https://www.slashfilm.com/2334583/violent-night-2-review-david-harbour-santa-christmas-movie/",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16531,6 +16541,11 @@
       "at": "2026-12-02T17:05:23+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.slashfilm.com/2334583/violent-night-2-review-david-harbour-santa-christmas-movie/": {
+      "at": "2026-12-03T12:29:36+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "violent night 2|2026|https://www.thepitchkc.com/interviewing-joe-pantoliano-about-teaming-up-with-santa-in-violent-night-2/": {
       "at": "2026-12-01T14:29:00+00:00",
