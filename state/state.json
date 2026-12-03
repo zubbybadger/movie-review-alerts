@@ -7284,6 +7284,16 @@
         "summary": "The sequel's sentimental 'meaning of Christmas' plot clashes with its bloody mayhem, leaving the film lost in mood swings.",
         "url": "https://moviecricket.net/blog/2026/12/2/review-violent-night-2-makes-the-mistake-of-taking-its-predecessors-merry-violence-and-give-it-some-spirit-of-christmas-self-importance",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-03T09:29:31+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "High On Films",
+        "rating": "",
+        "summary": "Despite Harbour's winning performance and a strong final act, the sequel is clumsy, clich\u00e9-ridden, and its jokes mostly fall flat.",
+        "url": "https://www.highonfilms.com/violent-night-2-2026-movie-review/",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -8863,6 +8873,10 @@
     },
     "artificial|2026|https://www.independent.co.uk/news/google-texas-schools-american-los-angeles-b3095068.html": {
       "at": "2026-12-02T03:28:52+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.independent.co.uk/news/nvidia-asian-hong-kong-berkshire-hathaway-wall-street-b3095891.html": {
+      "at": "2026-12-03T09:29:29+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.independent.co.uk/news/world/americas/nvidia-chinese-china-american-singapore-b3094143.html": {
@@ -16465,6 +16479,11 @@
       "at": "2026-12-02T18:59:38+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "violent night 2|2026|https://www.highonfilms.com/violent-night-2-2026-movie-review/": {
+      "at": "2026-12-03T09:29:31+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "violent night 2|2026|https://www.hollywoodreporter.com/movies/movie-news/david-harbour-santa-violent-night-2-spy-millie-bobby-brown-1236765829/": {
       "at": "2026-12-01T19:29:30+00:00",
