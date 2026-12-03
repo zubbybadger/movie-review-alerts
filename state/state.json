@@ -7404,6 +7404,16 @@
         "summary": "The headline says the sequel beats the magic out of its premise, suggesting the critic found it a diminished, disappointing follow-up.",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GOFVFQmJjZ0Q4SnMwZVJDN2RnOTlwdEduaXBpREpISldZSTZtVGJJZ1VQU1A2ckJLM0pHeFRUNmhVeXdOTmNtWHhzWEJaY1psV1hRam1SQlRFcXlSeG8teEpBcw?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-03T20:29:01+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Vulture",
+        "rating": "",
+        "summary": "Creative, cleanly staged mall-set kills can't make up for thin characters, a phoned-in villain, and an ultimately forgettable sequel.",
+        "url": "https://www.vulture.com/article/review-violent-night-2-is-as-forgettable-as-the-first-one.html",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -9069,6 +9079,10 @@
     },
     "artificial|2026|https://www.latimes.com/topic/artificial-intelligence": {
       "at": "2026-11-30T15:58:33+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/amazon-launches-ergo-all-about-open-weight-ai-model-specifications-and-capabilities-11796321230913.html": {
+      "at": "2026-12-03T20:29:04+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.livemint.com/companies/news/worth-480-million-what-will-jio-and-accenture-s-artificial-intelligence-venture-spend-its-money-on-11796279000262.html": {
@@ -16734,6 +16748,11 @@
       "at": "2026-12-02T17:29:26+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "violent night 2|2026|https://www.vulture.com/article/review-violent-night-2-is-as-forgettable-as-the-first-one.html": {
+      "at": "2026-12-03T20:29:01+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "wicker||http://www.markreviewsmovies.com/reviews/W/wicker.htm": {
       "at": "2026-10-24T13:55:40+00:00",
