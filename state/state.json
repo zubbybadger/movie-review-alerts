@@ -7264,6 +7264,16 @@
         "summary": "Only the headline is available; it calls the sequel 'blood-soaked holiday fun,' which suggests a positive take.",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWW5kb01WQ2psUS1QdF9aak80Q212ZDNaczFSVjFoMjREcXJUOHBGTDNSTFRHcEhTTXhxNVhQWlNGbUFGY3h3ZHZDWW5IM3RBdGV5VXNjX1lRcFJmTjNPb2ptT2tLZUFHYlZUTlBvTVpQc081SUV4cjZRd0VxQVl5M2ZwQjlxU0ZqaE0xQTZaVThQY3pGSlFTTw?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-03T03:29:01+00:00",
+        "confidence": "high",
+        "critic": "Carla Hay",
+        "outlet": "Culture Mix",
+        "rating": "",
+        "summary": "A dull, witless sequel with hollow new characters, boring violence, toothless jokes, and a bait-and-switch use of Kristen Bell.",
+        "url": "https://culturemixonline.com/review-violent-night-2-starring-david-harbour-jared-harris-daniela-melchior-andrew-bachelor-joe-pantoliano-and-kristen-bell/",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -16300,6 +16310,11 @@
     "violent night 2|2026|https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
       "at": "2026-11-30T15:04:04+00:00",
       "status": "not_review"
+    },
+    "violent night 2|2026|https://culturemixonline.com/review-violent-night-2-starring-david-harbour-jared-harris-daniela-melchior-andrew-bachelor-joe-pantoliano-and-kristen-bell/": {
+      "at": "2026-12-03T03:29:01+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "violent night 2|2026|https://filmhounds.co.uk/2026/12/02/violent-night-2-film-review/": {
       "at": "2026-12-02T20:44:09+00:00",
