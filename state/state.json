@@ -7374,6 +7374,36 @@
         "summary": "The critic finds the sequel tonally confused, unable to decide whether it wants to be naughty or nice.",
         "url": "https://www.rogerebert.com/reviews/violent-night-2-david-harbour-kristen-bell-movie-review-2026",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-03T19:29:42+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Screen Rant",
+        "rating": "",
+        "summary": "Harbour and Harris are fun, but a bloated, unfocused script and bland supporting characters make it a disappointing sequel.",
+        "url": "https://screenrant.com/violent-night-2-movie-review/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-03T19:29:44+00:00",
+        "confidence": "high",
+        "critic": "Eric Goldman",
+        "outlet": "IGN",
+        "rating": "7/10",
+        "summary": "A solid sequel with satisfying, darkly funny violence and a great David Harbour, though less fresh than the original and tonally uneven.",
+        "url": "https://www.ign.com/articles/violent-night-2-review",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-03T19:29:50+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "But Why Tho?",
+        "rating": "",
+        "summary": "The headline says the sequel beats the magic out of its premise, suggesting the critic found it a diminished, disappointing follow-up.",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GOFVFQmJjZ0Q4SnMwZVJDN2RnOTlwdEduaXBpREpISldZSTZtVGJJZ1VQU1A2ckJLM0pHeFRUNmhVeXdOTmNtWHhzWEJaY1psV1hRam1SQlRFcXlSeG8teEpBcw?oc=5",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -8827,6 +8857,10 @@
       "at": "2026-11-30T16:53:46+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "artificial|2026|https://variety.com/2026/film/columns/artificial-oscars-andrew-garfield-sam-altman-ai-1236964556/": {
+      "at": "2026-12-03T19:29:39+00:00",
+      "status": "not_review"
     },
     "artificial|2026|https://variety.com/2026/film/reviews/artificial-review-andrew-garfield-luca-gaudagnino-1236898663/": {
       "at": "2026-11-30T16:41:07+00:00",
@@ -16496,8 +16530,17 @@
       "at": "2026-12-02T20:29:40+00:00",
       "status": "duplicate"
     },
+    "violent night 2|2026|https://news.google.com/rss/articles/CBMiY0FVX3lxTE1GOFVFQmJjZ0Q4SnMwZVJDN2RnOTlwdEduaXBpREpISldZSTZtVGJJZ1VQU1A2ckJLM0pHeFRUNmhVeXdOTmNtWHhzWEJaY1psV1hRam1SQlRFcXlSeG8teEpBcw?oc=5": {
+      "at": "2026-12-03T19:29:50+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "violent night 2|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BNnN3VlViQXZqY1VRMUdxXzdUM19IQUpsNndxQWtrbUlQV1Y1TGpyZjFHOTNmTnVlU3ZsUVBOSl8xcXRHWnZCNm9mZThhZlQwNEtKRzNZNTJKQ0ZGUXgxcWtxM1jSAWpBVV95cUxNenhJd3ZPTDVZc0VYZ3M5S1RFWWRiZElEMzN4dVZoZkhTM2ZIY1ZrTGxYQlY1akVxb24zUVljN3RVMG9kdkpiMUh4bFNSYkUxQkYxN043TEZFalpIT21PRHd3dFF3ODlPVFRR?oc=5": {
       "at": "2026-12-02T18:59:36+00:00",
+      "status": "not_review"
+    },
+    "violent night 2|2026|https://news.google.com/rss/articles/CBMif0FVX3lxTE43UEczN1B5VVdzcVR5X2FaMVN6MHdIaEhrRUJFR29mRWVtU2RiSUJSNXFYQ0NWSjZ6OFNjODZoOWhOV0NQa2M2enJ1V1RPRWk3aUgtbFpabnNMQUFOMW9VcnhrSlREV0pwbWRGQ194Y1ZMLVhBbWo1VFlvQXVFWTDSAYQBQVVfeXFMTWlvTmZmRXZ5SVM5TVppLTRDbGtEbVlHOFNUTG5RTEdJYnB4YU9EWDFvTGYxOEtXb0p5c080dzZDWmdhVTFqWmdvWS1pMHNJbElNN0hRSnVnbWxQZUp1WF81NWJRdlkyS2tObWxwbUxHR2lWWHRwdUpIVVloM242RUhyZkJj?oc=5": {
+      "at": "2026-12-03T19:29:49+00:00",
       "status": "not_review"
     },
     "violent night 2|2026|https://news.google.com/rss/articles/CBMiiwFBVV95cUxPanVQMW83czV3LVdNMkoybnM2VmRDTFplZEQyNVBtX3NpbEp3cXpYNk1zNWpQRFFza0tTU1c4cGR1N2NnRE1oa1FaVEkzVXlWUVJ1cWhNMERtSGF6MEVYRDdxVWEySFFRZXlfMnVfVVluNEh6b1dyR2VIVFVnd1RfVU5xSVNmdHJyTjRB?oc=5": {
@@ -16531,6 +16574,11 @@
     "violent night 2|2026|https://screenrant.com/violent-night-2-genre-switch-home-alone-die-hard/": {
       "at": "2026-12-02T22:29:25+00:00",
       "status": "not_review"
+    },
+    "violent night 2|2026|https://screenrant.com/violent-night-2-movie-review/": {
+      "at": "2026-12-03T19:29:42+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "violent night 2|2026|https://screenrant.com/violent-night-2-rotten-tomatoes-score/": {
       "at": "2026-12-02T18:59:32+00:00",
@@ -16633,6 +16681,15 @@
       "at": "2026-12-02T17:05:18+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.ign.com/articles/violent-night-2-review": {
+      "at": "2026-12-03T19:29:44+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "violent night 2|2026|https://www.ign.com/movies/violent-night-2": {
+      "at": "2026-12-03T19:29:46+00:00",
+      "status": "duplicate"
     },
     "violent night 2|2026|https://www.indiewire.com/criticism/movies/violent-night-2-review-1235232511/": {
       "at": "2026-12-02T20:29:38+00:00",
