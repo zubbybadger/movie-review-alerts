@@ -7314,6 +7314,56 @@
         "summary": "Harbour shines as Santa in a sequel that's both gleefully gory and genuinely wholesome, balancing brutal action with heartfelt holiday sentiment.",
         "url": "https://www.slashfilm.com/2334583/violent-night-2-review-david-harbour-santa-christmas-movie/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-03T14:29:16+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Silver Screen Riot",
+        "rating": "D",
+        "summary": "Unfunny, tonally incoherent, poorly acted and ugly-looking sequel that strips away the charm of the original.",
+        "url": "https://silverscreenriot.com/violent-night-2-review/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-03T14:29:19+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "ScreenAnarchy",
+        "rating": "",
+        "summary": "Despite decent gory action, the sequel has a thin, hokey script, a one-note Harbour, and lacks the original's spark.",
+        "url": "https://screenanarchy.com/2026/12/violent-night-2-review.html",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-03T14:29:22+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Slant Magazine",
+        "rating": "",
+        "summary": "Bloated and languidly paced, but inventive action, ambitious themes, and Harbour's sincere performance keep it afloat.",
+        "url": "https://www.slantmagazine.com/film/violent-night-2-review-david-harbour/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-03T14:29:24+00:00",
+        "confidence": "high",
+        "critic": "Christian Toto",
+        "outlet": "Hollywood in Toto",
+        "rating": "1.5/5",
+        "summary": "Slapdash script, bland supporting characters, atrocious editing and monotonous violence sink the sequel despite good work from Harbour and Harris.",
+        "url": "https://www.hollywoodintoto.com/violent-night-2-review-harbour-bell/?utm_source=rss&utm_medium=rss&utm_campaign=violent-night-2-review-harbour-bell",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-03T14:29:28+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "JoBlo",
+        "rating": "",
+        "summary": "Only the headline is available; it says Santa's bloody return takes too long to get going, suggesting a mixed-to-negative take.",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhUTd1dmVoWkgzTENBdVNvYU8tY1g1WVROVU51QUwtZ0Rta1hIWjdyTFVMUHM3b3ZReW9IWWpyWFFVS2RLUkJoZy1jdFJsVW9CY0VPMHM0akvSAV5BVV95cUxOUnJJWXVUckRfY2dNb29XVG5JaHRVUlo3V3J1ZVJrdTQ1dzJPM0dwWkIzZ3JZWkZFZk5nbVNDNW9VVU1xSHhqaENvRldFWWFEV18xanNfLUhrUlphQ1Nn?oc=5",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -16411,6 +16461,11 @@
       "at": "2026-12-02T19:29:25+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhUTd1dmVoWkgzTENBdVNvYU8tY1g1WVROVU51QUwtZ0Rta1hIWjdyTFVMUHM3b3ZReW9IWWpyWFFVS2RLUkJoZy1jdFJsVW9CY0VPMHM0akvSAV5BVV95cUxOUnJJWXVUckRfY2dNb29XVG5JaHRVUlo3V3J1ZVJrdTQ1dzJPM0dwWkIzZ3JZWkZFZk5nbVNDNW9VVU1xSHhqaENvRldFWWFEV18xanNfLUhrUlphQ1Nn?oc=5": {
+      "at": "2026-12-03T14:29:28+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "violent night 2|2026|https://news.google.com/rss/articles/CBMiXEFVX3lxTE00bGdIQVdVSDRybnZzWUQ4aUVGLVpxZTBaMEpVLTI2RFAyMlJuWk05RHcwVnVaa19udmFNbklrdDU5XzNpalF1RW5RcEVzNVFwRGtkcUQ3Y3RnVUNU0gFiQVVfeXFMTl93OWJ4bmFWempnQUxzZ3l2ZzBkLUZfbG1Za3JvbWJiOVlvOGQ4R0diOUs2dy16bEtJOVZuOVRSZUZZZW1NcTdOWU42dzF1YV9uWUVCc2NQVWk4QS16SWRibEE?oc=5": {
       "at": "2026-12-02T20:29:40+00:00",
       "status": "duplicate"
@@ -16438,6 +16493,11 @@
       "at": "2026-11-30T17:29:28+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://screenanarchy.com/2026/12/violent-night-2-review.html": {
+      "at": "2026-12-03T14:29:19+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "violent night 2|2026|https://screenrant.com/violent-night-2-clint-eastwood-dirty-harry-movie-quote/": {
       "at": "2026-12-01T17:28:59+00:00",
       "status": "not_review"
@@ -16449,6 +16509,11 @@
     "violent night 2|2026|https://screenrant.com/violent-night-2-rotten-tomatoes-score/": {
       "at": "2026-12-02T18:59:32+00:00",
       "status": "not_review"
+    },
+    "violent night 2|2026|https://silverscreenriot.com/violent-night-2-review/": {
+      "at": "2026-12-03T14:29:16+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "violent night 2|2026|https://thefutureoftheforce.com/2026/12/02/review-violent-night-2-2026/": {
       "at": "2026-12-02T17:05:32+00:00",
@@ -16525,6 +16590,15 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "violent night 2|2026|https://www.hollywoodintoto.com/violent-night-2-review-harbour-bell/": {
+      "at": "2026-12-03T14:29:26+00:00",
+      "status": "duplicate"
+    },
+    "violent night 2|2026|https://www.hollywoodintoto.com/violent-night-2-review-harbour-bell/?utm_source=rss&utm_medium=rss&utm_campaign=violent-night-2-review-harbour-bell": {
+      "at": "2026-12-03T14:29:24+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "violent night 2|2026|https://www.hollywoodreporter.com/movies/movie-news/david-harbour-santa-violent-night-2-spy-millie-bobby-brown-1236765829/": {
       "at": "2026-12-01T19:29:30+00:00",
       "status": "not_review"
@@ -16553,6 +16627,11 @@
       "at": "2026-12-02T17:05:23+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.slantmagazine.com/film/violent-night-2-review-david-harbour/": {
+      "at": "2026-12-03T14:29:22+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "violent night 2|2026|https://www.slashfilm.com/2334583/violent-night-2-review-david-harbour-santa-christmas-movie/": {
       "at": "2026-12-03T12:29:36+00:00",
