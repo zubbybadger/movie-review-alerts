@@ -7484,6 +7484,16 @@
         "summary": "Inventive, gory action set pieces make it serviceable holiday entertainment, but limited action and shallow character work yield diminishing returns.",
         "url": "https://thecosmiccircus.com/violent-night-2-movie-review-2026/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-04T05:28:47+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "KKFI Freeze Frame",
+        "rating": "",
+        "summary": "Plenty of bloody stunt work like the original, but the sequel adds nothing new beyond a few creative kills.",
+        "url": "https://kkfi.org/program-episodes/freeze-frame-behemoth-r-violent-night-2-r-the-gallerist-r-seized-tv-ma/",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -16633,6 +16643,11 @@
       "at": "2026-12-03T21:29:07+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "violent night 2|2026|https://kkfi.org/program-episodes/freeze-frame-behemoth-r-violent-night-2-r-the-gallerist-r-seized-tv-ma/": {
+      "at": "2026-12-04T05:28:47+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "violent night 2|2026|https://missflicks.com/2026/12/02/violent-night-2-review-lacks-the-originals-magic/": {
       "at": "2026-12-02T20:44:11+00:00",
