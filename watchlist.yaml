@@ -12,6 +12,7 @@ movies:
       - https://filmhounds.co.uk/2026/12/02/violent-night-2-film-review/
       - https://missflicks.com/2026/12/02/violent-night-2-review-lacks-the-originals-magic/
       - https://geekvibesnation.com/violent-night-2-review
+      - https://www.tomsguide.com/entertainment/movies/violent-night-2-review-david-harbour-and-kristen-bell-are-wasted-in-a-cheap-die-hard-knockoff
   - title: "Zero A.D."
     also_known_as: ["Zero A.D.: The Birth of Christ", "Zero AD: The Birth of Christ", "Zero AD", "Zero A. D."]
     review_urls:
@@ -350,3 +351,5 @@ sites:
   # Added 2026-12-03 by the daily sweep (Violent Night 2 and Zero A.D. reviews the bot never saw; watched through Google News).
   - https://news.google.com/rss/search?q=site:geekvibesnation.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:ncregister.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-04 by the daily sweep (Violent Night 2 review the bot never saw; watched through Google News).
+  - https://news.google.com/rss/search?q=site:tomsguide.com&hl=en-US&gl=US&ceid=US:en
