@@ -7524,6 +7524,16 @@
         "summary": "Inventive mall action and a fine David Harbour make it a decent holiday watch, though it lacks the original's novelty and wicked charm.",
         "url": "https://timesofindia.indiatimes.com/entertainment/english/movie-reviews/violent-night-2/movie-review/136448283.cms",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-04T12:29:06+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Globe and Mail",
+        "rating": "",
+        "summary": "Despite a few inventive gory set pieces, misguided sentimental detours and flashbacks make the sequel a languid, chemistry-free slog.",
+        "url": "https://www.theglobeandmail.com/culture/film-and-tv/film/article-violent-nights-2-review-david-harbour-kristen-bell-tommy-wirkola/",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -16921,6 +16931,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "violent night 2|2026|https://www.polygon.com/how-jingle-all-the-way-and-dawn-of-the-dead-influenced-violent-night-2/": {
+      "at": "2026-12-04T12:29:05+00:00",
+      "status": "not_review"
+    },
     "violent night 2|2026|https://www.polygon.com/violent-night-2-review/": {
       "at": "2026-12-02T17:05:16+00:00",
       "status": "review",
@@ -16930,6 +16944,10 @@
       "at": "2026-12-03T15:29:24+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.scifinow.co.uk/interviews/david-harbour-kristen-bell-and-tommy-wirkola-on-violent-night-2/": {
+      "at": "2026-12-04T12:29:03+00:00",
+      "status": "not_review"
     },
     "violent night 2|2026|https://www.scifinow.co.uk/interviews/violent-night-2-director-tommy-wirkola-on-santas-bloody-festive-return/": {
       "at": "2026-12-04T09:47:04+00:00",
@@ -16958,6 +16976,11 @@
       "at": "2026-12-03T12:29:36+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "violent night 2|2026|https://www.theglobeandmail.com/culture/film-and-tv/film/article-violent-nights-2-review-david-harbour-kristen-bell-tommy-wirkola/": {
+      "at": "2026-12-04T12:29:06+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "violent night 2|2026|https://www.thepitchkc.com/interviewing-joe-pantoliano-about-teaming-up-with-santa-in-violent-night-2/": {
       "at": "2026-12-01T14:29:00+00:00",
