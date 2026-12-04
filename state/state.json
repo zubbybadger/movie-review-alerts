@@ -7534,6 +7534,16 @@
         "summary": "Despite a few inventive gory set pieces, misguided sentimental detours and flashbacks make the sequel a languid, chemistry-free slog.",
         "url": "https://www.theglobeandmail.com/culture/film-and-tv/film/article-violent-nights-2-review-david-harbour-kristen-bell-tommy-wirkola/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-04T14:29:06+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Indian Express",
+        "rating": "1/5",
+        "summary": "An overcooked, joyless sequel relying on gratuitous gore, losing the Christmas spirit and dragging on far too long.",
+        "url": "https://indianexpress.com/article/entertainment/hollywood/violent-night-2-movie-review-nothing-merry-about-this-christmas-film-10991944/",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -9279,6 +9289,10 @@
     },
     "artificial|2026|https://www.ndtv.com/entertainment/artificial-trailer-andrew-garfield-brings-sam-altmans-openai-saga-to-the-big-screen-12019897": {
       "at": "2026-12-01T12:29:18+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.nme.com/news/music/damon-albarn-shares-unorthodox-new-tracks-the-saddest-song-and-panphallic-from-soaringly-beautiful-artificial-soundtrack-3977776": {
+      "at": "2026-12-04T14:29:04+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.npr.org/2026/11/27/nx-s1-6010507/avengers-doomsday-dune-part-three-artificial-jumanji-the-debut-movies-in-theaters": {
@@ -16693,6 +16707,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "violent night 2|2026|https://indianexpress.com/article/entertainment/hollywood/violent-night-2-movie-review-nothing-merry-about-this-christmas-film-10991944/": {
+      "at": "2026-12-04T14:29:06+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "violent night 2|2026|https://kkfi.org/program-episodes/freeze-frame-behemoth-r-violent-night-2-r-the-gallerist-r-seized-tv-ma/": {
       "at": "2026-12-04T05:28:47+00:00",
       "status": "review",
@@ -16795,6 +16814,10 @@
       "at": "2026-12-03T19:29:42+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "violent night 2|2026|https://screenrant.com/violent-night-2-post-credits-scene-explained/": {
+      "at": "2026-12-04T14:29:02+00:00",
+      "status": "not_review"
     },
     "violent night 2|2026|https://screenrant.com/violent-night-2-rotten-tomatoes-score/": {
       "at": "2026-12-02T18:59:32+00:00",
