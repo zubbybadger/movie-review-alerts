@@ -7494,6 +7494,26 @@
         "summary": "Plenty of bloody stunt work like the original, but the sequel adds nothing new beyond a few creative kills.",
         "url": "https://kkfi.org/program-episodes/freeze-frame-behemoth-r-violent-night-2-r-the-gallerist-r-seized-tv-ma/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-04T09:28:49+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "SciFiNow",
+        "rating": "",
+        "summary": "A sequel that delivers everything you'd want: gore, jokes, a great Jared Harris villain, and surprising emotional depth.",
+        "url": "https://www.scifinow.co.uk/reviews/violent-night-2-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-04T09:28:52+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Cinapse",
+        "rating": "",
+        "summary": "Despite some hypocrisy in its violence, the lighter, more comedic sequel is a blast with a fun Harbour-Pantoliano bromance.",
+        "url": "https://cinapse.net/2026/12/violent-night-2-david-harbours-santa-goes-shopping-maul/",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16624,6 +16644,11 @@
       "at": "2026-11-30T15:04:04+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://cinapse.net/2026/12/violent-night-2-david-harbours-santa-goes-shopping-maul/": {
+      "at": "2026-12-04T09:28:52+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "violent night 2|2026|https://culturemixonline.com/review-violent-night-2-starring-david-harbour-jared-harris-daniela-melchior-andrew-bachelor-joe-pantoliano-and-kristen-bell/": {
       "at": "2026-12-03T03:29:01+00:00",
       "status": "review",
@@ -16890,6 +16915,11 @@
       "at": "2026-12-03T15:29:24+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.scifinow.co.uk/reviews/violent-night-2-review/": {
+      "at": "2026-12-04T09:28:49+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "violent night 2|2026|https://www.screendaily.com/reviews/violent-night-2-review-david-harbour-returns-as-the-ultimate-bad-santa-in-hollow-action-sequel/5223005.article": {
       "at": "2026-12-02T17:05:23+00:00",
