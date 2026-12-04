@@ -7544,6 +7544,16 @@
         "summary": "An overcooked, joyless sequel relying on gratuitous gore, losing the Christmas spirit and dragging on far too long.",
         "url": "https://indianexpress.com/article/entertainment/hollywood/violent-night-2-movie-review-nothing-merry-about-this-christmas-film-10991944/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-04T15:29:11+00:00",
+        "confidence": "medium",
+        "critic": "Mark Dujsik",
+        "outlet": "Mark Reviews Movies",
+        "rating": "",
+        "summary": "More of the same: slow setup, filler characters, only occasionally inspired action, and inconsistent storytelling despite one clever bakery fight.",
+        "url": "http://www.markreviewsmovies.com/reviews/V/violentnight2.htm",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -9050,6 +9060,10 @@
       "at": "2026-12-01T05:28:36+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.bollywoodhungama.com/news/features/emmay-entertainment-partners-with-dashverse-to-develop-three-global-ai-driven-ips-announces-anime-style-adaptation-of-sci-fi-property-ascendance/": {
+      "at": "2026-12-04T15:29:13+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.bollywoodhungama.com/news/features/sara-arjun-addresses-nepotism-debate-says-no-industry-influence-could-have-got-her-dhurandhar-its-not-my-reality/": {
       "at": "2026-12-01T06:29:19+00:00",
       "status": "not_review"
@@ -9211,6 +9225,10 @@
     },
     "artificial|2026|https://www.indiewire.com/features/interviews/luca-guadagnino-honors-artificial-ensemble-1235232227/": {
       "at": "2026-12-03T16:29:00+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.indiewire.com/news/events/demi-adejuyigbe-indiewire-honors-host-monologue-1235233038/": {
+      "at": "2026-12-04T15:29:09+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.ioncinema.com/reviews/luca-guadagnino-artificial-movie-review": {
@@ -16663,6 +16681,11 @@
     "the only living pickpocket in new york||https://www.usatoday.com/videos/entertainment/movies/2026/10/29/john-turturro-apollo-robbins-pickpocket/92496377007/": {
       "at": "2026-10-30T18:07:59+00:00",
       "status": "not_review"
+    },
+    "violent night 2|2026|http://www.markreviewsmovies.com/reviews/V/violentnight2.htm": {
+      "at": "2026-12-04T15:29:11+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "violent night 2|2026|https://bloody-disgusting.com/reviews/3977468/violent-night-2-review-david-harbour-delivers-more-holiday-carnage-in-an-uneven-sequel/": {
       "at": "2026-12-04T01:28:51+00:00",
