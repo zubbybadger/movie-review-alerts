@@ -7454,6 +7454,36 @@
         "summary": "Harbour's deadpan, sincere performance and inventive holiday mayhem make it fiendishly entertaining despite stock characters and a padded runtime.",
         "url": "https://geekvibesnation.com/violent-night-2-review",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-04T01:28:41+00:00",
+        "confidence": "medium",
+        "critic": "Pete Hammond",
+        "outlet": "Deadline",
+        "rating": "",
+        "summary": "Dopey but oddly entertaining slapstick mayhem, with Harbour a watchable action star and strong stunt work, despite a wasted Kristen Bell.",
+        "url": "https://deadline.com/2026/12/violent-night-2-review-david-harbour-kickass-mall-santa-1237240292/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-04T01:28:51+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Bloody Disgusting",
+        "rating": "",
+        "summary": "Inspired gory bakery battle and Mrs. Claus help, but murky action, slow pacing, bloated backstory and tonal mishmash make it uneven.",
+        "url": "https://bloody-disgusting.com/reviews/3977468/violent-night-2-review-david-harbour-delivers-more-holiday-carnage-in-an-uneven-sequel/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-04T01:28:53+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The Cosmic Circus",
+        "rating": "3/5",
+        "summary": "Inventive, gory action set pieces make it serviceable holiday entertainment, but limited action and shallow character work yield diminishing returns.",
+        "url": "https://thecosmiccircus.com/violent-night-2-movie-review-2026/",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16566,6 +16596,11 @@
       "at": "2026-10-30T18:07:59+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://bloody-disgusting.com/reviews/3977468/violent-night-2-review-david-harbour-delivers-more-holiday-carnage-in-an-uneven-sequel/": {
+      "at": "2026-12-04T01:28:51+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "violent night 2|2026|https://boundingintocomics.com/movies/movie-news/violent-night-2-review-david-harbours-santa-brings-the-gore-to-a-mall-but-the-pacing-drags": {
       "at": "2026-12-03T21:28:54+00:00",
       "status": "review",
@@ -16579,6 +16614,15 @@
       "at": "2026-12-03T03:29:01+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "violent night 2|2026|https://deadline.com/2026/12/violent-night-2-review-david-harbour-kickass-mall-santa-1237240292/": {
+      "at": "2026-12-04T01:28:41+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "violent night 2|2026|https://deadline.com/print-article/1237240292?KeepThis=1&TB_iframe=1&height=500&width=750": {
+      "at": "2026-12-04T01:28:44+00:00",
+      "status": "duplicate"
     },
     "violent night 2|2026|https://filmhounds.co.uk/2026/12/02/violent-night-2-film-review/": {
       "at": "2026-12-02T20:44:09+00:00",
@@ -16675,6 +16719,10 @@
       "at": "2026-12-01T17:28:59+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://screenrant.com/violent-night-2-ending-explained/": {
+      "at": "2026-12-04T01:28:46+00:00",
+      "status": "not_review"
+    },
     "violent night 2|2026|https://screenrant.com/violent-night-2-genre-switch-home-alone-die-hard/": {
       "at": "2026-12-02T22:29:25+00:00",
       "status": "not_review"
@@ -16692,6 +16740,11 @@
       "at": "2026-12-03T14:29:16+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "violent night 2|2026|https://thecosmiccircus.com/violent-night-2-movie-review-2026/": {
+      "at": "2026-12-04T01:28:53+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "violent night 2|2026|https://thefutureoftheforce.com/2026/12/02/review-violent-night-2-2026/": {
       "at": "2026-12-02T17:05:32+00:00",
@@ -16720,6 +16773,10 @@
       "at": "2026-12-02T17:05:42+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "violent night 2|2026|https://www.cgmagonline.com/review/movie/violent-night-2/": {
+      "at": "2026-12-04T01:28:48+00:00",
+      "status": "not_review"
     },
     "violent night 2|2026|https://www.comingsoon.net/guides/news/2236648-violent-night-2-digital-streaming-release-date": {
       "at": "2026-12-03T06:29:18+00:00",
