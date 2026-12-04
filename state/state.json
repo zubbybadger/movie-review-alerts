@@ -7594,6 +7594,16 @@
         "summary": "Skit-like, barely-working sequel with charmless concept, only partly redeemed by Harbour, Harris and Bell's committed performances.",
         "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-04/violent-night-2-review-david-harbour-kristen-bell-jared-harris",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-04T21:29:19+00:00",
+        "confidence": "high",
+        "critic": "Josh Bell",
+        "outlet": "Tom's Guide",
+        "rating": "2/5",
+        "summary": "An uninspired, slapdash retread with lackluster action, forgettable characters, and Kristen Bell's Mrs. Claus barely on screen.",
+        "url": "https://www.tomsguide.com/entertainment/movies/violent-night-2-review-david-harbour-and-kristen-bell-are-wasted-in-a-cheap-die-hard-knockoff",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -17044,6 +17054,14 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "violent night 2|2026|https://www.hollywoodreporter.com/gallery/dune-part-three-violent-night-2-red-carpet-events-1236764668/": {
+      "at": "2026-12-04T21:29:17+00:00",
+      "status": "not_review"
+    },
+    "violent night 2|2026|https://www.hollywoodreporter.com/movies/movie-features/david-harbour-violent-night-2-avengers-doomsday-1236769760/": {
+      "at": "2026-12-04T21:29:14+00:00",
+      "status": "not_review"
+    },
     "violent night 2|2026|https://www.hollywoodreporter.com/movies/movie-news/david-harbour-santa-violent-night-2-spy-millie-bobby-brown-1236765829/": {
       "at": "2026-12-01T19:29:30+00:00",
       "status": "not_review"
@@ -17136,6 +17154,11 @@
       "at": "2026-12-02T17:29:26+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "violent night 2|2026|https://www.tomsguide.com/entertainment/movies/violent-night-2-review-david-harbour-and-kristen-bell-are-wasted-in-a-cheap-die-hard-knockoff": {
+      "at": "2026-12-04T21:29:19+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "violent night 2|2026|https://www.vulture.com/article/review-violent-night-2-is-as-forgettable-as-the-first-one.html": {
       "at": "2026-12-03T20:29:01+00:00",
