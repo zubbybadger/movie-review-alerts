@@ -7584,6 +7584,16 @@
         "summary": "Nonsensical plot, but Harbour and Harris are fun, the kills are delightful, and it's enjoyable overall, if no third film is needed.",
         "url": "https://www.empireonline.com/movies/reviews/violent-night-2/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-04T19:28:55+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Los Angeles Times",
+        "rating": "",
+        "summary": "Skit-like, barely-working sequel with charmless concept, only partly redeemed by Harbour, Harris and Bell's committed performances.",
+        "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-04/violent-night-2-review-david-harbour-kristen-bell-jared-harris",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -9367,6 +9377,10 @@
     },
     "artificial|2026|https://www.rediff.com/movies/review/visionquest-review-paul-bettany-and-james-spader-shine-in-marvels-underwhelming-series/20261014.htm": {
       "at": "2026-11-30T15:59:24+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.rollingstone.com/music/music-news/damon-albarn-artificial-soundtrack-hear-two-new-songs-1235670128/": {
+      "at": "2026-12-04T19:28:57+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.rollingstone.com/tv-movies/tv-movie-reviews/artificial-review-andrew-garfield-sam-altman-1235636707/": {
@@ -16849,6 +16863,10 @@
       "at": "2026-12-02T18:59:36+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://news.google.com/rss/articles/CBMiakFVX3lxTE0xbVkwWm5zSWVqODJ3WXdyeG9uanBPODlGV0NYR2FiZmVXTjVxVGhEbnVZSWtMVlVDUkJ2T3pWSG14bG9NMWRsODVZZFhCdVdZdG9fYWFobS1CV1hMeFFxa1daRVROakhvQ0HSAW9BVV95cUxOTmJiRUhXMTNlRVRmdDZxT1Z4TE5xVG5PQnE1UFFlX0x6Z1R0T0N0LUNFTGhWd3gtOG5OekJ4WnBPV3FHRURXWHBjVzFoSXRXWGdib1pTX254WVFBeUhBQW95LVltamN4UTVMMXhqMjA?oc=5": {
+      "at": "2026-12-04T19:29:01+00:00",
+      "status": "not_review"
+    },
     "violent night 2|2026|https://news.google.com/rss/articles/CBMif0FVX3lxTE43UEczN1B5VVdzcVR5X2FaMVN6MHdIaEhrRUJFR29mRWVtU2RiSUJSNXFYQ0NWSjZ6OFNjODZoOWhOV0NQa2M2enJ1V1RPRWk3aUgtbFpabnNMQUFOMW9VcnhrSlREV0pwbWRGQ194Y1ZMLVhBbWo1VFlvQXVFWTDSAYQBQVVfeXFMTWlvTmZmRXZ5SVM5TVppLTRDbGtEbVlHOFNUTG5RTEdJYnB4YU9EWDFvTGYxOEtXb0p5c080dzZDWmdhVTFqWmdvWS1pMHNJbElNN0hRSnVnbWxQZUp1WF81NWJRdlkyS2tObWxwbUxHR2lWWHRwdUpIVVloM242RUhyZkJj?oc=5": {
       "at": "2026-12-03T19:29:49+00:00",
       "status": "not_review"
@@ -16993,6 +17011,10 @@
       "at": "2026-12-02T21:29:32+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://www.comingsoon.net/movies/news/2238354-kristen-bell-violent-night-2-fan-reactions": {
+      "at": "2026-12-04T19:28:59+00:00",
+      "status": "not_review"
+    },
     "violent night 2|2026|https://www.comingsoon.net/movies/reviews/2235606-violent-night-2-review-david-harbour-christmas-movie": {
       "at": "2026-12-02T17:05:29+00:00",
       "status": "review",
@@ -17042,6 +17064,11 @@
     },
     "violent night 2|2026|https://www.indiewire.com/criticism/movies/violent-night-2-review-1235232511/": {
       "at": "2026-12-02T20:29:38+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.latimes.com/entertainment-arts/movies/story/2026-12-04/violent-night-2-review-david-harbour-kristen-bell-jared-harris": {
+      "at": "2026-12-04T19:28:55+00:00",
       "status": "review",
       "verdict": "rotten"
     },
