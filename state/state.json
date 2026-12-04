@@ -7514,6 +7514,16 @@
         "summary": "Despite some hypocrisy in its violence, the lighter, more comedic sequel is a blast with a fun Harbour-Pantoliano bromance.",
         "url": "https://cinapse.net/2026/12/violent-night-2-david-harbours-santa-goes-shopping-maul/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-04T09:47:06+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Times of India",
+        "rating": "",
+        "summary": "Inventive mall action and a fine David Harbour make it a decent holiday watch, though it lacks the original's novelty and wicked charm.",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/movie-reviews/violent-night-2/movie-review/136448283.cms",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16795,6 +16805,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "violent night 2|2026|https://timesofindia.indiatimes.com/entertainment/english/movie-reviews/violent-night-2/movie-review/136448283.cms": {
+      "at": "2026-12-04T09:47:06+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "violent night 2|2026|https://variety.com/2026/film/box-office/violent-night-2-opening-weekend-hunger-games-sunrise-reaping-1236963263/": {
       "at": "2026-12-02T18:29:52+00:00",
       "status": "not_review"
@@ -16915,6 +16930,10 @@
       "at": "2026-12-03T15:29:24+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.scifinow.co.uk/interviews/violent-night-2-director-tommy-wirkola-on-santas-bloody-festive-return/": {
+      "at": "2026-12-04T09:47:04+00:00",
+      "status": "not_review"
     },
     "violent night 2|2026|https://www.scifinow.co.uk/reviews/violent-night-2-review/": {
       "at": "2026-12-04T09:28:49+00:00",
