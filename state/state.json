@@ -8851,6 +8851,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "artificial|2026|https://cineramafilm.com/2026/12/05/zoma-berlinale/": {
+      "at": "2026-12-05T14:28:50+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://cineuropa.org/en/newsdetail/496546/": {
       "at": "2026-11-30T16:54:34+00:00",
       "status": "review",
@@ -9275,6 +9279,10 @@
       "at": "2026-11-30T19:29:17+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.independent.co.uk/news/world/europe/mi6-ai-warning-russia-cyber-attacks-b3097272.html": {
+      "at": "2026-12-05T14:28:52+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.independent.co.uk/tech/ai-mental-health-care-therapy-artificial-intelligence-b3094123.html": {
       "at": "2026-11-30T19:29:15+00:00",
       "status": "not_review"
@@ -9347,6 +9355,10 @@
     },
     "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/chatgpts-free-tier-to-stay-but-openai-to-push-subscriptions-ads-as-revenue-takes-priority-ahead-of-ipo-details-here-11796435202736.html": {
       "at": "2026-12-05T03:28:42+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/musk-has-a-two-word-reaction-to-google-s-gemini-4-neon-crossing-100-trillion-tokens-pichai-reports-surge-in-ai-users-11796472838623.html": {
+      "at": "2026-12-05T14:28:53+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.livemint.com/companies/news/worth-480-million-what-will-jio-and-accenture-s-artificial-intelligence-venture-spend-its-money-on-11796279000262.html": {
