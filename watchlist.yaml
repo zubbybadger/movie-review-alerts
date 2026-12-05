@@ -13,6 +13,7 @@ movies:
       - https://missflicks.com/2026/12/02/violent-night-2-review-lacks-the-originals-magic/
       - https://geekvibesnation.com/violent-night-2-review
       - https://www.tomsguide.com/entertainment/movies/violent-night-2-review-david-harbour-and-kristen-bell-are-wasted-in-a-cheap-die-hard-knockoff
+      - https://www.upi.com/Entertainment_News/Movies/2026/12/03/Violent-Night-2-movie-review/6221796351451
   - title: "Zero A.D."
     also_known_as: ["Zero A.D.: The Birth of Christ", "Zero AD: The Birth of Christ", "Zero AD", "Zero A. D."]
     review_urls:
@@ -42,6 +43,7 @@ movies:
       - https://filmhounds.co.uk/2026/10/12/artificial-london-film-festival-2026-review/
       - https://vaguevisages.com/2026/10/29/artificial-review-movie-film-amazon-apple-disney-hbo-max-hulu-luca-guadagnino/
       - https://theplaylist.net/artificial-review-luca-guadagnino-andrew-garfield-yura-borisov-20261006/
+      - https://culturecues.co.uk/artificial-review-andrew-garfield-lff/
       - https://www.ukfilmreview.co.uk/reviews/artificial
       - https://thepeoplesmovies.com/artificial-review-2026-bfi-london-film-festival/
       - https://screenrant.com/artificial-movie-review-london-film-festival-2026/
@@ -353,3 +355,5 @@ sites:
   - https://news.google.com/rss/search?q=site:ncregister.com&hl=en-US&gl=US&ceid=US:en
   # Added 2026-12-04 by the daily sweep (Violent Night 2 review the bot never saw; watched through Google News).
   - https://news.google.com/rss/search?q=site:tomsguide.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-05 by the daily sweep (Artificial review from an unwatched outlet).
+  - https://news.google.com/rss/search?q=site:culturecues.co.uk&hl=en-US&gl=US&ceid=US:en
