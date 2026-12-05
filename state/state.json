@@ -430,6 +430,16 @@
         "summary": "Funny, strange, engaging film with rich ideas and a superb Borisov, though tonally uneven and thin on Altman's characterization.",
         "url": "https://theplaylist.net/artificial-review-luca-guadagnino-andrew-garfield-yura-borisov-20261006/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-05T01:22:16+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Cinegods",
+        "rating": "",
+        "summary": "Guadagnino's OpenAI drama is curiously inert, offering little new insight into AI, with uninspired structure and an underwritten lead.",
+        "url": "https://cinegods.com/film-review-artificial/",
+        "verdict": "rotten"
       }
     ],
     "ebenezer|2026": [
@@ -8835,6 +8845,11 @@
     "artificial|2026|https://chicagoreader.com/adult/ai-porn-sites/": {
       "at": "2026-11-30T15:58:49+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://cinegods.com/film-review-artificial/": {
+      "at": "2026-12-05T01:22:16+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "artificial|2026|https://cineuropa.org/en/newsdetail/496546/": {
       "at": "2026-11-30T16:54:34+00:00",
