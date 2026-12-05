@@ -440,6 +440,16 @@
         "summary": "Guadagnino's OpenAI drama is curiously inert, offering little new insight into AI, with uninspired structure and an underwritten lead.",
         "url": "https://cinegods.com/film-review-artificial/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-05T21:29:06+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "CultureCues",
+        "rating": "",
+        "summary": "Only the headline is available; calling the OpenAI story 'chilling' with Garfield leading suggests a positive take.",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAydlpNSkpybVB6dGlnd04wTkZ2aTliVU1LWHNmUzJQcm5TMG9LTWhIay1NZ3ZEM2JURWd0N3JLODlaWWR4X3lYcUxYZjZOSHBzMjY1U3NiOFRZUGVUUlpTR21NQ0k4eW1WSEZHcVJ5LXBYZw?oc=5",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -7614,6 +7624,16 @@
         "summary": "An uninspired, slapdash retread with lackluster action, forgettable characters, and Kristen Bell's Mrs. Claus barely on screen.",
         "url": "https://www.tomsguide.com/entertainment/movies/violent-night-2-review-david-harbour-and-kristen-bell-are-wasted-in-a-cheap-die-hard-knockoff",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-05T21:29:08+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "UPI",
+        "rating": "",
+        "summary": "Only the headline loaded, so the critic's opinion of the film is unknown.",
+        "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/03/Violent-Night-2-movie-review/6221796351451",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -8864,6 +8884,10 @@
       "at": "2026-12-04T16:29:05+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://culturecues.co.uk/artificial-review-andrew-garfield-lff/": {
+      "at": "2026-12-05T21:29:09+00:00",
+      "status": "duplicate"
+    },
     "artificial|2026|https://deadline.com/2026/10/artificial-review-andrew-garfield-is-chilling-as-sam-altman-in-luca-guadagninos-open-ai-origin-story-that-should-make-you-very-afraid-new-york-film-festival-1237146922/": {
       "at": "2026-11-30T16:54:21+00:00",
       "status": "review",
@@ -8990,6 +9014,15 @@
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMic0FVX3lxTE1MVlpJVW81LUQ4LTJrX0RLQTZMY2hFbTJDSUlLQ2dQdTk2RkZoaDJYSjhEUXdSVWNvc3NFUnhYUjVjc2RXeTJhVjA4aWlTRU9ILXZ2NjA2UlllYWZtaV9OOEVZNTNhU0tnR1FGNENRSnZjekXSAXhBVV95cUxOSF9pZWZyVTRKcUxieEVuVnVYSnQ1d0FTUXR1YV9KeVVHdkpyUVhHMURZWE12VkV4dnhIRm9ITkEyZFR1VzB2OTJBd3ZmMjE5ZUZ6V25sbHFrTktGVHBVY0YxQWNoMUJfbndKb1RJUVdKNlJHWlhsLWo?oc=5": {
       "at": "2026-12-01T18:29:11+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://news.google.com/rss/articles/CBMickFVX3lxTFAydlpNSkpybVB6dGlnd04wTkZ2aTliVU1LWHNmUzJQcm5TMG9LTWhIay1NZ3ZEM2JURWd0N3JLODlaWWR4X3lYcUxYZjZOSHBzMjY1U3NiOFRZUGVUUlpTR21NQ0k4eW1WSEZHcVJ5LXBYZw?oc=5": {
+      "at": "2026-12-05T21:29:06+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://news.google.com/rss/articles/CBMijgFBVV95cUxNVDd5VzJxVXpiSDRENlhEaUo5dGhta0NmcnRFTlhDZm5EclV1Q092M1RTeE9Mb0FZbzZ0RDMxQVJndWZRRUlXcVBIaWVKb01sRHgxRm5NWTRrY2c4Y3RwcWJzd2xKWFZwS282SVVwZC1KUm1aVU9jbndUZmIxQ3VhR1VVVlFmT00tS3pmLXRR?oc=5": {
+      "at": "2026-12-05T21:29:04+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMijgFBVV95cUxNWGVtZ1A2WkV6X19tLXRqWnNUM2V6ejZFSjRST2JCam42UDFwSEdZUFdLY0s1cmx2LUtiZzhSX1RnN1R1Q2pQaWR1TGZUcHN2dURLekUwLU10QmlfOEJCbXFvZDRtN21obktMbVBtRlpBeHJUV2MzOTFzM1NMM2JRUEZrSXo1dzJYMVRadzln?oc=5": {
@@ -17250,6 +17283,11 @@
       "at": "2026-12-04T21:29:19+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.upi.com/Entertainment_News/Movies/2026/12/03/Violent-Night-2-movie-review/6221796351451": {
+      "at": "2026-12-05T21:29:08+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "violent night 2|2026|https://www.vulture.com/article/review-violent-night-2-is-as-forgettable-as-the-first-one.html": {
       "at": "2026-12-03T20:29:01+00:00",
