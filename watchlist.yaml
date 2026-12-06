@@ -14,6 +14,12 @@ movies:
       - https://geekvibesnation.com/violent-night-2-review
       - https://www.tomsguide.com/entertainment/movies/violent-night-2-review-david-harbour-and-kristen-bell-are-wasted-in-a-cheap-die-hard-knockoff
       - https://www.upi.com/Entertainment_News/Movies/2026/12/03/Violent-Night-2-movie-review/6221796351451
+      - https://www.inverse.com/entertainment/violent-night-2-review
+      - https://www.dreadcentral.com/reviews/599523/violent-night-2-review-a-lazy-regift-just-holly-jolly-and-bloody-enough-to-entertain/
+      - https://butwhytho.net/2026/12/violent-night-2-review/
+      - https://www.theaureview.com/?p=315526
+      - https://www.absolutegeeks.com/?p=179422
+      - https://rue-morgue.com/?p=44571
   - title: "Zero A.D."
     also_known_as: ["Zero A.D.: The Birth of Christ", "Zero AD: The Birth of Christ", "Zero AD", "Zero A. D."]
     review_urls:
@@ -357,3 +363,9 @@ sites:
   - https://news.google.com/rss/search?q=site:tomsguide.com&hl=en-US&gl=US&ceid=US:en
   # Added 2026-12-05 by the daily sweep (Artificial review from an unwatched outlet).
   - https://news.google.com/rss/search?q=site:culturecues.co.uk&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-06 by the daily sweep (Violent Night 2 reviews from unwatched outlets).
+  - https://news.google.com/rss/search?q=site:inverse.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:dreadcentral.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:theaureview.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:absolutegeeks.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:rue-morgue.com&hl=en-US&gl=US&ceid=US:en
