@@ -9300,6 +9300,10 @@
       "at": "2026-12-03T09:29:29+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.independent.co.uk/news/openai-anthropic-national-security-agency-american-british-b3097419.html": {
+      "at": "2026-12-06T02:28:48+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.independent.co.uk/news/uk/politics/andy-burnham-ai-encryption-threat-anthropic-open-ai-b3096148.html": {
       "at": "2026-12-03T13:28:53+00:00",
       "status": "not_review"
@@ -9314,6 +9318,10 @@
     },
     "artificial|2026|https://www.independent.co.uk/news/world/europe/mi6-ai-warning-russia-cyber-attacks-b3097272.html": {
       "at": "2026-12-05T14:28:52+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.independent.co.uk/tech/ai-job-losses-apocalypse-data-b3088941.html": {
+      "at": "2026-12-06T02:28:50+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.independent.co.uk/tech/ai-mental-health-care-therapy-artificial-intelligence-b3094123.html": {
@@ -9382,6 +9390,10 @@
       "at": "2026-11-30T15:58:33+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/ai-exposed-weaknesses-in-internet-encryption-what-openai-and-anthropic-discovered-and-what-does-it-mean-for-user-11796521254661.html": {
+      "at": "2026-12-06T02:28:52+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/amazon-launches-ergo-all-about-open-weight-ai-model-specifications-and-capabilities-11796321230913.html": {
       "at": "2026-12-03T20:29:04+00:00",
       "status": "not_review"
@@ -9396,6 +9408,10 @@
     },
     "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/musk-has-a-two-word-reaction-to-google-s-gemini-4-neon-crossing-100-trillion-tokens-pichai-reports-surge-in-ai-users-11796472838623.html": {
       "at": "2026-12-05T14:28:53+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/prepare-for-catastrophic-risks-mi6-chief-warns-ai-could-threaten-banking-crack-encryption-11796519220918.html": {
+      "at": "2026-12-06T02:28:53+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.livemint.com/companies/news/worth-480-million-what-will-jio-and-accenture-s-artificial-intelligence-venture-spend-its-money-on-11796279000262.html": {
