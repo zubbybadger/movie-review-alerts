@@ -7634,6 +7634,16 @@
         "summary": "Only the headline loaded, so the critic's opinion of the film is unknown.",
         "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/03/Violent-Night-2-movie-review/6221796351451",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-06T11:28:35+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Vanyaland",
+        "rating": "",
+        "summary": "Only the headline is available; its playful tone suggests a positive take, but the critic's verdict can't be confirmed.",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlpmREFtS0g3dkNkWkhicWZoMXlIc0c5NkFIZEZfbkxUNlM1WjBMOWRBcEs3M3FwSjRpNHlZQjR0bG5UT1EyVm10S29kZ0xoM29Zdk1MbFRadWZ5V0tsLU04TzJUTXZ2ZkVXUzVPamxmMWdsc25FaXp0RVh2UW9OUEc5SQ?oc=5",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -17004,6 +17014,11 @@
     "violent night 2|2026|https://news.google.com/rss/articles/CBMif0FVX3lxTE43UEczN1B5VVdzcVR5X2FaMVN6MHdIaEhrRUJFR29mRWVtU2RiSUJSNXFYQ0NWSjZ6OFNjODZoOWhOV0NQa2M2enJ1V1RPRWk3aUgtbFpabnNMQUFOMW9VcnhrSlREV0pwbWRGQ194Y1ZMLVhBbWo1VFlvQXVFWTDSAYQBQVVfeXFMTWlvTmZmRXZ5SVM5TVppLTRDbGtEbVlHOFNUTG5RTEdJYnB4YU9EWDFvTGYxOEtXb0p5c080dzZDWmdhVTFqWmdvWS1pMHNJbElNN0hRSnVnbWxQZUp1WF81NWJRdlkyS2tObWxwbUxHR2lWWHRwdUpIVVloM242RUhyZkJj?oc=5": {
       "at": "2026-12-03T19:29:49+00:00",
       "status": "not_review"
+    },
+    "violent night 2|2026|https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlpmREFtS0g3dkNkWkhicWZoMXlIc0c5NkFIZEZfbkxUNlM1WjBMOWRBcEs3M3FwSjRpNHlZQjR0bG5UT1EyVm10S29kZ0xoM29Zdk1MbFRadWZ5V0tsLU04TzJUTXZ2ZkVXUzVPamxmMWdsc25FaXp0RVh2UW9OUEc5SQ?oc=5": {
+      "at": "2026-12-06T11:28:35+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "violent night 2|2026|https://news.google.com/rss/articles/CBMiiwFBVV95cUxPanVQMW83czV3LVdNMkoybnM2VmRDTFplZEQyNVBtX3NpbEp3cXpYNk1zNWpQRFFza0tTU1c4cGR1N2NnRE1oa1FaVEkzVXlWUVJ1cWhNMERtSGF6MEVYRDdxVWEySFFRZXlfMnVfVVluNEh6b1dyR2VIVFVnd1RfVU5xSVNmdHJyTjRB?oc=5": {
       "at": "2026-12-02T20:44:06+00:00",
