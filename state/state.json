@@ -7644,6 +7644,16 @@
         "summary": "Only the headline is available; its playful tone suggests a positive take, but the critic's verdict can't be confirmed.",
         "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlpmREFtS0g3dkNkWkhicWZoMXlIc0c5NkFIZEZfbkxUNlM1WjBMOWRBcEs3M3FwSjRpNHlZQjR0bG5UT1EyVm10S29kZ0xoM29Zdk1MbFRadWZ5V0tsLU04TzJUTXZ2ZkVXUzVPamxmMWdsc25FaXp0RVh2UW9OUEc5SQ?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-06T17:28:59+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Film Feeder",
+        "rating": "",
+        "summary": "Gory, creative violence and a fun Harbour can't overcome a baffling mish-mash of Hallmark sappiness and gore, plus unfocused writing.",
+        "url": "https://filmfeeder.co.uk/film-reviews/violent-night-2-dir-tommy-wirkola?utm_source=rss&utm_medium=rss&utm_campaign=violent-night-2-dir-tommy-wirkola",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -16908,6 +16918,15 @@
       "at": "2026-12-04T01:28:44+00:00",
       "status": "duplicate"
     },
+    "violent night 2|2026|https://filmfeeder.co.uk/film-reviews/violent-night-2-dir-tommy-wirkola": {
+      "at": "2026-12-06T17:29:03+00:00",
+      "status": "duplicate"
+    },
+    "violent night 2|2026|https://filmfeeder.co.uk/film-reviews/violent-night-2-dir-tommy-wirkola?utm_source=rss&utm_medium=rss&utm_campaign=violent-night-2-dir-tommy-wirkola": {
+      "at": "2026-12-06T17:28:59+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "violent night 2|2026|https://filmfestivaltoday.com/film-reviews/violent-night-2-is-a-forgettably-jolly-time": {
       "at": "2026-12-04T17:28:47+00:00",
       "status": "review",
@@ -16979,6 +16998,10 @@
     },
     "violent night 2|2026|https://movieweb.com/violent-night-2-rotten-tomatoes/": {
       "at": "2026-12-02T19:29:25+00:00",
+      "status": "not_review"
+    },
+    "violent night 2|2026|https://movieweb.com/violent-night-2-sam-raimi/": {
+      "at": "2026-12-06T17:29:09+00:00",
       "status": "not_review"
     },
     "violent night 2|2026|https://news.google.com/rss/articles/CBMi0gFBVV95cUxPMkFHMHI5dzJRQzRZSGQwRm9fOWthWWE2ajlSZ1FjbHg4Znd1WkpIMmVwTWtFTHZzY2dlX21XQU90eDRjMEgwa2VWb3BRdGMzYWJmOVVISlhFaDM4dXF4UFh4a3VYdFJDN2kxQ0lZTVI4WUgxWllhLVE5UVBBaXp5cnV3QkhEb0hTQnk4dlFtdGpHM2JDeDRkSkZBck1zUVZjM0gtbVEwdG13T0VGUHBqRkxzVDdyU3V0emR3TEJadnBHZ3BWQzR2Y2dtbms3a1JUM0E?oc=5": {
@@ -17263,6 +17286,10 @@
       "at": "2026-12-02T20:29:38+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.indiewire.com/news/box-office/hunger-games-sunrise-on-the-reaping-earns-500-million-1235233564/": {
+      "at": "2026-12-06T17:28:56+00:00",
+      "status": "not_review"
     },
     "violent night 2|2026|https://www.latimes.com/entertainment-arts/movies/story/2026-12-04/violent-night-2-review-david-harbour-kristen-bell-jared-harris": {
       "at": "2026-12-04T19:28:55+00:00",
