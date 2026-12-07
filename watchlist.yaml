@@ -5,21 +5,11 @@
 # movies that share a title.
 movies:
   # also_known_as lists other titles a movie goes by (e.g. on Spanish-language sites).
-  - title: "Violent Night 2"
+  - title: "Dune: Part Three"
     year: 2026
-    review_urls:
-      - https://www.heyuguys.com/violent-night-2-review/
-      - https://filmhounds.co.uk/2026/12/02/violent-night-2-film-review/
-      - https://missflicks.com/2026/12/02/violent-night-2-review-lacks-the-originals-magic/
-      - https://geekvibesnation.com/violent-night-2-review
-      - https://www.tomsguide.com/entertainment/movies/violent-night-2-review-david-harbour-and-kristen-bell-are-wasted-in-a-cheap-die-hard-knockoff
-      - https://www.upi.com/Entertainment_News/Movies/2026/12/03/Violent-Night-2-movie-review/6221796351451
-      - https://www.inverse.com/entertainment/violent-night-2-review
-      - https://www.dreadcentral.com/reviews/599523/violent-night-2-review-a-lazy-regift-just-holly-jolly-and-bloody-enough-to-entertain/
-      - https://butwhytho.net/2026/12/violent-night-2-review/
-      - https://www.theaureview.com/?p=315526
-      - https://www.absolutegeeks.com/?p=179422
-      - https://rue-morgue.com/?p=44571
+    also_known_as: ["Dune Part Three", "Dune: Part 3", "Dune Part 3", "Dune 3", "Dune: Parte Tres", "Duna: Parte Tres"]
+    review_pages:
+      - https://www.metacritic.com/movie/dune-part-three/critic-reviews/
   - title: "Zero A.D."
     also_known_as: ["Zero A.D.: The Birth of Christ", "Zero AD: The Birth of Christ", "Zero AD", "Zero A. D."]
     review_urls:
