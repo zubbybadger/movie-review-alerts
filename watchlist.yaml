@@ -19,6 +19,9 @@ movies:
       - https://www.joblo.com/zero-ad-the-birth-of-christ-review/
       - https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster
       - https://www.ncregister.com/features/zero-a-d-film-review
+      - https://www.filmink.com.au/reviews/zero-a-d-the-birth-of-christ/
+      - https://www.wordonfire.org/articles/zero-a-d-offers-a-distinctively-catholic-perspective/
+      - https://catholicmom.com/articles/zero-a-d-the-birth-of-christ/
   - title: "Artificial"
     year: 2026
     # review_pages: pages listing this movie's reviews; every outside link on them is checked.
@@ -40,6 +43,7 @@ movies:
       - https://vaguevisages.com/2026/10/29/artificial-review-movie-film-amazon-apple-disney-hbo-max-hulu-luca-guadagnino/
       - https://theplaylist.net/artificial-review-luca-guadagnino-andrew-garfield-yura-borisov-20261006/
       - https://culturecues.co.uk/artificial-review-andrew-garfield-lff/
+      - https://nexuspointnews.com/review-luca-guadagnino-artificial/
       - https://www.ukfilmreview.co.uk/reviews/artificial
       - https://thepeoplesmovies.com/artificial-review-2026-bfi-london-film-festival/
       - https://screenrant.com/artificial-movie-review-london-film-festival-2026/
@@ -359,3 +363,8 @@ sites:
   - https://news.google.com/rss/search?q=site:theaureview.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:absolutegeeks.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:rue-morgue.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-07 by the daily sweep (Zero A.D. and Artificial reviews from unwatched outlets).
+  - https://news.google.com/rss/search?q=site:filmink.com.au&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:wordonfire.org&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:catholicmom.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:nexuspointnews.com&hl=en-US&gl=US&ceid=US:en
