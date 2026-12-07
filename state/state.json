@@ -7704,6 +7704,16 @@
         "summary": "Harbour's terrific Viking Santa, a gory mall setting and creative kills make a satisfying sequel despite flat sentimental beats and underused Kristen Bell.",
         "url": "https://www.absolutegeeks.com/?p=179422",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-07T14:26:14+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Hindu",
+        "rating": "",
+        "summary": "Less mean than the original and a little funny, but still gruesome and messy, with too much gore and too few jokes.",
+        "url": "https://www.thehindu.com/entertainment/movies/violent-night-2-movie-review-santa-returns-less-mean-still-messy-david-harbour-jared-harris-and-kristen-bell/article71786448.ece",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -17337,6 +17347,10 @@
       "at": "2026-12-04T19:28:59+00:00",
       "status": "not_review"
     },
+    "violent night 2|2026|https://www.comingsoon.net/movies/news/2239103-violent-night-2-box-office-david-harbour-sequel": {
+      "at": "2026-12-07T14:26:12+00:00",
+      "status": "not_review"
+    },
     "violent night 2|2026|https://www.comingsoon.net/movies/reviews/2235606-violent-night-2-review-david-harbour-christmas-movie": {
       "at": "2026-12-02T17:05:29+00:00",
       "status": "review",
@@ -17492,6 +17506,11 @@
     },
     "violent night 2|2026|https://www.theglobeandmail.com/culture/film-and-tv/film/article-violent-nights-2-review-david-harbour-kristen-bell-tommy-wirkola/": {
       "at": "2026-12-04T12:29:06+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "violent night 2|2026|https://www.thehindu.com/entertainment/movies/violent-night-2-movie-review-santa-returns-less-mean-still-messy-david-harbour-jared-harris-and-kristen-bell/article71786448.ece": {
+      "at": "2026-12-07T14:26:14+00:00",
       "status": "review",
       "verdict": "rotten"
     },
