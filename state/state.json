@@ -450,6 +450,16 @@
         "summary": "Only the headline is available; calling the OpenAI story 'chilling' with Garfield leading suggests a positive take.",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAydlpNSkpybVB6dGlnd04wTkZ2aTliVU1LWHNmUzJQcm5TMG9LTWhIay1NZ3ZEM2JURWd0N3JLODlaWWR4X3lYcUxYZjZOSHBzMjY1U3NiOFRZUGVUUlpTR21NQ0k4eW1WSEZHcVJ5LXBYZw?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-07T21:29:15+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Nexus Point News",
+        "rating": "",
+        "summary": "Darkly funny, unsettling drama with outstanding performances from Garfield and Borisov, despite a slow first half.",
+        "url": "https://nexuspointnews.com/review-luca-guadagnino-artificial/",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -8910,6 +8920,36 @@
         "summary": "Headline calls the film a masterful retelling of the Nativity; only the listing text was available.",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LQVQ5V0dCbU9FSUxfWHhxZXl3bU5aMEtjLW5nekx6QkZCSUtiZkpscTA5aktqZnktODZsTnUwZXhyOTNiU0FDRlpzVVpRVHBNQkNwdlJCeFdqX0xJLXNfYmFJMHBBRkk?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-07T21:29:00+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "FilmInk",
+        "rating": "",
+        "summary": "Only the headline is available, so the critic's opinion cannot be determined; the verdict is a low-confidence guess.",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE51SGtzREE1Y1NDZlVXX0Q2TnNjdFFITDBOS3FaLXBVcUhIbVRieWZJcFRHVDdQTWMzTmJNTDVVTTdDUlNBM1R4QVZ1UXEtMlVBUDgyc01sYzl6VHMwSmRXM2JCSGJRNkxpaUQxTHhDQ2VOQQ?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-07T21:29:03+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Word on Fire",
+        "rating": "",
+        "summary": "Headline suggests the critic praises the film's distinctively Catholic perspective; full text unavailable.",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSG9uRjNpOGJZcWppZm13SmxiM1V3Ti1LNjIwMExNeGJudmJsSlE4YVBKWHFHRkZFSXQ3T1FDajlybzVNRktSdnVDRnRsYzhYMmF1bUkzelNUOENlMnJab2I5MG5EdGJiaHNIRFRNMU5JdENHbHIyOWxacUhaQTFMX2lyREFLVWlvRGFaS015QkRkems?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-07T21:29:11+00:00",
+        "confidence": "medium",
+        "critic": "Alex Resch",
+        "outlet": "CatholicMom.com",
+        "rating": "",
+        "summary": "Praises Mary's casting and the moving contrast of light and darkness, despite heavy creative license and dark, bloody imagery.",
+        "url": "https://catholicmom.com/articles/zero-a-d-the-birth-of-christ/",
+        "verdict": "fresh"
       }
     ]
   },
@@ -9135,6 +9175,11 @@
     },
     "artificial|2026|https://nextbestpicture.com/artificial/": {
       "at": "2026-11-30T16:41:19+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://nexuspointnews.com/review-luca-guadagnino-artificial/": {
+      "at": "2026-12-07T21:29:15+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -18725,6 +18770,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "zero a d||https://catholicmom.com/articles/zero-a-d-the-birth-of-christ/": {
+      "at": "2026-12-07T21:29:11+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "zero a d||https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LQVQ5V0dCbU9FSUxfWHhxZXl3bU5aMEtjLW5nekx6QkZCSUtiZkpscTA5aktqZnktODZsTnUwZXhyOTNiU0FDRlpzVVpRVHBNQkNwdlJCeFdqX0xJLXNfYmFJMHBBRkk?oc=5": {
       "at": "2026-12-03T21:29:05+00:00",
       "status": "review",
@@ -18741,6 +18791,16 @@
     },
     "zero a d||https://news.google.com/rss/articles/CBMic0FVX3lxTE5mMzVOZExMLV9FR2VxQnhiQl9RMXJEWXNFSkZEbXFsNHREN3BZMzhUVHJyRnVQZTJlb3BDZm9QVk80T2hUVzJMYWVGckpsWFNCRjFaeUxDRGwtZ1hJODhyeXNtU2RLVWgyQWM3ekV5dHBxZEk?oc=5": {
       "at": "2026-12-01T20:55:48+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "zero a d||https://news.google.com/rss/articles/CBMickFVX3lxTE51SGtzREE1Y1NDZlVXX0Q2TnNjdFFITDBOS3FaLXBVcUhIbVRieWZJcFRHVDdQTWMzTmJNTDVVTTdDUlNBM1R4QVZ1UXEtMlVBUDgyc01sYzl6VHMwSmRXM2JCSGJRNkxpaUQxTHhDQ2VOQQ?oc=5": {
+      "at": "2026-12-07T21:29:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "zero a d||https://news.google.com/rss/articles/CBMikwFBVV95cUxOSG9uRjNpOGJZcWppZm13SmxiM1V3Ti1LNjIwMExNeGJudmJsSlE4YVBKWHFHRkZFSXQ3T1FDajlybzVNRktSdnVDRnRsYzhYMmF1bUkzelNUOENlMnJab2I5MG5EdGJiaHNIRFRNMU5JdENHbHIyOWxacUhaQTFMX2lyREFLVWlvRGFaS015QkRkems?oc=5": {
+      "at": "2026-12-07T21:29:03+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -18761,6 +18821,10 @@
       "at": "2026-12-01T20:55:58+00:00",
       "status": "duplicate"
     },
+    "zero a d||https://www.filmink.com.au/reviews/zero-a-d-the-birth-of-christ/": {
+      "at": "2026-12-07T21:29:04+00:00",
+      "status": "duplicate"
+    },
     "zero a d||https://www.joblo.com/zero-ad-the-birth-of-christ-review/": {
       "at": "2026-12-01T20:56:00+00:00",
       "status": "duplicate"
@@ -18773,6 +18837,10 @@
       "at": "2026-12-02T20:44:14+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "zero a d||https://www.wordonfire.org/articles/zero-a-d-offers-a-distinctively-catholic-perspective/": {
+      "at": "2026-12-07T21:29:07+00:00",
+      "status": "duplicate"
     }
   }
 }
