@@ -8970,6 +8970,16 @@
         "summary": "Only the headline is available, so the verdict is a guess; Movieguide usually favors faith-based films like this nativity story.",
         "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EUWxRa2JwMm9OQV9oMXNHbXAxa1RrN0dWTk5HWUtGVEdiQzZzZnVOaUhZWkw2VzZSUmp3N2RkM3oxZlRMSjU2b28tNG9oY1ZybGlYM2g3dk1RYjVMekE5NVFBV2dDdWlmVU5jRXJ3eUZYaTZibG9z?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-08T23:28:51+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "FictionMachine",
+        "rating": "",
+        "summary": "A good but not great film: strong Jamie Ward as Joseph and some profound moments, undercut by clich\u00e9 and a pantomime Herod.",
+        "url": "https://fictionmachine.com/2026/12/08/review-zero-a-d-the-birth-of-christ-2026/",
+        "verdict": "fresh"
       }
     ]
   },
@@ -18908,6 +18918,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "zero a d||https://fictionmachine.com/2026/12/08/review-zero-a-d-the-birth-of-christ-2026/": {
+      "at": "2026-12-08T23:28:51+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "zero a d||https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LQVQ5V0dCbU9FSUxfWHhxZXl3bU5aMEtjLW5nekx6QkZCSUtiZkpscTA5aktqZnktODZsTnUwZXhyOTNiU0FDRlpzVVpRVHBNQkNwdlJCeFdqX0xJLXNfYmFJMHBBRkk?oc=5": {
       "at": "2026-12-03T21:29:05+00:00",
       "status": "review",
@@ -18936,6 +18951,10 @@
       "at": "2026-12-08T21:28:44+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "zero a d||https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzN5MjF2MkQ0NEJFNWxUR0NHVENLdlM0QlhqNGFQM1ZtaTdPeV9LNzl1azNQdXcxMEFtanJnVHNfVzR1NmJ4dTRnYVFXaGpVVktOdDJvOWMzWjFhdTd4ZnRqZE1zazYyUWlxcVFBbEFVVG13MG81MUZPYjkxckQ1aVJnSkRXcHdDUWNtUGItUnA?oc=5": {
+      "at": "2026-12-08T23:28:54+00:00",
+      "status": "not_review"
     },
     "zero a d||https://news.google.com/rss/articles/CBMikwFBVV95cUxOSG9uRjNpOGJZcWppZm13SmxiM1V3Ti1LNjIwMExNeGJudmJsSlE4YVBKWHFHRkZFSXQ3T1FDajlybzVNRktSdnVDRnRsYzhYMmF1bUkzelNUOENlMnJab2I5MG5EdGJiaHNIRFRNMU5JdENHbHIyOWxacUhaQTFMX2lyREFLVWlvRGFaS015QkRkems?oc=5": {
       "at": "2026-12-07T21:29:03+00:00",
