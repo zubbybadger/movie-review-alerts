@@ -8960,6 +8960,16 @@
         "summary": "Dull, slow, and badly written, with campy acting from Caviezel and a bungled Nativity story; only cinematography passes.",
         "url": "https://culturemixonline.com/review-zero-a-d-the-birth-of-christ-starring-deva-cassel-sam-worthington-ben-mendelsohn-gael-garcia-bernal-and-jim-caviezel/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-08T21:28:44+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Movieguide",
+        "rating": "",
+        "summary": "Only the headline is available, so the verdict is a guess; Movieguide usually favors faith-based films like this nativity story.",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1EUWxRa2JwMm9OQV9oMXNHbXAxa1RrN0dWTk5HWUtGVEdiQzZzZnVOaUhZWkw2VzZSUmp3N2RkM3oxZlRMSjU2b28tNG9oY1ZybGlYM2g3dk1RYjVMekE5NVFBV2dDdWlmVU5jRXJ3eUZYaTZibG9z?oc=5",
+        "verdict": "fresh"
       }
     ]
   },
@@ -9900,6 +9910,10 @@
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMioAFBVV95cUxNcHNnNlVtWjFlUHhuNFVCOHNBbXNBcnRualloU0p4MTFPNUQ0cklkZjRScmlUTnV4TGJqSElFSG1vSzB4MmFnYUNJVkhuRmwzU1pzc3lCT3VmT3F4VE1hZnE5UC1LMkp6cnRHOVVkODc1SmxiRzBQRktNWjdOaHZXZGlBd1l1cGZvR2VJVEtET2xDdGQ2VWxOR3hMQXJPZXR2?oc=5": {
       "at": "2026-12-08T09:28:33+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMipgFBVV95cUxPQUJoVnVDVnNUd3FZSENCTlZwdzYwYmlWcHAwVDR0YzBPQXZQbkE4a0U3OGwxNmpmR0FqS0ltZ1RvMjdxaWxZZFVxUXkyRzNtOWJSNUYxclVHUzc1TmZlR0NMRlFSNHB1VGVBZDdsc2FibmdieWNzenF0QTVxbldQYk1obXp3aUViYmtXUkJpUnluOEppS0h1aHhWUUc4TjBUMzN3NFFR?oc=5": {
+      "at": "2026-12-08T21:28:47+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbkdVS3hJREN0ZXExNklfZHRTbGE2OHMxcU92eUJfZGhfLVFhTlo2eW1YUV9VZXpyd0dLWFVYOV9kWURQdEU3X2ZFMEZDVW0yNDZRTUVTNWp3M0NvZHZjUDdvQ2JsRENlNnh6VEoyVmpZX0RwUllMeDZ3Y0F3RW0zblpteUdVOW1rV0xGRUVuVzEzT0NMeG41Q0lOeURoTU42XzJqRl9sMXBQUjA?oc=5": {
@@ -18918,6 +18932,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "zero a d||https://news.google.com/rss/articles/CBMid0FVX3lxTE1EUWxRa2JwMm9OQV9oMXNHbXAxa1RrN0dWTk5HWUtGVEdiQzZzZnVOaUhZWkw2VzZSUmp3N2RkM3oxZlRMSjU2b28tNG9oY1ZybGlYM2g3dk1RYjVMekE5NVFBV2dDdWlmVU5jRXJ3eUZYaTZibG9z?oc=5": {
+      "at": "2026-12-08T21:28:44+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "zero a d||https://news.google.com/rss/articles/CBMikwFBVV95cUxOSG9uRjNpOGJZcWppZm13SmxiM1V3Ti1LNjIwMExNeGJudmJsSlE4YVBKWHFHRkZFSXQ3T1FDajlybzVNRktSdnVDRnRsYzhYMmF1bUkzelNUOENlMnJab2I5MG5EdGJiaHNIRFRNMU5JdENHbHIyOWxacUhaQTFMX2lyREFLVWlvRGFaS015QkRkems?oc=5": {
       "at": "2026-12-07T21:29:03+00:00",
       "status": "review",
@@ -18946,6 +18965,10 @@
     },
     "zero a d||https://www.joblo.com/zero-ad-the-birth-of-christ-review/": {
       "at": "2026-12-01T20:56:00+00:00",
+      "status": "duplicate"
+    },
+    "zero a d||https://www.movieguide.org/reviews/zero-a-d-the-birth-of-christ.html": {
+      "at": "2026-12-08T21:28:49+00:00",
       "status": "duplicate"
     },
     "zero a d||https://www.ncregister.com/features/zero-a-d-film-review": {
