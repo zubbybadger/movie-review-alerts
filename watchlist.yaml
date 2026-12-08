@@ -22,6 +22,7 @@ movies:
       - https://www.filmink.com.au/reviews/zero-a-d-the-birth-of-christ/
       - https://www.wordonfire.org/articles/zero-a-d-offers-a-distinctively-catholic-perspective/
       - https://catholicmom.com/articles/zero-a-d-the-birth-of-christ/
+      - https://www.movieguide.org/reviews/zero-a-d-the-birth-of-christ.html
   - title: "Artificial"
     year: 2026
     # review_pages: pages listing this movie's reviews; every outside link on them is checked.
@@ -368,3 +369,5 @@ sites:
   - https://news.google.com/rss/search?q=site:wordonfire.org&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:catholicmom.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:nexuspointnews.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-08 by the daily sweep (Zero A.D. review from an unwatched outlet).
+  - https://news.google.com/rss/search?q=site:movieguide.org&hl=en-US&gl=US&ceid=US:en
