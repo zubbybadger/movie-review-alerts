@@ -892,6 +892,26 @@
         "summary": "Villeneuve's final instalment luxuriates in Arrakis's pharaonic brutality and strangeness, bowing out on a high.",
         "url": "https://www.telegraph.co.uk/films/2026/12/09/dune-part-three-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T22:59:05+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Time Out",
+        "rating": "",
+        "summary": "Spectacular yet intimate, an elegiac, uncompromising trilogy closer with mesmerising performances, though overstuffed and sidelining its emotional core.",
+        "url": "https://www.timeout.com/movies/dune-part-three-review-2026",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T22:59:09+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Seattle Times",
+        "rating": "",
+        "summary": "A bleak but fantastic conclusion with stunning visuals, strong performances, and a masterful score capturing the novel's despair.",
+        "url": "https://www.seattletimes.com/entertainment/movies/dune-part-three-review-denis-villeneuve-closes-out-trilogy-with-aplomb/",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -10361,6 +10381,10 @@
       "at": "2026-12-08T03:28:56+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://movieweb.com/dune-3-rotten-tomatoes-score/": {
+      "at": "2026-12-09T22:59:07+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://movieweb.com/not-alone-timothee-chalamet-full-trailer/": {
       "at": "2026-12-09T19:28:44+00:00",
       "status": "not_review"
@@ -10507,6 +10531,10 @@
       "at": "2026-12-08T19:28:52+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://screenrant.com/dune-part-3-rotten-tomatoes-score-denis-villeneuve-record/": {
+      "at": "2026-12-09T22:59:02+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://screenrant.com/lord-of-the-rings-replacement-dune-3-oscars-return-of-the-king/": {
       "at": "2026-12-09T08:28:52+00:00",
       "status": "not_review"
@@ -10606,6 +10634,10 @@
       "at": "2026-12-09T22:28:56+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "dune part three|2026|https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss": {
+      "at": "2026-12-09T22:59:00+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.bollywoodhungama.com/movie/dune-part-three-english/": {
       "at": "2026-12-09T22:05:35+00:00",
@@ -10791,6 +10823,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://www.seattletimes.com/entertainment/movies/dune-part-three-review-denis-villeneuve-closes-out-trilogy-with-aplomb/": {
+      "at": "2026-12-09T22:59:09+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://www.sensacine.com/noticias/cine/noticia-1000236208/": {
       "at": "2026-12-09T18:28:46+00:00",
       "status": "not_review"
@@ -10851,6 +10888,11 @@
     "dune part three|2026|https://www.thewrap.com/author/williambibbiani/": {
       "at": "2026-12-09T22:06:02+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://www.timeout.com/movies/dune-part-three-review-2026": {
+      "at": "2026-12-09T22:59:05+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://www.vulture.com/article/dune-part-three-movie-review.html": {
       "at": "2026-12-09T22:28:54+00:00",
