@@ -9350,6 +9350,10 @@
       "at": "2026-12-03T19:29:39+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://variety.com/2026/film/news/gen-z-least-comfortable-ai-scripts-hollywood-1236969359/": {
+      "at": "2026-12-09T20:28:42+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://variety.com/2026/film/reviews/artificial-review-andrew-garfield-luca-gaudagnino-1236898663/": {
       "at": "2026-11-30T16:41:07+00:00",
       "status": "review",
@@ -9616,6 +9620,10 @@
     },
     "artificial|2026|https://www.indiewire.com/features/interviews/luca-guadagnino-honors-artificial-ensemble-1235232227/": {
       "at": "2026-12-03T16:29:00+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.indiewire.com/news/analysis/netflix-marvel-david-ellison-ted-sarandos-kevin-feige-ai-1235234783/": {
+      "at": "2026-12-09T20:28:44+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.indiewire.com/news/events/artificial-cast-indiewire-honors-ike-barinholtz-1235233138/": {
@@ -10136,6 +10144,10 @@
     },
     "dune part three|2026|https://www.hollywoodreporter.com/movies/movie-news/dune-3-golden-globe-nominations-snub-1236770796/": {
       "at": "2026-12-07T19:36:35+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.hollywoodreporter.com/movies/movie-news/dune-3-robert-pattinson-zendaya-timothee-chalamet-in-london-1236772800/": {
+      "at": "2026-12-09T20:28:46+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.hollywoodreporter.com/movies/movie-news/golden-globes-2027-snubs-surprises-digger-dune-3-cliff-booth-1236770770/": {
