@@ -792,6 +792,106 @@
         "summary": "A grand, challenging finale, though its conspiracy plot gets overly complex and the actors struggle to convincingly play aged characters.",
         "url": "https://www.ign.com/articles/dune-part-3-review",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T22:28:52+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "RogerEbert.com",
+        "rating": "",
+        "summary": "A satisfying conclusion to one of the best movie trilogies ever made, one that trusts its audience.",
+        "url": "https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T22:28:54+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Vulture",
+        "rating": "",
+        "summary": "Villeneuve's spectacular set pieces impress, but the film is opaque, heartless, and dwarfs its characters, collapsing under its own weight.",
+        "url": "https://www.vulture.com/article/dune-part-three-movie-review.html",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-09T22:28:56+00:00",
+        "confidence": "high",
+        "critic": "Monica Castillo",
+        "outlet": "The A.V. Club",
+        "rating": "",
+        "summary": "Visually stunning but hollow; murky plotting, sidelined characters, and lost emotional core turn the finale into dispassionate, empty pageantry.",
+        "url": "https://www.avclub.com/dune-part-three-review-denis-villeneuve-timothee-chalamet-zendaya-florence-pugh",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-09T22:28:58+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Rolling Stone",
+        "rating": "",
+        "summary": "Visually phenomenal and politically resonant, but the finale is a confusing, lore-heavy mess lacking spark and character connection.",
+        "url": "https://www.rollingstone.com/tv-movies/tv-movie-reviews/dune-part-3-review-timothee-chalamet-florence-pugh-1235659058/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-09T22:29:00+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The Globe and Mail",
+        "rating": "",
+        "summary": "Only the headline is available; it says Villeneuve's film reinvents the blockbuster, which signals strong praise.",
+        "url": "https://www.theglobeandmail.com/culture/film-and-tv/film/article-dune-part-three-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T22:29:02+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Independent",
+        "rating": "",
+        "summary": "Calls it a breathtaking close to one of cinema's greatest trilogies, praising its Herbert departures and Chalamet's career-best performance.",
+        "url": "https://www.the-independent.com/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-b3099633.html",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T22:29:04+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "/Film",
+        "rating": "6.5/10",
+        "summary": "Stunning visuals, spectacle and strong performances outweigh a thin, messy script and unsatisfying ending; still \"damn fine\" blockbuster filmmaking.",
+        "url": "https://www.slashfilm.com/2341120/dune-part-three-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T22:29:07+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "ScreenCrush",
+        "rating": "8/10",
+        "summary": "Stunning visuals, strong performances and gripping palace intrigue make it a blockbuster high-water mark despite an underwhelming, forced finale.",
+        "url": "https://screencrush.com/dune-part-three-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T22:29:11+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Looper",
+        "rating": "",
+        "summary": "Headline calls it a triumphant spectacle, though uneven, suggesting an overall positive take with reservations.",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBhbEJ5aldXRko0OExzR1RDZEdSWUZ6cFNGaFRnMlJlNWQ4WWxkNnNqbk4zZ2lOZkNHRExkZExYR180QlhRa0U1aVM4a3ZPYlo2V24ybEJ2MlRfY2lfM0k1TjF5OVFBRVpqOWVtRw?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T22:29:12+00:00",
+        "confidence": "high",
+        "critic": "Robbie Collin",
+        "outlet": "The Telegraph",
+        "rating": "5/5",
+        "summary": "Villeneuve's final instalment luxuriates in Arrakis's pharaonic brutality and strangeness, bowing out on a high.",
+        "url": "https://www.telegraph.co.uk/films/2026/12/09/dune-part-three-review/",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -10290,6 +10390,11 @@
       "at": "2026-12-07T19:37:24+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMibEFVX3lxTFBhbEJ5aldXRko0OExzR1RDZEdSWUZ6cFNGaFRnMlJlNWQ4WWxkNnNqbk4zZ2lOZkNHRExkZExYR180QlhRa0U1aVM4a3ZPYlo2V24ybEJ2MlRfY2lfM0k1TjF5OVFBRVpqOWVtRw?oc=5": {
+      "at": "2026-12-09T22:29:11+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMibkFVX3lxTE1jRFE3U2RtOGx2cGVzbWhpMGZGRDFYWmp1RmxuVG5SeXg3MWZOSjFKbnB3WENJMzM4eF9vd0pjQlluZTdWQWRqLU44WFJ3RFpvVUhkV0hLRzNUWEJ3SHBFa1d2VW0xV1BRZmNHNGZ3?oc=5": {
       "at": "2026-12-07T20:29:19+00:00",
       "status": "not_review"
@@ -10385,6 +10490,11 @@
     },
     "dune part three|2026|https://riot-us.com/2026/12/09/dune-part-three-stunning-but-confusing/": {
       "at": "2026-12-09T22:04:20+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "dune part three|2026|https://screencrush.com/dune-part-three-review/": {
+      "at": "2026-12-09T22:29:07+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -10492,6 +10602,11 @@
       "at": "2026-12-07T19:36:44+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.avclub.com/dune-part-three-review-denis-villeneuve-timothee-chalamet-zendaya-florence-pugh": {
+      "at": "2026-12-09T22:28:56+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "dune part three|2026|https://www.bollywoodhungama.com/movie/dune-part-three-english/": {
       "at": "2026-12-09T22:05:35+00:00",
       "status": "not_review"
@@ -10513,6 +10628,10 @@
       "at": "2026-12-09T22:05:32+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.cgmagonline.com/news/cast-dune-part-three-villeneuve-genius/": {
+      "at": "2026-12-09T22:29:09+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.cgmagonline.com/review/movie/dune-part-three/": {
       "at": "2026-12-09T22:05:24+00:00",
@@ -10657,6 +10776,16 @@
       "at": "2026-12-09T22:04:24+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.rogerebert.com/reviews/dune-part-3-timothee-chalamet-zendaya-robert-pattinson-film-review-2026": {
+      "at": "2026-12-09T22:28:52+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.rollingstone.com/tv-movies/tv-movie-reviews/dune-part-3-review-timothee-chalamet-florence-pugh-1235659058/": {
+      "at": "2026-12-09T22:28:58+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "dune part three|2026|https://www.screendaily.com/reviews/dune-part-three-review-final-instalment-of-denis-villeneuve-trilogy-is-rousing-occasionally-lumbering-visual-spectacle/5222978.article": {
       "at": "2026-12-09T22:04:59+00:00",
       "status": "review",
@@ -10683,6 +10812,16 @@
       "at": "2026-12-07T20:28:49+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.slashfilm.com/2341120/dune-part-three-review/": {
+      "at": "2026-12-09T22:29:04+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.telegraph.co.uk/films/2026/12/09/dune-part-three-review/": {
+      "at": "2026-12-09T22:29:12+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/dune-3-james-bond-florence-pugh-b3097817.html": {
       "at": "2026-12-07T19:36:56+00:00",
       "status": "not_review"
@@ -10695,6 +10834,16 @@
       "at": "2026-12-07T19:36:53+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-b3099633.html": {
+      "at": "2026-12-09T22:29:02+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.theglobeandmail.com/culture/film-and-tv/film/article-dune-part-three-review/": {
+      "at": "2026-12-09T22:29:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://www.thehindu.com/entertainment/movies/christopher-nolan-the-odyssey-critics-choice-awards-nominations-dune-part-three-la-bola-negra/article71780645.ece": {
       "at": "2026-12-07T20:28:51+00:00",
       "status": "not_review"
@@ -10702,6 +10851,11 @@
     "dune part three|2026|https://www.thewrap.com/author/williambibbiani/": {
       "at": "2026-12-09T22:06:02+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://www.vulture.com/article/dune-part-three-movie-review.html": {
+      "at": "2026-12-09T22:28:54+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "ebenezer|2026|http://www.markreviewsmovies.com/reviews/E/ebenezer.htm": {
       "at": "2026-11-13T05:38:25+00:00",
