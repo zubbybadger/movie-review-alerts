@@ -932,6 +932,26 @@
         "summary": "Headline calls Villeneuve's final chapter \"subversively stunning,\" signaling strong praise; only the headline was available.",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSWktWDlkUDY0ckJ6UU5VZXo5M09Va1MwUGVnZ25NMU1aeG0ydWU1Xy1UT0dMblh4SlJrMUgtNGxodWQwLTl5akhuOG85bmZVWEN4SkZURGRKNkFrMjlpTFdhVTB0RExrOVQ1SWpHV0FFVVF3YTZ5YV9VYjROZVJpelAxUDk?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T23:59:04+00:00",
+        "confidence": "high",
+        "critic": "Hannah Strong",
+        "outlet": "Little White Lies",
+        "rating": "4 Anticipation, 4 Enjoyment, 5 In Retrospect",
+        "summary": "A thrilling, magnificent spectacle with menacing performances that serves as a worthy cap to Villeneuve's monumental trilogy.",
+        "url": "https://www.lwlies.com/reviews/dune-part-three",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T23:59:06+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Inverse",
+        "rating": "",
+        "summary": "Headline hails the franchise as the century's greatest sci-fi saga and calls the conclusion fittingly unorthodox, suggesting a positive take.",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kekRBMEtTNU1ZQW1hSmtJMlN3RzR5YnZKN3RPYk1kdFdfcnAteThVUXZRR3dsTVJNYW1rM3lpaDVaS2NIMTJ3eUpxcFJqUEJOU3RsdWJNVjF2Tm5tRVE2MXdDSTJscTRrTVg4eA?oc=5",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -9889,6 +9909,10 @@
       "at": "2026-12-09T00:28:46+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.bostonglobe.com/2026/12/09/business/ai-toys-remain-easy-buy-despite-efforts-keep-them-children/": {
+      "at": "2026-12-09T23:59:02+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.bostonglobe.com/2026/12/09/metro/gina-raimondo-artificial-intelligence-democrats-2028-ri/": {
       "at": "2026-12-09T15:28:50+00:00",
       "status": "not_review"
@@ -10053,6 +10077,10 @@
     },
     "artificial|2026|https://www.independent.co.uk/voices/editorials/ai-danger-burnham-g20-artificial-intelligence-tech-regulation-b3096343.html": {
       "at": "2026-12-03T18:24:26+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.indiewire.com/awards/consider-this/damon-albarn-interview-artificial-score-1235234933/": {
+      "at": "2026-12-09T23:58:59+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.indiewire.com/awards/consider-this/golden-globes-nominations-impact-oscars-1235233623/": {
@@ -10438,6 +10466,11 @@
       "at": "2026-12-07T19:37:24+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMibEFVX3lxTE5kekRBMEtTNU1ZQW1hSmtJMlN3RzR5YnZKN3RPYk1kdFdfcnAteThVUXZRR3dsTVJNYW1rM3lpaDVaS2NIMTJ3eUpxcFJqUEJOU3RsdWJNVjF2Tm5tRVE2MXdDSTJscTRrTVg4eA?oc=5": {
+      "at": "2026-12-09T23:59:06+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMibEFVX3lxTFBhbEJ5aldXRko0OExzR1RDZEdSWUZ6cFNGaFRnMlJlNWQ4WWxkNnNqbk4zZ2lOZkNHRExkZExYR180QlhRa0U1aVM4a3ZPYlo2V24ybEJ2MlRfY2lfM0k1TjF5OVFBRVpqOWVtRw?oc=5": {
       "at": "2026-12-09T22:29:11+00:00",
       "status": "review",
@@ -10815,6 +10848,11 @@
     "dune part three|2026|https://www.latimes.com/entertainment-arts/awards/story/2026-12-07/2027-golden-globe-nominations-snubs-surprises-5-takeaways": {
       "at": "2026-12-07T19:36:42+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://www.lwlies.com/reviews/dune-part-three": {
+      "at": "2026-12-09T23:59:04+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://www.ndtv.com/entertainment/robert-pattinsons-scytale-the-shapeshifting-villain-of-dune-3-explained-12421507": {
       "at": "2026-12-07T20:28:53+00:00",
