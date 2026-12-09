@@ -912,6 +912,26 @@
         "summary": "A bleak but fantastic conclusion with stunning visuals, strong performances, and a masterful score capturing the novel's despair.",
         "url": "https://www.seattletimes.com/entertainment/movies/dune-part-three-review-denis-villeneuve-closes-out-trilogy-with-aplomb/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T23:28:45+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "TheWrap",
+        "rating": "",
+        "summary": "Headline suggests the critic appreciates Villeneuve finally embracing the story's weirder side; full text unavailable.",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUjgxdnBSMW5FX1BKYmlfRXNiS0ZfdWpNcmRwTjI2MHFpSDAyY1ZmaW9NLTNMQjdlOHQ4Sm9yZVFIUlU1MVBJS2RSN1ZrR0wxQ3R1cVNDeldrSnU4MEJkZnlXZXRDdUJCcmNvM1NxMGRHWkcwRFlUYmVDX0tZOHI0ZUZlLWpnV2RQT1lZbTlTLUNsc3VZZ0pfWU1IOTJjcnc5RnZpLVh0VlIzck5DdFpyT1pNSl8?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T23:28:47+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "DiscussingFilm",
+        "rating": "",
+        "summary": "Headline calls Villeneuve's final chapter \"subversively stunning,\" signaling strong praise; only the headline was available.",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPSWktWDlkUDY0ckJ6UU5VZXo5M09Va1MwUGVnZ25NMU1aeG0ydWU1Xy1UT0dMblh4SlJrMUgtNGxodWQwLTl5akhuOG85bmZVWEN4SkZURGRKNkFrMjlpTFdhVTB0RExrOVQ1SWpHV0FFVVF3YTZ5YV9VYjROZVJpelAxUDk?oc=5",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -10329,6 +10349,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://deadline.com/2026/12/robert-pattinson-landing-james-bond-role-1237246117/": {
+      "at": "2026-12-09T23:28:43+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://deadline.com/print-article/1237244705?KeepThis=1&TB_iframe=1&height=500&width=750": {
       "at": "2026-12-09T22:04:45+00:00",
       "status": "duplicate"
@@ -10451,6 +10475,11 @@
       "at": "2026-12-07T19:37:37+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMihAFBVV95cUxPSWktWDlkUDY0ckJ6UU5VZXo5M09Va1MwUGVnZ25NMU1aeG0ydWU1Xy1UT0dMblh4SlJrMUgtNGxodWQwLTl5akhuOG85bmZVWEN4SkZURGRKNkFrMjlpTFdhVTB0RExrOVQ1SWpHV0FFVVF3YTZ5YV9VYjROZVJpelAxUDk?oc=5": {
+      "at": "2026-12-09T23:28:47+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMijAFBVV95cUxObldmVjJyQ01fbGpmbU9CMUVGdUJZNjg4WmNnZzMzdHJDR2J0T0IwdFZJSjBZWlFvVUFVS0RvOHFSUEE1X0dyX2xQSlg1YXpzaFUtYXhQNE9lR3ZMRzNKN1luRjlFN0NBejhKd2ZSWWxWcUZVVnUyYnhqS2NJT0U3aEVMZ0lxRTlLUzBucw?oc=5": {
       "at": "2026-12-07T20:29:12+00:00",
       "status": "not_review"
@@ -10498,6 +10527,11 @@
     "dune part three|2026|https://news.google.com/rss/articles/CBMisAFBVV95cUxPaTRfQnlaa0VBdlFNVFdyaUh2ajF4Wm5kVFdtbzJ3bjJQMUhOd2pXTmJUZThpTEdDVW9mYXdkVW5sdHRmaWpXZDN6d29TUldvekozRkRRUmdkUmpsUEZWZ29uRnRvME9HMVNnMndZRTVyanVUdjh6R2hsMU5MQzREQzZLM0hRdG9ob1ctWHBKSVhkUHNuaFhtb3pndEZ5eVhOOGdPcVdmeG9uMG80VEtvVQ?oc=5": {
       "at": "2026-12-07T19:37:29+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMitAFBVV95cUxOUjgxdnBSMW5FX1BKYmlfRXNiS0ZfdWpNcmRwTjI2MHFpSDAyY1ZmaW9NLTNMQjdlOHQ4Sm9yZVFIUlU1MVBJS2RSN1ZrR0wxQ3R1cVNDeldrSnU4MEJkZnlXZXRDdUJCcmNvM1NxMGRHWkcwRFlUYmVDX0tZOHI0ZUZlLWpnV2RQT1lZbTlTLUNsc3VZZ0pfWU1IOTJjcnc5RnZpLVh0VlIzck5DdFpyT1pNSl8?oc=5": {
+      "at": "2026-12-09T23:28:45+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMixgFBVV95cUxNNFEtQzEtR2JieU4zc1Y0anlpZG9QdFRyZnU0Y2htR0ZFcTBUYk5ndXh4V0ZIb2FNcFZ2RERBbnIzdmYxVkcwSkJnbkl6N1dyVjVtQm9VZUgxTzI5YnEybHV2OFpXNGxzSHZscEthVzRlQktIbEtSelBCVlBZb01aLTl0c3V2Smt4bDlGdF9ZVVA5ZWo0SFJEREVRbnhGMEQzSHlJX3lqTmp4b0xETFJQcHdpSjhfNjRkNTJxU3NYaFAxbFZZOEE?oc=5": {
       "at": "2026-12-07T23:28:52+00:00",
