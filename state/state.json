@@ -472,6 +472,16 @@
         "summary": "Only the headline is available, so the critic's stance cannot be determined; the verdict is a low-confidence guess.",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE94WkhHbjBUTl9oelpDaE1zNE5YRGlNSEFMY0pkS256VDBwa0tzYTJIeHI3VDZlcGtlcl9NclFwbE1mZTVuWmUxLTMyb0pZNWZOdmE4ZzNQRGd5SERBTHJ4ck82ejJRZw?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-09T19:28:42+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Rolling Stone en Espa\u00f1ol",
+        "rating": "",
+        "summary": "A thrilling, beautiful culmination of Villeneuve's trilogy, with strong performances and incisive politics; one of the year's best films.",
+        "url": "https://es.rollingstone.com/critica-duna-parte-tres/",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -9481,6 +9491,10 @@
       "at": "2026-12-08T08:28:45+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.deccanherald.com/technology/artificial-intelligence/the-ai-emergency-is-here-break-glass-now-4247387": {
+      "at": "2026-12-09T19:28:46+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.deccanherald.com/technology/artificial-intelligence/the-new-york-times-sues-spacexs-ai-unit-for-copyright-infringement-4246255": {
       "at": "2026-12-08T08:28:43+00:00",
       "status": "not_review"
@@ -9862,6 +9876,11 @@
       "at": "2026-12-07T19:36:22+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://es.rollingstone.com/critica-duna-parte-tres/": {
+      "at": "2026-12-09T19:28:42+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://hipertextual.com/cine-television/todo-lo-que-debes-recordar-antes-de-ver-el-final-de-la-saga-dune/": {
       "at": "2026-12-07T19:36:27+00:00",
       "status": "not_review"
@@ -9880,6 +9899,10 @@
     },
     "dune part three|2026|https://movieweb.com/avengers-doomsday-dune-3-lego-set/": {
       "at": "2026-12-08T03:28:56+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://movieweb.com/not-alone-timothee-chalamet-full-trailer/": {
+      "at": "2026-12-09T19:28:44+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRnpaeVV1X2VqMVVfUzNXNVlGUnFFZTBXclBpeUVhX0ZCVVhjeWlpb0RjdEtwa20tNzQtUTNmenhBRFgwUVd2OHNqMVBwTnZVZHRadHVKWTQ0NUlCSklCVXh2RC1ZTXlnYnI5NWFwMHFMWml2d3pZaVRuV3hMZFBZRVpuMmVQOGg5UV9sejRIUnhoeWdRZS15ajBQQTdhWWVocVN3anhWdzY0T1VkTE5vWDcwc3FGeVhKalBIR0ZDdWRJYlJCYXN6ZUpWTEdrWjRmR2RvWFVMQ1RRcnpQN0hVS2VNc0xtLWc1UWtJcGhIWXpuaGw1c2s5Vw?oc=5": {
@@ -10041,6 +10064,10 @@
     },
     "dune part three|2026|https://variety.com/2026/awards/news/golden-globes-snubs-surprises-tom-cruise-pitt-women-1236966551/": {
       "at": "2026-12-07T19:36:16+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://variety.com/2026/film/news/spaceballs-2-trailer-dune-3-star-wars-avatar-1236799582/": {
+      "at": "2026-12-09T19:28:39+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://variety.com/gallery/dune-3-world-press-tour-looks-zendaya-photos/": {
