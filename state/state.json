@@ -952,6 +952,36 @@
         "summary": "Headline hails the franchise as the century's greatest sci-fi saga and calls the conclusion fittingly unorthodox, suggesting a positive take.",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5kekRBMEtTNU1ZQW1hSmtJMlN3RzR5YnZKN3RPYk1kdFdfcnAteThVUXZRR3dsTVJNYW1rM3lpaDVaS2NIMTJ3eUpxcFJqUEJOU3RsdWJNVjF2Tm5tRVE2MXdDSTJscTRrTVg4eA?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T01:28:42+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "ClutchPoints",
+        "rating": "",
+        "summary": "Headline says the grand finale fails to match the hype, suggesting disappointment; full text unavailable.",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOaWxaOEd0UzdaM1VGbnJNUndhVFhSU0toc3R5MUNIb1I3UFNaRmxIc1N0X1ZucENQYjFob3UxRXJYRlh1bHFhT3hDMXlYVzhwTFJCaHpsemhkNERLWkRTd2pRNUVLMnVDMXRuMFcyWnEzTUR6bmdpUHptNTdQeXdnUk52OGtJTEU0cExHalFBcVpHWVpaT0I1N1R1bFdORms?oc=5",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-10T01:28:44+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Cinegods",
+        "rating": "",
+        "summary": "Visually ravishing, but a convoluted, incoherent 150-minute slog with hollow characters and an ignored moral core.",
+        "url": "https://cinegods.com/film-review-dune-part-three/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-10T01:28:46+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Yahoo Entertainment",
+        "rating": "",
+        "summary": "Page content unavailable; only the headline indicates a review, so the verdict is a low-confidence guess.",
+        "url": "https://www.yahoo.com/entertainment/movies/articles/dune-part-three-review-timoth-220004012.html",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -10338,6 +10368,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://artsandvoices.com/articles/dune-part-three-review-villeneuve-s-trilogy-fumbles-its-finale": {
+      "at": "2026-12-10T01:28:48+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://attractionsmagazine.com/dune-part-three-popcorn-bucketsk-collectibles/": {
       "at": "2026-12-07T19:37:18+00:00",
       "status": "not_review"
@@ -10353,6 +10387,11 @@
     "dune part three|2026|https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
       "at": "2026-12-07T19:36:50+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://cinegods.com/film-review-dune-part-three/": {
+      "at": "2026-12-10T01:28:44+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "dune part three|2026|https://collider.com/dune-part-three-review-zendaya-timothee-chalamet-anya-taylor-joy/": {
       "at": "2026-12-09T22:05:05+00:00",
@@ -10536,6 +10575,11 @@
     "dune part three|2026|https://news.google.com/rss/articles/CBMimgFBVV95cUxPYjBoNTJDdHU4bTVzWXREeVcyWWJzNjlTR191Vl9ETFNDZ1VnSTZBY3dBeGNxRk5TWVRfaTFmMWEtbGt0LU0yeS1ReG1ZTWlPVjZzZUg1a3AzZ1N4OVh0X29LcGJvWm9mR0xvNTZEYVVabWpHem9RRENKZEd0ekV3WXpueVFsZTFOWDAtb2FjNWd3LVRyZEhiV0ZR?oc=5": {
       "at": "2026-12-07T19:37:28+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMinwFBVV95cUxOaWxaOEd0UzdaM1VGbnJNUndhVFhSU0toc3R5MUNIb1I3UFNaRmxIc1N0X1ZucENQYjFob3UxRXJYRlh1bHFhT3hDMXlYVzhwTFJCaHpsemhkNERLWkRTd2pRNUVLMnVDMXRuMFcyWnEzTUR6bmdpUHptNTdQeXdnUk52OGtJTEU0cExHalFBcVpHWVpaT0I1N1R1bFdORms?oc=5": {
+      "at": "2026-12-10T01:28:42+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMioAFBVV95cUxNcHNnNlVtWjFlUHhuNFVCOHNBbXNBcnRualloU0p4MTFPNUQ0cklkZjRScmlUTnV4TGJqSElFSG1vSzB4MmFnYUNJVkhuRmwzU1pzc3lCT3VmT3F4VE1hZnE5UC1LMkp6cnRHOVVkODc1SmxiRzBQRktNWjdOaHZXZGlBd1l1cGZvR2VJVEtET2xDdGQ2VWxOR3hMQXJPZXR2?oc=5": {
       "at": "2026-12-08T09:28:33+00:00",
@@ -10832,6 +10876,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-b3099633.html": {
+      "at": "2026-12-10T01:28:40+00:00",
+      "status": "duplicate"
+    },
     "dune part three|2026|https://www.indiewire.com/awards/consider-this/golden-globes-nominations-impact-oscars-1235233623/": {
       "at": "2026-12-07T19:36:18+00:00",
       "status": "not_review"
@@ -10970,6 +11018,11 @@
       "at": "2026-12-09T22:28:54+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "dune part three|2026|https://www.yahoo.com/entertainment/movies/articles/dune-part-three-review-timoth-220004012.html": {
+      "at": "2026-12-10T01:28:46+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "ebenezer|2026|http://www.markreviewsmovies.com/reviews/E/ebenezer.htm": {
       "at": "2026-11-13T05:38:25+00:00",
