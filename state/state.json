@@ -1062,6 +1062,16 @@
         "summary": "Headline praises the visually spectacular finale but calls it muted; only the listing text was available, so the lean is uncertain.",
         "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEYVh5TmV2M19ZZHFHYVl3bHJ0LXFhQkx5bzlqeE9qNGxKQjU1aHYtcnFfWHRlbWVEN2ZwNFRGbEVKV3JBX2ZRZnEzX2JFQnN4djRFODMzekZqM1IxTkhvSFdRTXZXOW15bXVEVGxyclk4dFpUYlNIelRfeF8?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T11:28:47+00:00",
+        "confidence": "low",
+        "critic": "Anthony Morris",
+        "outlet": "It's Better in the Dark",
+        "rating": "",
+        "summary": "Visually striking with memorable moments, but sluggish and undermined by an unconvincing redemption arc that lacks the earlier films' insight about power.",
+        "url": "https://itsbetterinthedark.blogspot.com/2026/12/review-dune-part-three.html",
+        "verdict": "rotten"
       }
     ],
     "ebenezer|2026": [
@@ -10567,6 +10577,11 @@
       "at": "2026-12-07T19:36:27+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://itsbetterinthedark.blogspot.com/2026/12/review-dune-part-three.html": {
+      "at": "2026-12-10T11:28:47+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "dune part three|2026|https://mashable.com/entertainment/dune-part-three-final-trailer": {
       "at": "2026-12-07T19:37:06+00:00",
       "status": "not_review"
@@ -10998,6 +11013,10 @@
       "at": "2026-12-09T22:04:57+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3-rotten-tomatoes-score-sinks-to-a-new-franchise-low-and-it-could-be-beaten-by-avengers-doomsday/": {
+      "at": "2026-12-10T11:28:50+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.gamesradar.com/entertainment/sci-fi-movies/first-trailer-for-spaceballs-sequel-goes-beyond-star-wars-parody-with-a-dune-3-jab-and-delightfully-gross-avatar-joke/": {
       "at": "2026-12-09T21:28:50+00:00",
