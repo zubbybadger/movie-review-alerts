@@ -10,6 +10,9 @@ movies:
     also_known_as: ["Dune Part Three", "Dune: Part 3", "Dune Part 3", "Dune 3", "Dune: Parte Tres", "Duna: Parte Tres"]
     review_pages:
       - https://www.metacritic.com/movie/dune-part-three/critic-reviews/
+    review_urls:
+      - https://www.yahoo.com/entertainment/movies/articles/dune-part-three-review-timoth-220004012.html
+      - https://artsandvoices.com/articles/dune-part-three-review-villeneuve-s-trilogy-fumbles-its-finale
   - title: "Zero A.D."
     also_known_as: ["Zero A.D.: The Birth of Christ", "Zero AD: The Birth of Christ", "Zero AD", "Zero A. D."]
     review_urls:
@@ -371,3 +374,5 @@ sites:
   - https://news.google.com/rss/search?q=site:nexuspointnews.com&hl=en-US&gl=US&ceid=US:en
   # Added 2026-12-08 by the daily sweep (Zero A.D. review from an unwatched outlet).
   - https://news.google.com/rss/search?q=site:movieguide.org&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-10 after the Dune: Part Three embargo (review from an unwatched outlet).
+  - https://news.google.com/rss/search?q=site:artsandvoices.com&hl=en-US&gl=US&ceid=US:en
