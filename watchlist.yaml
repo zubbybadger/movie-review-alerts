@@ -26,6 +26,8 @@ movies:
       - https://www.wordonfire.org/articles/zero-a-d-offers-a-distinctively-catholic-perspective/
       - https://catholicmom.com/articles/zero-a-d-the-birth-of-christ/
       - https://www.movieguide.org/reviews/zero-a-d-the-birth-of-christ.html
+      - https://www.canberratimes.com.au/story/9404465/zero-ad-the-birth-of-christ-review-is-it-worth-seeing/
+      - https://www.pluggedin.com/movie-reviews/zero-ad-the-birth-of-christ-2026/
   - title: "Artificial"
     year: 2026
     # review_pages: pages listing this movie's reviews; every outside link on them is checked.
@@ -376,3 +378,6 @@ sites:
   - https://news.google.com/rss/search?q=site:movieguide.org&hl=en-US&gl=US&ceid=US:en
   # Added 2026-12-10 after the Dune: Part Three embargo (review from an unwatched outlet).
   - https://news.google.com/rss/search?q=site:artsandvoices.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-10 by the daily sweep (Zero A.D. reviews from unwatched outlets).
+  - https://news.google.com/rss/search?q=site:canberratimes.com.au&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:pluggedin.com&hl=en-US&gl=US&ceid=US:en
