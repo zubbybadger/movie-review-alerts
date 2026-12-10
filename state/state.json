@@ -1092,6 +1092,16 @@
         "summary": "Visually stunning, action-packed and well-acted, but a baffling ending undercuts the trilogy's cautionary themes about power.",
         "url": "https://www.macabredaily.com/articles/dune-part-three-2026-weaves-a-visually-stunning-story-with-hollow-subtext-review",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T15:32:00+00:00",
+        "confidence": "high",
+        "critic": "Mark",
+        "outlet": "Movies With Mark",
+        "rating": "",
+        "summary": "A stellar trilogy closer blending political intrigue and heist thrills, though it tones down the book's weirder elements; adult sci-fi at its best.",
+        "url": "https://movieswithmark.com/dune-part-three-review/?utm_source=rss&utm_medium=rss&utm_campaign=dune-part-three-review",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -10615,6 +10625,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "dune part three|2026|https://mashable.com/climate-change/dune-part-three-final-trailer": {
+      "at": "2026-12-10T15:31:58+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://mashable.com/entertainment/dune-part-three-final-trailer": {
       "at": "2026-12-07T19:37:06+00:00",
       "status": "not_review"
@@ -10629,6 +10643,15 @@
     },
     "dune part three|2026|https://moviecricket.net/blog/2026/12/9/review-dune-part-three-has-its-predecessors-sandblasted-spectacle-but-it-cant-match-their-emotional-weight": {
       "at": "2026-12-09T22:04:33+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "dune part three|2026|https://movieswithmark.com/dune-part-three-review/": {
+      "at": "2026-12-10T15:32:03+00:00",
+      "status": "duplicate"
+    },
+    "dune part three|2026|https://movieswithmark.com/dune-part-three-review/?utm_source=rss&utm_medium=rss&utm_campaign=dune-part-three-review": {
+      "at": "2026-12-10T15:32:00+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -10846,6 +10869,10 @@
     "dune part three|2026|https://screenrant.com/video/dune-3-denis-villeneuve-changes-interview/": {
       "at": "2026-12-08T19:28:49+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://screenrant.com/video/dune-3-review-a-brilliant-reinvention-of-dune-messiah/": {
+      "at": "2026-12-10T15:31:56+00:00",
+      "status": "duplicate"
     },
     "dune part three|2026|https://silverscreenriot.com/dune-part-three-review/": {
       "at": "2026-12-09T22:04:12+00:00",
@@ -11226,12 +11253,24 @@
       "at": "2026-12-07T19:36:56+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/dune-3-review-part-b3100405.html": {
+      "at": "2026-12-10T15:31:50+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/dune-part-3-zendaya-chani-denis-villeneuve-b3098489.html": {
       "at": "2026-12-08T12:28:42+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/dune-part-three-zendaya-chani-b3098035.html": {
       "at": "2026-12-07T19:36:53+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/jason-momoa-son-dune-3-b3100317.html": {
+      "at": "2026-12-10T15:31:52+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/zendaya-dune-premiere-alexander-mcqueen-dress-outfit-b3100219.html": {
+      "at": "2026-12-10T15:31:54+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-b3099633.html": {
