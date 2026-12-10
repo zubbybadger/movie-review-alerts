@@ -1052,6 +1052,16 @@
         "summary": "Praises the expected technical spectacle but finds the story weaker as a trilogy capper; only the headline is available.",
         "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa3JicVp0aVlxN2UzNVctM19WMmJvQkRyaWZlRjlxcWpVcGZueDk2emI3WWJEX1MxU3I4NUJpWkFlTHJqWl9hRWw1NlBDWExDUUVBRU9QNjZvSG5DOEdVa2xSU0NHVEJIYWtRMjk1WW5WR1ZYbncwTzF3VnBLcWdTV01KTUg0RDhmejZ4bWRMZEdfVnVqUk5kNHRkWldGNkk5RlR2M0EySE1qWDNVSWZVcWlSRzF1MnhteHJYMEZhby0zSFo2dFpRZUpObHFSNE1sZFdQRnRRUGZmTHBqYWFTNzFCdjF1RnhXVWZV?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T10:28:48+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Casey's Movie Mania",
+        "rating": "",
+        "summary": "Headline praises the visually spectacular finale but calls it muted; only the listing text was available, so the lean is uncertain.",
+        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBEYVh5TmV2M19ZZHFHYVl3bHJ0LXFhQkx5bzlqeE9qNGxKQjU1aHYtcnFfWHRlbWVEN2ZwNFRGbEVKV3JBX2ZRZnEzX2JFQnN4djRFODMzekZqM1IxTkhvSFdRTXZXOW15bXVEVGxyclk4dFpUYlNIelRfeF8?oc=5",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -9572,6 +9582,16 @@
         "summary": "A good but not great film: strong Jamie Ward as Joseph and some profound moments, undercut by clich\u00e9 and a pantomime Herod.",
         "url": "https://fictionmachine.com/2026/12/08/review-zero-a-d-the-birth-of-christ-2026/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T10:28:46+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The New York Times",
+        "rating": "",
+        "summary": "Only the listing text is available; the summary describes the Nativity retelling without revealing the critic's opinion.",
+        "url": "https://www.nytimes.com/2026/12/10/movies/zero-ad-the-birth-of-christ-review.html",
+        "verdict": "fresh"
       }
     ]
   },
@@ -10653,6 +10673,11 @@
     "dune part three|2026|https://news.google.com/rss/articles/CBMifEFVX3lxTE4zcUdqRmd0MWoxYmRpdXVyd0pNMC1PWkJrYnBILURFMnBWSVdmTzBJekJzT1NXVWs1ZkdPZmsyMmJjQXJsbDdXRU5oV3oweW5iOVlqaTdDYzI3eE1ULVlwQlIzLWJVdzV1YVFkTWZQYUhVVzRDOFRaQTNLQlI?oc=5": {
       "at": "2026-12-07T19:37:20+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMifEFVX3lxTFBEYVh5TmV2M19ZZHFHYVl3bHJ0LXFhQkx5bzlqeE9qNGxKQjU1aHYtcnFfWHRlbWVEN2ZwNFRGbEVKV3JBX2ZRZnEzX2JFQnN4djRFODMzekZqM1IxTkhvSFdRTXZXOW15bXVEVGxyclk4dFpUYlNIelRfeF8?oc=5": {
+      "at": "2026-12-10T10:28:48+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMigAFBVV95cUxNSmpIeWQzSDdWbHVZNXh2R1FxOWN5eWlOQnktUzBwdC1BV215NDM5R2MzWXR5SFdqLXl2YkRSRFNjYmU4WjhjVjVyajlyeG55d09FTmZtSk5YRkhKdmVrY3RPaFJ2TWhUamk5ckp5Z2hjTmo4QU1uWU5XYmpreFJ1TQ?oc=5": {
       "at": "2026-12-07T20:29:16+00:00",
@@ -20084,6 +20109,11 @@
     "zero a d||https://www.ncregister.com/features/zero-a-d-film-review": {
       "at": "2026-12-03T21:29:09+00:00",
       "status": "duplicate"
+    },
+    "zero a d||https://www.nytimes.com/2026/12/10/movies/zero-ad-the-birth-of-christ-review.html": {
+      "at": "2026-12-10T10:28:46+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "zero a d||https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster": {
       "at": "2026-12-02T20:44:14+00:00",
