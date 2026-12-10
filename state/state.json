@@ -460,6 +460,16 @@
         "summary": "Darkly funny, unsettling drama with outstanding performances from Garfield and Borisov, despite a slow first half.",
         "url": "https://nexuspointnews.com/review-luca-guadagnino-artificial/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T12:28:49+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "SensaCine",
+        "rating": "",
+        "summary": "Calls it pertinent and necessary, praising Guadagnino's style, Garfield and Albarn's score, despite tonal imbalance from Simon Rich's script.",
+        "url": "https://www.sensacine.com/noticias/cine/noticia-1000236437/",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -1072,6 +1082,16 @@
         "summary": "Visually striking with memorable moments, but sluggish and undermined by an unconvincing redemption arc that lacks the earlier films' insight about power.",
         "url": "https://itsbetterinthedark.blogspot.com/2026/12/review-dune-part-three.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-10T12:28:51+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Macabre Daily",
+        "rating": "",
+        "summary": "Visually stunning, action-packed and well-acted, but a baffling ending undercuts the trilogy's cautionary themes about power.",
+        "url": "https://www.macabredaily.com/articles/dune-part-three-2026-weaves-a-visually-stunning-story-with-hollow-subtext-review",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -10421,6 +10441,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "artificial|2026|https://www.sensacine.com/noticias/cine/noticia-1000236437/": {
+      "at": "2026-12-10T12:28:49+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://www.slantmagazine.com/film/artificial-review-andrew-garfield-luca-guadagnino/": {
       "at": "2026-11-30T16:54:19+00:00",
       "status": "review",
@@ -10549,6 +10574,10 @@
     "dune part three|2026|https://deadline.com/print-article/1237244705?KeepThis=1&TB_iframe=1&height=500&width=750": {
       "at": "2026-12-09T22:04:45+00:00",
       "status": "duplicate"
+    },
+    "dune part three|2026|https://elpais.com/smoda/famosos/2026-12-10/zendaya-desata-la-locura-en-londres-con-los-zapatos-armadillo-de-mcqueen-que-llevo-lady-gaga.html": {
+      "at": "2026-12-10T12:28:41+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://elpais.com/us/entretenimiento/2026-12-04/la-bola-negra-arranca-con-fuerza-su-carrera-en-los-premios-de-hollywood-con-11-nominaciones-en-los-critics-choice.html": {
       "at": "2026-12-07T19:36:22+00:00",
@@ -11091,8 +11120,17 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://www.macabredaily.com/articles/dune-part-three-2026-weaves-a-visually-stunning-story-with-hollow-subtext-review": {
+      "at": "2026-12-10T12:28:51+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://www.ndtv.com/entertainment/robert-pattinsons-scytale-the-shapeshifting-villain-of-dune-3-explained-12421507": {
       "at": "2026-12-07T20:28:53+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.nme.com/news/film/dune-part-three-reviews-critic-roundup-zendaya-denis-villeneuve-3978428": {
+      "at": "2026-12-10T12:28:53+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.nme.com/reviews/film-reviews/dune-part-three-review-timothee-chalamet-zendaya-robert-pattinson-denis-villeneuve-3978366": {
@@ -11112,6 +11150,10 @@
       "at": "2026-12-09T22:04:27+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.polygon.com/dune-part-three-lowest-critic-reviews/": {
+      "at": "2026-12-10T12:28:44+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.reelingreviews.com/reviews/dune-part-three/": {
       "at": "2026-12-09T22:04:24+00:00",
