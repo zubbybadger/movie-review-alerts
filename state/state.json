@@ -1162,6 +1162,26 @@
         "summary": "Headline calls Villeneuve's risky trilogy finale thrilling, contrasting it favorably with blockbuster fare like Avengers: Doomsday.",
         "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPT0pkZmZnMGpULXhoSXdhVU1oa0NUSFp5aTQ5TzB4UFMxaFIybkY1d0ZydUllNWpKc0F1SGRJMHN3d1FpUThXZi10Uk14TnA2N3JDTEliTFFpYll0QVJJYTFyMGlvamlaRl9uMVFoVUNoR1VOaGhKVENNdjZJWFYyaXo2d0doOTNPWE1YR2xPV1IwT0tiMEc1RWprbWE3eTdOWDF5c2VoUVV3bVhXc2RLZXlvTEkzelV6SDVGd1NMVDFMSjVYZnlZQldKVm1hVERKMEpDSVlGanVCUHRmR0xMYTJadlRXVHN0WHZMcGsxRE40UHFRd0Z5LQ?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T21:28:36+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "El Mundo",
+        "rating": "5/5",
+        "summary": "A bold, glorious epic of demolition that dares everything, with spectacular set pieces and an unsettling refusal of catharsis.",
+        "url": "https://www.elmundo.es/cultura/cine/2026/12/10/6b1a5764e85ece07088b45a0.html",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T21:28:42+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "SensaCine",
+        "rating": "",
+        "summary": "A technical marvel with unforgettable sequences and an emotional core, closing a monumental, brilliant sci-fi trilogy.",
+        "url": "https://www.sensacine.com/noticias/cine/noticia-1000236601/",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -9712,6 +9732,26 @@
         "summary": "Despite beautiful production design and a talented cast, the film is dull, brooding, humorless, and lacking in story.",
         "url": "https://screenrant.com/zero-ad-movie-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-10T21:28:43+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Plugged In",
+        "rating": "",
+        "summary": "Only the headline is available; Plugged In's review content is unknown, so the verdict is a low-confidence guess.",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5RSjZQMEgyZExiMjU4OTJPaXNxLWFvN1VKR0ZkQi1PMFR1UGxhUXdycDdPbmQwUlp0M09uRGcyRDdYYW8zNDRZVnRtb2ZPZHJ0Ynh3dTFESVBwUEV3bFd1ZEFUQVdHOU5rSTZnaThuTlY3cjRnRzRKWnZBMVlSUQ?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T21:28:46+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Canberra Times",
+        "rating": "3/5",
+        "summary": "Despite stately pacing, clich\u00e9s and an inaccurate title, it's a well-made, warmly acted, beautifully shot Nativity story\u2014'not bad.'",
+        "url": "https://www.canberratimes.com.au/story/9404465/zero-ad-the-birth-of-christ-review-is-it-worth-seeing/",
+        "verdict": "fresh"
       }
     ]
   },
@@ -10544,6 +10584,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://www.sensacine.com/noticias/cine/noticia-1000236501/": {
+      "at": "2026-12-10T21:28:40+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.slantmagazine.com/film/artificial-review-andrew-garfield-luca-guadagnino/": {
       "at": "2026-11-30T16:54:19+00:00",
       "status": "review",
@@ -10600,6 +10644,10 @@
     },
     "artificial|2026|https://www.winnipegfreepress.com/arts-and-life/life/2026/12/10/real-vs-artificial-trees-sustainable-gift-wrapping-experts-share-tips-for-greener-holidays": {
       "at": "2026-12-10T14:28:48+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.winnipegfreepress.com/breakingnews/2026/12/10/student-artificial-intelligence-nudes-deepfakes-retsd-teacher": {
+      "at": "2026-12-10T21:28:38+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.winnipegfreepress.com/opinion/analysis/2026/12/09/ai-racing-toward-superintelligence": {
@@ -11172,6 +11220,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://www.elmundo.es/cultura/cine/2026/12/10/6b1a5764e85ece07088b45a0.html": {
+      "at": "2026-12-10T21:28:36+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://www.empireonline.com/movies/reviews/dune-part-three/": {
       "at": "2026-12-09T22:04:54+00:00",
       "status": "review",
@@ -11363,6 +11416,11 @@
     "dune part three|2026|https://www.sensacine.com/noticias/cine/noticia-1000236208/": {
       "at": "2026-12-09T18:28:46+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://www.sensacine.com/noticias/cine/noticia-1000236601/": {
+      "at": "2026-12-10T21:28:42+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://www.sensacine.com/peliculas/pelicula-324508/": {
       "at": "2026-12-09T22:04:29+00:00",
@@ -20327,6 +20385,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "zero a d||https://news.google.com/rss/articles/CBMifkFVX3lxTE5RSjZQMEgyZExiMjU4OTJPaXNxLWFvN1VKR0ZkQi1PMFR1UGxhUXdycDdPbmQwUlp0M09uRGcyRDdYYW8zNDRZVnRtb2ZPZHJ0Ynh3dTFESVBwUEV3bFd1ZEFUQVdHOU5rSTZnaThuTlY3cjRnRzRKWnZBMVlSUQ?oc=5": {
+      "at": "2026-12-10T21:28:43+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "zero a d||https://news.google.com/rss/articles/CBMikAFBVV95cUxNMzN5MjF2MkQ0NEJFNWxUR0NHVENLdlM0QlhqNGFQM1ZtaTdPeV9LNzl1azNQdXcxMEFtanJnVHNfVzR1NmJ4dTRnYVFXaGpVVktOdDJvOWMzWjFhdTd4ZnRqZE1zazYyUWlxcVFBbEFVVG13MG81MUZPYjkxckQ1aVJnSkRXcHdDUWNtUGItUnA?oc=5": {
       "at": "2026-12-08T23:28:54+00:00",
       "status": "not_review"
@@ -20366,6 +20429,11 @@
       "at": "2026-12-10T18:55:38+00:00",
       "status": "not_review"
     },
+    "zero a d||https://www.canberratimes.com.au/story/9404465/zero-ad-the-birth-of-christ-review-is-it-worth-seeing/": {
+      "at": "2026-12-10T21:28:46+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "zero a d||https://www.filmink.com.au/reviews/zero-a-d-the-birth-of-christ/": {
       "at": "2026-12-07T21:29:04+00:00",
       "status": "duplicate"
@@ -20386,6 +20454,10 @@
       "at": "2026-12-10T10:28:46+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "zero a d||https://www.pluggedin.com/movie-reviews/zero-ad-the-birth-of-christ-2026/": {
+      "at": "2026-12-10T21:28:49+00:00",
+      "status": "duplicate"
     },
     "zero a d||https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster": {
       "at": "2026-12-02T20:44:14+00:00",
