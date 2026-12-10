@@ -1042,6 +1042,16 @@
         "summary": "Despite flaws like wasted twins and a weak final shot, Villeneuve's darker, devastating finale caps one of the greatest blockbuster franchises.",
         "url": "https://thefilmstage.com/dune-part-three-review-denis-villeneuve-concludes-one-of-hollywoods-great-trilogies/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T03:28:56+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Awards Radar",
+        "rating": "",
+        "summary": "Praises the expected technical spectacle but finds the story weaker as a trilogy capper; only the headline is available.",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa3JicVp0aVlxN2UzNVctM19WMmJvQkRyaWZlRjlxcWpVcGZueDk2emI3WWJEX1MxU3I4NUJpWkFlTHJqWl9hRWw1NlBDWExDUUVBRU9QNjZvSG5DOEdVa2xSU0NHVEJIYWtRMjk1WW5WR1ZYbncwTzF3VnBLcWdTV01KTUg0RDhmejZ4bWRMZEdfVnVqUk5kNHRkWldGNkk5RlR2M0EySE1qWDNVSWZVcWlSRzF1MnhteHJYMEZhby0zSFo2dFpRZUpObHFSNE1sZFdQRnRRUGZmTHBqYWFTNzFCdjF1RnhXVWZV?oc=5",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -10554,6 +10564,11 @@
       "at": "2026-12-07T20:29:14+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa3JicVp0aVlxN2UzNVctM19WMmJvQkRyaWZlRjlxcWpVcGZueDk2emI3WWJEX1MxU3I4NUJpWkFlTHJqWl9hRWw1NlBDWExDUUVBRU9QNjZvSG5DOEdVa2xSU0NHVEJIYWtRMjk1WW5WR1ZYbncwTzF3VnBLcWdTV01KTUg0RDhmejZ4bWRMZEdfVnVqUk5kNHRkWldGNkk5RlR2M0EySE1qWDNVSWZVcWlSRzF1MnhteHJYMEZhby0zSFo2dFpRZUpObHFSNE1sZFdQRnRRUGZmTHBqYWFTNzFCdjF1RnhXVWZV?oc=5": {
+      "at": "2026-12-10T03:28:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUQW9iQnIxcDRjS2dfZ3dDV1pXWjZ3WUt1Q0xIRjgtWlNCNFMxVHRLSDA2c2pDaVNyX2owOW5JT0l0MV91QlR5WTQ3WlZ0WHZzLTJMYldRVnPSAV5BVV95cUxPc0ozaFU1Yy1uVmdlUGJSSXlUblIzOGpUcFh0WmctVEt4a0UyUGlNazJaTDdtTzBMbUNaMlkxd1QzdDUwQ2tpMjVEZU8tVDRTR3MwNy14VXEzb3JSSlBB?oc=5": {
       "at": "2026-12-10T02:29:09+00:00",
       "status": "review",
@@ -10800,6 +10815,10 @@
     },
     "dune part three|2026|https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/golden-globes-snubs-and-surprises-ramayana-dune-part-three-dont-make-the-cut-tom-cruise-and-you-can-see-everything-score-big/articleshow/136541754.cms": {
       "at": "2026-12-08T01:28:51+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/zendaya-recreates-lady-gagas-iconic-bad-romance-look-at-dune-part-three-london-premiere-actress-spotted-leaving-event-with-hubby-tom-holland/articleshow/136608786.cms": {
+      "at": "2026-12-10T03:28:58+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://timesofindia.indiatimes.com/videos/entertainment/english/dune-part-three-official-trailer/videoshow/135252424.cms": {
