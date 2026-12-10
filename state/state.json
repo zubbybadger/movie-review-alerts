@@ -1202,6 +1202,16 @@
         "summary": "Villeneuve realizes his long-imagined vision at IMAX scale without studio compromise; the ending is confounding but thrilling on his terms.",
         "url": "https://www.theatlantic.com/culture/2026/12/dune-part-three-movie-review/689727/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T23:28:52+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Pitch",
+        "rating": "",
+        "summary": "Despite less intrigue and humor than earlier entries, its weird spectacle, striking visuals and moral ambiguity make a worthy trilogy conclusion.",
+        "url": "https://www.thepitchkc.com/denis-villeneuves-space-opera-dune-part-three-has-a-pace-measured-in-centuries/",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -10375,6 +10385,10 @@
       "at": "2026-12-03T13:28:53+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.independent.co.uk/news/world/americas/artificial-intelligence-video-startup-perfect-b3100588.html": {
+      "at": "2026-12-10T23:28:55+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.independent.co.uk/news/world/americas/nvidia-chinese-china-american-singapore-b3094143.html": {
       "at": "2026-11-30T19:29:13+00:00",
       "status": "not_review"
@@ -10856,6 +10870,10 @@
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYWVwWTFFRVBWTHlIa1k3ZlIySHhYM1FYeTFVUFV5RXZtUTEyRzZjNG5UTXVmdm9NU0pRRXFyZ09CVXlGRkVKd1g2ZUdKU3NIeXY5ZHJIMXFibFppNWt0YlY5enkwOTNabk1saVl2cEtNSk9ONUcwcG5qTU5WQUZXNjdfYVpKMFBFS2V1WEhWWVd2di1FdkE0VXY0cXdnaDJZZGpuTHBPRElteXJ6T0lLdEdQaE1lQmxFWXgxbXMyRDMxVEI5YWNUSzlRTHpUMWhP?oc=5": {
       "at": "2026-12-10T07:28:43+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOHlWUG15N2xSeU84NXNFdW9ONlZ2OTgwN2k2c1lCLWpwY1hvR21VdmlRdVBZMXdIWmpyUVFoZFJSa0ZhTEdLbDF6aWhycGxNamVPejhOQms3YnNoM0xTVFF5ZmlkRFRXOEZpbXFoQjh3cmJJX2NvajFPMF83eHBCbUJLUENvbVFXbjNHNHJtLV9OUHpHNkhrTUdmMzFQSDRGeGs0cU5pZjFFblpENkh0Qm5QaXR5czJTVkxVM1pnaGRLZ3V5OUoxNm83eHZ4T21SdG5BcFE0QVpJUQ?oc=5": {
+      "at": "2026-12-10T23:28:56+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa3JicVp0aVlxN2UzNVctM19WMmJvQkRyaWZlRjlxcWpVcGZueDk2emI3WWJEX1MxU3I4NUJpWkFlTHJqWl9hRWw1NlBDWExDUUVBRU9QNjZvSG5DOEdVa2xSU0NHVEJIYWtRMjk1WW5WR1ZYbncwTzF3VnBLcWdTV01KTUg0RDhmejZ4bWRMZEdfVnVqUk5kNHRkWldGNkk5RlR2M0EySE1qWDNVSWZVcWlSRzF1MnhteHJYMEZhby0zSFo2dFpRZUpObHFSNE1sZFdQRnRRUGZmTHBqYWFTNzFCdjF1RnhXVWZV?oc=5": {
@@ -11536,6 +11554,11 @@
     "dune part three|2026|https://www.thehindu.com/entertainment/movies/dune-part-three-denis-villeneuve-frank-herbert-timothee-chalamet-paul-atreides-zendaya-anya-taylor-joy-jason-momoa-arrakis/article71795226.ece": {
       "at": "2026-12-10T02:29:05+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://www.thepitchkc.com/denis-villeneuves-space-opera-dune-part-three-has-a-pace-measured-in-centuries/": {
+      "at": "2026-12-10T23:28:52+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://www.thewrap.com/author/williambibbiani/": {
       "at": "2026-12-09T22:06:02+00:00",
