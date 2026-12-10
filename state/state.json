@@ -9992,6 +9992,10 @@
       "at": "2026-12-02T12:28:58+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://screenrant.com/video/cliff-booth-fincher-s-ai-changes-what-counts-as-acting/": {
+      "at": "2026-12-10T20:28:41+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://silverscreenriot.com/artificial-review/": {
       "at": "2026-11-30T15:57:56+00:00",
       "status": "review",
@@ -10640,6 +10644,10 @@
     },
     "dune part three|2026|https://collider.com/dune-part-3-rotten-tomatoes-score/": {
       "at": "2026-12-10T16:28:56+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://collider.com/dune-part-three-removed-theaters-avengers-doomsday/": {
+      "at": "2026-12-10T20:28:38+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://collider.com/dune-part-three-review-zendaya-timothee-chalamet-anya-taylor-joy/": {
@@ -20341,6 +20349,10 @@
       "at": "2026-12-10T17:29:07+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "zero a d||https://theholofiles.com/2026/12/10/screenrant-review-zero-a-d/": {
+      "at": "2026-12-10T20:28:43+00:00",
+      "status": "not_review"
     },
     "zero a d||https://thelatinoslant.com/movie-tv-reviews/zero-ad-movie-review/": {
       "at": "2026-12-01T20:55:55+00:00",
