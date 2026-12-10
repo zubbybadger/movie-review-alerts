@@ -10143,6 +10143,10 @@
       "at": "2026-12-02T03:28:52+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.independent.co.uk/news/government-wisconsin-texas-south-dakota-pennsylvania-b3100040.html": {
+      "at": "2026-12-10T06:28:51+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.independent.co.uk/news/nvidia-asian-hong-kong-berkshire-hathaway-wall-street-b3095891.html": {
       "at": "2026-12-03T09:29:29+00:00",
       "status": "not_review"
@@ -10971,6 +10975,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://www.hindustantimes.com/entertainment/hollywood/dune-part-three-first-reviews-denis-villeneuve-film-gets-lowest-rotten-tomatoes-score-critics-call-weakest-in-trilogy-timothee-chalamet-101796874419372.html": {
+      "at": "2026-12-10T06:28:53+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.hollywoodreporter.com/movies/movie-features/lea-seydoux-interview-golden-globes-gentle-monster-1236770931/": {
       "at": "2026-12-07T20:28:47+00:00",
       "status": "not_review"
@@ -10999,6 +11007,10 @@
     },
     "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-b3099633.html": {
       "at": "2026-12-10T01:28:40+00:00",
+      "status": "duplicate"
+    },
+    "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-denis-villeneuve-b3100047.html": {
+      "at": "2026-12-10T06:28:49+00:00",
       "status": "duplicate"
     },
     "dune part three|2026|https://www.indiewire.com/awards/consider-this/golden-globes-nominations-impact-oscars-1235233623/": {
