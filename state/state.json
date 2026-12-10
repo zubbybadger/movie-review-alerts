@@ -1132,6 +1132,36 @@
         "summary": "Praises spectacle, scale, and masterful performances, though calls the finale mixed; only the headline is available.",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQOG1vcFB2bDZ2aWJNZmc2M1I0TmZ3c2FNZ0Q5M3Y1SGNaMUxHVFVYeUExdUJ0LWdmdElseFZzXzk0dUcwVjQtN2ZWQm9aalZ1bnlnV3k5MndKeHRCdk9QaDZqUXhyeTJEU2psQXRwRWdYbTVZMEllQ3JHNWFaeHZ0Ni1VNzNNbjlwMHBCZTE3Rm9zRGlWV2xCYXJqNkhBSDk4TEo1Z2tXSlBua1BaWDAyUGI2XzlfOXh0NVZidUstMA?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T17:29:03+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Espinof",
+        "rating": "",
+        "summary": "Visually masterful, but a repetitive, slow, emotionally cold script makes it a listless postscript rather than an epic farewell.",
+        "url": "https://www.espinof.com/criticas/dune-3-me-ha-decepcionado-denis-villeneuve-maestro-visual-que-despedida-epica-parece-posdata-desganada",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-10T17:29:05+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Cinapse",
+        "rating": "",
+        "summary": "Villeneuve masterfully bookends Paul's story, recasting the hero as tyrant, with strong performances, especially from Chalamet and Zendaya.",
+        "url": "https://cinapse.net/2026/12/white-savior-down-dune-part-3-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T17:29:09+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Tom's Guide",
+        "rating": "",
+        "summary": "Headline calls Villeneuve's risky trilogy finale thrilling, contrasting it favorably with blockbuster fare like Avengers: Doomsday.",
+        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPT0pkZmZnMGpULXhoSXdhVU1oa0NUSFp5aTQ5TzB4UFMxaFIybkY1d0ZydUllNWpKc0F1SGRJMHN3d1FpUThXZi10Uk14TnA2N3JDTEliTFFpYll0QVJJYTFyMGlvamlaRl9uMVFoVUNoR1VOaGhKVENNdjZJWFYyaXo2d0doOTNPWE1YR2xPV1IwT0tiMEc1RWprbWE3eTdOWDF5c2VoUVV3bVhXc2RLZXlvTEkzelV6SDVGd1NMVDFMSjVYZnlZQldKVm1hVERKMEpDSVlGanVCUHRmR0xMYTJadlRXVHN0WHZMcGsxRE40UHFRd0Z5LQ?oc=5",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -9672,6 +9702,16 @@
         "summary": "Dreamy religiosity smothers the human story; Caviezel's Herod is goofy excess, and the film shows little interest in its characters' humanity.",
         "url": "http://www.markreviewsmovies.com/reviews/Z/zeroad-thebirthofchrist.htm",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-10T17:29:07+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Screen Rant",
+        "rating": "",
+        "summary": "Despite beautiful production design and a talented cast, the film is dull, brooding, humorless, and lacking in story.",
+        "url": "https://screenrant.com/zero-ad-movie-review/",
+        "verdict": "rotten"
       }
     ]
   },
@@ -10584,6 +10624,11 @@
       "at": "2026-12-07T19:36:50+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://cinapse.net/2026/12/white-savior-down-dune-part-3-review/": {
+      "at": "2026-12-10T17:29:05+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://cinegods.com/film-review-dune-part-three/": {
       "at": "2026-12-10T01:28:44+00:00",
       "status": "review",
@@ -10710,6 +10755,11 @@
     "dune part three|2026|https://movieweb.com/not-alone-timothee-chalamet-full-trailer/": {
       "at": "2026-12-09T19:28:44+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMi-AFBVV95cUxPT0pkZmZnMGpULXhoSXdhVU1oa0NUSFp5aTQ5TzB4UFMxaFIybkY1d0ZydUllNWpKc0F1SGRJMHN3d1FpUThXZi10Uk14TnA2N3JDTEliTFFpYll0QVJJYTFyMGlvamlaRl9uMVFoVUNoR1VOaGhKVENNdjZJWFYyaXo2d0doOTNPWE1YR2xPV1IwT0tiMEc1RWprbWE3eTdOWDF5c2VoUVV3bVhXc2RLZXlvTEkzelV6SDVGd1NMVDFMSjVYZnlZQldKVm1hVERKMEpDSVlGanVCUHRmR0xMYTJadlRXVHN0WHZMcGsxRE40UHFRd0Z5LQ?oc=5": {
+      "at": "2026-12-10T17:29:09+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRnpaeVV1X2VqMVVfUzNXNVlGUnFFZTBXclBpeUVhX0ZCVVhjeWlpb0RjdEtwa20tNzQtUTNmenhBRFgwUVd2OHNqMVBwTnZVZHRadHVKWTQ0NUlCSklCVXh2RC1ZTXlnYnI5NWFwMHFMWml2d3pZaVRuV3hMZFBZRVpuMmVQOGg5UV9sejRIUnhoeWdRZS15ajBQQTdhWWVocVN3anhWdzY0T1VkTE5vWDcwc3FGeVhKalBIR0ZDdWRJYlJCYXN6ZUpWTEdrWjRmR2RvWFVMQ1RRcnpQN0hVS2VNc0xtLWc1UWtJcGhIWXpuaGw1c2s5Vw?oc=5": {
       "at": "2026-12-07T20:29:14+00:00",
@@ -11115,6 +11165,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://www.espinof.com/criticas/dune-3-me-ha-decepcionado-denis-villeneuve-maestro-visual-que-despedida-epica-parece-posdata-desganada": {
+      "at": "2026-12-10T17:29:03+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "dune part three|2026|https://www.espinof.com/estrenos/entradas-para-ver-vengadores-doomsday-dune-3-seran-caras-que-resto-peliculas-precios-dinamicos-llegan-a-cines-estados-unidos": {
       "at": "2026-12-08T20:28:51+00:00",
       "status": "not_review"
@@ -11202,6 +11257,10 @@
     },
     "dune part three|2026|https://www.indiewire.com/awards/consider-this/golden-globes-nominations-impact-oscars-1235233623/": {
       "at": "2026-12-07T19:36:18+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.indiewire.com/awards/results/american-cinematheques-tribute-to-crafts-2027-full-list-1235235137/": {
+      "at": "2026-12-10T17:29:01+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.indiewire.com/criticism/movies/dune-part-3-movie-review-1235234249/": {
@@ -20265,6 +20324,11 @@
     "zero a d||https://screenrant.com/jim-caviezel-zero-ad-birth-of-christ-king-herod-jesus-different-role/": {
       "at": "2026-12-06T15:28:42+00:00",
       "status": "not_review"
+    },
+    "zero a d||https://screenrant.com/zero-ad-movie-review/": {
+      "at": "2026-12-10T17:29:07+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "zero a d||https://thelatinoslant.com/movie-tv-reviews/zero-ad-movie-review/": {
       "at": "2026-12-01T20:55:55+00:00",
