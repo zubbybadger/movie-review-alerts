@@ -1182,6 +1182,26 @@
         "summary": "A technical marvel with unforgettable sequences and an emotional core, closing a monumental, brilliant sci-fi trilogy.",
         "url": "https://www.sensacine.com/noticias/cine/noticia-1000236601/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T22:29:02+00:00",
+        "confidence": "high",
+        "critic": "Leo Brady",
+        "outlet": "AMovieGuy.com",
+        "rating": "3.5/4",
+        "summary": "A dazzling, immersive spectacle with thunderous sound, superb performances, and a thrilling finale concluding one of cinema's greatest trilogies.",
+        "url": "https://amovieguy.com/2026/12/dune-part-three/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-10T22:29:08+00:00",
+        "confidence": "high",
+        "critic": "David Sims",
+        "outlet": "The Atlantic",
+        "rating": "",
+        "summary": "Villeneuve realizes his long-imagined vision at IMAX scale without studio compromise; the ending is confounding but thrilling on his terms.",
+        "url": "https://www.theatlantic.com/culture/2026/12/dune-part-three-movie-review/689727/",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -10233,6 +10253,10 @@
       "at": "2026-12-08T17:28:51+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.comingsoon.net/movies/news/2243271-ron-howard-use-ai-in-movie-grinch-2": {
+      "at": "2026-12-10T22:29:06+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.deccanherald.com/technology/artificial-intelligence/anthropic-ai-challenges-the-math-behind-quantum-safe-encryption-4237186": {
       "at": "2026-12-01T05:28:33+00:00",
       "status": "not_review"
@@ -10659,6 +10683,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://amovieguy.com/2026/12/dune-part-three/": {
+      "at": "2026-12-10T22:29:02+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://artsandvoices.com/articles/dune-part-three-review-villeneuve-s-trilogy-fumbles-its-finale": {
       "at": "2026-12-10T01:28:48+00:00",
       "status": "review",
@@ -11013,6 +11042,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://screenrant.com/dune-3-movie-reviews-rotten-tomatoes-score-explained/": {
+      "at": "2026-12-10T22:29:04+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://screenrant.com/dune-3-paul-chani-children-explained-leto-ghanima-role/": {
       "at": "2026-12-08T19:28:52+00:00",
       "status": "not_review"
@@ -11324,6 +11357,10 @@
       "at": "2026-12-10T06:28:49+00:00",
       "status": "duplicate"
     },
+    "dune part three|2026|https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-predictions-denis-villeneuve-zendaya-1235235556/": {
+      "at": "2026-12-10T22:28:59+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.indiewire.com/awards/consider-this/golden-globes-nominations-impact-oscars-1235233623/": {
       "at": "2026-12-07T19:36:18+00:00",
       "status": "not_review"
@@ -11481,6 +11518,11 @@
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-denis-villeneuve-b3100047.html": {
       "at": "2026-12-10T05:28:39+00:00",
       "status": "duplicate"
+    },
+    "dune part three|2026|https://www.theatlantic.com/culture/2026/12/dune-part-three-movie-review/689727/": {
+      "at": "2026-12-10T22:29:08+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://www.theglobeandmail.com/culture/film-and-tv/film/article-dune-part-three-review/": {
       "at": "2026-12-09T22:29:00+00:00",
