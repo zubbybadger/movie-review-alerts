@@ -1232,6 +1232,26 @@
         "summary": "Messy and inelegant, but the finest of Villeneuve's Dune films, delivering sustained wonder and a staggering sandworm heist sequence.",
         "url": "https://www.newyorker.com/magazine/2026/12/21/dune-part-three-movie-review",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-11T17:29:01+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "AZ Family",
+        "rating": "",
+        "summary": "Headline says Villeneuve concludes his Dune trilogy in spectacular fashion, signaling strong praise.",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSUhYMnd5QTVxQ1hIRzVYa0lhQVlWVDVtVmU3RkZWSlJiX3hXQzUzX2k4OFF2d2stbFpVYzRvRHZPMktVZzV5Rnp2OG5jX1FQMkdUdTdjZjRuczdJenUwRXhhdlZBY1c5QmN1c0FoX2I2R3JKdzFfYmZVSGdrbU52YVU3QngyX2dEZ1BYUFVKVFV2aVpjb3h5SVA4MFJibVhFektmbklRcTFxM1pFdEVzT0VkeDdxdDlodEHSAc4BQVVfeXFMTjc4VzlwYVo4aTFmeGJFdmQzTlI3dmJiSFBtWHYySXp4dlhtclFDQzF5NkFORG1OVV95Q1FET0hWMkxpMndFQkc0d3lGd3p0Q0ZsZmVKNFBwU2c3T1lLREVQaVZ3Mmh1VTlJZjNqdVU4U09BTFp0VkoyYjB3N3luMElNZTNGME1WejlNbHNwNmt4Z2J4aHBvTm84Q0NzU2loekQ0eFN5Q2h6QjRIYzNjMlEtQURtdUtkSW5wZFlvMUpfV2plaGkwNlloNjA2V3c?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-11T17:29:02+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "WORLD",
+        "rating": "",
+        "summary": "Striking visuals can't save an anticlimactic, plot-holed story that drains interest in its characters and feels like a slog.",
+        "url": "https://wng.org/articles/dune-part-three-1796786149",
+        "verdict": "rotten"
       }
     ],
     "ebenezer|2026": [
@@ -10380,6 +10400,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://www.highonfilms.com/klara-and-the-sun-2026-movie-ending-explained/": {
+      "at": "2026-12-11T17:28:59+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.hollywoodintoto.com/crichton-saw-the-future-again-with-looker/?utm_source=rss&utm_medium=rss&utm_campaign=crichton-saw-the-future-again-with-looker": {
       "at": "2026-11-30T15:59:15+00:00",
       "status": "not_review"
@@ -11107,6 +11131,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMiugFBVV95cUxQSUhYMnd5QTVxQ1hIRzVYa0lhQVlWVDVtVmU3RkZWSlJiX3hXQzUzX2k4OFF2d2stbFpVYzRvRHZPMktVZzV5Rnp2OG5jX1FQMkdUdTdjZjRuczdJenUwRXhhdlZBY1c5QmN1c0FoX2I2R3JKdzFfYmZVSGdrbU52YVU3QngyX2dEZ1BYUFVKVFV2aVpjb3h5SVA4MFJibVhFektmbklRcTFxM1pFdEVzT0VkeDdxdDlodEHSAc4BQVVfeXFMTjc4VzlwYVo4aTFmeGJFdmQzTlI3dmJiSFBtWHYySXp4dlhtclFDQzF5NkFORG1OVV95Q1FET0hWMkxpMndFQkc0d3lGd3p0Q0ZsZmVKNFBwU2c3T1lLREVQaVZ3Mmh1VTlJZjNqdVU4U09BTFp0VkoyYjB3N3luMElNZTNGME1WejlNbHNwNmt4Z2J4aHBvTm84Q0NzU2loekQ0eFN5Q2h6QjRIYzNjMlEtQURtdUtkSW5wZFlvMUpfV2plaGkwNlloNjA2V3c?oc=5": {
+      "at": "2026-12-11T17:29:01+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMivwFBVV95cUxQOG1vcFB2bDZ2aWJNZmc2M1I0TmZ3c2FNZ0Q5M3Y1SGNaMUxHVFVYeUExdUJ0LWdmdElseFZzXzk0dUcwVjQtN2ZWQm9aalZ1bnlnV3k5MndKeHRCdk9QaDZqUXhyeTJEU2psQXRwRWdYbTVZMEllQ3JHNWFaeHZ0Ni1VNzNNbjlwMHBCZTE3Rm9zRGlWV2xCYXJqNkhBSDk4TEo1Z2tXSlBua1BaWDAyUGI2XzlfOXh0NVZidUstMA?oc=5": {
       "at": "2026-12-10T16:28:58+00:00",
       "status": "review",
@@ -11134,6 +11163,10 @@
       "at": "2026-12-09T22:29:07+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://screenrant.com/avengers-doomsday-dynamic-ticket-pricing-dune-part-3-comparison-box-office/": {
+      "at": "2026-12-11T17:28:57+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://screenrant.com/db/movie/dune-part-three/": {
       "at": "2026-12-11T14:28:58+00:00",
@@ -11263,6 +11296,11 @@
     "dune part three|2026|https://variety.com/gallery/dune-3-world-press-tour-looks-zendaya-photos/": {
       "at": "2026-12-08T18:28:55+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://wng.org/articles/dune-part-three-1796786149": {
+      "at": "2026-12-11T17:29:02+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "dune part three|2026|https://www.20minutos.es/cinemania/criticas/critica-dune-3-villeneuve-chalamet-paul-atreides_7071845_3.html": {
       "at": "2026-12-10T16:28:51+00:00",
