@@ -11395,12 +11395,20 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/news/jason-momoa-son-nakoa-wolf-dune-3-b3100838.html": {
+      "at": "2026-12-11T09:31:51+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-b3099633.html": {
       "at": "2026-12-10T01:28:40+00:00",
       "status": "duplicate"
     },
     "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-denis-villeneuve-b3100047.html": {
       "at": "2026-12-10T06:28:49+00:00",
+      "status": "duplicate"
+    },
+    "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-denis-villeneuve-b3100835.html": {
+      "at": "2026-12-11T09:31:53+00:00",
       "status": "duplicate"
     },
     "dune part three|2026|https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-predictions-denis-villeneuve-zendaya-1235235556/": {
