@@ -10277,6 +10277,10 @@
       "at": "2026-12-09T15:28:50+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.bostonglobe.com/2026/12/11/business/passport-data-breach-hackers-celebrities-politicians-tech-leaders/": {
+      "at": "2026-12-11T14:28:55+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.cbr.com/crunchyroll-manga-mitchel-berger-ai-response/": {
       "at": "2026-12-02T19:29:28+00:00",
       "status": "not_review"
@@ -10765,6 +10769,10 @@
       "at": "2026-12-07T19:37:13+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://boundingintocomics.com/movies/movie-news/dune-part-three-debuts-at-76-on-rotten-tomatoes-lowest-of-villeneuves-trilogy": {
+      "at": "2026-12-11T14:28:53+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
       "at": "2026-12-07T19:36:50+00:00",
       "status": "not_review"
@@ -11108,6 +11116,10 @@
       "at": "2026-12-09T22:29:07+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://screenrant.com/db/movie/dune-part-three/": {
+      "at": "2026-12-11T14:28:58+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://screenrant.com/dune-3-movie-review/": {
       "at": "2026-12-09T22:05:10+00:00",
