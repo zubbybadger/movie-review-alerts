@@ -1332,6 +1332,16 @@
         "summary": "The critic calls it a spectacular experience but finds it strangely unsatisfying, a mixed take that leans slightly positive.",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSW1MSGJCWXBmNXVNa3licWZidXVKT2x0dXV1bVhvSGVnYTlpYVdGZTd4YTIweng3eC1MT1U4NUdVNl9mSG1EOENHZjdsSjVGYW9xZTVWT3JzN1E4N1YtNEpteDJKMEpBMEtjT1d6cWJCU2lHOVdwaG5JZXRVQ3gwODZjMVprZ2xSRVJTVC1SWnRyYUVBejdBMHRVb3BVbFd2alBVMjhUR3pGQ0Z6OTFwdWZYclJUbEI2VUhORWUxMVBzVjg?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-11T22:28:47+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "InSession Film",
+        "rating": "",
+        "summary": "Only the headline is available; calling the film a 'False Messiah' suggests the critic found it disappointing or hollow.",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ROVlublkxdWtocXRna0dlNnkwNkNQczJGcWY3LTRubEJpMWhXWml4U0VaNzJNY1gySG5NS2hGZ3ZPdUZEZ2s1c2hHS1l4VU9fd3hHYTJEWUV5c25pR1BVSUNwbndTdw?oc=5",
+        "verdict": "rotten"
       }
     ],
     "ebenezer|2026": [
@@ -9962,6 +9972,16 @@
         "summary": "Page content unavailable; verdict is a low-confidence guess based only on the URL and headline indicating a review.",
         "url": "https://thecollision.org/zero-a-d-the-birth-of-christ-christian-movie-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-11T22:28:49+00:00",
+        "confidence": "medium",
+        "critic": "Rick Bentley",
+        "outlet": "KGET",
+        "rating": "",
+        "summary": "Argues Angel Studios coasts on its built-in faithful audience, and loyal viewers deserve a better film than this.",
+        "url": "https://www.kget.com/community/ricks-reviews/loyal-moviegoers-deserve-more-from-zero-a-d/",
+        "verdict": "rotten"
       }
     ]
   },
@@ -10663,6 +10683,10 @@
       "at": "2026-12-07T16:29:12+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.indiewire.com/awards/consider-this/luca-guadagnino-artificial-premiere-oscar-chances-1235235967/": {
+      "at": "2026-12-11T22:28:45+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.indiewire.com/criticism/movies/artificial-movie-review-andrew-garfield-1235220348/": {
       "at": "2026-11-30T16:54:05+00:00",
       "status": "review",
@@ -11177,6 +11201,11 @@
     "dune part three|2026|https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfanh4U01jYTM1QWRqc29YWGtvaUNDNU1oM2FDcGxKYnZzQ1JkWHFuSU5QZ0h2QU9uVEFYWkVmQlQxXzRnU2F6dUc3MHlEajFYelpIRnEzSUdBbTVYMVFHeg?oc=5": {
       "at": "2026-12-11T19:28:49+00:00",
       "status": "duplicate"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ROVlublkxdWtocXRna0dlNnkwNkNQczJGcWY3LTRubEJpMWhXWml4U0VaNzJNY1gySG5NS2hGZ3ZPdUZEZ2s1c2hHS1l4VU9fd3hHYTJEWUV5c25pR1BVSUNwbndTdw?oc=5": {
+      "at": "2026-12-11T22:28:47+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMiZkFVX3lxTE94WkhHbjBUTl9oelpDaE1zNE5YRGlNSEFMY0pkS256VDBwa0tzYTJIeHI3VDZlcGtlcl9NclFwbE1mZTVuWmUxLTMyb0pZNWZOdmE4ZzNQRGd5SERBTHJ4ck82ejJRZw?oc=5": {
       "at": "2026-12-09T17:28:40+00:00",
@@ -20946,6 +20975,11 @@
     "zero a d||https://www.joblo.com/zero-ad-the-birth-of-christ-review/": {
       "at": "2026-12-01T20:56:00+00:00",
       "status": "duplicate"
+    },
+    "zero a d||https://www.kget.com/community/ricks-reviews/loyal-moviegoers-deserve-more-from-zero-a-d/": {
+      "at": "2026-12-11T22:28:49+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "zero a d||https://www.ksl.com/article/51651207/review-zero-ad-the-birth-of-christ-is-a-bible-story-told-like-a-fantasy-epic": {
       "at": "2026-12-11T21:29:00+00:00",
