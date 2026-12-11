@@ -9812,6 +9812,16 @@
         "summary": "The page holds only credits and a blank rating placeholder, with no review text, so the critic's opinion is undeterminable.",
         "url": "https://subcultureentertainment.com/2026/12/film-review-zero-a-d-the-birth-of-christ-review-2026/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-11T15:29:07+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "RogerEbert.com",
+        "rating": "",
+        "summary": "The film's pieces never come together, and the performances clash wildly in tone.",
+        "url": "https://www.rogerebert.com/reviews/zero-a-d-the-birth-of-christ-film-review-2026",
+        "verdict": "rotten"
       }
     ]
   },
@@ -20640,6 +20650,11 @@
     "zero a d||https://www.pluggedin.com/movie-reviews/zero-ad-the-birth-of-christ-2026/": {
       "at": "2026-12-10T21:28:49+00:00",
       "status": "duplicate"
+    },
+    "zero a d||https://www.rogerebert.com/reviews/zero-a-d-the-birth-of-christ-film-review-2026": {
+      "at": "2026-12-11T15:29:07+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "zero a d||https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster": {
       "at": "2026-12-02T20:44:14+00:00",
