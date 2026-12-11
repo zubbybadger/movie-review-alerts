@@ -1212,6 +1212,26 @@
         "summary": "Despite less intrigue and humor than earlier entries, its weird spectacle, striking visuals and moral ambiguity make a worthy trilogy conclusion.",
         "url": "https://www.thepitchkc.com/denis-villeneuves-space-opera-dune-part-three-has-a-pace-measured-in-centuries/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-11T11:28:47+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "SciFiNow",
+        "rating": "",
+        "summary": "Ambitious, visually stunning, satisfying conclusion with strong craft and score, though emotional beats and murky twists fall short.",
+        "url": "https://www.scifinow.co.uk/reviews/dune-part-three-review-a-startling-and-ambitious-conclusion-to-denis-villeneuves-epic-sci-fi-trilogy/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-11T11:28:49+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The New Yorker",
+        "rating": "",
+        "summary": "Messy and inelegant, but the finest of Villeneuve's Dune films, delivering sustained wonder and a staggering sandworm heist sequence.",
+        "url": "https://www.newyorker.com/magazine/2026/12/21/dune-part-three-movie-review",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -11454,6 +11474,11 @@
       "at": "2026-12-07T20:28:53+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.newyorker.com/magazine/2026/12/21/dune-part-three-movie-review": {
+      "at": "2026-12-11T11:28:49+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://www.nme.com/news/film/dune-part-three-reviews-critic-roundup-zendaya-denis-villeneuve-3978428": {
       "at": "2026-12-10T12:28:53+00:00",
       "status": "not_review"
@@ -11497,6 +11522,11 @@
       "at": "2026-12-09T22:28:58+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "dune part three|2026|https://www.scifinow.co.uk/reviews/dune-part-three-review-a-startling-and-ambitious-conclusion-to-denis-villeneuves-epic-sci-fi-trilogy/": {
+      "at": "2026-12-11T11:28:47+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://www.screendaily.com/reviews/dune-part-three-review-final-instalment-of-denis-villeneuve-trilogy-is-rousing-occasionally-lumbering-visual-spectacle/5222978.article": {
       "at": "2026-12-09T22:04:59+00:00",
