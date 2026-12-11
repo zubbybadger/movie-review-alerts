@@ -9802,6 +9802,16 @@
         "summary": "Despite stately pacing, clich\u00e9s and an inaccurate title, it's a well-made, warmly acted, beautifully shot Nativity story\u2014'not bad.'",
         "url": "https://www.canberratimes.com.au/story/9404465/zero-ad-the-birth-of-christ-review-is-it-worth-seeing/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-11T12:28:47+00:00",
+        "confidence": "low",
+        "critic": "David Griffiths",
+        "outlet": "Subculture Entertainment",
+        "rating": "",
+        "summary": "The page holds only credits and a blank rating placeholder, with no review text, so the critic's opinion is undeterminable.",
+        "url": "https://subcultureentertainment.com/2026/12/film-review-zero-a-d-the-birth-of-christ-review-2026/",
+        "verdict": "fresh"
       }
     ]
   },
@@ -10358,6 +10368,10 @@
     },
     "artificial|2026|https://www.hollywoodintoto.com/paper-tiger-review-driver-teller-johansson/?utm_source=rss&utm_medium=rss&utm_campaign=paper-tiger-review-driver-teller-johansson": {
       "at": "2026-11-30T15:59:13+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.hollywoodreporter.com/business/business-news/does-uk-advertising-need-commercials-tax-credit-in-ai-age-1236774704/": {
+      "at": "2026-12-11T12:28:52+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.hollywoodreporter.com/lifestyle/lifestyle-news/universal-tours-fake-earthquake-1236766510/": {
@@ -11234,6 +11248,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "dune part three|2026|https://www.avclub.com/dune-part-three-review-denis-villeneuve-timothee-chalamet-zendaya-florence-pugh?utm_source=rss&utm_medium=rss&utm_campaign=dune-part-three-review-denis-villeneuve-timothee-chalamet-zendaya-florence-pugh": {
+      "at": "2026-12-11T12:28:54+00:00",
+      "status": "duplicate"
+    },
     "dune part three|2026|https://www.bbc.co.uk/news/articles/cm879qxlp57qo?at_medium=RSS&at_campaign=rss": {
       "at": "2026-12-09T22:59:00+00:00",
       "status": "not_review"
@@ -11582,6 +11600,10 @@
       "at": "2026-12-10T15:31:50+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/dune-part-3-reviews-reactions-denis-villeneuve-b3100833.html": {
+      "at": "2026-12-11T12:28:58+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/dune-part-3-zendaya-chani-denis-villeneuve-b3098489.html": {
       "at": "2026-12-08T12:28:42+00:00",
       "status": "not_review"
@@ -11592,6 +11614,10 @@
     },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/jason-momoa-son-dune-3-b3100317.html": {
       "at": "2026-12-10T15:31:52+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/jason-momoa-son-nakoa-wolf-dune-3-b3100838.html": {
+      "at": "2026-12-11T12:28:55+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/zendaya-dune-premiere-alexander-mcqueen-dress-outfit-b3100219.html": {
@@ -11605,6 +11631,10 @@
     },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-denis-villeneuve-b3100047.html": {
       "at": "2026-12-10T05:28:39+00:00",
+      "status": "duplicate"
+    },
+    "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-denis-villeneuve-b3100835.html": {
+      "at": "2026-12-11T12:28:56+00:00",
       "status": "duplicate"
     },
     "dune part three|2026|https://www.theatlantic.com/culture/2026/12/dune-part-three-movie-review/689727/": {
@@ -20547,6 +20577,11 @@
       "at": "2026-12-10T17:29:07+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "zero a d||https://subcultureentertainment.com/2026/12/film-review-zero-a-d-the-birth-of-christ-review-2026/": {
+      "at": "2026-12-11T12:28:47+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "zero a d||https://theholofiles.com/2026/12/10/screenrant-review-zero-a-d/": {
       "at": "2026-12-10T20:28:43+00:00",
