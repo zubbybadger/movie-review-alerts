@@ -28,6 +28,10 @@ movies:
       - https://www.movieguide.org/reviews/zero-a-d-the-birth-of-christ.html
       - https://www.canberratimes.com.au/story/9404465/zero-ad-the-birth-of-christ-review-is-it-worth-seeing/
       - https://www.pluggedin.com/movie-reviews/zero-ad-the-birth-of-christ-2026/
+      - https://www.ksl.com/article/51651207/review-zero-ad-the-birth-of-christ-is-a-bible-story-told-like-a-fantasy-epic
+      - https://thefilmverdict.com/zero-a-d-the-birth-of-christ-film-review/
+      - https://thecollision.org/zero-a-d-the-birth-of-christ-christian-movie-review/
+      - https://flickdirect.com/movie-review/3432/zero-a-d-the-birth-of-christ/movie.ashx
   - title: "Artificial"
     year: 2026
     # review_pages: pages listing this movie's reviews; every outside link on them is checked.
@@ -39,6 +43,8 @@ movies:
       - https://nyunews.com/arts/filmtv/2026/10/16/nyff-artificial-film-review/
       - https://blogcritics.org/new-york-film-festival-2026-review-luca-guadagninos-superb-artificial-with-andrew-garfield/
       - https://thefilmstage.com/nyff-review-artificial-takes-an-unsettling-look-at-our-dark-future/
+      - https://keithandthemovies.com/2026/12/03/review-artificial-2026/
+      - https://thejamreport.com/2026/12/08/review-artificial-is-provocative-compelling-and-deeply-alarming/
       - https://inreviewonline.com/2026/10/13/artificial-2026-review/
       - https://insessionfilm.com/movie-review-nyff-2026-artificial/
       - https://www.movierecsbylex.com/reviews/artificial
@@ -381,3 +387,9 @@ sites:
   # Added 2026-12-10 by the daily sweep (Zero A.D. reviews from unwatched outlets).
   - https://news.google.com/rss/search?q=site:canberratimes.com.au&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:pluggedin.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-11 by the daily sweep (Zero A.D. and Artificial reviews from unwatched outlets).
+  - https://news.google.com/rss/search?q=site:ksl.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thecollision.org&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:flickdirect.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:keithandthemovies.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thejamreport.com&hl=en-US&gl=US&ceid=US:en
