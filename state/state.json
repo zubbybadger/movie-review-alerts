@@ -1252,6 +1252,26 @@
         "summary": "Striking visuals can't save an anticlimactic, plot-holed story that drains interest in its characters and feels like a slog.",
         "url": "https://wng.org/articles/dune-part-three-1796786149",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-11T19:28:49+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "WORLD (wng.org)",
+        "rating": "",
+        "summary": "Only the headline was available, so the critic's opinion of the film cannot be determined.",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfanh4U01jYTM1QWRqc29YWGtvaUNDNU1oM2FDcGxKYnZzQ1JkWHFuSU5QZ0h2QU9uVEFYWkVmQlQxXzRnU2F6dUc3MHlEajFYelpIRnEzSUdBbTVYMVFHeg?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-11T19:28:52+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Nexus Point News",
+        "rating": "",
+        "summary": "The headline calls it a darker, stranger, and utterly enrapturing final chapter; only the listing text was available.",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DbGttaGk1VnZLdENGS2picUFlSHlISHVXc1pOS0FPSWtxZXljTHlzS1NJRWd6YkJFQW1iYld0aUVXaG5ZdXFkb1pPSEFSWE9PbWNUdFhvRWlUWjcyQS1z?oc=5",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -10815,6 +10835,14 @@
       "at": "2026-12-11T14:28:53+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://boundingintocomics.com/movies/movie-news/quentin-tarantino-wants-action-stars-whove-lived-a-life-before-hollywood": {
+      "at": "2026-12-11T19:28:43+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://boundingintocomics.com/movies/movie-news/robert-pattinson-on-playing-james-bond-i-dont-quite-understand-whats-happening-to-me-this-year": {
+      "at": "2026-12-11T19:28:41+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
       "at": "2026-12-07T19:36:50+00:00",
       "status": "not_review"
@@ -10985,8 +11013,17 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yZkhsNkdBcFlOQnNNQnNaWTg2NmJMOE1uUDdEMlh4REp5a0ZOVl9nVXJHMXotWFdPVDhZWVJsTDRkSkFjYnE5dVM3c19IdDY2RDZWX2stOA?oc=5": {
+      "at": "2026-12-11T19:28:50+00:00",
+      "status": "duplicate"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMiWEFVX3lxTFBUQW9iQnIxcDRjS2dfZ3dDV1pXWjZ3WUt1Q0xIRjgtWlNCNFMxVHRLSDA2c2pDaVNyX2owOW5JT0l0MV91QlR5WTQ3WlZ0WHZzLTJMYldRVnPSAV5BVV95cUxPc0ozaFU1Yy1uVmdlUGJSSXlUblIzOGpUcFh0WmctVEt4a0UyUGlNazJaTDdtTzBMbUNaMlkxd1QzdDUwQ2tpMjVEZU8tVDRTR3MwNy14VXEzb3JSSlBB?oc=5": {
       "at": "2026-12-10T02:29:09+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DbGttaGk1VnZLdENGS2picUFlSHlISHVXc1pOS0FPSWtxZXljTHlzS1NJRWd6YkJFQW1iYld0aUVXaG5ZdXFkb1pPSEFSWE9PbWNUdFhvRWlUWjcyQS1z?oc=5": {
+      "at": "2026-12-11T19:28:52+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -11001,6 +11038,11 @@
     "dune part three|2026|https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Edmk1QTd1SE9PYWdqRVdiU1ZsWVdFeTVKVkoxOFc3dkNMTFgxWDNHTWlZNGR3VDMwWWRPRHRONXppT3k1TFVONy1tRDJ3djZ1VjJSbXlnTUFjdUFZUWtUMg?oc=5": {
       "at": "2026-12-11T02:28:45+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfanh4U01jYTM1QWRqc29YWGtvaUNDNU1oM2FDcGxKYnZzQ1JkWHFuSU5QZ0h2QU9uVEFYWkVmQlQxXzRnU2F6dUc3MHlEajFYelpIRnEzSUdBbTVYMVFHeg?oc=5": {
+      "at": "2026-12-11T19:28:49+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMiZkFVX3lxTE94WkhHbjBUTl9oelpDaE1zNE5YRGlNSEFMY0pkS256VDBwa0tzYTJIeHI3VDZlcGtlcl9NclFwbE1mZTVuWmUxLTMyb0pZNWZOdmE4ZzNQRGd5SERBTHJ4ck82ejJRZw?oc=5": {
       "at": "2026-12-09T17:28:40+00:00",
@@ -11366,6 +11408,10 @@
       "at": "2026-12-10T16:29:00+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.cbr.com/timothee-chalamet-wwii-thriller-five-decembers-luca-guadagnino/": {
+      "at": "2026-12-11T19:28:46+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.cgmagonline.com/news/cast-dune-part-three-villeneuve-genius/": {
       "at": "2026-12-09T22:29:09+00:00",
       "status": "not_review"
@@ -11552,6 +11598,10 @@
     },
     "dune part three|2026|https://www.latimes.com/entertainment-arts/awards/story/2026-12-07/2027-golden-globe-nominations-snubs-surprises-5-takeaways": {
       "at": "2026-12-07T19:36:42+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.livemint.com/entertainment/dune-3-box-office-day-1-prediction-estimates-200-million-film-targets-250-million-worldwide-opening-on-dunesday-11797012669263.html": {
+      "at": "2026-12-11T19:28:47+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.lwlies.com/reviews/dune-part-three": {
@@ -20679,10 +20729,18 @@
       "at": "2026-12-10T18:55:38+00:00",
       "status": "not_review"
     },
+    "zero a d||https://variety.com/2026/film/features/alejandro-monteverde-zero-ad-jesus-thriller-angel-studios-1236970678/": {
+      "at": "2026-12-11T19:28:39+00:00",
+      "status": "not_review"
+    },
     "zero a d||https://www.canberratimes.com.au/story/9404465/zero-ad-the-birth-of-christ-review-is-it-worth-seeing/": {
       "at": "2026-12-10T21:28:46+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "zero a d||https://www.comingsoon.net/movies/news/2243984-jim-caviezel-monica-bellucci-daughter-new-biblical-movie": {
+      "at": "2026-12-11T19:28:45+00:00",
+      "status": "not_review"
     },
     "zero a d||https://www.filmink.com.au/reviews/zero-a-d-the-birth-of-christ/": {
       "at": "2026-12-07T21:29:04+00:00",
