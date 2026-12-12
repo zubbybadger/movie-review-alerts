@@ -1352,6 +1352,16 @@
         "summary": "Thrilling spectacle, strong performances and sharp political-thriller stretches outweigh an overlong sandworm third act and underexplored politics.",
         "url": "https://www.themoviebuff.net/2026/12/dune-part-three-denis-villeneuve/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-12T01:29:05+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "ScreenAnarchy",
+        "rating": "",
+        "summary": "Villeneuve caps a definitive Dune trilogy with bold spectacle and character focus, despite underused supporting characters like Jessica, Irulan, and Alia.",
+        "url": "https://screenanarchy.com/2026/12/dune-part-three-review-villeneuve-delivers-an-adaptation-worthy-of-frank-herberts-singular-creation.html",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -11412,6 +11422,11 @@
     },
     "dune part three|2026|https://riot-us.com/2026/12/09/dune-part-three-stunning-but-confusing/": {
       "at": "2026-12-09T22:04:20+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "dune part three|2026|https://screenanarchy.com/2026/12/dune-part-three-review-villeneuve-delivers-an-adaptation-worthy-of-frank-herberts-singular-creation.html": {
+      "at": "2026-12-12T01:29:05+00:00",
       "status": "review",
       "verdict": "fresh"
     },
