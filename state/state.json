@@ -10525,6 +10525,10 @@
       "at": "2026-12-11T14:28:55+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.bostonglobe.com/2026/12/12/world/3-european-airlines-data-from-customers-compromised/": {
+      "at": "2026-12-12T13:29:02+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.cbr.com/crunchyroll-manga-mitchel-berger-ai-response/": {
       "at": "2026-12-02T19:29:28+00:00",
       "status": "not_review"
@@ -11671,6 +11675,10 @@
       "at": "2026-12-09T22:05:32+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.cbr.com/dune-part-three-end-of-sci-fi-franchise-era/": {
+      "at": "2026-12-12T13:29:10+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.cbr.com/dune-part-three-rotten-tomatoes-score/": {
       "at": "2026-12-10T16:29:00+00:00",
