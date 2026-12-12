@@ -13,6 +13,19 @@ movies:
     review_urls:
       - https://www.yahoo.com/entertainment/movies/articles/dune-part-three-review-timoth-220004012.html
       - https://artsandvoices.com/articles/dune-part-three-review-villeneuve-s-trilogy-fumbles-its-finale
+      - https://www.ksl.com/article/51650911/review-dune-part-three-full-of-depth-and-suspense
+      - https://thenightly.com.au/culture/film/dune-part-three-c-23276219
+      - https://au.variety.com/2026/film/reviews/dune-part-three-review-43498/
+      - https://digitaltrends.com/movies/dune-part-three-review-exclusive
+      - https://manofmany.com/entertainment/movies-tv/dune-part-three-review
+      - https://winteriscoming.net/review-dune-part-three-astonishing-frustrating-equal-measure
+      - https://www.thebulwark.com/p/dune-part-three-review
+      - https://fandomwire.com/dune-part-three-review/
+      - https://thedirect.com/reviews-ratings/dune-part-three-review-denis-villeneuve-caps-an-all-time-great-trilogy-with-a-satisfying-yet
+      - https://scmp.com/lifestyle/entertainment/article/3377367/dune-part-three-movie-review-denis-villeneuves-trilogy-closer-striking-yet-downbeat
+      - https://ratingsgamemusic.com/2026/12/09/dune-part-three-is-masterful-until-it-isnt-movie-review/
+      - https://thephrasemaker.com/2026/12/09/dune-part-three-movie-review/
+      - https://gizmodo.com/dune-part-three-is-a-muted-end-to-an-iconic-series-2000847523
   - title: "Zero A.D."
     also_known_as: ["Zero A.D.: The Birth of Christ", "Zero AD: The Birth of Christ", "Zero AD", "Zero A. D."]
     review_urls:
@@ -32,6 +45,8 @@ movies:
       - https://thefilmverdict.com/zero-a-d-the-birth-of-christ-film-review/
       - https://thecollision.org/zero-a-d-the-birth-of-christ-christian-movie-review/
       - https://flickdirect.com/movie-review/3432/zero-a-d-the-birth-of-christ/movie.ashx
+      - https://www.christianitytoday.com/2026/12/review-zero-a-d/
+      - https://www.cathstan.org/culture/movie-review-zero-a-d-the-birth-of-christ
   - title: "Artificial"
     year: 2026
     # review_pages: pages listing this movie's reviews; every outside link on them is checked.
@@ -45,6 +60,9 @@ movies:
       - https://thefilmstage.com/nyff-review-artificial-takes-an-unsettling-look-at-our-dark-future/
       - https://keithandthemovies.com/2026/12/03/review-artificial-2026/
       - https://thejamreport.com/2026/12/08/review-artificial-is-provocative-compelling-and-deeply-alarming/
+      - https://darnthatdave.substack.com/p/movie-review-artificial
+      - https://foreignpolicy.com/2026/12/11/artificial-movie-review-film-ai-dr-strangelove/
+      - https://thelaglobe.com/artificial-review-guadagnino-s-openai-movie
       - https://inreviewonline.com/2026/10/13/artificial-2026-review/
       - https://insessionfilm.com/movie-review-nyff-2026-artificial/
       - https://www.movierecsbylex.com/reviews/artificial
@@ -393,3 +411,20 @@ sites:
   - https://news.google.com/rss/search?q=site:flickdirect.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:keithandthemovies.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:thejamreport.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-12 by the daily sweep (Dune, Zero A.D. and Artificial reviews from unwatched outlets).
+  - https://news.google.com/rss/search?q=site:au.variety.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:digitaltrends.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:manofmany.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:winteriscoming.net&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thebulwark.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:fandomwire.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thedirect.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:scmp.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:ratingsgamemusic.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thephrasemaker.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:gizmodo.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:christianitytoday.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:cathstan.org&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:darnthatdave.substack.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:foreignpolicy.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thelaglobe.com&hl=en-US&gl=US&ceid=US:en
