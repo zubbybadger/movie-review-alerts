@@ -1372,6 +1372,16 @@
         "summary": "Headline calls Dune 3 a satisfying conclusion that also opens new beginnings, indicating a positive take.",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPN3VBYWFqa1FBTlBpZC1IVnp5MHZMRjVyeGI5ckhoNWNNMFFvLWZ4Y0UzbmRXLVVzcWFwcS1aRk1Hb3E5QVVITjdjVUlsU3VVcHExejE2Wi1uOTZCRHowa2M5bTBtRGZVVVBhd3JtSEZMZ1JMYWxzaWVIWTFJQ2RMUjZ6UG16Q0VhTGpndUhsWmd4S0VaZ1Y0RTZCRi1sTHdkQmfSAacBQVVfeXFMUC0wQVlGQzJmNjhCb3lqNEJhWTRXNWVTOGlaZGIyTEVQUVZFMjdiOWMyRmJvTzdyODN1cFVKWGpETTN0dEdZSWJhd0FvMkFKVHNFNU1HZjdvSFdXQ2xhelJSZXJyRXhXYzFrWDl3MnVfc0NidDBuLWNxTG1BVHIxSS12TlB5X0lXWTRjdWxpWGlNZVJxT3p4bWs3Y0ItakMtV2RVMmRaaHM?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-12T14:29:09+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The Peach Review",
+        "rating": "",
+        "summary": "Headline calls it the ultimate movie experience, signaling strong praise; full text unavailable.",
+        "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5mRFYyeUV1c1VzaEdGbWhueGx2NVFBX051b1lzaXNMUk1KVnZWaXMyTG1zd3Rnd1VYcy02WlNLdEQ?oc=5",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -11240,6 +11250,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMiQEFVX3lxTE5mRFYyeUV1c1VzaEdGbWhueGx2NVFBX051b1lzaXNMUk1KVnZWaXMyTG1zd3Rnd1VYcy02WlNLdEQ?oc=5": {
+      "at": "2026-12-12T14:29:09+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMiV0FVX3lxTE4yZkhsNkdBcFlOQnNNQnNaWTg2NmJMOE1uUDdEMlh4REp5a0ZOVl9nVXJHMXotWFdPVDhZWVJsTDRkSkFjYnE5dVM3c19IdDY2RDZWX2stOA?oc=5": {
       "at": "2026-12-11T19:28:50+00:00",
       "status": "duplicate"
@@ -21083,6 +21098,10 @@
     "zero a d||https://www.filmink.com.au/reviews/zero-a-d-the-birth-of-christ/": {
       "at": "2026-12-07T21:29:04+00:00",
       "status": "duplicate"
+    },
+    "zero a d||https://www.hollywoodintoto.com/zero-a-d-box-office-hunger-games-prequel/?utm_source=rss&utm_medium=rss&utm_campaign=zero-a-d-box-office-hunger-games-prequel": {
+      "at": "2026-12-12T14:29:07+00:00",
+      "status": "not_review"
     },
     "zero a d||https://www.hollywoodreporter.com/movies/movie-features/zero-ad-director-family-audiences-1236773371/": {
       "at": "2026-12-11T20:28:47+00:00",
