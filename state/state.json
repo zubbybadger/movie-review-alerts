@@ -1382,6 +1382,26 @@
         "summary": "Headline calls it the ultimate movie experience, signaling strong praise; full text unavailable.",
         "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5mRFYyeUV1c1VzaEdGbWhueGx2NVFBX051b1lzaXNMUk1KVnZWaXMyTG1zd3Rnd1VYcy02WlNLdEQ?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-12T16:29:00+00:00",
+        "confidence": "high",
+        "critic": "Rich Cline",
+        "outlet": "Shadows on the Wall",
+        "rating": "MUST SEE",
+        "summary": "Jaw-droppingly spectacular and thematically rich conclusion with strong performances, though bleak, murky and relentlessly solemn.",
+        "url": "http://www.shadowsonthewall.co.uk/26/dunethre.htm",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-12T16:29:03+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "HeyUGuys",
+        "rating": "",
+        "summary": "Only the headline is available, so the critic's opinion cannot be determined; the fresh verdict is a low-confidence guess.",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnczBHU29KcHpXdUt0dXNqbjNYaDAycjJKeHRhbm9RMHU5TUVMc3hVcm9FY2pfNkZtb1lJTFRrcDE5RVJELVBjZHB5em10QUVfSTJTRG1tQnZOR0950gFiQVVfeXFMTy1nM1hSSVlXWjBmS0xTOG10aFpqSFBmUmFwQWh5ckduQWhfdjEzU0pRNHhiX29EVDktTzdnS1gtcDJsajgxVWpmYTlUQ1BPOWFzR0NPaDNxV3F0UnYybklZTkE?oc=5",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -11034,6 +11054,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|http://www.shadowsonthewall.co.uk/26/dunethre.htm": {
+      "at": "2026-12-12T16:29:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://amovieguy.com/2026/12/dune-part-three/": {
       "at": "2026-12-10T22:29:02+00:00",
       "status": "review",
@@ -11266,6 +11291,11 @@
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DbGttaGk1VnZLdENGS2picUFlSHlISHVXc1pOS0FPSWtxZXljTHlzS1NJRWd6YkJFQW1iYld0aUVXaG5ZdXFkb1pPSEFSWE9PbWNUdFhvRWlUWjcyQS1z?oc=5": {
       "at": "2026-12-11T19:28:52+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnczBHU29KcHpXdUt0dXNqbjNYaDAycjJKeHRhbm9RMHU5TUVMc3hVcm9FY2pfNkZtb1lJTFRrcDE5RVJELVBjZHB5em10QUVfSTJTRG1tQnZOR0950gFiQVVfeXFMTy1nM1hSSVlXWjBmS0xTOG10aFpqSFBmUmFwQWh5ckduQWhfdjEzU0pRNHhiX29EVDktTzdnS1gtcDJsajgxVWpmYTlUQ1BPOWFzR0NPaDNxV3F0UnYybklZTkE?oc=5": {
+      "at": "2026-12-12T16:29:03+00:00",
       "status": "review",
       "verdict": "fresh"
     },
