@@ -530,6 +530,16 @@
         "summary": "Funny and well-acted, but shallow: it tells rather than shows, never dramatizing AI's stakes or Altman's appeal.",
         "url": "https://thelaglobe.com/artificial-review-guadagnino-s-openai-movie",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-13T18:28:47+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Cinefilia",
+        "rating": "5/10",
+        "summary": "Despite elegant direction and Borisov's credible performance, the shallow script, hollow characters and simplistic AI alarmism make it feel artificial.",
+        "url": "https://www.cinefilia.blog/2026/12/artificial-2026-critica.html",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -10813,6 +10823,11 @@
     "artificial|2026|https://www.cinefilia.blog/2026/10/una-chica-regresa-sola-a-casa-de-noche-2014-critica.html": {
       "at": "2026-11-30T16:01:47+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.cinefilia.blog/2026/12/artificial-2026-critica.html": {
+      "at": "2026-12-13T18:28:47+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "artificial|2026|https://www.comingsoon.net/movies/news/2233511-david-fincher-defends-brad-pitt-cliff-booth-movie-ai-usage": {
       "at": "2026-11-30T17:29:32+00:00",
@@ -21470,6 +21485,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "zero a d||https://news.google.com/rss/articles/CBMib0FVX3lxTE9vTVRFQWdWdWdWTWF5alpOX2Ywek05RFJkdGx3NkxzTExGTmI2UjlFRzlzdUd3WmdCVnk4bkp5em10c05VR3hzckZ3eFNQTG92Z2NFcUhUTTRHQWlZYzNtVzdFS3pJMXhlWlktMWwtNNIBdEFVX3lxTE9yS0ZGTktNcG1BZ29WWFBkazJRUnJLUVFkdDVhd3lObDFnVU53cTl6NXFabHVMRVBHMWNaUEpmVU93Z05nenA1QWJMNmpJMUVDTXN3bUZhcnlBRk9lamZ4YjgxbUZ6YjVCV2hPNTJmcnAzUFBT?oc=5": {
+      "at": "2026-12-13T18:28:49+00:00",
+      "status": "not_review"
+    },
     "zero a d||https://news.google.com/rss/articles/CBMic0FVX3lxTE5mMzVOZExMLV9FR2VxQnhiQl9RMXJEWXNFSkZEbXFsNHREN3BZMzhUVHJyRnVQZTJlb3BDZm9QVk80T2hUVzJMYWVGckpsWFNCRjFaeUxDRGwtZ1hJODhyeXNtU2RLVWgyQWM3ekV5dHBxZEk?oc=5": {
       "at": "2026-12-01T20:55:48+00:00",
       "status": "review",
@@ -21690,6 +21709,10 @@
       "at": "2026-12-02T20:44:14+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "zero a d||https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/13/on-cusp-of-dunesday-zero-a-d-ends-no-1-reign-of-hunger-games-at-box-office": {
+      "at": "2026-12-13T18:28:45+00:00",
+      "status": "not_review"
     },
     "zero a d||https://www.wordonfire.org/articles/zero-a-d-offers-a-distinctively-catholic-perspective/": {
       "at": "2026-12-07T21:29:07+00:00",
