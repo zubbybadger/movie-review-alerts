@@ -10242,6 +10242,16 @@
         "summary": "Though occasionally overwrought, it's a polished, visually creative nativity drama with a strong Mary, a welcome holiday treat for teens and adults.",
         "url": "https://www.cathstan.org/culture/movie-review-zero-a-d-the-birth-of-christ",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-13T01:28:54+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Variety",
+        "rating": "",
+        "summary": "Handsomely shot, but relentlessly dour, dull and dutiful, with lumpen dialogue and characterless leads that inspire little wonder.",
+        "url": "https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/",
+        "verdict": "rotten"
       }
     ]
   },
@@ -21501,6 +21511,11 @@
     "zero a d||https://variety.com/2026/film/features/alejandro-monteverde-zero-ad-jesus-thriller-angel-studios-1236970678/": {
       "at": "2026-12-11T19:28:39+00:00",
       "status": "not_review"
+    },
+    "zero a d||https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/": {
+      "at": "2026-12-13T01:28:54+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "zero a d||https://www.canberratimes.com.au/story/9404465/zero-ad-the-birth-of-christ-review-is-it-worth-seeing/": {
       "at": "2026-12-10T21:28:46+00:00",
