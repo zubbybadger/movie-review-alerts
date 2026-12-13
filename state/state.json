@@ -10252,6 +10252,16 @@
         "summary": "Handsomely shot, but relentlessly dour, dull and dutiful, with lumpen dialogue and characterless leads that inspire little wonder.",
         "url": "https://variety.com/2026/film/reviews/zero-a-d-the-birth-of-christ-review-1236972477/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-13T09:28:32+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Film Threat",
+        "rating": "",
+        "summary": "A dark, grounded, thriller-like nativity with strong performances from Mendelsohn and Cassel; recommended despite brutality, though not strongly.",
+        "url": "https://filmthreat.com/reviews/zero-a-d-the-birth-of-christ/",
+        "verdict": "fresh"
       }
     ]
   },
@@ -12226,6 +12236,10 @@
       "at": "2026-12-09T22:05:27+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-vs-dune-part-three-marvel-film-winning-dunesday-battle-earns-staggering-35-times-as-much-as-timothee-chalamet-starrer-mcu-101797150517891.html": {
+      "at": "2026-12-13T09:28:34+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.hindustantimes.com/entertainment/hollywood/dune-part-three-first-reviews-denis-villeneuve-film-gets-lowest-rotten-tomatoes-score-critics-call-weakest-in-trilogy-timothee-chalamet-101796874419372.html": {
       "at": "2026-12-10T06:28:53+00:00",
@@ -21382,6 +21396,11 @@
     },
     "zero a d||https://fictionmachine.com/2026/12/08/review-zero-a-d-the-birth-of-christ-2026/": {
       "at": "2026-12-08T23:28:51+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "zero a d||https://filmthreat.com/reviews/zero-a-d-the-birth-of-christ/": {
+      "at": "2026-12-13T09:28:32+00:00",
       "status": "review",
       "verdict": "fresh"
     },
