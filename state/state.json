@@ -10282,6 +10282,16 @@
         "summary": "A dark, grounded, thriller-like nativity with strong performances from Mendelsohn and Cassel; recommended despite brutality, though not strongly.",
         "url": "https://filmthreat.com/reviews/zero-a-d-the-birth-of-christ/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-13T21:29:10+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Common Sense Media",
+        "rating": "",
+        "summary": "Visually arresting and thematically provocative despite uneven performances, tonal imbalance, and often gratuitous violence.",
+        "url": "https://www.commonsensemedia.org/movie-reviews/zero-ad-the-birth-of-christ",
+        "verdict": "fresh"
       }
     ]
   },
@@ -10810,6 +10820,14 @@
     },
     "artificial|2026|https://www.bostonglobe.com/2026/12/12/world/3-european-airlines-data-from-customers-compromised/": {
       "at": "2026-12-12T13:29:02+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.bostonglobe.com/2026/12/13/business/scammers-ai-holiday-shopping/": {
+      "at": "2026-12-13T21:29:06+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.bostonglobe.com/2026/12/13/world/trump-is-expected-push-xi-detained-us-scholars-us-arrests-chinese-scientists/": {
+      "at": "2026-12-13T21:29:04+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.cbr.com/10-anime-with-overpowered-tech-that-makes-superpowers-obsolete/": {
@@ -21661,9 +21679,18 @@
       "at": "2026-12-11T19:28:45+00:00",
       "status": "not_review"
     },
+    "zero a d||https://www.commonsensemedia.org/movie-reviews/zero-ad-the-birth-of-christ": {
+      "at": "2026-12-13T21:29:10+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "zero a d||https://www.filmink.com.au/reviews/zero-a-d-the-birth-of-christ/": {
       "at": "2026-12-07T21:29:04+00:00",
       "status": "duplicate"
+    },
+    "zero a d||https://www.hindustantimes.com/entertainment/hollywood/biblical-drama-zero-a-d-topples-hunger-games-prequel-at-n-america-box-office-101797197075881.html": {
+      "at": "2026-12-13T21:29:08+00:00",
+      "status": "not_review"
     },
     "zero a d||https://www.hollywoodintoto.com/zero-a-d-box-office-hunger-games-prequel/": {
       "at": "2026-12-12T19:29:03+00:00",
