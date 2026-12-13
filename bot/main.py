@@ -162,7 +162,7 @@ def run() -> int:
             for page in movie.review_pages:
                 try:
                     candidates.extend(review_page_candidates(http, movie, page))
-                except httpx.HTTPError as exc:
+                except Exception as exc:  # one bad page must not stop the whole run
                     errors += 1
                     log.warning("could not read review page %s: %s", page, exc)
             for url in movie.review_urls:

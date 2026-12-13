@@ -7,6 +7,7 @@ title or summary mentions one of the watched movies.
 
 from __future__ import annotations
 
+import http.cookiejar
 import logging
 import re
 import time
@@ -88,7 +89,11 @@ def mentions(movie: Movie, text: str) -> bool:
 
 
 def make_client() -> httpx.Client:
+    # Keep no cookies: the bot never needs them, and a site that sets a cookie with
+    # non-ASCII text makes every later request to it crash (2026-12-13).
+    no_cookies = http.cookiejar.CookieJar(http.cookiejar.DefaultCookiePolicy(allowed_domains=[]))
     return httpx.Client(
+        cookies=no_cookies,
         headers={"User-Agent": USER_AGENT, "Accept-Language": "en-US,en;q=0.8"},
         timeout=TIMEOUT,
         follow_redirects=True,
