@@ -11428,6 +11428,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://deadline.com/2026/12/box-office-global-doomsday-dune-3-hunger-games-1237249142/": {
+      "at": "2026-12-13T19:28:33+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/": {
       "at": "2026-12-11T18:28:45+00:00",
       "status": "not_review"
@@ -11926,8 +11930,16 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://screenrant.com/avengers-doomsday-dune-part-3-box-office-international-presales-record/": {
+      "at": "2026-12-13T19:28:35+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://screenrant.com/avengers-doomsday-dynamic-ticket-pricing-dune-part-3-comparison-box-office/": {
       "at": "2026-12-11T17:28:57+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://screenrant.com/avengers-doomsday-vs-dune-part-three-which-movie-watch-first/": {
+      "at": "2026-12-13T19:28:38+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://screenrant.com/db/movie/dune-part-three/": {
