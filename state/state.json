@@ -10262,6 +10262,16 @@
         "summary": "A dark, grounded, thriller-like nativity with strong performances from Mendelsohn and Cassel; recommended despite brutality, though not strongly.",
         "url": "https://filmthreat.com/reviews/zero-a-d-the-birth-of-christ/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-13T14:29:05+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "KSL",
+        "rating": "",
+        "summary": "Only the headline is available; it describes the film as a Bible story told like a fantasy epic, suggesting a mildly positive take.",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkxqMjl6ckhDYnFSaF9BN1IzYV9OcXYyMkhiVUZXcWo2NUQ1WFBMTF9Ha1dQTWl4V1lBOVBHR0hWUk9FQlZXWVZ5YjRidGtMdnlDLVlCd0Y2azNOQlhfSXJKeEhaMm1xS2x6UE5QMEVmR0dlN2NQUFFFMjVIZGdrbXpORzRTZWVFY0U3VS1xQURJY0gwTkwxdEVjdmYtLW9rOGRieWx4MFVaRjNBc3dQbGt3bw?oc=5",
+        "verdict": "fresh"
       }
     ]
   },
@@ -11340,6 +11350,10 @@
     },
     "dune part three|2026|https://boundingintocomics.com/movies/movie-news/robert-pattinson-on-playing-james-bond-i-dont-quite-understand-whats-happening-to-me-this-year": {
       "at": "2026-12-11T19:28:41+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://boundingintocomics.com/movies/movie-news/timothee-chalamet-to-play-hard-boiled-wwii-detective-as-universal-reportedly-wins-bidding-war-for-five-decembers": {
+      "at": "2026-12-13T14:29:02+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
@@ -21504,6 +21518,11 @@
     },
     "zero a d||https://news.google.com/rss/articles/CBMisgFBVV95cUxOaUpyVWFGM1RaX3EtaUhfeTRNNk4xZ3R6SWxZUGIxZ1FpcVFzTHREdW5JTnNwcHFJenA2XzdsanRsMEcxeThIZXJrOHl2X0Z6cTRJelhKZXRKajlqU095aXFNT3RxSGc2eEVZbVdtRnk3SjZJU3JDc2tweFY5aHNwTzFJWXRNT3FzZEtqVHE5S3EtMEcwSXk5SFphbjlxbDVjX0F6TzJreDNvdnpscTM5TE13?oc=5": {
       "at": "2026-12-01T20:55:50+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "zero a d||https://news.google.com/rss/articles/CBMiswFBVV95cUxNWkxqMjl6ckhDYnFSaF9BN1IzYV9OcXYyMkhiVUZXcWo2NUQ1WFBMTF9Ha1dQTWl4V1lBOVBHR0hWUk9FQlZXWVZ5YjRidGtMdnlDLVlCd0Y2azNOQlhfSXJKeEhaMm1xS2x6UE5QMEVmR0dlN2NQUFFFMjVIZGdrbXpORzRTZWVFY0U3VS1xQURJY0gwTkwxdEVjdmYtLW9rOGRieWx4MFVaRjNBc3dQbGt3bw?oc=5": {
+      "at": "2026-12-13T14:29:05+00:00",
       "status": "review",
       "verdict": "fresh"
     },
