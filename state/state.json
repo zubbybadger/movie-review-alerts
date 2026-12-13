@@ -1572,6 +1572,16 @@
         "summary": "Strong performances and stunning set pieces can't overcome a weak, rushed Paul arc and a messy, emotionally muted conclusion.",
         "url": "https://gizmodo.com/dune-part-three-is-a-muted-end-to-an-iconic-series-2000847523",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-13T16:29:11+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Mama's Geeky",
+        "rating": "",
+        "summary": "Headline praises Villeneuve for 'doing the impossible,' signaling a strongly positive take on the film.",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE92NEhtQU05em9kS2ZqQXFhYkROeHU0QVhxSzBKZWtOcHlLZnN4N1hRdEVlZ2FvTkFmanJNV0JqRloyRWZRTkllb1ZrbVRvX29aWHF0QlZvSVlWU3BucGV4VE9udGwtM005VGc?oc=5",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -11622,6 +11632,11 @@
       "at": "2026-12-07T19:37:35+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMiakFVX3lxTE92NEhtQU05em9kS2ZqQXFhYkROeHU0QVhxSzBKZWtOcHlLZnN4N1hRdEVlZ2FvTkFmanJNV0JqRloyRWZRTkllb1ZrbVRvX29aWHF0QlZvSVlWU3BucGV4VE9udGwtM005VGc?oc=5": {
+      "at": "2026-12-13T16:29:11+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMibEFVX3lxTE1NVTNqbGNPcXBUZFRfUDFnQlBsRWxmd3lObXhlRGpjVERhTXMtR3ZRVUx0emdOTHpBZHJKZEtVUk4wcEpHM2VmYzJMOWFSRTdQcnZTbmtpVU9DVmdQbUJVODRoc1V2LW5BZ2tJVQ?oc=5": {
       "at": "2026-12-07T19:37:24+00:00",
       "status": "not_review"
@@ -21401,6 +21416,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "zero a d||https://collider.com/zero-ad-sunrise-on-the-reaping-box-office-debut/": {
+      "at": "2026-12-13T16:29:07+00:00",
+      "status": "not_review"
+    },
     "zero a d||https://culturemixonline.com/review-zero-a-d-the-birth-of-christ-starring-deva-cassel-sam-worthington-ben-mendelsohn-gael-garcia-bernal-and-jim-caviezel/": {
       "at": "2026-12-07T23:28:49+00:00",
       "status": "review",
@@ -21528,6 +21547,10 @@
       "at": "2026-12-12T07:28:54+00:00",
       "status": "not_review"
     },
+    "zero a d||https://screenrant.com/domestic-box-office-chart-report-hunger-games-sunrise-on-the-reaping-zero-ad-the-birth-of-christ/": {
+      "at": "2026-12-13T16:29:09+00:00",
+      "status": "not_review"
+    },
     "zero a d||https://screenrant.com/jim-caviezel-zero-ad-birth-of-christ-king-herod-jesus-different-role/": {
       "at": "2026-12-06T15:28:42+00:00",
       "status": "not_review"
@@ -21572,6 +21595,10 @@
       "at": "2026-12-12T17:28:49+00:00",
       "status": "not_review"
     },
+    "zero a d||https://variety.com/2026/film/box-office/zero-ad-the-birth-of-christ-box-office-beats-hunger-games-sunrise-on-the-reaping-1236973381/": {
+      "at": "2026-12-13T16:29:02+00:00",
+      "status": "not_review"
+    },
     "zero a d||https://variety.com/2026/film/features/alejandro-monteverde-zero-ad-jesus-thriller-angel-studios-1236970678/": {
       "at": "2026-12-11T19:28:39+00:00",
       "status": "not_review"
@@ -21613,6 +21640,10 @@
     },
     "zero a d||https://www.hollywoodreporter.com/movies/movie-features/zero-ad-director-family-audiences-1236773371/": {
       "at": "2026-12-11T20:28:47+00:00",
+      "status": "not_review"
+    },
+    "zero a d||https://www.indiewire.com/news/box-office/box-office-zero-ad-birth-of-christ-beats-hunger-games-angel-studios-1235236132/": {
+      "at": "2026-12-13T16:29:05+00:00",
       "status": "not_review"
     },
     "zero a d||https://www.joblo.com/zero-ad-the-birth-of-christ-review/": {
