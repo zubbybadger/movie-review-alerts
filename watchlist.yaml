@@ -38,6 +38,7 @@ movies:
       - https://www.filmink.com.au/reviews/zero-a-d-the-birth-of-christ/
       - https://www.wordonfire.org/articles/zero-a-d-offers-a-distinctively-catholic-perspective/
       - https://catholicmom.com/articles/zero-a-d-the-birth-of-christ/
+      - https://www.commonsensemedia.org/movie-reviews/zero-ad-the-birth-of-christ
       - https://www.movieguide.org/reviews/zero-a-d-the-birth-of-christ.html
       - https://www.canberratimes.com.au/story/9404465/zero-ad-the-birth-of-christ-review-is-it-worth-seeing/
       - https://www.pluggedin.com/movie-reviews/zero-ad-the-birth-of-christ-2026/
@@ -428,3 +429,5 @@ sites:
   - https://news.google.com/rss/search?q=site:darnthatdave.substack.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:foreignpolicy.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:thelaglobe.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-13 by the daily sweep (Zero A.D. review from an unwatched outlet).
+  - https://news.google.com/rss/search?q=site:commonsensemedia.org&hl=en-US&gl=US&ceid=US:en
