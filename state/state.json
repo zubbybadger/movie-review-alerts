@@ -11104,6 +11104,10 @@
       "at": "2026-12-06T02:28:48+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.independent.co.uk/news/uk/home-news/judges-courts-ai-artificial-intelligence-self-representation-b3102517.html": {
+      "at": "2026-12-14T17:28:49+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.independent.co.uk/news/uk/politics/andy-burnham-ai-encryption-threat-anthropic-open-ai-b3096148.html": {
       "at": "2026-12-03T13:28:53+00:00",
       "status": "not_review"
@@ -12108,6 +12112,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://screenanarchy.com/2026/12/opening-this-week-la-gradiva-dune-part-three-vs-avengers-doomsday.html": {
+      "at": "2026-12-14T17:28:43+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://screencrush.com/dune-part-three-review/": {
       "at": "2026-12-09T22:29:07+00:00",
       "status": "review",
@@ -12680,6 +12688,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "dune part three|2026|https://www.polygon.com/avengers-doomsday-dune-3-box-office-record/": {
+      "at": "2026-12-14T17:28:40+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.polygon.com/dune-part-3-review/": {
       "at": "2026-12-09T22:04:27+00:00",
       "status": "review",
@@ -12851,6 +12863,10 @@
       "at": "2026-12-09T22:59:05+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.vulture.com/article/avengers-doomsday-dune-part-three-box-office-expectations.html": {
+      "at": "2026-12-14T17:28:45+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.vulture.com/article/dune-part-three-movie-review.html": {
       "at": "2026-12-09T22:28:54+00:00",
