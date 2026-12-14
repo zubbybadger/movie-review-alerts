@@ -540,6 +540,16 @@
         "summary": "Despite elegant direction and Borisov's credible performance, the shallow script, hollow characters and simplistic AI alarmism make it feel artificial.",
         "url": "https://www.cinefilia.blog/2026/12/artificial-2026-critica.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-14T00:28:45+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Algo M\u00e1s Que Cine",
+        "rating": "4.5/5",
+        "summary": "A biting black comedy with an extraordinary Garfield performance and a sharp critique of tech messiahs, despite a rushed third act.",
+        "url": "https://algomasquecine.com/artificial-cuando-los-nuevos-mesias-tecnologicos-juegan-a-ser-dioses/",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -10312,12 +10322,27 @@
         "summary": "Bold, visually striking dark Nativity take with a chilling Caviezel performance as Herod, despite Sam Worthington's bland turn.",
         "url": "https://cinemovie.tv/index.php/new-series-and-movie-reviews/zero-ad-birth-of-christ-review-jim-caviezel-king-herod",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-14T00:28:42+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Epoch Times",
+        "rating": "",
+        "summary": "Lethargic, oddly dark and tensionless, with bored actors and a campy, miscast Caviezel; prioritizes cinematography over storytelling.",
+        "url": "https://www.theepochtimes.com/bright/zero-a-d-the-birth-of-christ-angel-studios-needs-better-directors-6133527",
+        "verdict": "rotten"
       }
     ]
   },
   "seen": {
     "artificial|2026|http://www.shadowsonthewall.co.uk/26/artifici.htm": {
       "at": "2026-11-30T15:58:22+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://algomasquecine.com/artificial-cuando-los-nuevos-mesias-tecnologicos-juegan-a-ser-dioses/": {
+      "at": "2026-12-14T00:28:45+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -11789,6 +11814,10 @@
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMigAFBVV95cUxNSmpIeWQzSDdWbHVZNXh2R1FxOWN5eWlOQnktUzBwdC1BV215NDM5R2MzWXR5SFdqLXl2YkRSRFNjYmU4WjhjVjVyajlyeG55d09FTmZtSk5YRkhKdmVrY3RPaFJ2TWhUamk5ckp5Z2hjTmo4QU1uWU5XYmpreFJ1TQ?oc=5": {
       "at": "2026-12-07T20:29:16+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMiggFBVV95cUxOc2p5S0RqOEVqeXpLQnJKbk9acW45bkx0ZVEtZVQ3TzlhT2tDRjg4Z0I1Yk9SNWE2T2xXZzBXcFR1b1hRTzd5d093TTlKY1JPTDVSd0RzeWJkbVF2MEh4SGUtUjZqMElMZS1Hc3EzSWplQzBDN0V3S3I0dlFrOXJfMTh3?oc=5": {
+      "at": "2026-12-14T00:28:47+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMigwJBVV95cUxNOGxtZEVhQ0k0RVZITXhFWk9vY3J5bEIzeENPYUtUay1ydk9ucGwyYXU1d1RsdElpWk90ckU0ZTllTmxzLTdhbTdmeWdRVk9OOEI3TFRxSU9GQ0NnMHB4aGxaN2ZJMEJKU3VoeG9xMFg0Z1lNbUdUOGJ5QWwxNkxtNGtWcTlzRTFLcHp5MUp2SEMtODVYTjFZY09sc0Z2S2ZfNWRNLWFsQzltc3N3NWpaMHV5TV83TW03c2szTHdoaEk1S2NJSmZpMjBtT0d2RTI2M1RHM2dVdk1aWmRTcVpjTVhSd3dtZ0NZVllYb25zRGZXV0VTQUotRDEtRXNvZW9FbVhF?oc=5": {
@@ -21804,6 +21833,11 @@
     },
     "zero a d||https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster": {
       "at": "2026-12-02T20:44:14+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "zero a d||https://www.theepochtimes.com/bright/zero-a-d-the-birth-of-christ-angel-studios-needs-better-directors-6133527": {
+      "at": "2026-12-14T00:28:42+00:00",
       "status": "review",
       "verdict": "rotten"
     },
