@@ -1612,6 +1612,16 @@
         "summary": "Praised as a visually arresting, emotionally satisfying and admirably uncompromising conclusion to the trilogy.",
         "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE94dDR3akVoSFl2V0ZZZXNZTnY3bUoxUkNxWVFnaUlJdFcySDd4LUtzV0ozSWpIWTJSUzdsLVFWQmcwVzJSN0d4dWI5Tk5BTVNPNjc4NEQ3YTdZbWlOZldxZzRfQVlSSF9rOWZZUGRmSQ?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-14T06:28:52+00:00",
+        "confidence": "medium",
+        "critic": "Sebasti\u00e1n Zavala Kahn",
+        "outlet": "Me Gusta El Cine",
+        "rating": "",
+        "summary": "Messy, less epic and inferior to Part Two, but visually stunning, well-acted, and fascinating when it works.",
+        "url": "https://megustaelcine.com/critica-duna-parte-tres-fanatismo-galactico/?utm_source=rss&utm_medium=rss&utm_campaign=critica-duna-parte-tres-fanatismo-galactico",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -11620,6 +11630,15 @@
     "dune part three|2026|https://mashable.com/life/timothee-chalamet-gorpcore-pink-gucci-explained": {
       "at": "2026-12-07T19:37:04+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://megustaelcine.com/critica-duna-parte-tres-fanatismo-galactico/": {
+      "at": "2026-12-14T06:28:54+00:00",
+      "status": "duplicate"
+    },
+    "dune part three|2026|https://megustaelcine.com/critica-duna-parte-tres-fanatismo-galactico/?utm_source=rss&utm_medium=rss&utm_campaign=critica-duna-parte-tres-fanatismo-galactico": {
+      "at": "2026-12-14T06:28:52+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-12-07T20:29:21+00:00",
