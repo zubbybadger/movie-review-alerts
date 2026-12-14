@@ -1632,6 +1632,16 @@
         "summary": "Despite thrilling spectacle, the film is an unfathomable, shapeless mess, overstuffed with characters and plot that bury even its star cast.",
         "url": "https://www.latimes.com/entertainment-arts/awards/newsletter/2026-12-14/dune-part-three-oscars-analysis",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-14T21:28:56+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Rendy Reviews",
+        "rating": "",
+        "summary": "Headline calls the finale messy, trading the series' thematic ambition for blockbuster spectacle; only the headline was available.",
+        "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPNWMxVGk5N2FXME13M3h1S0hjb0dtaDdieW9SZGpqdE41akhrMTYwbEIzRUhHWmkydlVuOHg0dWt0NllUT2lkNVRSVjNqa213NXNwY3ZXTk9iYVJETUpnU0NwejMyX0NyN1h4N0JtNDBWVU0?oc=5",
+        "verdict": "rotten"
       }
     ],
     "ebenezer|2026": [
@@ -11092,6 +11102,10 @@
       "at": "2026-11-30T23:28:40+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.independent.co.uk/news/g20-donald-trump-andy-burnham-finland-russia-b3102608.html": {
+      "at": "2026-12-14T21:28:52+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.independent.co.uk/news/google-openai-anthropic-claude-b3096401.html": {
       "at": "2026-12-03T18:24:29+00:00",
       "status": "not_review"
@@ -11708,6 +11722,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://movieweb.com/avengers-doomsday-dune-3-box-office-record/": {
+      "at": "2026-12-14T21:28:55+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://movieweb.com/avengers-doomsday-dune-3-lego-set/": {
       "at": "2026-12-08T03:28:56+00:00",
       "status": "not_review"
@@ -11866,6 +11884,11 @@
       "at": "2026-12-10T02:29:03+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMic0FVX3lxTFBPNWMxVGk5N2FXME13M3h1S0hjb0dtaDdieW9SZGpqdE41akhrMTYwbEIzRUhHWmkydlVuOHg0dWt0NllUT2lkNVRSVjNqa213NXNwY3ZXTk9iYVJETUpnU0NwejMyX0NyN1h4N0JtNDBWVU0?oc=5": {
+      "at": "2026-12-14T21:28:56+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMickFVX3lxTFBFWGNqcXNIM24zWmpYd1dEcm40UWFjWFVoeXdxZmZDXzRkWVFPRnFnLTNwdXI4MTZKZnNwQlNabWEwNnZNdFYxNzBkOGRQMnpIWTNxbU9Ha0duUWZwSlpSWU9zWXNGRkU2UkhaVkp1NEMwUdIBd0FVX3lxTE1BX2dEY292ZUNOdmRBM3d6RW1INFFDZjNTcUNEMG5YcVYtMVNlbGQyOFFzYlRWd1N5OTh1YTY2MkZIb1Z5b1RxWmRua3FkUWYwRU9JckhvTTdZUTVGaFREdlRZaTZVaS0teWxZdVJPTnVBX3cxNjlv?oc=5": {
       "at": "2026-12-07T20:29:03+00:00",
