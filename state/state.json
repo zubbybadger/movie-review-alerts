@@ -1622,6 +1622,16 @@
         "summary": "Messy, less epic and inferior to Part Two, but visually stunning, well-acted, and fascinating when it works.",
         "url": "https://megustaelcine.com/critica-duna-parte-tres-fanatismo-galactico/?utm_source=rss&utm_medium=rss&utm_campaign=critica-duna-parte-tres-fanatismo-galactico",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-14T14:28:57+00:00",
+        "confidence": "medium",
+        "critic": "Glenn Whipp",
+        "outlet": "Los Angeles Times",
+        "rating": "",
+        "summary": "Despite thrilling spectacle, the film is an unfathomable, shapeless mess, overstuffed with characters and plot that bury even its star cast.",
+        "url": "https://www.latimes.com/entertainment-arts/awards/newsletter/2026-12-14/dune-part-three-oscars-analysis",
+        "verdict": "rotten"
       }
     ],
     "ebenezer|2026": [
@@ -12463,6 +12473,10 @@
       "at": "2026-12-10T11:28:50+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.gamesradar.com/entertainment/sci-fi-movies/dune-3s-leto-and-ghanima-stars-on-the-incredible-prospect-of-making-children-of-dune-and-god-emperor-of-dune/": {
+      "at": "2026-12-14T14:29:02+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.gamesradar.com/entertainment/sci-fi-movies/first-trailer-for-spaceballs-sequel-goes-beyond-star-wars-parody-with-a-dune-3-jab-and-delightfully-gross-avatar-joke/": {
       "at": "2026-12-09T21:28:50+00:00",
       "status": "not_review"
@@ -12567,6 +12581,11 @@
       "at": "2026-12-12T21:29:21+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.latimes.com/entertainment-arts/awards/newsletter/2026-12-14/dune-part-three-oscars-analysis": {
+      "at": "2026-12-14T14:28:57+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "dune part three|2026|https://www.latimes.com/entertainment-arts/awards/story/2026-12-07/2027-golden-globe-nominations-snubs-surprises-5-takeaways": {
       "at": "2026-12-07T19:36:42+00:00",
