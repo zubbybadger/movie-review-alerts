@@ -1672,6 +1672,16 @@
         "summary": "An impressive, emotionally affecting conclusion with strong performances and spectacle, though its crowded, convoluted screenplay and softened tragedy make it uneven.",
         "url": "https://www.indiatoday.in/movies/reviews/story/dune-part-three-review-timothee-chalamet-zendaya-denis-villeneuve-finale-3061460-2026-12-15",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-15T06:28:58+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Bollywood Hungama",
+        "rating": "3/5",
+        "summary": "Visually spectacular and ambitious with strong performances and technical craft, though hampered by uneven writing, rushed flashbacks and pacing issues.",
+        "url": "https://www.bollywoodhungama.com/movie/dune-part-three-english/critic-review/dune-part-three-english-movie-review/dune-part-three-is-a-visually-spectacular-cinematic-experience/",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -10781,6 +10791,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://spectrumculture.com/2026/12/14/straight-circle-review/": {
+      "at": "2026-12-15T06:28:55+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://thecinemagroup.co/2026/10/06/nyff-review-artificial-makes-sam-altman-cinemas-scariest-monster/": {
       "at": "2026-11-30T16:53:33+00:00",
       "status": "review",
@@ -12457,6 +12471,11 @@
     "dune part three|2026|https://www.bollywoodhungama.com/movie/dune-part-three-english/": {
       "at": "2026-12-09T22:05:35+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://www.bollywoodhungama.com/movie/dune-part-three-english/critic-review/dune-part-three-english-movie-review/dune-part-three-is-a-visually-spectacular-cinematic-experience/": {
+      "at": "2026-12-15T06:28:58+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://www.bollywoodhungama.com/news/bollywood/exclusive-after-avengers-doomsday-cbfc-passes-dune-part-three-with-zero-cuts-is-the-shortest-film-in-the-franchise/": {
       "at": "2026-12-14T11:28:59+00:00",
