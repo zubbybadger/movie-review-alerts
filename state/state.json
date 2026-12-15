@@ -1052,6 +1052,16 @@
         "summary": "Only the headline is available; it suggests a mixed take with dizzying highs and disappointing lows, so the lean is uncertain.",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcW00cG95MDEtS0o3b0FOMFB2eHQ2Yzltck9ZSWVCdDRIWDNyZU1zdk14dnRsQ3FoV0hhV3plVXZqc3RSYjFYZ19DVHdmQjhvSHJPSDJjNG1GVjRWWTFUV2xrTXlEWWlMRVNwdENnYWJmS2hPMjdsVTJBblRKYWFrZkhzTWpIN1JYbDFj?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-15T23:39:17+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The New York Times",
+        "rating": "",
+        "summary": "Only a snippet is available; calling it a long 'hodgepodge of collisions' suggests the critic leans negative on its overstuffed crossover chaos.",
+        "url": "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -13582,6 +13592,11 @@
       "at": "2026-12-15T13:40:00+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html": {
+      "at": "2026-12-15T23:39:17+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://www.original-cin.ca/posts/2026/12/15/avengers-doomsday-everybodys-back-some-for-the-first-time-in-this-universe-in-a-marvel-mash-for-the-ages": {
       "at": "2026-12-15T23:14:39+00:00",
       "status": "review",
@@ -13604,6 +13619,10 @@
       "at": "2026-12-15T23:04:16+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "avengers doomsday|2026|https://www.polygon.com/avengers-doomsday-reviews-rotten-tomatoes-score/": {
+      "at": "2026-12-15T23:39:15+00:00",
+      "status": "not_review"
     },
     "avengers doomsday|2026|https://www.polygon.com/avengers-doomsday-spoilers-russo-brothers-marvel/": {
       "at": "2026-12-15T13:39:21+00:00",
