@@ -1712,6 +1712,16 @@
         "summary": "A lavish spectacle with more action, strong performances and Zimmer's score, though less dramatic weight and less cohesive than earlier entries.",
         "url": "https://www.clarin.com/espectaculos/duna-parte-accion-igual-despliegue-visual-carga-dramatica_0_33PkwjtpX9.html",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-15T10:28:51+00:00",
+        "confidence": "medium",
+        "critic": "Abhimanyu Mathur",
+        "outlet": "Hindustan Times",
+        "rating": "2.5/5",
+        "summary": "Despite epic set pieces and fine performances, a disconnected love story, soulless visuals and a haphazard hero-to-villain arc leave the finale meandering.",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/dune-part-three-review-denis-villeneuve-brings-closure-to-paul-atreides-saga-but-fails-to-add-spice-to-bland-finale-timothee-chalamet-zendaya-101797327249439.html",
+        "verdict": "rotten"
       }
     ],
     "ebenezer|2026": [
@@ -11194,6 +11204,10 @@
       "at": "2026-12-07T03:29:05+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.independent.co.uk/bulletin/culture/gta-6-ai-daniel-vogel-b3102855.html": {
+      "at": "2026-12-15T10:28:47+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.independent.co.uk/news/andy-burnham-donald-trump-london-g20-manchester-b3094035.html": {
       "at": "2026-11-30T16:29:30+00:00",
       "status": "not_review"
@@ -11800,6 +11814,10 @@
       "at": "2026-12-12T10:29:03+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://mashable.com/entertainment/the-odyssey-4dx": {
+      "at": "2026-12-15T10:28:49+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://mashable.com/life/timothee-chalamet-gorpcore-pink-gucci-explained": {
       "at": "2026-12-07T19:37:04+00:00",
       "status": "not_review"
@@ -12100,6 +12118,10 @@
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMikgFBVV95cUxOSkV3c3VFSFNLQzM1SmFPM0dyaEdwZ0xOUHlheTlhWEpuWm9aS05ZdW5GSWxQZjBfR29mZFFyQzNHV0JvdkNWTmk1Vk01VURiRVEzYUNoenhLSWRZSUVPODVYaF9VUHFfMUJNRUhQLTU4QnltMTlFRndiMlV3ZDNfcEYwY09PbzVic3NOYVBZUlVYdw?oc=5": {
       "at": "2026-12-11T21:28:53+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMikgFBVV95cUxOamFVZ3JNNl9hSndPU1lRczZYeERja0hkVWNheXNsNkZXZEtLcEZLWVhDd3Z2ZlY0cEllZnExYW5Zd0pTVDNnQjFMdDVhbXZfQUJSZ21xWnh4VndtQm9MT2JJazZqbHJBZ0FOLUlQYUpTalpTdkRMMjlxMzdXRjNTVXJNYldRMjJPajNlUnI0ckkxUQ?oc=5": {
+      "at": "2026-12-15T10:28:56+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMikwFBVV95cUxOTGhNTTZFa0NEWFR1UHIzcVp4Vjh1ci01cmZjVUp3cEgyVGRORHFLM21ZOUJvaHNNRHBzSWMzX1ZlUVMyejJIbHc0ZXF5UVlkZWV3M1B4S0QyeFhRb1RwZUlVaHBZaVJJaG5aLU9MRFVzWE56Y1RKNlNpYmpGRFhnVGNETzZKVVl1M0pNTUhBOXVmUHM?oc=5": {
@@ -12753,6 +12775,11 @@
       "at": "2026-12-10T06:28:53+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.hindustantimes.com/entertainment/hollywood/dune-part-three-review-denis-villeneuve-brings-closure-to-paul-atreides-saga-but-fails-to-add-spice-to-bland-finale-timothee-chalamet-zendaya-101797327249439.html": {
+      "at": "2026-12-15T10:28:51+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "dune part three|2026|https://www.hindustantimes.com/htcity/cinema/zendaya-talks-about-prepping-and-performing-the-much-talked-about-worm-dance-sequence-for-dune-part-three-101797239334352.html": {
       "at": "2026-12-14T09:28:35+00:00",
       "status": "not_review"
@@ -12875,6 +12902,10 @@
     },
     "dune part three|2026|https://www.ndtv.com/entertainment/avengers-doomsday-vs-dune-3-box-office-marvel-film-takes-massive-lead-in-advance-bookings-12461034": {
       "at": "2026-12-14T13:28:45+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.ndtv.com/entertainment/avengers-doomsday-vs-dune-3-marvel-studios-president-kevin-feige-sees-a-barbenheimer-moment-12466578": {
+      "at": "2026-12-15T10:28:53+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.ndtv.com/entertainment/robert-pattinsons-scytale-the-shapeshifting-villain-of-dune-3-explained-12421507": {
