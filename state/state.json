@@ -1022,6 +1022,36 @@
         "summary": "Calls it the Royal Rumble of superhero films, crowded and chaotic for better and worse; only the headline is available, so the lean is uncertain.",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQnJhNnZQZVgyN0xRNmJZS3hLQWNDUG10MzJEcDRsV2Zpa1JCZUoxZnNVWWFDbjV3LWdiWTQ4SzZfa0Nla25IM0JZT2twWGt5U3cwSUxZR1BLYXcyb1JBV0lfYUx0WXlOMmdnLUJSUU1BUUhnOFRMbEUtLTdZbV9vdDlUZGxGbmtXakQtRmVFU1RmRlNGR2lnLUdEc21BUWVid0FkelhzSDc2WGhmOWY3NXV5N3dWRWZselVTcHU3N3NJTlk?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-15T23:28:59+00:00",
+        "confidence": "high",
+        "critic": "Diego Batlle",
+        "outlet": "Otros Cines",
+        "rating": "",
+        "summary": "A chaotic, derivative pile-up of superheroes lacking dramatic or narrative substance, leaving a feeling of excess and tedium despite some merits.",
+        "url": "https://www.otroscines.com/post/critica-de-avengers-doomsday-pelicula-de-anthony-y-joe-russo",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-15T23:29:01+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Vulture",
+        "rating": "",
+        "summary": "The critic calls it a nostalgia-driven admission of failure, with ugly action, no narrative build-up, an unwieldy cast and weak new characters.",
+        "url": "https://www.vulture.com/article/avengers-doomsday-movie-review.html",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-15T23:29:18+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Gizmodo",
+        "rating": "",
+        "summary": "Only the headline is available; it suggests a mixed take with dizzying highs and disappointing lows, so the lean is uncertain.",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcW00cG95MDEtS0o3b0FOMFB2eHQ2Yzltck9ZSWVCdDRIWDNyZU1zdk14dnRsQ3FoV0hhV3plVXZqc3RSYjFYZ19DVHdmQjhvSHJPSDJjNG1GVjRWWTFUV2xrTXlEWWlMRVNwdENnYWJmS2hPMjdsVTJBblRKYWFrZkhzTWpIN1JYbDFj?oc=5",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -12262,6 +12292,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "avengers doomsday|2026|https://collider.com/avengers-doomsday-rotten-tomatoes-score/": {
+      "at": "2026-12-15T23:29:04+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://collider.com/avengers-doomsday-x-men-winston-duke-rebecca-romijn-kathryn-newton/": {
       "at": "2026-12-15T19:29:11+00:00",
       "status": "not_review"
@@ -12603,6 +12637,15 @@
       "at": "2026-12-15T17:29:54+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcW00cG95MDEtS0o3b0FOMFB2eHQ2Yzltck9ZSWVCdDRIWDNyZU1zdk14dnRsQ3FoV0hhV3plVXZqc3RSYjFYZ19DVHdmQjhvSHJPSDJjNG1GVjRWWTFUV2xrTXlEWWlMRVNwdENnYWJmS2hPMjdsVTJBblRKYWFrZkhzTWpIN1JYbDFj?oc=5": {
+      "at": "2026-12-15T23:29:18+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMijAFBVV95cUxNc2RHdGlOeWhyLU1zdGlyRkY5ek03UFdLbjh1YXZNM0E2T21EYVlUcUlsUjE5eWVTUm5oYTZ4bXhNMU0tWGgzTVAxdzhEVVVWOC1NdWRLMndHWkZ0WUFlVDI5VUYyZ0hsWVBHWDNiUjh2ay1SY2RyeVBMaGtMWlVQR3phcndDN0tKcnNwVQ?oc=5": {
+      "at": "2026-12-15T23:29:13+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMijgFBVV95cUxNM082WmJ5Uy1GOFlpNEEwcGJMQ2xETnlHWmtSMG9PSTlGNXhFSnk1TDBkT25DUVpHZTN3cE51Q0RQT1ZsQl9xVE9IRkVkODVFSWhoVmJ1Y3FnYnRlUkZDbTdJNFR0QVlQeUFOSGstNHdKdFphWWpFZWFOVFByZHZDQkxrZ3Y3RWVBcHctXzNB?oc=5": {
       "at": "2026-12-15T20:30:13+00:00",
       "status": "not_review"
@@ -12673,6 +12716,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMilgFBVV95cUxPUk5yZzlnNVJtOGlTdXhKNV9DdE4zc216N2trRW9NUHJ6NVg3SzU2Y0d1SEhpRFFpcktMYTN3U1kzenZadmRGbVZhUS04ZXpCZVFlWlA5cUhoZlZObVBEbUQ1VWlRZEJMOVZlZXB3c1ZqY0JBVTZNZV9aN2xoQ3FGbkZpTVlBUUs2Z29ZeEdJTktETTZuS2c?oc=5": {
       "at": "2026-12-15T17:29:40+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMilgFBVV95cUxPYmJpeExuR3NxbjZBQlBKSnVINXdzcDh4blhmM3NabTg1cFhvZXNYT2lEbm5PQVVoTzA2a1ZYRWhjR2VPWG12VzNyTFBfOTM3UERxTTNmQ2tJYmpiQ2NvNW9GSktidHBWYjljSnlTSDB5cXhQVFdQNUJtejlPU0t0NWF6aE5MOWdnbzZUV1dDUi1mNlZKYXc?oc=5": {
+      "at": "2026-12-15T23:29:08+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMilwFBVV95cUxNb0ZGdlNJejR5X0pOVUlOdHlNX1ZqUlRWVUhaNDBUZXAyaWFIb2lEYVJaZ0pzM1F4MHFjVVZWR3pDNjVUN3dmcjU2YjNxc1JydDZYcjY3VXRMdUE3NXMwOUJJQy1lVnQ5RHNYOW4yX2VDZXBYMDF2S0hTVkotcWlkdm1qV080bzQ2a3dZOG5IMDdxemkzVzNr?oc=5": {
@@ -12980,6 +13027,10 @@
     },
     "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/dunesday-clash-dune-part-three-and-avengers-doomsday-to-overtake-barbenheimer-as-the-biggest-moviegoing-weekend-of-all-time/articleshow/136740513.cms": {
       "at": "2026-12-15T16:29:49+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/robert-downey-jr-honoured-with-hollywood-walk-of-fame-star-avengers-doomsday-co-stars-attend-ceremony-watch/articleshow/136773626.cms": {
+      "at": "2026-12-15T23:29:06+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://timesofindia.indiatimes.com/videos/entertainment/english/avengers-doomsday-official-trailer/videoshow/136157171.cms": {
@@ -13536,6 +13587,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "avengers doomsday|2026|https://www.otroscines.com/post/critica-de-avengers-doomsday-pelicula-de-anthony-y-joe-russo": {
+      "at": "2026-12-15T23:28:59+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://www.polygon.com/avengers-doomsday-first-reactions/": {
       "at": "2026-12-15T13:39:16+00:00",
       "status": "not_review"
@@ -13673,6 +13729,11 @@
     "avengers doomsday|2026|https://www.vulture.com/article/avengers-doomsday-hints-doctor-doom-credits-scenes.html": {
       "at": "2026-12-15T13:40:15+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.vulture.com/article/avengers-doomsday-movie-review.html": {
+      "at": "2026-12-15T23:29:01+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "avengers doomsday|2026|https://www.vulture.com/article/doomsday-speech-chris-hemsworth-thor.html": {
       "at": "2026-12-15T13:40:17+00:00",
