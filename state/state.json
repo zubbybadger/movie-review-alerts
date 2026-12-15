@@ -1702,6 +1702,16 @@
         "summary": "Visually impressive but boring, overloaded with dialogue and fragmented subplots, lacking the excitement of previous installments.",
         "url": "https://www.cinefilia.blog/2026/12/duna-parte-tres-2026-critica.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-15T09:28:34+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Clar\u00edn",
+        "rating": "Muy buena",
+        "summary": "A lavish spectacle with more action, strong performances and Zimmer's score, though less dramatic weight and less cohesive than earlier entries.",
+        "url": "https://www.clarin.com/espectaculos/duna-parte-accion-igual-despliegue-visual-carga-dramatica_0_33PkwjtpX9.html",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -12585,6 +12595,11 @@
       "at": "2026-12-15T07:40:18+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "dune part three|2026|https://www.clarin.com/espectaculos/duna-parte-accion-igual-despliegue-visual-carga-dramatica_0_33PkwjtpX9.html": {
+      "at": "2026-12-15T09:28:34+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://www.comingsoon.net/movies/features/2239680-dune-part-threes-lord-of-the-rings-dream-is-already-slipping-away": {
       "at": "2026-12-07T22:29:09+00:00",
