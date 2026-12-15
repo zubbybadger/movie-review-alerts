@@ -44,6 +44,8 @@ movies:
       - https://www.wordonfire.org/articles/zero-a-d-offers-a-distinctively-catholic-perspective/
       - https://catholicmom.com/articles/zero-a-d-the-birth-of-christ/
       - https://www.commonsensemedia.org/movie-reviews/zero-ad-the-birth-of-christ
+      - https://catholictimescolumbus.org/culture/zero-a-d-the-birth-of-christ-review-did-mary-know/
+      - https://deepestdream.com/zero-a-d-the-birth-of-christ-movie-review-sam-worthington-and-jim-caviezel-elevate-immersive-biblical-story/
       - https://www.movieguide.org/reviews/zero-a-d-the-birth-of-christ.html
       - https://www.canberratimes.com.au/story/9404465/zero-ad-the-birth-of-christ-review-is-it-worth-seeing/
       - https://www.pluggedin.com/movie-reviews/zero-ad-the-birth-of-christ-2026/
@@ -436,3 +438,6 @@ sites:
   - https://news.google.com/rss/search?q=site:thelaglobe.com&hl=en-US&gl=US&ceid=US:en
   # Added 2026-12-13 by the daily sweep (Zero A.D. review from an unwatched outlet).
   - https://news.google.com/rss/search?q=site:commonsensemedia.org&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-15 by the daily sweep (Zero A.D. reviews from unwatched outlets).
+  - https://news.google.com/rss/search?q=site:catholictimescolumbus.org&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:deepestdream.com&hl=en-US&gl=US&ceid=US:en
