@@ -10837,6 +10837,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://screenrant.com/best-independent-movies-2026-ranked/": {
+      "at": "2026-12-15T17:28:59+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://screenrant.com/isaac-asimov-i-robot-predicted-ai/": {
       "at": "2026-12-02T12:28:58+00:00",
       "status": "not_review"
@@ -11715,6 +11719,10 @@
       "at": "2026-12-15T14:31:01+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://collider.com/avengers-doomsday-black-panther-tenoch-huerta-wyatt-russell/": {
+      "at": "2026-12-15T17:28:57+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://consequence.net/2026/12/lego-fantastic-four-herbie-sale-lowest-price/": {
       "at": "2026-12-15T14:31:14+00:00",
       "status": "not_review"
@@ -11775,32 +11783,120 @@
       "at": "2026-12-15T16:29:44+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMi-AFBVV95cUxPT0pkZmZnMGpULXhoSXdhVU1oa0NUSFp5aTQ5TzB4UFMxaFIybkY1d0ZydUllNWpKc0F1SGRJMHN3d1FpUThXZi10Uk14TnA2N3JDTEliTFFpYll0QVJJYTFyMGlvamlaRl9uMVFoVUNoR1VOaGhKVENNdjZJWFYyaXo2d0doOTNPWE1YR2xPV1IwT0tiMEc1RWprbWE3eTdOWDF5c2VoUVV3bVhXc2RLZXlvTEkzelV6SDVGd1NMVDFMSjVYZnlZQldKVm1hVERKMEpDSVlGanVCUHRmR0xMYTJadlRXVHN0WHZMcGsxRE40UHFRd0Z5LQ?oc=5": {
+      "at": "2026-12-15T17:30:35+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOHlWUG15N2xSeU84NXNFdW9ONlZ2OTgwN2k2c1lCLWpwY1hvR21VdmlRdVBZMXdIWmpyUVFoZFJSa0ZhTEdLbDF6aWhycGxNamVPejhOQms3YnNoM0xTVFF5ZmlkRFRXOEZpbXFoQjh3cmJJX2NvajFPMF83eHBCbUJLUENvbVFXbjNHNHJtLV9OUHpHNkhrTUdmMzFQSDRGeGs0cU5pZjFFblpENkh0Qm5QaXR5czJTVkxVM1pnaGRLZ3V5OUoxNm83eHZ4T21SdG5BcFE0QVpJUQ?oc=5": {
+      "at": "2026-12-15T17:30:24+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OZ3RmNVAteFN3cENuV3luWlNXZHM0WG1SdjBKRUcwbkFPbWp4Mk85T2dTdjh5SVF1RlM2MmZaSVE4T1lWSVBkZDMwb29RSXQ2Y2NFYmpPRERnNDZKVUHSAWNBVV95cUxPMmxULWJXQmUwT2JUOXRPUzZjblQ0eVh3OGVTNHJwN1dvY2ZLN09VWDRTLU9NREREcWd0N3hKT3dGVHd6dmFrS3kzN1loSFVrQThYX2pyWndSdEdYTHhja3pRTTg?oc=5": {
+      "at": "2026-12-15T17:30:18+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVMFBxeGpHbjNtOWJhLUZEQ3EtaGdDSDhDbU5tbENZdjlJRXozeU5meElFdmNabmd6ekxES2twRnNEd3AwWkY3LWFFWFBMZGo0a08zNTFxR0Zlaks3ZEh3VlZ1Z9IBaEFVX3lxTE11Z1p3bjV3emdkV3hxQmJJRkVVR2FpTUxvd05iUXdFbHlLcVZTX3pJU3cwdWhwVHV6Q0xhRTFCdXV6dmQ5c2phZ2dnVHdJV29mY0x5ZThEQTlaSkpTYWJ5RGtwWmJsUmJH?oc=5": {
+      "at": "2026-12-15T17:30:16+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ZOGFTM1NQd1NNSHFVQUlTSzdqQnRDVXlMR1MtT3dmbDk5aEJsdkwzZERNRG16WEVNSFo1N0NfaHdtMWdDTFllQmU4YmlkRUdzSVRWYXdXM25DemhKTDVkR2ExTWNQQ2fSAWxBVV95cUxPUEhlWVk5OW9pWUE3THFzaGVGcjVHOHk2STRJRm10cWNUWHo5RmFiYTBuNlhMOWhBR3NXVVFzOXZ6T2xCWjY4d0s0eUc5b1lQX2RMci1vQWNlOWRWSHBxTF9zdWlSS3BFTFhTcDk?oc=5": {
+      "at": "2026-12-15T17:30:14+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KMW1TdWpNaThLQW50OVdCalBLVWpWQWxZQ1RxSTM5aW9ZbzZuR2FHX3dtS2lDN2NoMVk2U1FtUzN1d0pUVkwxamwzWS1kR3AwMHdTM0J0NE4xbG12XzhwYVZ1bWc1Q2vSAWxBVV95cUxQRTF1ZzZrRzF4dXQ1czAtM3Vuc2dQYlVFaTRmcXZkZ1J3UDFnU0p6VmNOM1NDTUNlWXYtdGRHVlFKelZKNTFNQlA0YTMtcjhySnVjMG5MTy1LUlBPN2g1Uk5sQTdBelZ6ZzVJcjU?oc=5": {
+      "at": "2026-12-15T17:30:12+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CUzdDY05EOXVIREpxX1AwNkxYcUtLdFk4VTA3clNhemR1ejhZQUp2ZzY5eS04TXc2SmoxWTU2SFU3MFVsME5uUkFqVllVQUJ1ZWs3bnFSV3phQmg2RDIyTGdnUUHSAWpBVV95cUxNZi0zS09nblZMd2xaTk1xLU9XVVR4WUcwZ1pLN3pITUVfTW1uTWNJT2VSeDVwd0dTaGE4NzlHWEhkcWFCUXlXUFV4RGw3RHUxR3o2bzV0ZzhwN2MzTkNiVTJ4VGFtc3ByMTh3?oc=5": {
+      "at": "2026-12-15T17:30:20+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiekFVX3lxTE94aHFhUDhEZmIyMGRVdDlHUXJ2QmJ5X0ttdGlSamJJaGczemdrN1hEVURDUzBOZXhqRng3Y2FzdmhkOG9xbUZxSUl2bWxwcjh5Y2ViWU1GUktBVGdzWGd2OWIyX0hHOWVYbDFfYVpKUjF4LXIydnN4UGZ3?oc=5": {
       "at": "2026-12-15T15:30:13+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWdBRVJldkNPOXliWklfZzhpajhpTE5pR1BtVjA3aFY5aWw5NEFCdGhKTVdXS3VaM2FIMHNLSl9zQTl0UE92UVNpSDNCOW1reGZuTXNTQ1NVeDBYVXJsNjBWTGd0bXdPVWdJck1JYkhFUExnYXEyaWF4LVBpdkl5VzhVNA?oc=5": {
+      "at": "2026-12-15T17:30:40+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMihAFBVV95cUxQSVFSczVCN2ZtVFp3eU5ROFBvSl9XT0xfWGRyRzBEa09MM0RiazFveXo3cjE0MGhrOENTRXYxbXlGSUxWbGVhdk1LWlAxS04xZ25iSlFFdmhpVWI0czNKWjNJd3NMUmV3Z2RFbGNaRXNodlRIdXI2V294azFwMmgxNTF1OFE?oc=5": {
+      "at": "2026-12-15T17:30:38+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMihgFBVV95cUxPcjAzVzdvb1FZem1VUmVCaXhRSHA5YlpNWGhFd3h2aWE0THVLR2lxZGJldmN5bzZpdTNWLUVXQm9xb2p4UnJsRkxQSzlyeklkdUR3bzdmcHZRTE44Z0VPbWNvTHdtVGtjLTlwd1lIa3ZrRXFTdU85YlFXNmMxNjlvMmhvVzd1QQ?oc=5": {
       "at": "2026-12-15T15:30:15+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMihwFBVV95cUxOckhlVmVmWUtJcFZXdkNLaktPVlk0X3JXeTJNM2ZPUjhpUEpBazY1NW9meGJBendJeG4yVGZHZ01uSUU5MnZ5YmxrQUJVOW9lZHB4ZU9EbnJrSUstNjludlRYTmp5MzhmVGlOQzdKYmc5ZFJaT181ZmpMWTQxMTNZREtnT0FqS1k?oc=5": {
+      "at": "2026-12-15T17:30:09+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcm1tSXNOVkNTRWIyMFk0TkRwbEpmVFlRaUNoODBGN2xPY21nc0FTb3hCU3dsY3NRZy1XemlVSFRwSmVUc1ZTaldPclJFeG16VmdJa0hLZTRRLTA5cGszOXZjZmRxUlE4dFBPQXBEdjhIMjFSUmthMjZ1Yld5RTRvSzZBM3ZKMlFV?oc=5": {
+      "at": "2026-12-15T17:29:49+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiigFBVV95cUxNT0NUSFBlb0gxR1ZQTG8xa01Xc2IxZlRad0ZBRWhlTlhkX3RCeWxIMm5vVFo3eXVrWjNoVmxUR1FES3VMbFlIUWtVNnlUVkZjUmlheW04MGFHSkoxZnBwcnFrcGZKYXFaQTNKMTMwZUxhOVJGT3hUTG11SFd1R3d6NHI2TlA0d3hjZ0E?oc=5": {
       "at": "2026-12-15T15:30:27+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiiwFBVV95cUxPblZvNkU1UV9WMVozOC1OcXpwZ2dxLTNwa1dwRkN4aTNlTXVtNWxHbHNGdUpmM2puTGdpUTFwcFVIblpHUlkyVnVDSTY0RnpobUpHSnpOWjZvdFMtUUowRVdRYmM4a182M0hSbzhKTXNPeEZ5UjRnSUNhS1N6ZWNYS0NzTm5wZ3RqU3p3?oc=5": {
+      "at": "2026-12-15T17:29:54+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikgFBVV95cUxNNDMtaUdCVTVRMmNOY0hRaW9HZ3ZkZVpkb2hCdlB2RmhWLTFaVmZZcGJZWG9lTzgzal9sOG9ka2xnWnpjZ2pSTkhDekJ5elg0TkZvNU93eFpwbVV6YXJBeFFGcDZNZUh6TTdONjZtM3NFY2xjV2JkbTBGb1QwRHJXVUlSa3ExZjRfYUIxb3ItWGE5dw?oc=5": {
       "at": "2026-12-15T15:30:31+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikgFBVV95cUxOamFVZ3JNNl9hSndPU1lRczZYeERja0hkVWNheXNsNkZXZEtLcEZLWVhDd3Z2ZlY0cEllZnExYW5Zd0pTVDNnQjFMdDVhbXZfQUJSZ21xWnh4VndtQm9MT2JJazZqbHJBZ0FOLUlQYUpTalpTdkRMMjlxMzdXRjNTVXJNYldRMjJPajNlUnI0ckkxUQ?oc=5": {
+      "at": "2026-12-15T17:29:36+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikgFBVV95cUxQQjRyb3pjOG1KaWNvWm9zMW1qclJUcUpuNkt6eGIwNXhQQThLRkpTOEFMNHBaM0ZVMWpFb0ZqN0x6aUU0cWNMRlFFUjAwVVVYT0Q1djFvd3p4U05UYmNaT1ZLQ2o0UkV0anhGWHFzUlNNUnB5ZS0yYTg5S25xVzBpZV9RbWpmZTM4Q05KV0Y2Tnpndw?oc=5": {
+      "at": "2026-12-15T17:30:01+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikwFBVV95cUxOclRROFRTd3FiOFpDNTYxQXJuUlZLMFVlZUg1VW5LVHZyejRDcFR3ZnQteTZ4emJSRmVWeVRQMmM0dmxRRjNxeVBydHAyN1hhQlBmMGpjamtNMVV1RUJYc08wNXV3UThLUHp3S0NQR0haWEJSSHE3UkVuYi1SMG45anJyYkNDbXplV0pHUnBoVlpJUzg?oc=5": {
       "at": "2026-12-15T15:30:24+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMilgFBVV95cUxNU1hJeHhnNzRwWGx3MUplTHMtZkoyaTBLdmRPNy0zQWRvTXVOV3VjeEg5UlZRUk9QeVJkUkpKRFlsWXYwVmhKZUh3S2pkQzhkV2xJdjU3dE9lZG43RzBjU3JDTnlqRTZtOWR2S2hueUx5YTNraE9qUzVrTHlSLXc0T2l2N2hTNmJhbUE1SGJLcGJKWlNsS0E?oc=5": {
+      "at": "2026-12-15T17:30:05+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMilgFBVV95cUxPUk5yZzlnNVJtOGlTdXhKNV9DdE4zc216N2trRW9NUHJ6NVg3SzU2Y0d1SEhpRFFpcktMYTN3U1kzenZadmRGbVZhUS04ZXpCZVFlWlA5cUhoZlZObVBEbUQ1VWlRZEJMOVZlZXB3c1ZqY0JBVTZNZV9aN2xoQ3FGbkZpTVlBUUs2Z29ZeEdJTktETTZuS2c?oc=5": {
+      "at": "2026-12-15T17:29:40+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMilwFBVV95cUxNb0ZGdlNJejR5X0pOVUlOdHlNX1ZqUlRWVUhaNDBUZXAyaWFIb2lEYVJaZ0pzM1F4MHFjVVZWR3pDNjVUN3dmcjU2YjNxc1JydDZYcjY3VXRMdUE3NXMwOUJJQy1lVnQ5RHNYOW4yX2VDZXBYMDF2S0hTVkotcWlkdm1qV080bzQ2a3dZOG5IMDdxemkzVzNr?oc=5": {
+      "at": "2026-12-15T17:29:41+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMimgFBVV95cUxQc2ZOUWNHOXdCZUVKZWRDU1ZRLVBadzhwUzVaTDNXb2pqR3FRX1BuWlVFVHZkQkxveHNEZ1NiZUhEZndaclBucGhWdmdiMEhzTmNhUDZIRnJWNURiUlZKMTNPX25fdDRKOUlQNmtfX0lrdWtCZ1BCZlprNGxjZWVnOUxZTG9CemNHa3FMNXQ1WC1admxyNEFsRHVR?oc=5": {
+      "at": "2026-12-15T17:29:46+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMimwFBVV95cUxPZDZmRTRldHlWRDE3S1paQjBRVFd4QVh6QV9EeTRpWXNsaFFyR3o0cGt5Vm11R3c0Z09PaGR1NEE1ODQyY3liQ1dsSVAxbWhFNklpdjNuZEFqM3REVkNIOG9haVlKU0EzNUVkNk1FZnhjejVRQzRqM2I2bzMtZVRDdlBaN1JYbkFZa0RYTlpCc19FOVNlbnU5RXJyVQ?oc=5": {
       "at": "2026-12-15T15:30:29+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMimwFBVV95cUxQR3h2OTdmRlRhM0V6U0NyVldPTEZZLWdRSFhxc2dwS1ktcHg2Q3U4cGowZU1PVWpyaDBuYnMtXzdPSWhFUHN4bUFpM2FscXpWU0Q4MW82aDJpTjM1djVBeTZrRUpGMFNlX1ZqT0hlSTk0NEN5ellYamdjWGNOODQyZFhsc0FZLUFRbWEtZ1FjOXBCMGg3cWtpbWcyZw?oc=5": {
+      "at": "2026-12-15T17:30:03+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMinAFBVV95cUxOelF5a2hwX2lTQW5pcXdrWDJFenZKOGtLYzRQbHNYM3FudkVla0JESnZ5dkN1VDhBY2FFdjFMdlRtUjNJalRjWGE0blhoRFNwTGFUZnE2blM2RWE5NlB1RFltU21ZSUVDcUFFVEh3YWZOS3d2OFEyanlkZjloVENmYklUTFdudjRTVERrUzE3aEwyNm4wNFFXa3Y1bV8?oc=5": {
       "at": "2026-12-15T15:30:44+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMingFBVV95cUxQREl3NTFYUlFMeTE3SXBNN1JQTHhqeHBIaWJBTVBTelktS1NhWHNfWUdVS2o4NlRjU2kzV1paRXowSnkyVVVJNTZpTElCU2RvdEhsdHFmcFFfTHdobXJwbUdhUzlpZThlZzdnYUtVMHlNTHNxTER3X1hScHpJVUszSE16ZlVEWFE4WE9tUm9EZFJCcVRvdUhZQ2w3azFJQQ?oc=5": {
+      "at": "2026-12-15T17:29:58+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiowFBVV95cUxORnJwVDIyb0JoZlh6YzRXdW5UQml6WEROTGtUMFBQUVRycnZsVVhfdDEzWlFkc2g2V0M3Zmg5Z2hKNEJRMU53dldvWC1TbnR0akkzcTFKVlZtNHJvWkFNSF9iaC1QRUxlNDFrSzhuTEYzUkE2emNCVEhvR0R4ZjZBLVMwc004STF6RE03UnpxZk83WUJXR1I1Z01iQTlYV3RIRG1N?oc=5": {
+      "at": "2026-12-15T17:30:22+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiowFBVV95cUxQWjNqanhRUzhMazcyZkVCb1h5ZC1meEsybVZ1LWE2d1d5czVVckZYUUQwVFBuVXBzNzI4eVRSWHlIYjhOVjNPcGVjSXBNQzR0YkJMV3RTaTh6Ni1reVBSQ1JhbFB6WTlEN0F6SFVpVnI5R3picGV0Q1B5UEMzakRuRVl2OGNueVI2QUpTTkN0ekpLMm1KV1JnbDhKanRCN3lVN0pR?oc=5": {
+      "at": "2026-12-15T17:29:38+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMipAFBVV95cUxPVlo1OGd4TndXcWg1M3BjUF9EWGxKdnlwWDFrZ1Q0OXVTVXluQTFlQlBZU2IwMlNFaENvRWxhejkwSVdHdHdJMFhPc2dpTHBrd0VkZ0xabXVPUDNzZmhrMHJTTkFUYV9IZERTMGpjYmtOZWlhV0IyZmZ1ejl0MzJ4SmJkVHdBTlQ1RTExTnd0cFNJNHhFUTNnQ2xNRmdBeHV6MENfdw?oc=5": {
@@ -11829,6 +11925,18 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMisAFBVV95cUxPNG54b19hUW9tMW1menNTQVBhS1A3ZHZoOGNHNm9MRjYzYVNGT3JJZzExc1lJQUVvbnBnOHVyOFVJUU5NSVBNX3VtLUpXTHB1a1RYWk9nODAtaGU2a0JvVjNCVFJIMDF2YU9ORTBGX0Jwd2VDNzBUbkxfaVl2a2hMejU5bVJUdnlKdEp0WWdjR1IzODBDemM3akJzdXg4X0hyaldycHF3U05ybzFiY1NZdQ?oc=5": {
       "at": "2026-12-15T15:30:33+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX29ueUlDR01fa2NCTmpUQnB6OElVQjRaU0hUMmxVSVNqQXRQdlBtME1idmNUZ0lBR1hSbVpnNWt3NFBfYWNWdHY0bVAxTWh2YXZkQTd6UzhHbXdrRmlQYnN6anZ2UWtXb3VLM2F4SXpBajZJMjJsRGtvZHV3aUFZeFp0Rk1YQkJsOUdvMWlDdmFpaHVDZXl2M29pcHVmRWdrRVRhTUVrQnpRaEM0T2ZlTE1TV2VrTXNrcXpVZ1AyemI?oc=5": {
+      "at": "2026-12-15T17:30:29+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdE0wdkRMUTBnV3UxVHFGTXlkUUx3VmZ4NHdLbktvQ1Y1OWttR0lZRkp6MHNSemdrYWpsRnFESWFHVGtVOFlwRUNjZDlfNDRNSW5TZ2pfT1lhMmctVlRPY25DSzRGNWFCX09QQlBiX29wUVlaMlZsN0t0UlRrMU9EU1FJdGtaQkJfVmt5a3BVaGlIVGJZY244ZkZMLTF5YWZvNFdxU0tMaW1xLUhsc3doWE4zdGhWYjdQZkRITGRsRjFQdw?oc=5": {
+      "at": "2026-12-15T17:30:31+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMizgFBVV95cUxQX3AyeHZ2M1FVTkNYWXRMLXZpckVWY2Z3LXFBc0NaWTV4V3Y0VWxteWp2TVotR09aMGo0QTJGVmNkWkhqQU1jYkRFbVdvd0hGaWJoWGdPTzNTME9JYzBtQm45OHJMU1NFcE1wWEt5Q0VGWUVlaG5wOF85NlR5SzhUa0hnT2VyNnE2QXozZ05KU0lBczdGZUJheUFMem0ycDhzRldiNWMxcVg4ZUNjcTVNU2lGTkRvQWtHWlFaemprR0JnV1p6WE0zRTRoMzZqZw?oc=5": {
+      "at": "2026-12-15T17:30:32+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://screenanarchy.com/2026/12/opening-this-week-la-gradiva-dune-part-three-vs-avengers-doomsday.html": {
@@ -11951,8 +12059,60 @@
       "at": "2026-12-15T13:40:22+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/movie/avengers-doomsday-english/": {
+      "at": "2026-12-15T17:29:34+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/breaking-avengers-doomsday-passed-by-cbfc-with-zero-cuts-longer-than-avengers-infinity-war-by-just-37-seconds-after-salman-khans-maatrubhumi-cbfc-chairman-himself-signs-the-censor-certi/": {
+      "at": "2026-12-15T17:29:25+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/breaking-shah-rukh-khan-starrer-king-on-track-to-release-on-december-24-trailer-to-release-on-december-15/": {
+      "at": "2026-12-15T17:29:10+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/exclusive-after-avengers-doomsday-cbfc-passes-dune-part-three-with-zero-cuts-is-the-shortest-film-in-the-franchise/": {
+      "at": "2026-12-15T17:29:12+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/exclusive-akshay-kumar-and-vipul-amrutlal-shahs-samuk-first-look-to-be-shown-with-avengers-doomsday/": {
+      "at": "2026-12-15T17:29:05+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/king-trailer-out-shah-rukh-khan-and-suhana-khan-lead-an-action-packed-showdown-against-bald-anil-kapoor-abhishek-bachchan-makes-a-menacing-appearance/": {
+      "at": "2026-12-15T17:29:07+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/revealed-king-trailer-not-attached-to-the-prints-of-avengers-doomsday-cinemas-expected-to-play-the-trailer-of-shah-rukh-khan-starrer-before-the-marvel-epic/": {
+      "at": "2026-12-15T17:29:08+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/scoop-shah-rukh-khan-pulls-off-a-masterstroke-ahead-of-king-release-to-host-a-grand-party-for-all-india-exhibitors-and-distributors/": {
+      "at": "2026-12-15T17:29:17+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/shah-rukh-khan-goes-all-out-for-king-personally-meets-overseas-distributors-in-dubai-distributors-promise-the-best-possible-release-for-his-christmas-biggie-amid-avengers-doomsday-competition/": {
+      "at": "2026-12-15T17:29:20+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/features/avengers-doomsday-craze-leaves-dune-part-three-with-a-raw-deal-gets-227-paid-preview-shows-just-258-shows-on-opening-day-but-a-whopping-1637-shows-on-day-2-hindi-version-release-directly-on-dec/": {
+      "at": "2026-12-15T17:29:31+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/features/kevin-feige-calls-s-s-rajamoulis-rrr-mind-blowing-says-making-a-film-like-it-is-aspirational-for-marvel-studios/": {
+      "at": "2026-12-15T17:29:32+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.bostonglobe.com/2026/12/14/arts/dune-avengers-doomsday-opening-weekend/": {
       "at": "2026-12-15T14:30:08+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.cbr.com/video/avengers-doomsday-evans-hemsworth-share-mcu-secrets/": {
+      "at": "2026-12-15T17:29:02+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.cbr.com/video/avengers-doomsday-the-russos-explain-doom-s-horror/": {
+      "at": "2026-12-15T17:29:01+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.clarin.com/espectaculos/pelea-fin-ano-avengers-doomsday-vs-duna-parte-3_0_Ayw3KOkv0y.html": {
