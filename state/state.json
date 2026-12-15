@@ -1062,6 +1062,36 @@
         "summary": "Only a snippet is available; calling it a long 'hodgepodge of collisions' suggests the critic leans negative on its overstuffed crossover chaos.",
         "url": "https://www.nytimes.com/2026/12/15/movies/avengers-doomsday-review.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-15T23:48:39+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "TheWrap",
+        "rating": "",
+        "summary": "Only the headline is available; it frames the film as a corrective apology for the multiverse saga, suggesting a critical lean.",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ0NReElwTkc5aHhTMGw2RmRlM1UxUnk4RTdPZWoyRVdwckRLYm4wZG5SemJsMmhIREsyelNoekJnd2xwUW03M0RGejlEVmpxMklKX0YtY2RyVy0zeHVsWTZVRjA4N1FqU2ROWUR5TGtTbFJpWU9FLUdQQ1hPN3llYW10RlZ1ZWd5YkNNajVYejdidmRo?oc=5",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-15T23:48:43+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The Jam Report",
+        "rating": "",
+        "summary": "Uneven blockbuster, but it delivers enough crowd-pleasing entertainment to satisfy Marvel fans.",
+        "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNcUE3Zkdza29kMmRrcTNIZm1UVnBENGtZZGhLNTdZTmpzZ1JOOGZmeVZtcm54V001blMzUXUxbTI5eE1ELWNRdjVOWmljZXZ6S2psTEhYMVJEem1NSHlZYkp4cUhUSmJzMDRERHhCTmxEUEdWdHZ5YzhoYkJmTUlrbElTclM0QU5xZzgwSVNydTU3dTE0RlFQbmFhdmdlVmRTTVZSYWEteDVOdEN2UGdNQ3N4VUd4SF9Ib0pNMVg1TXlyMk5pSXBKZXNmRHVQeDJVdGhUQnFXMlJrYTZlTTkwVWJfWDRCNGtxU0RGZ1BleUVVNmpaUDhyLVBYUG90ZXlxYlVRTjBtNA?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-15T23:48:44+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "AwardsWatch",
+        "rating": "B-",
+        "summary": "Despite weightless stakes and recycled Endgame beats, the critic finds it a fabulously entertaining spectacle with thrilling action and a breathtaking climax.",
+        "url": "https://awardswatch.com/avengers-doomsday-review-39-is-the-new-29-as-the-day-of-reckoning-still-seems-far-away-for-the-aging-superhero-franchise-b/",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -12260,6 +12290,11 @@
       "at": "2026-12-15T15:29:34+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://awardswatch.com/avengers-doomsday-review-39-is-the-new-29-as-the-day-of-reckoning-still-seems-far-away-for-the-aging-superhero-franchise-b/": {
+      "at": "2026-12-15T23:48:44+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://boundingintocomics.com/movies/movie-news/avengers-doomsday-casts-kai-cenat-stream-draws-backlash-with-kai-telling-them-to-shut-the-fk-up": {
       "at": "2026-12-15T13:39:10+00:00",
       "status": "not_review"
@@ -12431,6 +12466,10 @@
       "at": "2026-12-15T23:05:15+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-rotten-tomatoes/": {
+      "at": "2026-12-15T23:48:41+00:00",
+      "status": "not_review"
     },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-secret-wars-plans/": {
       "at": "2026-12-15T16:29:44+00:00",
@@ -12627,6 +12666,11 @@
       "at": "2026-12-15T18:30:40+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMihwJBVV95cUxNcUE3Zkdza29kMmRrcTNIZm1UVnBENGtZZGhLNTdZTmpzZ1JOOGZmeVZtcm54V001blMzUXUxbTI5eE1ELWNRdjVOWmljZXZ6S2psTEhYMVJEem1NSHlZYkp4cUhUSmJzMDRERHhCTmxEUEdWdHZ5YzhoYkJmTUlrbElTclM0QU5xZzgwSVNydTU3dTE0RlFQbmFhdmdlVmRTTVZSYWEteDVOdEN2UGdNQ3N4VUd4SF9Ib0pNMVg1TXlyMk5pSXBKZXNmRHVQeDJVdGhUQnFXMlJrYTZlTTkwVWJfWDRCNGtxU0RGZ1BleUVVNmpaUDhyLVBYUG90ZXlxYlVRTjBtNA?oc=5": {
+      "at": "2026-12-15T23:48:43+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiiAFBVV95cUxNNnA2ZjQzV094Sml0SWtnYWZVTWdBLXJEUjBOeVZSS0hQRDBEazFzOE9UdER5b2Zjdzh6VXFhdG92ZHphSTYzY2JFWWdpZ0RzRnpVQ3BMZTFxQnF0aEd3REtyN1FPcm5xckFNNDRFRXJQZTFybU5ja3M5Rk5xOUx3UG9oRHE4cjBx?oc=5": {
       "at": "2026-12-15T23:14:38+00:00",
       "status": "not_review"
@@ -12707,6 +12751,11 @@
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikwFBVV95cUxQbFdSengwdEctRzlHU3hmSFFtMEJscnBxZmJhS3BGVXlPOFpjZjZTaHJMbzZFVU9yMnJ0bEZ5VGJMbzhLTUVnanZ1NjhVNk5EOUxOVlQwRlZTTjlWdE0yYmgyUjM1N3pmQ3BjQ2x6ZVI3dXVUWGUyZ2NVWW5QSk1aU0tDUzdOcUVqeDdzVjBOTldnSkE?oc=5": {
       "at": "2026-12-15T18:31:04+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMilAFBVV95cUxOZ0NReElwTkc5aHhTMGw2RmRlM1UxUnk4RTdPZWoyRVdwckRLYm4wZG5SemJsMmhIREsyelNoekJnd2xwUW03M0RGejlEVmpxMklKX0YtY2RyVy0zeHVsWTZVRjA4N1FqU2ROWUR5TGtTbFJpWU9FLUdQQ1hPN3llYW10RlZ1ZWd5YkNNajVYejdidmRo?oc=5": {
+      "at": "2026-12-15T23:48:39+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMilAFBVV95cUxOc3pFaXIxdnhmcUhpdWgtcm9ONzlvV3pwM1FKcDh4WC15ZG1TMU1hVWxWVVNGcTFEU2hVX3Nia3lLV0lhMThuY0RVVTZ3U1pyczhheVdiR2NlVHZKRFRfa1JrMXVjQklHeXZ6ZnIxck1xR0ZGcVY2X2YwbWVkQTExcDZYWXU0VmRLbVZqM00zQV9zQ0Rp?oc=5": {
       "at": "2026-12-15T20:30:29+00:00",
@@ -13313,6 +13362,10 @@
     },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2246371-kathryn-newton-young-avengers-scarlet-witch-return": {
       "at": "2026-12-15T23:24:04+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2246403-avengers-doomsday-wakanda-doctor-doom-new-marvel-art": {
+      "at": "2026-12-15T23:48:37+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/reviews/2245326-avengers-doomsday-review-a-monumental-marvel-blockbuster": {
