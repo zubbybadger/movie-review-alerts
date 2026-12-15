@@ -560,6 +560,16 @@
         "summary": "Despite Garfield's magnetic performance, the film lacks an audience surrogate and drifts rudderless between irreverent biopic and message movie.",
         "url": "https://everymoviehasalesson.com/blog/2026/12/movie-review-artificial",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-15T07:40:22+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Miss Flicks",
+        "rating": "",
+        "summary": "Only the headline is available; the critic's opinion of Guadagnino's ChatGPT drama cannot be determined, so this verdict is a guess.",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wdDZKYXJPRlBZMXQ3UWxsLUJVVHhyZjlxT1hWbGlJVTdYcHlPYTZZYWhFV0RUSEZmRFRRV3k3cS1RaXA5VkE2b0ZkWFBoQzQ?oc=5",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -1682,6 +1692,16 @@
         "summary": "Visually spectacular and ambitious with strong performances and technical craft, though hampered by uneven writing, rushed flashbacks and pacing issues.",
         "url": "https://www.bollywoodhungama.com/movie/dune-part-three-english/critic-review/dune-part-three-english-movie-review/dune-part-three-is-a-visually-spectacular-cinematic-experience/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-15T07:40:18+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Cinefilia",
+        "rating": "5/10",
+        "summary": "Visually impressive but boring, overloaded with dialogue and fragmented subplots, lacking the excitement of previous installments.",
+        "url": "https://www.cinefilia.blog/2026/12/duna-parte-tres-2026-critica.html",
+        "verdict": "rotten"
       }
     ],
     "ebenezer|2026": [
@@ -10690,6 +10710,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wdDZKYXJPRlBZMXQ3UWxsLUJVVHhyZjlxT1hWbGlJVTdYcHlPYTZZYWhFV0RUSEZmRFRRV3k3cS1RaXA5VkE2b0ZkWFBoQzQ?oc=5": {
+      "at": "2026-12-15T07:40:22+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMiUkFVX3lxTE1DMzBXallaN21HS3lvejVYa01aMmFwbkVXQUJuX3h4MmtSRlFZVm92OFJubnVPMGM5RUw2Z3dSd0YwR0hVdDJDZUx3Y0Qtc241R3c?oc=5": {
       "at": "2026-12-11T21:28:56+00:00",
       "status": "review",
@@ -11165,6 +11190,10 @@
     },
     "artificial|2026|https://www.independent.co.uk/news/anthropic-claude-shares-chinese-san-francisco-b3094215.html": {
       "at": "2026-11-30T23:28:40+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.independent.co.uk/news/asian-oracle-hong-kong-shares-wall-street-b3102753.html": {
+      "at": "2026-12-15T07:40:21+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.independent.co.uk/news/g20-donald-trump-andy-burnham-finland-russia-b3102608.html": {
@@ -12025,6 +12054,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGFHRnY3QmhTajg4NUluMkhOR2xDT3RaVmRlZlVKNnpfQ0ZVbmFTRU5uZ3FTamVRd3FHT0lWT1VsOVg5VExnelNWWEloY1ZMRjhMc0JrZ09RMlNhRFg4dklnbUdqeEYyWi1ZZVZOV2lTUThTTVRSUzBSWVczM0ExZkJYMWNSQ28?oc=5": {
+      "at": "2026-12-15T07:40:26+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMihwFBVV95cUxPUnhpejNXVmdjeFd0cl8zWGRHQnJkMUluTFUtOXFZRkhfSm9CQlVHR3oxSWp1UjE2RW9NZjliNVhWaWs1R1A3b09tZDN6QVM3Z25scWxueWJEUXhWWkJFWDhVR0pJN3hIV1dkTkdQRVNRNUhIaWNfeEZMM085ckxWYmh2dFRlNzA?oc=5": {
       "at": "2026-12-12T21:28:59+00:00",
       "status": "not_review"
@@ -12535,6 +12568,11 @@
       "at": "2026-12-09T22:05:24+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.cinefilia.blog/2026/12/duna-parte-tres-2026-critica.html": {
+      "at": "2026-12-15T07:40:18+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "dune part three|2026|https://www.comingsoon.net/movies/features/2239680-dune-part-threes-lord-of-the-rings-dream-is-already-slipping-away": {
       "at": "2026-12-07T22:29:09+00:00",
