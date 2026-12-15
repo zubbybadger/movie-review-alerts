@@ -550,6 +550,16 @@
         "summary": "A biting black comedy with an extraordinary Garfield performance and a sharp critique of tech messiahs, despite a rushed third act.",
         "url": "https://algomasquecine.com/artificial-cuando-los-nuevos-mesias-tecnologicos-juegan-a-ser-dioses/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-15T05:29:09+00:00",
+        "confidence": "low",
+        "critic": "Don Shanahan",
+        "outlet": "Every Movie Has a Lesson",
+        "rating": "3/5",
+        "summary": "Despite Garfield's magnetic performance, the film lacks an audience surrogate and drifts rudderless between irreverent biopic and message movie.",
+        "url": "https://everymoviehasalesson.com/blog/2026/12/movie-review-artificial",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -1642,6 +1652,26 @@
         "summary": "Headline calls the finale messy, trading the series' thematic ambition for blockbuster spectacle; only the headline was available.",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBPNWMxVGk5N2FXME13M3h1S0hjb0dtaDdieW9SZGpqdE41akhrMTYwbEIzRUhHWmkydlVuOHg0dWt0NllUT2lkNVRSVjNqa213NXNwY3ZXTk9iYVJETUpnU0NwejMyX0NyN1h4N0JtNDBWVU0?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-15T05:29:07+00:00",
+        "confidence": "medium",
+        "critic": "Dennis Harvey",
+        "outlet": "48 Hills",
+        "rating": "",
+        "summary": "Sumptuously crafted and visually arresting, but the storytelling is incomprehensible, the characters are props, and the critic never cared.",
+        "url": "https://48hills.org/2026/12/screen-grabs-tune-in-turn-on-drop-out-watch-dune-3/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-15T05:29:20+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "India Today",
+        "rating": "",
+        "summary": "An impressive, emotionally affecting conclusion with strong performances and spectacle, though its crowded, convoluted screenplay and softened tragedy make it uneven.",
+        "url": "https://www.indiatoday.in/movies/reviews/story/dune-part-three-review-timothee-chalamet-zendaya-denis-villeneuve-finale-3061460-2026-12-15",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -10489,6 +10519,15 @@
       "at": "2026-11-30T15:58:01+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://everymoviehasalesson.com/blog/2026/12/movie-review-artificial": {
+      "at": "2026-12-15T05:29:09+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "artificial|2026|https://everymoviehasalesson.com/blog/tag/Artificial": {
+      "at": "2026-12-15T05:29:12+00:00",
+      "status": "duplicate"
+    },
     "artificial|2026|https://film-book.com/film-review-artificial-2026-an-oscar-contender-that-packs-a-wallop-yet-also-leaves-a-sour-taste-behind/": {
       "at": "2026-11-30T16:54:10+00:00",
       "status": "review",
@@ -10566,6 +10605,10 @@
     },
     "artificial|2026|https://indianexpress.com/article/technology/artificial-intelligence/meet-skydive-openai-ai-agent-explained-11005976/": {
       "at": "2026-12-15T03:28:55+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://indianexpress.com/article/technology/artificial-intelligence/the-deepening-challenges-facing-ai-data-centre-companies-11006105/": {
+      "at": "2026-12-15T05:29:23+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://indianexpress.com/section/technology/artificial-intelligence/": {
@@ -11495,6 +11538,11 @@
       "at": "2026-12-12T16:29:00+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://48hills.org/2026/12/screen-grabs-tune-in-turn-on-drop-out-watch-dune-3/": {
+      "at": "2026-12-15T05:29:07+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "dune part three|2026|https://amovieguy.com/2026/12/dune-part-three/": {
       "at": "2026-12-10T22:29:02+00:00",
@@ -12674,6 +12722,11 @@
     "dune part three|2026|https://www.independent.co.uk/news/denis-villeneuve-popcorn-imax-new-york-knoxville-b3102578.html": {
       "at": "2026-12-14T18:28:41+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://www.indiatoday.in/movies/reviews/story/dune-part-three-review-timothee-chalamet-zendaya-denis-villeneuve-finale-3061460-2026-12-15": {
+      "at": "2026-12-15T05:29:20+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://www.indiewire.com/awards/consider-this/dune-part-three-oscar-predictions-denis-villeneuve-zendaya-1235235556/": {
       "at": "2026-12-10T22:28:59+00:00",
