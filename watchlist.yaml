@@ -31,30 +31,6 @@ movies:
       - https://ratingsgamemusic.com/2026/12/09/dune-part-three-is-masterful-until-it-isnt-movie-review/
       - https://thephrasemaker.com/2026/12/09/dune-part-three-movie-review/
       - https://gizmodo.com/dune-part-three-is-a-muted-end-to-an-iconic-series-2000847523
-  - title: "Zero A.D."
-    also_known_as: ["Zero A.D.: The Birth of Christ", "Zero AD: The Birth of Christ", "Zero AD", "Zero A. D."]
-    review_urls:
-      - https://behindthelensonline.net/site/reviews/movies/zero-a-d-the-birth-of-christ-review/
-      - https://thelatinoslant.com/movie-tv-reviews/zero-ad-movie-review/
-      - https://thepeachreview.com/2026/11/20/the-suspenseful-zero-a-d-the-birth-of-christ-gives-jesus-birth-a-new-look/
-      - https://www.joblo.com/zero-ad-the-birth-of-christ-review/
-      - https://www.thedailybeast.com/obsessed/zero-ad-the-birth-of-christ-believers-deserve-better-than-this-disaster
-      - https://www.ncregister.com/features/zero-a-d-film-review
-      - https://www.filmink.com.au/reviews/zero-a-d-the-birth-of-christ/
-      - https://www.wordonfire.org/articles/zero-a-d-offers-a-distinctively-catholic-perspective/
-      - https://catholicmom.com/articles/zero-a-d-the-birth-of-christ/
-      - https://www.commonsensemedia.org/movie-reviews/zero-ad-the-birth-of-christ
-      - https://catholictimescolumbus.org/culture/zero-a-d-the-birth-of-christ-review-did-mary-know/
-      - https://deepestdream.com/zero-a-d-the-birth-of-christ-movie-review-sam-worthington-and-jim-caviezel-elevate-immersive-biblical-story/
-      - https://www.movieguide.org/reviews/zero-a-d-the-birth-of-christ.html
-      - https://www.canberratimes.com.au/story/9404465/zero-ad-the-birth-of-christ-review-is-it-worth-seeing/
-      - https://www.pluggedin.com/movie-reviews/zero-ad-the-birth-of-christ-2026/
-      - https://www.ksl.com/article/51651207/review-zero-ad-the-birth-of-christ-is-a-bible-story-told-like-a-fantasy-epic
-      - https://thefilmverdict.com/zero-a-d-the-birth-of-christ-film-review/
-      - https://thecollision.org/zero-a-d-the-birth-of-christ-christian-movie-review/
-      - https://flickdirect.com/movie-review/3432/zero-a-d-the-birth-of-christ/movie.ashx
-      - https://www.christianitytoday.com/2026/12/review-zero-a-d/
-      - https://www.cathstan.org/culture/movie-review-zero-a-d-the-birth-of-christ
   - title: "Artificial"
     year: 2026
     # review_pages: pages listing this movie's reviews; every outside link on them is checked.
@@ -438,6 +414,3 @@ sites:
   - https://news.google.com/rss/search?q=site:thelaglobe.com&hl=en-US&gl=US&ceid=US:en
   # Added 2026-12-13 by the daily sweep (Zero A.D. review from an unwatched outlet).
   - https://news.google.com/rss/search?q=site:commonsensemedia.org&hl=en-US&gl=US&ceid=US:en
-  # Added 2026-12-15 by the daily sweep (Zero A.D. reviews from unwatched outlets).
-  - https://news.google.com/rss/search?q=site:catholictimescolumbus.org&hl=en-US&gl=US&ceid=US:en
-  - https://news.google.com/rss/search?q=site:deepestdream.com&hl=en-US&gl=US&ceid=US:en
