@@ -1722,6 +1722,16 @@
         "summary": "Despite epic set pieces and fine performances, a disconnected love story, soulless visuals and a haphazard hero-to-villain arc leave the finale meandering.",
         "url": "https://www.hindustantimes.com/entertainment/hollywood/dune-part-three-review-denis-villeneuve-brings-closure-to-paul-atreides-saga-but-fails-to-add-spice-to-bland-finale-timothee-chalamet-zendaya-101797327249439.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-15T11:29:16+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Times of India",
+        "rating": "",
+        "summary": "Dazzling visuals, Zimmer's score and Pattinson's performance make it a big-screen must, despite a dense, verbose, sluggish narrative.",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/movie-reviews/dune-part-three/movie-review/136756341.cms",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -10645,6 +10655,10 @@
       "at": "2026-12-08T03:28:59+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://indianexpress.com/article/technology/artificial-intelligence/apple-upgrades-siri-ai-and-safari-introduces-a-redesigned-health-app-11006797/": {
+      "at": "2026-12-15T11:29:19+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://indianexpress.com/article/technology/artificial-intelligence/dario-amodei-60-minutes-interview-dangerous-ai-china-highlights-11005232/": {
       "at": "2026-12-14T11:28:53+00:00",
       "status": "not_review"
@@ -11132,6 +11146,10 @@
     },
     "artificial|2026|https://www.deccanherald.com/technology/artificial-intelligence/meta-launches-compact-ai-gadget-muse-charm-4239063": {
       "at": "2026-12-02T11:29:16+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.deccanherald.com/technology/artificial-intelligence/openai-launches-agentic-ai-skydive-for-mac-computers-4254896": {
+      "at": "2026-12-15T11:29:21+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.deccanherald.com/technology/artificial-intelligence/pillowfort-google-launches-advanced-gen-ai-tool-to-build-2d-and-3d-games-4246266": {
@@ -11818,6 +11836,10 @@
       "at": "2026-12-15T10:28:49+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://mashable.com/life/kfc-dune-part-three-spice-thumper-giveaway-how-to-enter": {
+      "at": "2026-12-15T11:29:14+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://mashable.com/life/timothee-chalamet-gorpcore-pink-gucci-explained": {
       "at": "2026-12-07T19:37:04+00:00",
       "status": "not_review"
@@ -12016,6 +12038,10 @@
       "at": "2026-12-14T21:28:56+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMicEFVX3lxTE9GOU9hLVVqaWlUVVg0bFJOY05Cd3NDM0JxSy1pbHJPZFUtVkJBbVJZOVFKS2RCTTJTc3ZjX1NMNGFEYUg5MU1jRlZkaDZlMUhNXzBTR25IS2pfTngtR0hMWW5KYVdNV3RIMFEtdVRBYlA?oc=5": {
+      "at": "2026-12-15T11:29:22+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMickFVX3lxTFBFWGNqcXNIM24zWmpYd1dEcm40UWFjWFVoeXdxZmZDXzRkWVFPRnFnLTNwdXI4MTZKZnNwQlNabWEwNnZNdFYxNzBkOGRQMnpIWTNxbU9Ha0duUWZwSlpSWU9zWXNGRkU2UkhaVkp1NEMwUdIBd0FVX3lxTE1BX2dEY292ZUNOdmRBM3d6RW1INFFDZjNTcUNEMG5YcVYtMVNlbGQyOFFzYlRWd1N5OTh1YTY2MkZIb1Z5b1RxWmRua3FkUWYwRU9JckhvTTdZUTVGaFREdlRZaTZVaS0teWxZdVJPTnVBX3cxNjlv?oc=5": {
       "at": "2026-12-07T20:29:03+00:00",
@@ -12468,6 +12494,11 @@
     "dune part three|2026|https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/zendaya-recreates-lady-gagas-iconic-bad-romance-look-at-dune-part-three-london-premiere-actress-spotted-leaving-event-with-hubby-tom-holland/articleshow/136608786.cms": {
       "at": "2026-12-10T03:28:58+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://timesofindia.indiatimes.com/entertainment/english/movie-reviews/dune-part-three/movie-review/136756341.cms": {
+      "at": "2026-12-15T11:29:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://timesofindia.indiatimes.com/videos/entertainment/english/dune-part-three-official-trailer/videoshow/135252424.cms": {
       "at": "2026-12-07T19:37:41+00:00",
