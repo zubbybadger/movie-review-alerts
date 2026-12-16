@@ -1122,6 +1122,46 @@
         "summary": "Bloated with too many heroes, weak story, clunky exposition and ugly murky visuals; Downey's Doom and some fan service can't save it.",
         "url": "https://www.cgmagonline.com/review/avengers-doomsday/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-16T00:19:16+00:00",
+        "confidence": "medium",
+        "critic": "Carla Hay",
+        "outlet": "Culture Mix",
+        "rating": "",
+        "summary": "A lavish, action-packed superhero feast with surprises and humanity that satisfies fans, though overstuffed and potentially confusing for newcomers.",
+        "url": "https://culturemixonline.com/review-avengers-doomsday-starring-robert-downey-jr-chris-evans-chris-hemsworth-pedro-pascal-paul-rudd-anthony-mackie-florence-pugh-vanessa-kirby-ian-mckellen-and-patrick-stewart/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T00:19:27+00:00",
+        "confidence": "high",
+        "critic": "George & Josh Bate",
+        "outlet": "The Holo Files",
+        "rating": "7.5/10",
+        "summary": "Lives up to the hype with urgent, bleak epic storytelling and a commanding Downey Jr. as Doom, despite convoluted plotting and uneven visuals.",
+        "url": "https://theholofiles.com/2026/12/15/avengers-doomsday-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T00:19:30+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Mama's Geeky",
+        "rating": "",
+        "summary": "Headline suggests a mixed take: high stakes praised but execution called uneven; only the listing text was available.",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1GWHljZl91djVDRENKQkNaa2dZSmZOSzFoRTk4R1NJUUFKbG5aSGluQ3hLZnlfQnVRTWFVbHBTTnlfZHRVNnY3eUVIQUpOZlBhc2toaWRPMDh1TENtRHZMc3M4cjhaMWpqOW5NNA?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T00:19:40+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Inverse",
+        "rating": "",
+        "summary": "Headline calls the film a misfire that trashes the multiverse, signaling a negative take; full text unavailable.",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZd2ZLeE5PQ1E2U21DWHhBaFlYeGFCaUxWU0p2YjlDWXh5SWhNR3QzbjQyNWNjR3Q4V3RDbWQ2ZHB1bkVKc1VnOVNkeGZBMFhxVFNTLUpwOHUxdVk3MHQwODdINC1jVTRvOTQ4Vl8zLS1GdV9tWGN2ZQ?oc=5",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -12396,6 +12436,11 @@
       "at": "2026-12-15T14:31:14+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://culturemixonline.com/review-avengers-doomsday-starring-robert-downey-jr-chris-evans-chris-hemsworth-pedro-pascal-paul-rudd-anthony-mackie-florence-pugh-vanessa-kirby-ian-mckellen-and-patrick-stewart/": {
+      "at": "2026-12-16T00:19:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://deadline.com/2026/12/avengers-doomsday-review-marvel-movie-1237251071/": {
       "at": "2026-12-15T23:04:27+00:00",
       "status": "review",
@@ -12553,6 +12598,10 @@
       "at": "2026-12-15T19:29:40+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMia0FVX3lxTFBlUnEyQjJteVNKZ1RlLWRjWlNGQzVJYUhXc1JoTktWTDVVY2dHWWRMZFhfYzkyX3J2QTJtRGo3dkVMZloycEpmSEtOTUF0THh2SGVUS2g3XzJEU0NHX1Zkc0xUU055Y0N3bWQ4?oc=5": {
+      "at": "2026-12-16T00:19:42+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiaEFVX3lxTE0zNUNCYm90ekRWVDdzWkZPd2dsY0tqZnpjSEZQdjVEOWpNWVlheDhadE16ZHdaX2I4OWxaZWd3cVFCUWltY25pY0g5UXNFdnM1WFRyaVluV3YzbXdTVUVIR0oyNjh5WFVm?oc=5": {
       "at": "2026-12-15T23:14:36+00:00",
       "status": "review",
@@ -12566,6 +12615,11 @@
       "at": "2026-12-15T23:14:31+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMibEFVX3lxTE1GWHljZl91djVDRENKQkNaa2dZSmZOSzFoRTk4R1NJUUFKbG5aSGluQ3hLZnlfQnVRTWFVbHBTTnlfZHRVNnY3eUVIQUpOZlBhc2toaWRPMDh1TENtRHZMc3M4cjhaMWpqOW5NNA?oc=5": {
+      "at": "2026-12-16T00:19:30+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMibkFVX3lxTE1PdGNoMTFZczhrZ0ZGN2JHbVZhY2pzck1ORkw4dHhwSmlibEdoMFhHbV9iYVpRYWtIWVhLdmNBaUx3enFHcUhPV0dwRUJRaWU4NDRaM3BreUtpemJnMHplQlNxNXZqdUx1Tm50Zmtn?oc=5": {
       "at": "2026-12-15T20:30:01+00:00",
@@ -12581,6 +12635,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMickFVX3lxTE1ad0prUm9NNkM0MDF5Q3FlaGVfY0R2YklZRW5INzJkWmpkdVBmTTJKMUV5TU1Ednp1MGpUdW1Qb1ZyaG9OcVhrQUctaWYwU2xnS2duLV9aZlRpWFYyaDR0UVB6cGNEaVh0dXNDd2tCalV6UQ?oc=5": {
       "at": "2026-12-15T20:29:45+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMid0FVX3lxTE1oRkJQeVh1anlETGlPYjBVNTU3aHJOVjVtNWNKbE43QnY0aURNZjNVU1YxOUx4eEF3bEh0czdJUXVrdVcwd1RIbTFMb29DQWllWTVNbndlMTdzTUw5QzV1dVhPWEdCNjdhRk9hQkVhZEM1TXFwSmJr?oc=5": {
+      "at": "2026-12-16T00:19:36+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMid0FVX3lxTE5CTFN2VGFIUE82SEFybzRVSXVlQXlCdHdYQWV2X3NmVUFoSlZmeHVnOW15c1dRSW8yVHRhWE5DQ1dObnNIcHJHM2N4ZjVOV1piNU1XUlROeVpiWHJxZEJNRWlNRklUN2JSRW5DcGtEMUhSWkVnRFZR?oc=5": {
@@ -12614,6 +12672,11 @@
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMieEFVX3lxTE9FWEp1dVZ5NmFEUzVZb1UwU3ZUeXJ4cVZvMFZ4dzYwNGNtUjJnRGtYTkRWNmhjZGV3N2xRZHFCZGxyRVQxRTM3d2s1ZHVZLUNSMzZ4bzZBNWIwcmY2LWs2NHU4NmF0NFpCZERfTmkxMXdscG1xaWptcg?oc=5": {
       "at": "2026-12-15T22:29:25+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMieEFVX3lxTFBZd2ZLeE5PQ1E2U21DWHhBaFlYeGFCaUxWU0p2YjlDWXh5SWhNR3QzbjQyNWNjR3Q4V3RDbWQ2ZHB1bkVKc1VnOVNkeGZBMFhxVFNTLUpwOHUxdVk3MHQwODdINC1jVTRvOTQ4Vl8zLS1GdV9tWGN2ZQ?oc=5": {
+      "at": "2026-12-16T00:19:40+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiekFVX3lxTE94aHFhUDhEZmIyMGRVdDlHUXJ2QmJ5X0ttdGlSamJJaGczemdrN1hEVURDUzBOZXhqRng3Y2FzdmhkOG9xbUZxSUl2bWxwcjh5Y2ViWU1GUktBVGdzWGd2OWIyX0hHOWVYbDFfYVpKUjF4LXIydnN4UGZ3?oc=5": {
       "at": "2026-12-15T15:30:13+00:00",
@@ -13073,6 +13136,11 @@
     "avengers doomsday|2026|https://thefutureoftheforce.com/2026/12/14/the-fortnite-reload-x-avengers-doomsday-collaboration-has-been-revealed/": {
       "at": "2026-12-15T15:30:10+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://theholofiles.com/2026/12/15/avengers-doomsday-review/": {
+      "at": "2026-12-16T00:19:27+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "avengers doomsday|2026|https://theplaylist.net/avengers-doomsday-first-reactions-is-mixed-bag-20261215/": {
       "at": "2026-12-15T16:29:09+00:00",
