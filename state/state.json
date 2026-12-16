@@ -1412,6 +1412,26 @@
         "summary": "Only the headline loaded, so the critic's opinion is unknown; the fresh verdict is a low-confidence guess.",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1STVZlUUdVdzNDajVQcm9adjdQWjVwc0tmMXVqY0dtSHV1Y3U1RU1xc2ZzQ0N3WFFvcU42cUtmdDd0U1FxTWk4QTFnYy13eDRjOVNENmlMNEk4azN6VnpYRC1FajdXSkJPWGNGenhWLU9ic0NUdEE?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T12:28:52+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "NME",
+        "rating": "",
+        "summary": "Overstuffed yet empty, incoherent and murky; a few fun performances can't save this colossal disappointment.",
+        "url": "https://www.nme.com/reviews/film-reviews/avengers-doomsday-review-3979059",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-16T12:28:56+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Nexus Point News",
+        "rating": "",
+        "summary": "Only the headline is available; it suggests a positive take on Doom's role as the saga nears its end, but the review text is unknown.",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BNXhydzNMWXpTRk9kakZJQ1pnQWhiQ3pKVXB1a0p0dDJhY0NXa25SelN0eFNWVTB4aFMzalVCTzNTY0lvOExNZDlSOE1jWGNicVk1ODhlUkIyN2YzTkdRRUF3?oc=5",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -12903,6 +12923,10 @@
       "at": "2026-12-15T18:30:09+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-post-credits-scene-infinity-vision-screenings/": {
+      "at": "2026-12-16T12:28:54+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-review/": {
       "at": "2026-12-15T23:05:15+00:00",
       "status": "review",
@@ -12975,6 +12999,11 @@
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiY0FVX3lxTFBVMFBxeGpHbjNtOWJhLUZEQ3EtaGdDSDhDbU5tbENZdjlJRXozeU5meElFdmNabmd6ekxES2twRnNEd3AwWkY3LWFFWFBMZGo0a08zNTFxR0Zlaks3ZEh3VlZ1Z9IBaEFVX3lxTE11Z1p3bjV3emdkV3hxQmJJRkVVR2FpTUxvd05iUXdFbHlLcVZTX3pJU3cwdWhwVHV6Q0xhRTFCdXV6dmQ5c2phZ2dnVHdJV29mY0x5ZThEQTlaSkpTYWJ5RGtwWmJsUmJH?oc=5": {
       "at": "2026-12-15T17:30:16+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BNXhydzNMWXpTRk9kakZJQ1pnQWhiQ3pKVXB1a0p0dDJhY0NXa25SelN0eFNWVTB4aFMzalVCTzNTY0lvOExNZDlSOE1jWGNicVk1ODhlUkIyN2YzTkdRRUF3?oc=5": {
+      "at": "2026-12-16T12:28:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiYkFVX3lxTE9sSFBiMzNDN0tZMDBIeUh6OFg4RFlLNFdNVnF0aS1LR0dtMmNwU2o3MWF1V29xVXRIMm9ydnZMbjcwNmg5V2JJTmNDQ3BHdmc0eFlCSmRVS29NckNkX19JZ3NB?oc=5": {
       "at": "2026-12-15T19:30:07+00:00",
@@ -14395,6 +14424,11 @@
     "avengers doomsday|2026|https://www.nme.com/news/film/avengers-doomsday-one-of-the-worst-reviewed-marvel-movie-3979065": {
       "at": "2026-12-16T11:29:01+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.nme.com/reviews/film-reviews/avengers-doomsday-review-3979059": {
+      "at": "2026-12-16T12:28:52+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "avengers doomsday|2026|https://www.npr.org/2026/11/27/nx-s1-6010507/avengers-doomsday-dune-part-three-artificial-jumanji-the-debut-movies-in-theaters": {
       "at": "2026-12-15T14:30:03+00:00",
@@ -16173,6 +16207,14 @@
       "at": "2026-12-09T22:28:58+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "dune part three|2026|https://www.scifinow.co.uk/interviews/dune-part-three-denis-villeneuve-cast-interview/": {
+      "at": "2026-12-16T12:28:48+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.scifinow.co.uk/interviews/dune-part-three-jason-momoa-on-working-with-his-son/": {
+      "at": "2026-12-16T12:28:50+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.scifinow.co.uk/reviews/dune-part-three-review-a-startling-and-ambitious-conclusion-to-denis-villeneuves-epic-sci-fi-trilogy/": {
       "at": "2026-12-11T11:28:47+00:00",
