@@ -1432,6 +1432,16 @@
         "summary": "Only the headline is available; it suggests a positive take on Doom's role as the saga nears its end, but the review text is unknown.",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BNXhydzNMWXpTRk9kakZJQ1pnQWhiQ3pKVXB1a0p0dDJhY0NXa25SelN0eFNWVTB4aFMzalVCTzNTY0lvOExNZDlSOE1jWGNicVk1ODhlUkIyN2YzTkdRRUF3?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T14:15:41+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Silver Screen Riot",
+        "rating": "B-",
+        "summary": "Visually muddy and narratively careless, but Evans' return, Downey's Doom, and a bold cliffhanger make it entertaining fan service.",
+        "url": "https://silverscreenriot.com/avengers-doomsday-review/",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -2683,6 +2693,16 @@
         "rating": "",
         "summary": "Calls the trilogy-capper admirably ambitious and occasionally effective, though hampered by balancing a genocidal hero with mass appeal.",
         "url": "https://splicedpersonality.com/2026/12/16/__trashed-24/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T14:15:45+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "La Naci\u00f3n",
+        "rating": "Muy buena",
+        "summary": "Spectacular visuals, sound design and well-chosen cast make a clear, fascinating epic finale, though somewhat emotionally cold with a diluted ending.",
+        "url": "https://www.lanacion.com.ar/espectaculos/cine/duna-parte-tres-es-una-experiencia-cinematografica-que-asombra-desde-su-espectacularidad-y-con-un-nid16122026/",
         "verdict": "fresh"
       }
     ],
@@ -11644,12 +11664,20 @@
       "at": "2026-12-15T03:28:55+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://indianexpress.com/article/technology/artificial-intelligence/openai-report-ai-agent-adoption-indian-businesses-2026-11008805/": {
+      "at": "2026-12-16T14:16:18+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://indianexpress.com/article/technology/artificial-intelligence/the-deepening-challenges-facing-ai-data-centre-companies-11006105/": {
       "at": "2026-12-15T05:29:23+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://indianexpress.com/section/technology/artificial-intelligence/": {
       "at": "2026-11-30T16:53:17+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://indianexpress.com/shorts/technology/artificial-intelligence/openai-report-ai-agent-adoption-indian-businesses-2026-11008805/?ref=movie-review": {
+      "at": "2026-12-16T14:16:17+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://inreviewonline.com/2026/10/13/artificial-2026-review/": {
@@ -12925,6 +12953,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-andrew-garfield-spider-man/": {
+      "at": "2026-12-16T14:16:07+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-first-reactions-explained/": {
       "at": "2026-12-15T20:29:36+00:00",
       "status": "not_review"
@@ -13653,6 +13685,11 @@
       "at": "2026-12-15T16:29:14+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://silverscreenriot.com/avengers-doomsday-review/": {
+      "at": "2026-12-16T14:15:41+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://subcultureentertainment.com/2026/12/feature-dave-g-delivers-his-final-predictions-for-avengers-doomsday/": {
       "at": "2026-12-16T10:28:43+00:00",
       "status": "not_review"
@@ -13764,6 +13801,10 @@
     },
     "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumar-and-vipul-amrutlal-shahs-samuk-first-look-promo-to-play-in-theatres-with-avengers-doomsday-reports/articleshow/136781871.cms": {
       "at": "2026-12-16T08:29:18+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/hindi/web-stories/celebrity-approved-indo-western-outfits-to-elevate-your-festive-style/photostory/117673699.cms": {
+      "at": "2026-12-16T14:16:11+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/allu-arjun-to-host-special-screening-of-avengers-doomsday-in-hyderabad-becomes-first-celebrity-outside-mcu-to-collaborate-with-marvel/articleshow/136788079.cms": {
@@ -14201,6 +14242,10 @@
       "at": "2026-12-15T13:38:49+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.espinof.com/actores-y-actrices/ian-mckellen-no-ha-entendido-vengadores-doomsday-tampoco-que-le-quite-sueno-hoy-tengo-oportunidad-comprobarlo": {
+      "at": "2026-12-16T14:15:43+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.espinof.com/criticas/he-visto-vengadores-doomsday-maniobra-desesperada-marvel-para-intentar-tapar-siete-anos-grietas-a-golpe-nostalgia-fanservice": {
       "at": "2026-12-15T23:14:08+00:00",
       "status": "review",
@@ -14226,6 +14271,14 @@
       "at": "2026-12-15T13:39:23+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.fotogramas.es/noticias-cine/g44572798/barbie-oppenheimer-estreno-duelos-epicos-taquilla-cine-vengadores-dune-3/": {
+      "at": "2026-12-16T14:15:49+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.fotogramas.es/series-tv-noticias/a45813981/final-temporada-2-loki-explicado-marvel-vengadores-doomsday/": {
+      "at": "2026-12-16T14:15:47+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-reactions/": {
       "at": "2026-12-15T14:30:45+00:00",
       "status": "not_review"
@@ -14241,6 +14294,10 @@
     },
     "avengers doomsday|2026|https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsdays-rotten-tomatoes-score-is-a-new-low-for-avengers-and-one-of-the-worst-in-mcu-history/": {
       "at": "2026-12-16T11:29:00+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.gamesradar.com/entertainment/marvel-movies/channing-tatum-feels-hes-introducing-gambit-in-avengers-doomsday-because-it-was-just-a-small-little-part-in-deadpool-and-wolverine/": {
+      "at": "2026-12-16T14:15:59+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.gamesradar.com/entertainment/marvel-movies/channing-tatum-says-the-cast-got-the-script-for-avengers-doomsday-but-marvel-was-still-working-on-the-third-act/": {
@@ -14483,6 +14540,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "avengers doomsday|2026|https://www.otroscines.com/post/todas-las-cifras-de-dunesday-la-taquilla-combinada-entre-duna-3-y-avengers-doomsday": {
+      "at": "2026-12-16T14:15:53+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.polygon.com/avengers-doomsday-doctor-who-the-return-of-doctor-mysterio-2016-christmas-special/": {
       "at": "2026-12-16T11:28:40+00:00",
       "status": "not_review"
@@ -14606,6 +14667,10 @@
     },
     "avengers doomsday|2026|https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-reviews-reactions-release-date-b3102842.html": {
       "at": "2026-12-15T18:29:46+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-vue-tickets-record-b3103752.html": {
+      "at": "2026-12-16T14:16:01+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.the-independent.com/arts-entertainment/films/news/marvel-doomsday-kai-cenat-livestream-b3102886.html": {
@@ -15952,6 +16017,10 @@
       "at": "2026-12-07T19:36:24+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.fotogramas.es/noticias-cine/g44572798/barbie-oppenheimer-estreno-duelos-epicos-taquilla-cine-vengadores-dune-3/": {
+      "at": "2026-12-16T14:15:51+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.fotogramas.es/peliculas-criticas/a74663096/dune-parte-tres-critica-pelicula-opinion-arrakis-gusanos-epica/": {
       "at": "2026-12-10T16:28:53+00:00",
       "status": "review",
@@ -16142,6 +16211,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://www.lanacion.com.ar/espectaculos/cine/duna-parte-tres-es-una-experiencia-cinematografica-que-asombra-desde-su-espectacularidad-y-con-un-nid16122026/": {
+      "at": "2026-12-16T14:15:45+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://www.latimes.com/entertainment-arts/awards/newsletter/2026-12-14/dune-part-three-oscars-analysis": {
       "at": "2026-12-14T14:28:57+00:00",
       "status": "review",
@@ -16320,6 +16394,10 @@
     },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-dune-three-dunesday-box-office-b3103535.html": {
       "at": "2026-12-16T09:28:54+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-vue-tickets-record-b3103752.html": {
+      "at": "2026-12-16T14:16:02+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/dune-3-james-bond-florence-pugh-b3097817.html": {
