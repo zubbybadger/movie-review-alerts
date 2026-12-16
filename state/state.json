@@ -580,6 +580,16 @@
         "summary": "Guadagnino turns OpenAI's story into chilling boardroom horror, with exceptional performances by Borisov, Rylance and Garfield; essential, timely viewing.",
         "url": "https://es.rollingstone.com/critica-artificial/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T23:29:43+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Substack",
+        "rating": "",
+        "summary": "Only the headline is available; it praises the film as feeling real and terrifying, suggesting a positive take.",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1tSE5hQjJVNWMzdDBuQ0ljVDJiSzVXRVl2N3Nhak1QLXBXMXQydlhNai1PQ25QV09Da2N6aXI4YUtUeHItay0zRG14VXRmMmlwSW5MdkE0TjMzelhFT0dFOURpOEdaZUJGdG1r?oc=5",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -1701,6 +1711,46 @@
         "rating": "1/5",
         "summary": "A convoluted, weightless, ugly-looking nostalgia grab with unearned stakes, endless exposition, and a desperate franchise-setup ending.",
         "url": "https://thecosmiccircus.com/avengers-doomsday-movie-review/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-16T23:29:08+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Movie Minute",
+        "rating": "",
+        "summary": "The critic suggests fans deserve better than this fan-service-driven movie, implying disappointment.",
+        "url": "https://themovieminute.com/2026/12/16/avengers-doomsday/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-16T23:29:16+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Lamplight Review",
+        "rating": "3/5",
+        "summary": "Downey's Doom and Tatum's Gambit shine, but a convoluted, slapped-together plot and weak second half make it a major MCU disappointment.",
+        "url": "https://lamplightreview.com/movie-review-avengers-doomsday/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-16T23:29:17+00:00",
+        "confidence": "high",
+        "critic": "Andrew Robertson",
+        "outlet": "Eye For Film",
+        "rating": "",
+        "summary": "Exhausting, weightless crossover with terrible pacing, leaden exposition and nothing new, relying entirely on existing relationships with characters.",
+        "url": "https://www.eyeforfilm.co.uk/review/avengers-doomsday-2026-film-review-by-andrew-robertson",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-16T23:29:21+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The New Yorker",
+        "rating": "",
+        "summary": "The critic calls it a murky, bloated, incoherent slog with ugly fight scenes and wasted actors, a hasty franchise salvage job.",
+        "url": "https://www.newyorker.com/avengers-doomsday-is-an-apocalyptic-slog",
         "verdict": "rotten"
       }
     ],
@@ -12122,6 +12172,11 @@
       "at": "2026-11-30T17:29:36+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMia0FVX3lxTE1tSE5hQjJVNWMzdDBuQ0ljVDJiSzVXRVl2N3Nhak1QLXBXMXQydlhNai1PQ25QV09Da2N6aXI4YUtUeHItay0zRG14VXRmMmlwSW5MdkE0TjMzelhFT0dFOURpOEdaZUJGdG1r?oc=5": {
+      "at": "2026-12-16T23:29:43+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMic0FVX3lxTE1MVlpJVW81LUQ4LTJrX0RLQTZMY2hFbTJDSUlLQ2dQdTk2RkZoaDJYSjhEUXdSVWNvc3NFUnhYUjVjc2RXeTJhVjA4aWlTRU9ILXZ2NjA2UlllYWZtaV9OOEVZNTNhU0tnR1FGNENRSnZjekXSAXhBVV95cUxOSF9pZWZyVTRKcUxieEVuVnVYSnQ1d0FTUXR1YV9KeVVHdkpyUVhHMURZWE12VkV4dnhIRm9ITkEyZFR1VzB2OTJBd3ZmMjE5ZUZ6V25sbHFrTktGVHBVY0YxQWNoMUJfbndKb1RJUVdKNlJHWlhsLWo?oc=5": {
       "at": "2026-12-01T18:29:11+00:00",
       "status": "not_review"
@@ -13122,6 +13177,14 @@
       "at": "2026-12-16T22:13:18+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://boundingintocomics.com/movies/movie-news/avengers-doomsday-hits-45-on-rotten-tomatoes-the-lowest-score-for-any-avengers-film": {
+      "at": "2026-12-16T23:29:06+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://boundingintocomics.com/movies/movie-news/avengers-doomsday-post-credits-scene-will-only-play-in-infinity-vision-screenings-disney-confirms": {
+      "at": "2026-12-16T23:29:04+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://boundingintocomics.com/movies/movie-news/avengers-doomsday-review-downeys-doctor-doom-is-menacing-but-the-movie-feels-hollow": {
       "at": "2026-12-16T01:28:43+00:00",
       "status": "review",
@@ -13310,6 +13373,11 @@
     },
     "avengers doomsday|2026|https://itsbetterinthedark.blogspot.com/2026/12/review-avengers-doomsday.html": {
       "at": "2026-12-16T06:29:17+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://lamplightreview.com/movie-review-avengers-doomsday/": {
+      "at": "2026-12-16T23:29:16+00:00",
       "status": "review",
       "verdict": "rotten"
     },
@@ -14263,6 +14331,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "avengers doomsday|2026|https://thefilmverdict.com/avengers-doomsday-film-review/": {
+      "at": "2026-12-16T23:28:46+00:00",
+      "status": "duplicate"
+    },
     "avengers doomsday|2026|https://thefutureoftheforce.com/2026/12/14/the-fortnite-reload-x-avengers-doomsday-collaboration-has-been-revealed/": {
       "at": "2026-12-15T15:30:10+00:00",
       "status": "not_review"
@@ -14281,6 +14353,19 @@
       "at": "2026-12-16T00:19:27+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "avengers doomsday|2026|https://themovieminute.com/2026/12/16/avengers-doomsday/": {
+      "at": "2026-12-16T23:29:08+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://themovieminute.com/avengers-doomsday/": {
+      "at": "2026-12-16T23:29:10+00:00",
+      "status": "duplicate"
+    },
+    "avengers doomsday|2026|https://themovieminute.com/tag/avengers-doomsday/": {
+      "at": "2026-12-16T23:29:13+00:00",
+      "status": "duplicate"
     },
     "avengers doomsday|2026|https://theplaylist.net/avengers-doomsday-first-reactions-is-mixed-bag-20261215/": {
       "at": "2026-12-15T16:29:09+00:00",
@@ -14629,6 +14714,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "avengers doomsday|2026|https://www.comingsoon.net/comics/news/2247449-iron-man-new-iron-patriot-avengers-doomsday-character": {
+      "at": "2026-12-16T23:29:37+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.comingsoon.net/guides/news/2246453-avengers-doomsday-rotten-tomatoes-score-bad-eternals": {
       "at": "2026-12-16T05:28:52+00:00",
       "status": "not_review"
@@ -14821,12 +14910,28 @@
       "at": "2026-12-16T21:30:09+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2247308-sebastian-stan-new-president-movie-after-donald-trump": {
+      "at": "2026-12-16T23:29:23+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2247312-cody-rhodes-charlotte-flair-marvel-heroes-avengers-doomsday": {
       "at": "2026-12-16T21:30:13+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2247343-thor-avengers-doomsday-thunderstorm-costume-freebie": {
       "at": "2026-12-16T22:13:36+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2247415-lewis-pullman-joseph-quinn-wellness-check-avengers-doomsday-set": {
+      "at": "2026-12-16T23:29:34+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2247455-avengers-doomsday-chris-evans-mcu-diet-workouts-trickier-this-time": {
+      "at": "2026-12-16T23:29:41+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2247463-robert-downey-jr-criminal-past-avengers-doomsday-moment": {
+      "at": "2026-12-16T23:29:39+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/reviews/2245326-avengers-doomsday-review-a-monumental-marvel-blockbuster": {
@@ -14836,6 +14941,10 @@
     },
     "avengers doomsday|2026|https://www.comingsoon.net/tv/news/2246291-kayda-bosse-zach-georgiou-split-love-island-usa": {
       "at": "2026-12-15T23:14:28+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/tv/news/2247482-visionquest-most-streamed-mcu-show-avengers-doomsday": {
+      "at": "2026-12-16T23:29:33+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.denofgeek.com/culture/den-of-geek-celebrates-micronauts-marvel-ebay-live-auction/": {
@@ -14949,6 +15058,11 @@
     "avengers doomsday|2026|https://www.espinof.com/tag/vengadores-doomsday": {
       "at": "2026-12-15T13:38:53+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.eyeforfilm.co.uk/review/avengers-doomsday-2026-film-review-by-andrew-robertson": {
+      "at": "2026-12-16T23:29:17+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "avengers doomsday|2026|https://www.fotogramas.es/noticias-cine/a74696525/peliculas-series-marvel-ver-antes-vengadores-doomsday-estreno/": {
       "at": "2026-12-15T13:39:23+00:00",
@@ -15234,6 +15348,11 @@
     "avengers doomsday|2026|https://www.news18.com/photogallery/movies/bollywood/what-if-bollywood-made-avengers-doomsday-shah-rukh-khan-ranbir-kapoor-and-more-as-marvel-superheroes-ws-l-10462319.html": {
       "at": "2026-12-15T16:30:46+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.newyorker.com/avengers-doomsday-is-an-apocalyptic-slog": {
+      "at": "2026-12-16T23:29:21+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "avengers doomsday|2026|https://www.nme.com/news/film/avengers-doomsday-one-of-the-worst-reviewed-marvel-movie-3979065": {
       "at": "2026-12-16T11:29:01+00:00",
@@ -16429,6 +16548,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://thefilmverdict.com/dune-part-three-film-review/": {
+      "at": "2026-12-16T23:28:55+00:00",
+      "status": "duplicate"
+    },
     "dune part three|2026|https://thefutureoftheforce.com/2026/12/16/review-dune-part-three-2026/": {
       "at": "2026-12-16T21:30:22+00:00",
       "status": "review",
@@ -16738,6 +16861,10 @@
       "at": "2026-12-07T22:29:09+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.comingsoon.net/movies/features/2247317-all-dune-movies-ranked-best-worst-part-three": {
+      "at": "2026-12-16T23:29:31+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.comingsoon.net/movies/news/2239399-dune-part-three-fans-terrified-movie-critic-reviews-rt-score": {
       "at": "2026-12-07T19:37:08+00:00",
       "status": "not_review"
@@ -16800,6 +16927,10 @@
     },
     "dune part three|2026|https://www.comingsoon.net/movies/news/2247315-half-baked-confused-dune-3-fans-massive-problem-jason-momoa-character": {
       "at": "2026-12-16T21:30:11+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.comingsoon.net/movies/news/2247370-jason-momoa-dune-3-injury-hamstring-tear": {
+      "at": "2026-12-16T23:29:29+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.comingsoon.net/movies/news/2247414-robert-pattinson-oscar-worthy-dune-part-three-performance": {
