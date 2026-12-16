@@ -1112,6 +1112,16 @@
         "summary": "Headline suggests praise for Robert Downey Jr.'s compelling performance as Doctor Doom; only the headline was available.",
         "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQU3kyLUtRaDFrR0cyLWRGSGl2TzRSZzRmX1RvV0Izc19qZy1tZkVleklZbEpwWkQ0TXcyT1BTTngyMkFSYkd1NGpidUNvcl9WNDNYaWkyR2RPN1BlRS1wbDM4SmhlRmdBdjZzRW9VTmN0SUFobVpxemFZbkRicTBUZGlR?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T00:08:41+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "CGMagazine",
+        "rating": "",
+        "summary": "Bloated with too many heroes, weak story, clunky exposition and ugly murky visuals; Downey's Doom and some fan service can't save it.",
+        "url": "https://www.cgmagonline.com/review/avengers-doomsday/",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -13285,6 +13295,11 @@
     "avengers doomsday|2026|https://www.cbr.com/video/avengers-doomsday-the-russos-explain-doom-s-horror/": {
       "at": "2026-12-15T17:29:01+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.cgmagonline.com/review/avengers-doomsday/": {
+      "at": "2026-12-16T00:08:41+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "avengers doomsday|2026|https://www.clarin.com/espectaculos/pelea-fin-ano-avengers-doomsday-vs-duna-parte-3_0_Ayw3KOkv0y.html": {
       "at": "2026-12-15T13:39:14+00:00",
