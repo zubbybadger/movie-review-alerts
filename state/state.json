@@ -1442,6 +1442,26 @@
         "summary": "Visually muddy and narratively careless, but Evans' return, Downey's Doom, and a bold cliffhanger make it entertaining fan service.",
         "url": "https://silverscreenriot.com/avengers-doomsday-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T15:29:04+00:00",
+        "confidence": "high",
+        "critic": "Christian Toto",
+        "outlet": "Hollywood in Toto",
+        "rating": "2/5",
+        "summary": "A chaotic, unfinished-feeling mess with weak storytelling, flat quips and an underwritten Doom, despite a few standout performances.",
+        "url": "https://www.hollywoodintoto.com/avengers-doomsday-review/?utm_source=rss&utm_medium=rss&utm_campaign=avengers-doomsday-review",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-16T15:29:16+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Tom's Guide",
+        "rating": "",
+        "summary": "Headline says the critic was hugely entertained, though also overwhelmed and confused; it leans positive overall.",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdWNXMldGLVdzWlJfdDVyOFQ3YkdQTW5HZTVNSXJrdDdnUE9KSFAySHhnWTZiazdYTDNJeDc2VjlYaHdhVzl6Q1FtUHAzNUZ1cjJta1BvSE1BODNrV0dhbHZtbzBsTEJ4SjRHVUF1MTIyM180YkpqTGxMTldFdk0ybzQ5cWhnMmhzb0VBNkhPNFdIRUJ2WTBGWEx3cUhqcFYxdzd2ZlcyOW9mbThnaHpleU5rQUY3T0lsSDZyNG92SHpTdTRySXV2N3pDNTN1NHQzR3NWNzRGbw?oc=5",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -2703,6 +2723,16 @@
         "rating": "Muy buena",
         "summary": "Spectacular visuals, sound design and well-chosen cast make a clear, fascinating epic finale, though somewhat emotionally cold with a diluted ending.",
         "url": "https://www.lanacion.com.ar/espectaculos/cine/duna-parte-tres-es-una-experiencia-cinematografica-que-asombra-desde-su-espectacularidad-y-con-un-nid16122026/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T15:29:11+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "News18",
+        "rating": "",
+        "summary": "A formidable, visually staggering and thematically ambitious finale with strong performances, though its convoluted screenplay and emotional distance make it uneven.",
+        "url": "https://www.news18.com/movies/hollywood/dune-part-three-review-timothee-chalamet-zendaya-are-compelling-in-a-dazzling-but-uneven-epic-saga-finale-ws-l-10466708.html",
         "verdict": "fresh"
       }
     ],
@@ -11749,6 +11779,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZUdvSGlUV0dTM1R2Y3N3aHlxREdFNmFtU0plenBLdU5qaDFGNlp6b1JUeEVJYlNjTTZQZFdYUEJBbXlJWFFha3p1bzczMkxBR2x2al9qdnAxaGt0Q1JjdGl2OXZidTJ1R0Q4OHhkOTJHUXRLSGJ4QjdOUGpSbGQwN3h2ckNPeE9EM2pfMktWd3hMX2FzWlljSDJtYzg1TDhyakl3ZXNVLVg4TkZtLXI1UV9Iblh0cl9rTGtiTkFpbGQ1QnRFWkFnQnN5dVY3OGlnY1ZreTVwbFFjRVlGTWljaFpPcEpqbmNDSWJueUhvVDEwWHc?oc=5": {
+      "at": "2026-12-16T15:29:21+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wdDZKYXJPRlBZMXQ3UWxsLUJVVHhyZjlxT1hWbGlJVTdYcHlPYTZZYWhFV0RUSEZmRFRRV3k3cS1RaXA5VkE2b0ZkWFBoQzQ?oc=5": {
       "at": "2026-12-15T07:40:22+00:00",
       "status": "review",
@@ -12139,6 +12173,10 @@
     },
     "artificial|2026|https://www.comingsoon.net/movies/news/2243271-ron-howard-use-ai-in-movie-grinch-2": {
       "at": "2026-12-10T22:29:06+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.deccanherald.com/technology/artificial-intelligence/43000-ai-agents-5300-employees-bots-outnumber-humans-at-anthropic-4256854": {
+      "at": "2026-12-16T15:29:14+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.deccanherald.com/technology/artificial-intelligence/amazon-launches-alexa-for-shopping-feature-ahead-of-christmas-in-india-4253580": {
@@ -13011,6 +13049,11 @@
       "at": "2026-12-15T21:29:58+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMi1wFBVV95cUxQdWNXMldGLVdzWlJfdDVyOFQ3YkdQTW5HZTVNSXJrdDdnUE9KSFAySHhnWTZiazdYTDNJeDc2VjlYaHdhVzl6Q1FtUHAzNUZ1cjJta1BvSE1BODNrV0dhbHZtbzBsTEJ4SjRHVUF1MTIyM180YkpqTGxMTldFdk0ybzQ5cWhnMmhzb0VBNkhPNFdIRUJ2WTBGWEx3cUhqcFYxdzd2ZlcyOW9mbThnaHpleU5rQUY3T0lsSDZyNG92SHpTdTRySXV2N3pDNTN1NHQzR3NWNzRGbw?oc=5": {
+      "at": "2026-12-16T15:29:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOHlWUG15N2xSeU84NXNFdW9ONlZ2OTgwN2k2c1lCLWpwY1hvR21VdmlRdVBZMXdIWmpyUVFoZFJSa0ZhTEdLbDF6aWhycGxNamVPejhOQms3YnNoM0xTVFF5ZmlkRFRXOEZpbXFoQjh3cmJJX2NvajFPMF83eHBCbUJLUENvbVFXbjNHNHJtLV9OUHpHNkhrTUdmMzFQSDRGeGs0cU5pZjFFblpENkh0Qm5QaXR5czJTVkxVM1pnaGRLZ3V5OUoxNm83eHZ4T21SdG5BcFE0QVpJUQ?oc=5": {
       "at": "2026-12-15T17:30:24+00:00",
       "status": "not_review"
@@ -13839,6 +13882,10 @@
       "at": "2026-12-15T13:38:32+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://variety.com/2026/film/box-office/dunesday-fans-theaters-avengers-doomsday-dune-3-1236974476/": {
+      "at": "2026-12-16T15:28:53+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/": {
       "at": "2026-12-15T13:38:26+00:00",
       "status": "not_review"
@@ -13874,6 +13921,10 @@
     },
     "avengers doomsday|2026|https://variety.com/2026/shopping/news/best-avenger-doomsday-merch-fashion-collabs-shop-online-1236975820/": {
       "at": "2026-12-15T23:04:05+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://variety.com/2026/tv/news/espn-wwe-worlds-collide-avengers-doomsday-1236976456/": {
+      "at": "2026-12-16T15:28:57+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.20minutos.es/cinemania/criticas/critica-vengadores-doomsday-chris-evans-russo-mcu_7073814_0.html": {
@@ -14352,6 +14403,15 @@
       "at": "2026-12-16T05:28:58+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.hollywoodintoto.com/avengers-doomsday-review/": {
+      "at": "2026-12-16T15:29:09+00:00",
+      "status": "duplicate"
+    },
+    "avengers doomsday|2026|https://www.hollywoodintoto.com/avengers-doomsday-review/?utm_source=rss&utm_medium=rss&utm_campaign=avengers-doomsday-review": {
+      "at": "2026-12-16T15:29:04+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://www.hollywoodintoto.com/too-many-avengers-assemble-doomsday-cast/?utm_source=rss&utm_medium=rss&utm_campaign=too-many-avengers-assemble-doomsday-cast": {
       "at": "2026-12-15T15:29:22+00:00",
       "status": "not_review"
@@ -14570,6 +14630,10 @@
     },
     "avengers doomsday|2026|https://www.polygon.com/avengers-doomsday-marvel-patrick-stewart-tribute-released/": {
       "at": "2026-12-15T16:28:57+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.polygon.com/avengers-doomsday-post-credits-scene-infinity-vision-theaters/": {
+      "at": "2026-12-16T15:28:59+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.polygon.com/avengers-doomsday-review/": {
@@ -15467,6 +15531,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMiugFBVV95cUxQUlgxQVVSSDl1S25MZ0xLakprYUhNLVJPZFQ1ZXQ2ZHRsWDc3c1VIbk82MzFiV2lGNXVjaDg2X25PTmNPbk1WOUs5b09ILU9Mc1pqQzhHdVJ0UFJJSWdPMmROdFNXLUVwUlBrSWZFNXJYT2RBbGdQZ1N4dUs4V1BtNFQwREFjN1BIbWJNRFpWelB2clExd0xueEpXNVVzdG1zcUVKMXVyamV1bFRrZEE2a1JnRzF4UWV2VGc?oc=5": {
+      "at": "2026-12-16T15:29:19+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMivwFBVV95cUxQOG1vcFB2bDZ2aWJNZmc2M1I0TmZ3c2FNZ0Q5M3Y1SGNaMUxHVFVYeUExdUJ0LWdmdElseFZzXzk0dUcwVjQtN2ZWQm9aalZ1bnlnV3k5MndKeHRCdk9QaDZqUXhyeTJEU2psQXRwRWdYbTVZMEllQ3JHNWFaeHZ0Ni1VNzNNbjlwMHBCZTE3Rm9zRGlWV2xCYXJqNkhBSDk4TEo1Z2tXSlBua1BaWDAyUGI2XzlfOXh0NVZidUstMA?oc=5": {
       "at": "2026-12-10T16:28:58+00:00",
       "status": "review",
@@ -15551,6 +15619,10 @@
     },
     "dune part three|2026|https://screenrant.com/db/movie/dune-part-three/": {
       "at": "2026-12-11T14:28:58+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://screenrant.com/dune-3-movie-cast-characters/": {
+      "at": "2026-12-16T15:29:01+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://screenrant.com/dune-3-movie-review/": {
@@ -15759,6 +15831,10 @@
     },
     "dune part three|2026|https://variety.com/2026/film/box-office/avengers-doomsday-dune-3-advance-sales-amc-theatres-1236973614/": {
       "at": "2026-12-14T12:29:04+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://variety.com/2026/film/box-office/dunesday-fans-theaters-avengers-doomsday-dune-3-1236974476/": {
+      "at": "2026-12-16T15:28:55+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://variety.com/2026/film/box-office/uk-ireland-box-office-hunger-games-avengers-doomsday-dune-part-three-1236974956/": {
@@ -16286,6 +16362,11 @@
     "dune part three|2026|https://www.ndtv.com/entertainment/robert-pattinsons-scytale-the-shapeshifting-villain-of-dune-3-explained-12421507": {
       "at": "2026-12-07T20:28:53+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://www.news18.com/movies/hollywood/dune-part-three-review-timothee-chalamet-zendaya-are-compelling-in-a-dazzling-but-uneven-epic-saga-finale-ws-l-10466708.html": {
+      "at": "2026-12-16T15:29:11+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://www.newyorker.com/magazine/2026/12/21/dune-part-three-movie-review": {
       "at": "2026-12-11T11:28:49+00:00",
