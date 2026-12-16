@@ -1332,6 +1332,46 @@
         "summary": "The critic finds the Marvel crossover bloated, recommending it only to diehard fans.",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQS2tfaTJDQm9QcFNyVUNGc3JJMC0xMldHUFJTajFsdC1jOUpkTTRCYVNsclllZGtpejAxcDFQUjZqMy1SeVdxcVFBQm9EYmpkeGpGMDljOWFPM0s5LWdkcEh1MEMtWTZrb3QwZkZVVHRDa20tODY3Szdjb0RGUF9mdmxHczcyc1BSLVJ5OTR3MEw2b2ktaXZ4UHpVU29wUVZnajlScTJqZmxzWk4td0pYNmt0Y2Y2VGRUY1dVcV9HZm81V3VQWE9ybE5DaGRoRVJaYkRjWTFR0gHWAUFVX3lxTE16ZkNxNWJfNWdWOW1Xc09VQUlfZjZiWnM5V09zNHl2WmNzVHlJN25LMXB0S1NtUjZjUTZzbEd6U3JoNWJxX2RpZ1ZDMTVzY0VqOVRQWEtMQ3kwWnZVQ2VfR01hU1VrS0dMdFpabVZKWkRMRTktQ1NnaDVVc3FVMGlXREpVTVZBX1RJYlBXU3Z0MVozZHlSeEd5eGhENXl3RlpMUkRDM2tkNGFlaUxNMjJ5cHFocTJNQ0wzaEE4eG12Y1VSZ1JVQndxS0I5akFybUZGVDBkWWc?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-16T08:29:07+00:00",
+        "confidence": "medium",
+        "critic": "Don Shanahan",
+        "outlet": "Every Movie Has a Lesson",
+        "rating": "3/5",
+        "summary": "Overstuffed and convoluted, with questionable RDJ casting, but emotionally heavy fatherhood themes and spectacle make it worth seeing in large format.",
+        "url": "https://everymoviehasalesson.com/blog/2026/12/movie-review-avengers-doomsday",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T08:29:13+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "SciFiNow",
+        "rating": "",
+        "summary": "Spectacular, well-paced crossover with a compelling Doom and real stakes, though it leans on audience history and underserves newcomers.",
+        "url": "https://www.scifinow.co.uk/reviews/avengers-doomsday-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T08:29:15+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "SensaCine",
+        "rating": "",
+        "summary": "Calls it Marvel's ugliest film, overstuffed and baroque with exhausting climaxes, though McKellen, Pugh and some moments shine; works better as promise.",
+        "url": "https://www.sensacine.com/noticias/cine/noticia-1000237434/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-16T08:29:25+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "UPI",
+        "rating": "",
+        "summary": "The headline says the film frustrates with a rushed pace and repetition, which signals a negative take.",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS2NvY2VtM25zQ3dMTzZIekMxTE81OVhwUWwxWUNfMm1EU2djQnk4QUd3U1AyVGJNYURoVDBNZ2JkVFZSbWt6WlZJY0xMZ0ZSLS1yWkpCMHNvelgxdE1XaXdjUC0wLTl1Z1pNQTZLY1BaTjN1dm5wQm92OGkwaVo0WnFsT2hrOUhSb2hyYkxTNDFqaXU5SVdYZFNBMHhxSjlxUlppSNIBqgFBVV95cUxNb3B0UENCMDh6NHhBdnhBaUMzdVpXZ3RMWVkyd2tremZOQmVncEwyWm1MaE9fbUFmRUktTGpsZERwOWtXT3RnNjJuNlJpTnpRd2VrYXZpY1VldkNWRW1ZX1lRbDVpOG43RG5XWmMwbElGaTl1UkVnX1haQ1FqZHZyYjRybUVCZlQ0bGVwY3ltMk9wNVF2YjY0a0pRazZjNlBEcjNmcmxpZjUyUQ?oc=5",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -2533,6 +2573,16 @@
         "rating": "STRONG SEE IT NOW! / See It Now!",
         "summary": "Both critics recommend it, praising the brilliant performances, Villeneuve's direction, and stunning craft, though David found it overlong.",
         "url": "https://www.kaplanvskaplan.com/new-releases/dune-part-three/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T08:29:22+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Hindu",
+        "rating": "",
+        "summary": "Commanding craft, spectacular action and strong performances outweigh flattened philosophy and heavy exposition; Villeneuve's liberated vision concludes the saga spectacularly.",
+        "url": "https://www.thehindu.com/entertainment/movies/dune-part-three-movie-review-dune-franchise-timothee-chalamet-zendaya-denis-villeneuve/article71821469.ece",
         "verdict": "fresh"
       }
     ],
@@ -12652,6 +12702,15 @@
       "at": "2026-12-15T16:29:02+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://everymoviehasalesson.com/blog/2026/12/movie-review-avengers-doomsday": {
+      "at": "2026-12-16T08:29:07+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "avengers doomsday|2026|https://everymoviehasalesson.com/blog/tag/Avengers%3A+Doomsday": {
+      "at": "2026-12-16T08:29:10+00:00",
+      "status": "duplicate"
+    },
     "avengers doomsday|2026|https://fictionmachine.com/2026/12/15/review-avengers-doomsday-2026/": {
       "at": "2026-12-15T23:14:13+00:00",
       "status": "review",
@@ -12841,6 +12900,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TNkZYNUthVmZTWk9fbDQ1Z1VXc203VF9PVjU4QVVOSlZUcS1xd3d3VFRrdGhIZVNhTXUycTl0M2lMMGgydU9RUG9RYTRyR3owNF84R0tYRkVWb2U3Qi1vX0lBRW5fdw?oc=5": {
       "at": "2026-12-15T19:29:40+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMi_wFBVV95cUxOYktacGk4YmhYX3BjS1ZVTkpKUGtuWVVLUHVLd0ttd1BOcGtmN2lKcFB4US02VjNlRFpTaGVmZmZBQkdOMGhNMUVUUUdyNnNsNzloZ3dZandBbTNYY1V0UmVhOHF3RGxyUXRqei1rb2tUT3F0bDE1cVBIVFFQN284czlIZE94VHRVcVVPbTVSaXVybTNjM0hia1drRWhZelpoM3JVSTRzeFp6eHlkY3FKemJ4QU84WTFYT3lpRi1USGJBR3NHMWtSOUdERU1Xc3VHWnVXUjcyT1ZCMDFUX0ZTRXNOQ1FhdG4xRER0blppblZfTXppbjlOUXdEME1nZUE?oc=5": {
+      "at": "2026-12-16T08:29:27+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMia0FVX3lxTFBlUnEyQjJteVNKZ1RlLWRjWlNGQzVJYUhXc1JoTktWTDVVY2dHWWRMZFhfYzkyX3J2QTJtRGo3dkVMZloycEpmSEtOTUF0THh2SGVUS2g3XzJEU0NHX1Zkc0xUU055Y0N3bWQ4?oc=5": {
@@ -13231,6 +13294,11 @@
       "at": "2026-12-15T18:30:59+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMipAFBVV95cUxPS2NvY2VtM25zQ3dMTzZIekMxTE81OVhwUWwxWUNfMm1EU2djQnk4QUd3U1AyVGJNYURoVDBNZ2JkVFZSbWt6WlZJY0xMZ0ZSLS1yWkpCMHNvelgxdE1XaXdjUC0wLTl1Z1pNQTZLY1BaTjN1dm5wQm92OGkwaVo0WnFsT2hrOUhSb2hyYkxTNDFqaXU5SVdYZFNBMHhxSjlxUlppSNIBqgFBVV95cUxNb3B0UENCMDh6NHhBdnhBaUMzdVpXZ3RMWVkyd2tremZOQmVncEwyWm1MaE9fbUFmRUktTGpsZERwOWtXT3RnNjJuNlJpTnpRd2VrYXZpY1VldkNWRW1ZX1lRbDVpOG43RG5XWmMwbElGaTl1UkVnX1haQ1FqZHZyYjRybUVCZlQ0bGVwY3ltMk9wNVF2YjY0a0pRazZjNlBEcjNmcmxpZjUyUQ?oc=5": {
+      "at": "2026-12-16T08:29:25+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMipAFBVV95cUxPVlo1OGd4TndXcWg1M3BjUF9EWGxKdnlwWDFrZ1Q0OXVTVXluQTFlQlBZU2IwMlNFaENvRWxhejkwSVdHdHdJMFhPc2dpTHBrd0VkZ0xabXVPUDNzZmhrMHJTTkFUYV9IZERTMGpjYmtOZWlhV0IyZmZ1ejl0MzJ4SmJkVHdBTlQ1RTExTnd0cFNJNHhFUTNnQ2xNRmdBeHV6MENfdw?oc=5": {
       "at": "2026-12-15T15:30:35+00:00",
       "status": "not_review"
@@ -13529,6 +13597,10 @@
     },
     "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/robert-downey-jr-sports-a-custom-made-watch-for-avengers-doomsday-worth-432000-during-the-films-la-premiere/articleshow/136775282.cms": {
       "at": "2026-12-16T02:29:01+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumar-and-vipul-amrutlal-shahs-samuk-first-look-promo-to-play-in-theatres-with-avengers-doomsday-reports/articleshow/136781871.cms": {
+      "at": "2026-12-16T08:29:18+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/avengers-doomsday-release-robert-downey-jrs-100-foot-doctor-doom-cutout-creates-buzz-in-hyderabad-watch/articleshow/136774991.cms": {
@@ -14236,6 +14308,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "avengers doomsday|2026|https://www.scifinow.co.uk/reviews/avengers-doomsday-review/": {
+      "at": "2026-12-16T08:29:13+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://www.screendaily.com/reviews/avengers-doomsday-review-a-legion-of-superheroes-jostle-for-space-in-marvels-oversized-overstuffed-sequel/5223425.article": {
       "at": "2026-12-15T23:04:44+00:00",
       "status": "review",
@@ -14248,6 +14325,11 @@
     "avengers doomsday|2026|https://www.sensacine.com/noticias/cine/noticia-1000237283/": {
       "at": "2026-12-15T13:39:43+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.sensacine.com/noticias/cine/noticia-1000237434/": {
+      "at": "2026-12-16T08:29:15+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "avengers doomsday|2026|https://www.sensacine.com/peliculas/pelicula-269068/": {
       "at": "2026-12-15T13:39:48+00:00",
@@ -16004,6 +16086,11 @@
     "dune part three|2026|https://www.thehindu.com/entertainment/movies/dune-part-three-denis-villeneuve-frank-herbert-timothee-chalamet-paul-atreides-zendaya-anya-taylor-joy-jason-momoa-arrakis/article71795226.ece": {
       "at": "2026-12-10T02:29:05+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://www.thehindu.com/entertainment/movies/dune-part-three-movie-review-dune-franchise-timothee-chalamet-zendaya-denis-villeneuve/article71821469.ece": {
+      "at": "2026-12-16T08:29:22+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://www.thehindu.com/entertainment/movies/oscars-2027-shortlists-the-odyssey-leads-with-seven-mentions-as-dune-part-three-la-bola-negra-project-hail-mary-and-more-advance/article71821291.ece": {
       "at": "2026-12-16T07:28:58+00:00",
