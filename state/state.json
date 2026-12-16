@@ -1372,6 +1372,26 @@
         "summary": "The headline says the film frustrates with a rushed pace and repetition, which signals a negative take.",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPS2NvY2VtM25zQ3dMTzZIekMxTE81OVhwUWwxWUNfMm1EU2djQnk4QUd3U1AyVGJNYURoVDBNZ2JkVFZSbWt6WlZJY0xMZ0ZSLS1yWkpCMHNvelgxdE1XaXdjUC0wLTl1Z1pNQTZLY1BaTjN1dm5wQm92OGkwaVo0WnFsT2hrOUhSb2hyYkxTNDFqaXU5SVdYZFNBMHhxSjlxUlppSNIBqgFBVV95cUxNb3B0UENCMDh6NHhBdnhBaUMzdVpXZ3RMWVkyd2tremZOQmVncEwyWm1MaE9fbUFmRUktTGpsZERwOWtXT3RnNjJuNlJpTnpRd2VrYXZpY1VldkNWRW1ZX1lRbDVpOG43RG5XWmMwbElGaTl1UkVnX1haQ1FqZHZyYjRybUVCZlQ0bGVwY3ltMk9wNVF2YjY0a0pRazZjNlBEcjNmcmxpZjUyUQ?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-16T09:28:50+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Clar\u00edn",
+        "rating": "Muy buena",
+        "summary": "Rated 'Muy buena', the critic praises its constant surprises, humor, cameos and jaw-dropping ending, though battles are less colossal than Endgame.",
+        "url": "https://www.clarin.com/espectaculos/avengers-doomsday-falta-casi--nadie-llena-sorpresas_0_eOoV69Vciz.html",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T09:29:13+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Loud And Clear Reviews",
+        "rating": "",
+        "summary": "Only the headline is available; its neutral-to-upbeat framing ('The Multiverse Assembles') suggests a positive leaning, but no review text was accessible.",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TaWNiNTFQMFFraTRoVVZER3VkRWZRbkZoNmpEWkFNalpZQlhseHRpRHAwaHJWNzZ5dTNTb3F5cXFab0ZhQkduNF85QnpjVGc4aWh3T2JzYl8xWHMtVFRVbDhlZmJuMldF?oc=5",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -12037,6 +12057,10 @@
       "at": "2026-12-07T11:28:57+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.deccanherald.com/technology/artificial-intelligence/meta-brings-advanced-agentic-ai-muse-to-india-here-are-its-capabilities-4256190": {
+      "at": "2026-12-16T09:29:11+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.deccanherald.com/technology/artificial-intelligence/meta-launches-compact-ai-gadget-muse-charm-4239063": {
       "at": "2026-12-02T11:29:16+00:00",
       "status": "not_review"
@@ -12915,6 +12939,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TaWNiNTFQMFFraTRoVVZER3VkRWZRbkZoNmpEWkFNalpZQlhseHRpRHAwaHJWNzZ5dTNTb3F5cXFab0ZhQkduNF85QnpjVGc4aWh3T2JzYl8xWHMtVFRVbDhlZmJuMldF?oc=5": {
+      "at": "2026-12-16T09:29:13+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiakFVX3lxTFBYaXBmaS1kaVE2TVhQU1A2cGFBSXR6Vk42VWEwY2YzSVB2bXNmWjlsNEpqeDVBZmVjMV92T21KSTFSdWl5MU1aaUFINWFXaHJPMUdjZkF5bDNuWXJYdjhTb3YyZjBjTEs3WUE?oc=5": {
       "at": "2026-12-15T20:29:40+00:00",
       "status": "not_review"
@@ -13686,6 +13715,10 @@
       "at": "2026-12-15T13:40:22+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.bbc.co.uk/news/articles/cvkg5k91lj10o?at_medium=RSS&at_campaign=rss": {
+      "at": "2026-12-16T09:29:05+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.bollywoodhungama.com/movie/avengers-doomsday-english/": {
       "at": "2026-12-15T17:29:34+00:00",
       "status": "not_review"
@@ -13796,6 +13829,11 @@
       "at": "2026-12-16T00:08:41+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://www.clarin.com/espectaculos/avengers-doomsday-falta-casi--nadie-llena-sorpresas_0_eOoV69Vciz.html": {
+      "at": "2026-12-16T09:28:50+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "avengers doomsday|2026|https://www.clarin.com/espectaculos/pelea-fin-ano-avengers-doomsday-vs-duna-parte-3_0_Ayw3KOkv0y.html": {
       "at": "2026-12-15T13:39:14+00:00",
@@ -14356,6 +14394,10 @@
     },
     "avengers doomsday|2026|https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-cast-kelsey-grammer-camille-meyer-b3102746.html": {
       "at": "2026-12-15T18:29:50+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-dune-three-dunesday-box-office-b3103535.html": {
+      "at": "2026-12-16T09:28:53+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-joe-russo-secret-wars-script-b3102738.html": {
@@ -16016,6 +16058,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-dune-three-dunesday-box-office-b3103535.html": {
+      "at": "2026-12-16T09:28:54+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/dune-3-james-bond-florence-pugh-b3097817.html": {
       "at": "2026-12-07T19:36:56+00:00",
       "status": "not_review"
@@ -16044,6 +16090,10 @@
       "at": "2026-12-15T18:29:33+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/jason-momoa-son-nakoa-wolf-audition-dune-3-b3103509.html": {
+      "at": "2026-12-16T09:29:00+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/jason-momoa-son-nakoa-wolf-dune-3-b3100838.html": {
       "at": "2026-12-11T12:28:55+00:00",
       "status": "not_review"
@@ -16063,6 +16113,10 @@
     },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-denis-villeneuve-b3100835.html": {
       "at": "2026-12-11T12:28:56+00:00",
+      "status": "duplicate"
+    },
+    "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/reviews/dune-part-3-review-zendaya-timothee-chalamet-denis-villeneuve-b3103532.html": {
+      "at": "2026-12-16T09:28:56+00:00",
       "status": "duplicate"
     },
     "dune part three|2026|https://www.theatlantic.com/culture/2026/12/dune-part-three-movie-review/689727/": {
