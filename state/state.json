@@ -1512,6 +1512,36 @@
         "summary": "Only the headline is available; its mocking 'LOL. LMAO Even' tone suggests the critic found the film laughable.",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5uTkNMdWhrS0l0ejAtVXg5S1RtQkxfV3E3X1BpSnhFZmV3VjRZd1VpakNLcUlxX2lPSHpMbmdCX3oyOUpIbHp5d3F4TU1VMTNYYUJ1Ym1Ebk9iazFBV3VMWk1fNE54dUN0UkltNHozZnFnaEZyS3c?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-16T18:28:54+00:00",
+        "confidence": "medium",
+        "critic": "Laura Clifford",
+        "outlet": "Reeling Reviews",
+        "rating": "C+",
+        "summary": "A muddled, overstuffed screenplay and sludgy, repetitive action outweigh some amusement and Patrick Stewart's notable final scenes.",
+        "url": "https://www.reelingreviews.com/reviews/avengers-doomsday/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-16T18:29:16+00:00",
+        "confidence": "high",
+        "critic": "Thomas",
+        "outlet": "Future Of The Force",
+        "rating": "",
+        "summary": "A bold, thrilling, fan-rewarding spectacle with a terrifying Downey Jr. Doom and standout returning X-Men performances.",
+        "url": "https://thefutureoftheforce.com/2026/12/16/thomas-review-avengers-doomsday-2026/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T18:29:26+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The Bulwark",
+        "rating": "",
+        "summary": "Only the headline was available, so the critic's opinion of the film cannot be determined from the page.",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtdnVRQ2dJdU1GbC1NbzZLdUdtWFZIUDBYcC00LVA1Q2xRQzJIUW9GMk5oOG9pNGxycGR3TEFkVTQwT2FIU1RELVFDVUpPUnFSUXVmMDZHTTlMb09walRORXpmNA?oc=5",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -2793,6 +2823,16 @@
         "rating": "5/5",
         "summary": "Praises Villeneuve's visually inventive, tightly structured epic, Chalamet's complex performance, and its transcendent classical spectacle, comparing it to 2001.",
         "url": "https://www.theweek.in/review/movies/2026/12/16/dune-part-three-movie-review.html",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T18:28:59+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Cinerama Film",
+        "rating": "",
+        "summary": "Weakest of the trilogy with second-act flaws, but a gripping, gorgeously crafted, humanist finale with strong performances and visuals.",
+        "url": "https://cineramafilm.com/2026/12/16/dune-part-three-review/",
         "verdict": "fresh"
       }
     ],
@@ -11702,6 +11742,10 @@
       "at": "2026-12-10T18:28:40+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://hipertextual.com/inteligencia-artificial/google-gemini-titanium-ia-ciberseguridad/": {
+      "at": "2026-12-16T18:28:57+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://hipertextual.com/inteligencia-artificial/grupos-criminales-robo-equipos-ia/": {
       "at": "2026-12-15T19:29:03+00:00",
       "status": "not_review"
@@ -13165,6 +13209,11 @@
       "at": "2026-12-15T17:30:16+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiY0FVX3lxTFBtdnVRQ2dJdU1GbC1NbzZLdUdtWFZIUDBYcC00LVA1Q2xRQzJIUW9GMk5oOG9pNGxycGR3TEFkVTQwT2FIU1RELVFDVUpPUnFSUXVmMDZHTTlMb09walRORXpmNA?oc=5": {
+      "at": "2026-12-16T18:29:26+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiYkFVX3lxTE1BNXhydzNMWXpTRk9kakZJQ1pnQWhiQ3pKVXB1a0p0dDJhY0NXa25SelN0eFNWVTB4aFMzalVCTzNTY0lvOExNZDlSOE1jWGNicVk1ODhlUkIyN2YzTkdRRUF3?oc=5": {
       "at": "2026-12-16T12:28:56+00:00",
       "status": "review",
@@ -13234,6 +13283,10 @@
       "at": "2026-12-15T19:29:57+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMic0FVX3lxTFBldk54Ykd1TXJubW90aHUxRmgtdU4wMXdMc1BmOXlpYzI5WDliRjJUWnMxLU9pZmx4ckhUcnhRX1NIV2RvdTh3TXg2Q2pCX3dxcnl4eVdkNDhKOGNsdEJFMGxpbDNaLUxQMXhyZnZtQWtTQms?oc=5": {
+      "at": "2026-12-16T18:29:23+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMickFVX3lxTE1ad0prUm9NNkM0MDF5Q3FlaGVfY0R2YklZRW5INzJkWmpkdVBmTTJKMUV5TU1Ednp1MGpUdW1Qb1ZyaG9OcVhrQUctaWYwU2xnS2duLV9aZlRpWFYyaDR0UVB6cGNEaVh0dXNDd2tCalV6UQ?oc=5": {
       "at": "2026-12-15T20:29:45+00:00",
       "status": "not_review"
@@ -13242,6 +13295,10 @@
       "at": "2026-12-16T00:28:53+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMickFVX3lxTFAybXhfbGVEaUxzbkhYYm1hYnF1a3plUUVydGt0SExhVExpV1NaTU56Nzc4ZExTNk9CNFV5QjNtc0RBcHFtdm1FUE1lYktiNHVCb3NRbEpNMWpkWE1hTGNKSlBZWUJSby04N2FuUE9WMy11QQ?oc=5": {
+      "at": "2026-12-16T18:29:18+00:00",
+      "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMid0FVX3lxTE1VcWduX1lXSGk3VGE2aXdVN3NwOWRGb05kNWd1U3VtVDQwMEJud19ZLTE1Wi1BSTBaQjlzU25CclBrWXI4VFRBMTd1SGd1TkEtZGFpSmxtbUk0a3VmZEY1ZVlfQkFUM0F2TnI4SlhVTzJVOEdEcXE0?oc=5": {
       "at": "2026-12-16T01:28:58+00:00",
@@ -13802,6 +13859,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "avengers doomsday|2026|https://screenrant.com/avengers-doomsday-movie-reviews-rotten-tomatoes-score-explained/": {
+      "at": "2026-12-16T18:29:09+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://screenrant.com/avengers-doomsday-post-credits-infinity-vision-only/": {
       "at": "2026-12-16T02:28:57+00:00",
       "status": "not_review"
@@ -13863,6 +13924,11 @@
     },
     "avengers doomsday|2026|https://thefutureoftheforce.com/2026/12/16/review-avengers-doomsday-2026/": {
       "at": "2026-12-16T17:29:07+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "avengers doomsday|2026|https://thefutureoftheforce.com/2026/12/16/thomas-review-avengers-doomsday-2026/": {
+      "at": "2026-12-16T18:29:16+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -14361,6 +14427,14 @@
       "at": "2026-12-16T17:28:55+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2246982-avengers-secret-wars-major-imax-surprise-marvel-fans": {
+      "at": "2026-12-16T18:29:14+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2246999-avengers-doomsday-not-based-on-marvel-comic-storyline": {
+      "at": "2026-12-16T18:29:13+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/reviews/2245326-avengers-doomsday-review-a-monumental-marvel-blockbuster": {
       "at": "2026-12-15T23:05:03+00:00",
       "status": "review",
@@ -14830,6 +14904,11 @@
       "at": "2026-12-15T16:30:29+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.reelingreviews.com/reviews/avengers-doomsday/": {
+      "at": "2026-12-16T18:28:54+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://www.rogerebert.com/reviews/avengers-doomsday-movie-review-2026": {
       "at": "2026-12-16T02:28:51+00:00",
       "status": "review",
@@ -15077,6 +15156,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "dune part three|2026|https://cineramafilm.com/2026/12/16/dune-part-three-review/": {
+      "at": "2026-12-16T18:28:59+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "dune part three|2026|https://collider.com/avengers-doomsday-dune-3-box-office-projections-billion/": {
       "at": "2026-12-16T10:28:52+00:00",
       "status": "not_review"
@@ -15095,6 +15179,10 @@
     },
     "dune part three|2026|https://collider.com/dune-part-3-rotten-tomatoes-score/": {
       "at": "2026-12-10T16:28:56+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://collider.com/dune-part-3-timothee-chalamet-zendaya-anya-taylor-joy-deleted-scene/": {
+      "at": "2026-12-16T18:29:03+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://collider.com/dune-part-three-removed-theaters-avengers-doomsday/": {
@@ -15831,6 +15919,14 @@
       "at": "2026-12-14T15:28:56+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://screenrant.com/dune-3-streaming-hbo-max-release-updates-prediction/": {
+      "at": "2026-12-16T18:29:05+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://screenrant.com/dune-3-timothee-chalamet-zendaya-anya-taylor-joy-pinch-me-moments-interview/": {
+      "at": "2026-12-16T18:29:07+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://screenrant.com/dune-movies-recap-before-dune-3/": {
       "at": "2026-12-14T22:29:13+00:00",
       "status": "not_review"
@@ -16184,6 +16280,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://www.comingsoon.net/games/news/2247055-paul-atreides-return-teased-after-dune-part-three-release": {
+      "at": "2026-12-16T18:29:12+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.comingsoon.net/movies/features/2239680-dune-part-threes-lord-of-the-rings-dream-is-already-slipping-away": {
       "at": "2026-12-07T22:29:09+00:00",
       "status": "not_review"
@@ -16238,6 +16338,10 @@
     },
     "dune part three|2026|https://www.comingsoon.net/movies/news/2246947-dune-part-3-fans-big-sequel-wish-going-to-get-it": {
       "at": "2026-12-16T17:28:56+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.comingsoon.net/movies/news/2246962-dune-3-fans-adore-anya-taylor-joy-performance": {
+      "at": "2026-12-16T18:29:10+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.comingsoon.net/movies/reviews/2241284-dune-part-three-review-timothee-chalamet-robert-pattinson-shine-in-sci-fi-movie": {
