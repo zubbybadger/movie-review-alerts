@@ -1272,6 +1272,26 @@
         "summary": "Dazzling comic-book thrills, strong performances and exquisite production outweigh an overstuffed script, underwritten Doom and unanswered questions.",
         "url": "https://www.cbr.com/avengers-doomsday-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T04:29:01+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "ScreenAnarchy",
+        "rating": "",
+        "summary": "Despite thin setup for Doom and clumsy nostalgia moments, Downey and Evans shine and the film lives up to the hype.",
+        "url": "https://screenanarchy.com/2026/12/avengers-doomsday-review-the-russos-offer-a-nostalgia-fueled-return-to-form.html",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-16T04:29:06+00:00",
+        "confidence": "medium",
+        "critic": "Jordan Ruimy",
+        "outlet": "World of Reel",
+        "rating": "",
+        "summary": "The writer reports walking out at the 110-minute mark, signaling a clearly negative take alongside a roundup of poor reviews.",
+        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPR0UzYjdPWVdjNFFkN1RyNTlLaHB3X0FldE53UU44dFRHYzEyTjFEMzFXb1JrelJIMGZhZHBEQXM5bFlBTUh3dGZwVEdhcEV6anJhdVV6MU5yd3B4VmlNY183MWF6YlNsYkpCdk5ha2w1NmhHWXRwNWRvUzhLaUxrTU53OE52Mko2cjJvcHdjR1E0dEM0TmZEekp2T1IyeWpUQldQUUotZVlYemJmWEtoc0I1d1U4TDJzOGpSbmZRczItWFNaZEpKX0l2eDdtbU5laEhfdWdEM2xlcmpnb0paZXVpRnlNSmhpLVVz?oc=5",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -12703,6 +12723,15 @@
       "at": "2026-12-15T18:30:34+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMi6wFBVV95cUxPR0UzYjdPWVdjNFFkN1RyNTlLaHB3X0FldE53UU44dFRHYzEyTjFEMzFXb1JrelJIMGZhZHBEQXM5bFlBTUh3dGZwVEdhcEV6anJhdVV6MU5yd3B4VmlNY183MWF6YlNsYkpCdk5ha2w1NmhHWXRwNWRvUzhLaUxrTU53OE52Mko2cjJvcHdjR1E0dEM0TmZEekp2T1IyeWpUQldQUUotZVlYemJmWEtoc0I1d1U4TDJzOGpSbmZRczItWFNaZEpKX0l2eDdtbU5laEhfdWdEM2xlcmpnb0paZXVpRnlNSmhpLVVz?oc=5": {
+      "at": "2026-12-16T04:29:06+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PTUtOcjI3bm45YjBwTU5aQnp2RzY4bl8xVzJ1WDlyMER1VkVMc1YtWk90X1p5NWVlSDVqY24wYkJDX3FTTUFESkx0aWFwTHJydzFMZnlSYWVPN0U?oc=5": {
+      "at": "2026-12-16T04:29:10+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiX0FVX3lxTE9LUmtmeTdRWGV2QkNvNjFNbVVsand3RjdwY0wwQ0JSeG1YOUpBMzlIaTZ1bTFPMFJ3YjhXVURaMjhvalBVY1pRWnFLdWpTTDRjY2d3OXVTWHY1Z3E1cFJn0gFkQVVfeXFMUEVQRVR1czhxbC1ZbTFHRXZnbVlhRjlSUnZFM2R6Z3hhSnlILTA4Z25YalptZEdMdzZDZFZpVmRYT0p2NFZEY2NuOEtSNGRWbHUtaXFXd29OdjBnSGgwczhvQndWSg?oc=5": {
       "at": "2026-12-16T01:29:06+00:00",
       "status": "review",
@@ -13248,6 +13277,11 @@
       "at": "2026-12-16T01:28:40+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://screenanarchy.com/2026/12/avengers-doomsday-review-the-russos-offer-a-nostalgia-fueled-return-to-form.html": {
+      "at": "2026-12-16T04:29:01+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://screenanarchy.com/2026/12/opening-this-week-la-gradiva-dune-part-three-vs-avengers-doomsday.html": {
       "at": "2026-12-15T13:39:58+00:00",
       "status": "not_review"
@@ -13512,6 +13546,10 @@
     },
     "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/exclusive-akshay-kumar-and-vipul-amrutlal-shahs-samuk-first-look-to-be-shown-with-avengers-doomsday/": {
       "at": "2026-12-15T17:29:05+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/exclusive-inside-shah-rukh-khans-grand-king-bash-for-exhibitors-srk-screens-4-minutes-of-unseen-footage-requests-over-18000-shows-a-day/": {
+      "at": "2026-12-16T04:29:04+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/king-trailer-out-shah-rukh-khan-and-suhana-khan-lead-an-action-packed-showdown-against-bald-anil-kapoor-abhishek-bachchan-makes-a-menacing-appearance/": {
