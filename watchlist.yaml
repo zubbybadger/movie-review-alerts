@@ -10,6 +10,8 @@ movies:
     also_known_as: ["Avengers Doomsday", "Avengers - Doomsday", "Vengadores: Doomsday", "Avengers 5"]
     review_pages:
       - https://www.metacritic.com/movie/avengers-doomsday/critic-reviews/
+    review_urls:
+      - https://discussingfilm.net/2026/12/15/avengers-doomsday-review-marvel/
   - title: "Dune: Part Three"
     year: 2026
     also_known_as: ["Dune Part Three", "Dune: Part 3", "Dune Part 3", "Dune 3", "Dune: Parte Tres", "Duna: Parte Tres"]
