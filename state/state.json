@@ -1162,6 +1162,16 @@
         "summary": "Headline calls the film a misfire that trashes the multiverse, signaling a negative take; full text unavailable.",
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZd2ZLeE5PQ1E2U21DWHhBaFlYeGFCaUxWU0p2YjlDWXh5SWhNR3QzbjQyNWNjR3Q4V3RDbWQ2ZHB1bkVKc1VnOVNkeGZBMFhxVFNTLUpwOHUxdVk3MHQwODdINC1jVTRvOTQ4Vl8zLS1GdV9tWGN2ZQ?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-16T00:28:53+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The AU Review",
+        "rating": "",
+        "summary": "Only the headline is available: it suggests a mixed take, with the film blessed and burdened by its blockbuster ambitions.",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9KWTlJNXVPSmZ3VU9LTEZ0WmpIcG1GcWEwaXBaRG9UNC10TGFCZloyVW1MQW52Q1ZvaFVsTTd1MGlzRUQ5cTg4X1g4RXNkdTI5T3Y2aVN3NHg1U3RCaWRVOS1vcFU1cnlXRHNjZmdpS1h6Zw?oc=5",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -12637,6 +12647,11 @@
       "at": "2026-12-15T20:29:45+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMickFVX3lxTE9KWTlJNXVPSmZ3VU9LTEZ0WmpIcG1GcWEwaXBaRG9UNC10TGFCZloyVW1MQW52Q1ZvaFVsTTd1MGlzRUQ5cTg4X1g4RXNkdTI5T3Y2aVN3NHg1U3RCaWRVOS1vcFU1cnlXRHNjZmdpS1h6Zw?oc=5": {
+      "at": "2026-12-16T00:28:53+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMid0FVX3lxTE1oRkJQeVh1anlETGlPYjBVNTU3aHJOVjVtNWNKbE43QnY0aURNZjNVU1YxOUx4eEF3bEh0czdJUXVrdVcwd1RIbTFMb29DQWllWTVNbndlMTdzTUw5QzV1dVhPWEdCNjdhRk9hQkVhZEM1TXFwSmJr?oc=5": {
       "at": "2026-12-16T00:19:36+00:00",
       "status": "not_review"
@@ -13338,6 +13353,10 @@
     },
     "avengers doomsday|2026|https://www.cbr.com/avengers-doomsday-joe-and-anthony-russo-jonathan-hickman-contributions/": {
       "at": "2026-12-15T18:30:14+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.cbr.com/avengers-doomsday-rotten-tomatoes-score/": {
+      "at": "2026-12-16T00:28:51+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.cbr.com/video/avengers-doomsday-anthony-mackie-s-failed-mcu-stunt/": {
