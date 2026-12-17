@@ -1862,6 +1862,16 @@
         "summary": "Overstuffed and unfocused at times, but largely entertaining and action-packed, with a strong, menacing Robert Downey Jr. as Doom.",
         "url": "https://battleroyalewithcheese.com/2026/12/avengers-doomsday-the-brwc-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-17T09:29:05+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Indian Express",
+        "rating": "2.5/5",
+        "summary": "A witty, coherent first half gives way to a confusing, endless second-half fight in a franchise recycling itself without accountability.",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/avengers-doomsday-review-robert-downey-jr-return-cannot-save-marvel-from-itself-11009812/",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -3264,6 +3274,16 @@
         "summary": "Despite grand spectacle and strong performances, rushed character arcs and an unengaging, emotionally hollow finale make it a disappointing conclusion.",
         "url": "https://www.rediff.com/movies/review/dune-part-three-review-disappointing-final-chapter/20261217.htm",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-17T09:29:10+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Ratings Game Music",
+        "rating": "",
+        "summary": "Headline suggests the film is largely masterful but falters at some point; only the headline was available, so the lean is uncertain.",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPTk5hT2JjLTlHZnBacFFDMl9rZFVMSUlmWWpnQmMtX1k2amp0NHlXeG45ZGRGemdwWm51TkV3aE4zMVJmQzIycE9sVlZXWkhvM2xBNk5SbElmUlROVWdUekRPVGV1NzktcXVoblpfT1hXQjZ6c3JYTXR0V2Zsa0RGMGpnZ1pZel9NVWdGeHZENVlwUldEZi1hUDRVcmw?oc=5",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -13593,6 +13613,15 @@
       "at": "2026-12-16T07:28:56+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://indianexpress.com/article/entertainment/movie-review/avengers-doomsday-review-robert-downey-jr-return-cannot-save-marvel-from-itself-11009812/": {
+      "at": "2026-12-17T09:29:05+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://indianexpress.com/article/legal-news/avengers-doomsday-delhi-high-court-protection-online-piracy-11009810/": {
+      "at": "2026-12-17T09:29:07+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://itsbetterinthedark.blogspot.com/2026/12/review-avengers-doomsday.html": {
       "at": "2026-12-16T06:29:17+00:00",
       "status": "review",
@@ -15791,6 +15820,10 @@
       "at": "2026-12-17T05:29:51+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.news18.com/movies/hollywood/how-many-avengers-doomsday-post-credits-scenes-are-there-heres-why-some-fans-could-miss-out-ws-l-10471553.html": {
+      "at": "2026-12-17T09:29:09+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.news18.com/movies/hollywood/robert-downey-jr-calls-avengers-doomsday-return-scary-says-he-didnt-want-to-let-fans-down-ws-l-10468872.html": {
       "at": "2026-12-16T03:29:05+00:00",
       "status": "not_review"
@@ -16796,6 +16829,11 @@
     "dune part three|2026|https://news.google.com/rss/articles/CBMimwFBVV95cUxQS20yWkxOMFNvZmtIWWhGcHZ3VmVLeC1TQXljUEJmQ0FUNE1fekJGTzBiRVdiYmdyTVliaUVwa1Z6a1hwcmVhem5XVmtORmRPQ2lkMmJoa0lsdm90d1FaVzliS2hSSkJyME1PMVhCRHJOV2tHaFh5ZTBtZ3RtODBKd0N4Y1djODFjMWQ5RkYtTUhEaG5KclBQXzBUNA?oc=5": {
       "at": "2026-12-15T08:28:47+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMinAFBVV95cUxPTk5hT2JjLTlHZnBacFFDMl9rZFVMSUlmWWpnQmMtX1k2amp0NHlXeG45ZGRGemdwWm51TkV3aE4zMVJmQzIycE9sVlZXWkhvM2xBNk5SbElmUlROVWdUekRPVGV1NzktcXVoblpfT1hXQjZ6c3JYTXR0V2Zsa0RGMGpnZ1pZel9NVWdGeHZENVlwUldEZi1hUDRVcmw?oc=5": {
+      "at": "2026-12-17T09:29:10+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMingFBVV95cUxNVkpKQWxHNjNHLUZkcjl0NmladHoyUUk2Yy1mZ0tOc29pZjdmcWt1Xzg4S3UyRHgtZlViZFJxcTgwM1ltXzFYQVByUFF6WXhYSkJUNzM3dVI1Vnh0Zi1wTHI1djlzSXdBMzVYTFR1T1ZJb1prZzA4M2dkbVFpclhnQlpINjlMYldRWDM0ODVVaU54WEhYenU1aDVOYjVGUQ?oc=5": {
       "at": "2026-12-13T08:29:16+00:00",
