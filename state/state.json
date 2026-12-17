@@ -1882,6 +1882,26 @@
         "summary": "A lazy, cobbled-together cameo parade with a poorly built Doom, forgettable action, and no emotional stakes, which the critic sees as the MCU at its most complacent.",
         "url": "https://www.thequint.com/entertainment/movie-reviews/avengers-doomsday-movie-review-marvel-comics",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-17T12:29:00+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Movie Buff",
+        "rating": "",
+        "summary": "Fun X-Men moments and a strong first half, but an emotionless, messy, unremarkable second half and thin Doom make it merely average.",
+        "url": "https://www.themoviebuff.net/2026/12/avengers-doomsday-has-its-special-moments-but-leaves-so-much-on-the-table/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-17T12:29:24+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Deccan Herald",
+        "rating": "",
+        "summary": "An overstuffed cameo parade relying on nostalgia and fan service, burying Doctor Doom and lacking story substance.",
+        "url": "https://www.deccanherald.com/entertainment/avengers-doomsday-review-a-case-of-cinematic-indigestion-4258002",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -3294,6 +3314,16 @@
         "summary": "Despite simplistic characters and politics, Villeneuve's spectacular, masterfully executed action and visuals make it a satisfying cinematic experience.",
         "url": "https://thefederal.com/film-reviews/dune-part-three-review-film-release-hollywood-denis-villeneuve-robert-pattionson-266494",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-17T12:29:04+00:00",
+        "confidence": "low",
+        "critic": "Leandro Porcelli",
+        "outlet": "Cin\u00e9filo Serial",
+        "rating": "",
+        "summary": "Strong performances and resonant themes, but weaker cinematography and front-loaded storytelling make it a deflated, ordinary trilogy finale.",
+        "url": "https://cinefiloserial.com.ar/critica-de-duna-parte-tres-de-denis-villeneuve-2026/",
+        "verdict": "rotten"
       }
     ],
     "ebenezer|2026": [
@@ -12735,6 +12765,10 @@
       "at": "2026-12-14T07:28:51+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.bostonglobe.com/2026/12/17/newsletters/emergency-prep-list/": {
+      "at": "2026-12-17T12:29:09+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.cbr.com/10-anime-with-overpowered-tech-that-makes-superpowers-obsolete/": {
       "at": "2026-12-12T21:28:50+00:00",
       "status": "not_review"
@@ -13471,6 +13505,10 @@
       "at": "2026-12-17T11:29:22+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://collider.com/avengers-doomsday-lowest-rated-mcu-movie-rotten-tomatoes/": {
+      "at": "2026-12-17T12:29:12+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://collider.com/avengers-doomsday-review/": {
       "at": "2026-12-15T23:04:48+00:00",
       "status": "review",
@@ -13652,6 +13690,10 @@
       "at": "2026-12-16T06:29:17+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://lamplightreview.com/avengers-doomsday-movie-review-for-the-fans/": {
+      "at": "2026-12-17T12:29:03+00:00",
+      "status": "duplicate"
     },
     "avengers doomsday|2026|https://lamplightreview.com/movie-review-avengers-doomsday/": {
       "at": "2026-12-16T23:29:16+00:00",
@@ -15009,6 +15051,10 @@
       "at": "2026-12-16T09:29:05+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&at_campaign=rss": {
+      "at": "2026-12-17T12:29:10+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.bollywoodhungama.com/movie/avengers-doomsday-english/": {
       "at": "2026-12-15T17:29:34+00:00",
       "status": "not_review"
@@ -15417,6 +15463,11 @@
       "at": "2026-12-16T23:29:33+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.deccanherald.com/entertainment/avengers-doomsday-review-a-case-of-cinematic-indigestion-4258002": {
+      "at": "2026-12-17T12:29:24+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://www.deccanherald.com/entertainment/avengers-doomsday-reviews-critics-call-it-one-of-the-worst-marvel-films-4257521": {
       "at": "2026-12-17T07:29:13+00:00",
       "status": "not_review"
@@ -15653,6 +15704,10 @@
       "at": "2026-12-17T11:29:31+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-every-major-death-iron-man-return-doctor-doom-battleworld-plan-heroes-appear-secret-wars-robert-downey-jr-chris-hemsworth-paul-rudd-101797507639003.html": {
+      "at": "2026-12-17T12:29:14+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-opens-to-50-rotten-tomatoes-score-lowest-in-the-franchise-critics-call-it-worst-marvel-film-ever-mcu-robert-downey-jr-101797397576021.html": {
       "at": "2026-12-16T05:28:58+00:00",
       "status": "not_review"
@@ -15665,6 +15720,18 @@
       "at": "2026-12-17T05:29:42+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://www.hindustantimes.com/entertainment/hollywood/fans-turn-out-in-force-for-avengers-doomsday-film-eyes-rs-100-cr-plus-india-opening-101797507067287.html": {
+      "at": "2026-12-17T12:29:19+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.hindustantimes.com/entertainment/telugu-cinema/mahesh-babu-son-gautam-ghattamaneni-letterboxd-avengers-doomsday-review-woke-up-at-6-am-for-a-mid-movie-101797507240338.html": {
+      "at": "2026-12-17T12:29:16+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.hindustantimes.com/htcity/cinema/allu-arjun-assembles-hyderabad-for-india-s-first-screening-of-avengers-doomsday-101797508540921.html": {
+      "at": "2026-12-17T12:29:18+00:00",
+      "status": "not_review"
     },
     "avengers doomsday|2026|https://www.hollywoodintoto.com/avengers-doomsday-review/": {
       "at": "2026-12-16T15:29:09+00:00",
@@ -15888,6 +15955,10 @@
     },
     "avengers doomsday|2026|https://www.news18.com/movies/hollywood/how-many-avengers-doomsday-post-credits-scenes-are-there-heres-why-some-fans-could-miss-out-ws-l-10471553.html": {
       "at": "2026-12-17T09:29:09+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.news18.com/movies/hollywood/namaskaaram-allu-arjun-garu-russo-brothers-thank-him-for-hosting-indias-first-avengers-doomsday-screening-ws-kl-10471829.html": {
+      "at": "2026-12-17T12:29:22+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.news18.com/movies/hollywood/robert-downey-jr-calls-avengers-doomsday-return-scary-says-he-didnt-want-to-let-fans-down-ws-l-10468872.html": {
@@ -16168,6 +16239,11 @@
       "at": "2026-12-16T11:29:11+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.themoviebuff.net/2026/12/avengers-doomsday-has-its-special-moments-but-leaves-so-much-on-the-table/": {
+      "at": "2026-12-17T12:29:00+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://www.thequint.com/entertainment/movie-reviews/avengers-doomsday-movie-review-marvel-comics": {
       "at": "2026-12-17T10:29:16+00:00",
       "status": "review",
@@ -16298,6 +16374,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://cinefiloserial.com.ar/critica-de-duna-parte-tres-de-denis-villeneuve-2026/": {
+      "at": "2026-12-17T12:29:04+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "dune part three|2026|https://cinegods.com/film-review-dune-part-three/": {
       "at": "2026-12-10T01:28:44+00:00",
       "status": "review",
@@ -16385,6 +16466,10 @@
     },
     "dune part three|2026|https://deadline.com/2026/12/box-office-zero-a-d-birth-of-christ-hunger-games-1237248222/": {
       "at": "2026-12-11T18:28:45+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://deadline.com/2026/12/denis-villeneuve-robert-pattinson-james-bond-inner-darkness-1237253037/": {
+      "at": "2026-12-17T12:29:07+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://deadline.com/2026/12/doomsday-dune-3-amc-presales-record-box-office-1237249305/": {
