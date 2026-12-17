@@ -2032,6 +2032,36 @@
         "summary": "Entertaining popcorn spectacle, but overstuffed, backward-looking, with a dull Doom; the critic calls it a letdown and not particularly good.",
         "url": "https://washingtoncitypaper.com/article/799611/avengers-doomsday-is-an-entertaining-but-ultimately-hollow-spectacle/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-17T21:29:03+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "MovieFreak",
+        "rating": "1/2/4",
+        "summary": "A tedious, convoluted, borderline terrible trudge with awful action and weightless stakes, salvaged only by a strong opening fight and a few performances.",
+        "url": "http://moviefreak.com/avengers-doomsday-2026-movie-review/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-17T21:29:06+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "MovieCrypt",
+        "rating": "3/4",
+        "summary": "Overstuffed and nonsensical setup, but big, loud, entertaining hero interactions and a finally-right Doctor Doom win out.",
+        "url": "https://moviecrypt.com/2026/12/17/review-avengers-doomsday-something-for-ourselves/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-17T21:29:20+00:00",
+        "confidence": "low",
+        "critic": "Rick Kushman",
+        "outlet": "KGET",
+        "rating": "",
+        "summary": "Only a snippet is available; the headline calls the film's multiverse 'messy,' suggesting a negative lean, but the full verdict is unclear.",
+        "url": "https://www.kget.com/community/ricks-reviews/avengers-doomsday-features-messy-multiverse/",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -13570,6 +13600,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "avengers doomsday|2026|http://moviefreak.com/avengers-doomsday-2026-movie-review/": {
+      "at": "2026-12-17T21:29:03+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|http://www.markreviewsmovies.com/reviews/A/avengers-doomsday.htm": {
       "at": "2026-12-17T16:29:20+00:00",
       "status": "review",
@@ -13965,6 +14000,10 @@
       "at": "2026-12-17T05:29:39+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-co-director-joe-russo-responds-to-negative-reviews-form-your-own-opinions-11010439/": {
+      "at": "2026-12-17T21:29:23+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-live-updates-movie-review-release-box-office-collection-robert-downey-jr-11008513/": {
       "at": "2026-12-17T05:29:37+00:00",
       "status": "not_review"
@@ -14050,12 +14089,21 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "avengers doomsday|2026|https://moviecrypt.com/2026/12/17/review-avengers-doomsday-something-for-ourselves/": {
+      "at": "2026-12-17T21:29:06+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-andrew-garfield-spider-man/": {
       "at": "2026-12-16T14:16:07+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-chris-evans-pitch/": {
       "at": "2026-12-17T18:29:19+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-ending-credits-questions/": {
+      "at": "2026-12-17T21:29:21+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-first-reactions-explained/": {
@@ -14613,6 +14661,10 @@
       "at": "2026-12-17T14:29:15+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVk3MFVTMUw3QkJHb0tfaEpDZDhUbUJkWlZxaUs0UlBjb1BHTnRFTngzUDMyM1BfU3NwdkNzRmFLcnN0SFVzZUtSaXpxM0Vra1Z0UDYtSHpWdl9SMzJSR0pNSUlOYUFJVVM0LTRoU1gxbWVqMjk3dUwxWVdzeHd2RGd0ZzBORWI3bjhpUTRKaWo?oc=5": {
+      "at": "2026-12-17T21:29:26+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikAFBVV95cUxQTk9sSm9scUVvdlBUOHYxaWlJSWZhWW5GWm5iSGV4Y0dBLWVyRk1scFoxMDNUejdoSm9qZm5vbVJHV0JBLWVYay1FUGZVbUxOQ2pOQUZENFl2bG15dWY3Vkg3dHh6MmNxVHJHWXRneWxwRlhCWUdsUEt0N2VRSFpiaXBoQWdxNlVEcDZfUE55Mko?oc=5": {
       "at": "2026-12-15T20:29:49+00:00",
       "status": "not_review"
@@ -14789,6 +14841,10 @@
       "at": "2026-12-17T18:29:23+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMinwFBVV95cUxNaE82d0RtaGZ5YzNQZ3ZZU29SX0FxU2czeHZXaGxEdW5DOFkyajEtTHowOEllUGFPVXpVMDhoUWZSRjY0dk1iREtGR0VFdHM0LVlDM2wwRVZyTjU4cDlKeF82eEtpOUtMMHZYamdqMDJhVkIzajRmTm9RNEpVbVlqSHltX1NaaWhwN3MtN2VZVVZOUFNsYU9tU0lFS3BhU1k?oc=5": {
+      "at": "2026-12-17T21:29:27+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMinwFBVV95cUxQLWlMZDFhb1VWaloxMkN1N0NSSW4yLU1uaWNEcmtOSzJ3V1R1YVZTX3IxaHBTZkN1RzVaUk5aVE9hSklwMTFJaE5QWTJNQnJTREE0aGhmczJLV1drMDN2QzhKV0dydUR3WWJXRjZhc1ZEZUNwUzJBcDMxaU12TXd1bUdTM2Q5eHJqYzhRdEF5bmtaOGNjZXR2N0xHeWZmX0k?oc=5": {
       "at": "2026-12-15T22:29:15+00:00",
       "status": "not_review"
@@ -14799,6 +14855,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWJLV3JjYjVBcVU4a2JfSkhRbnVtLXI5aFZPRVVOQjBRTHNiTzBGVnQ1M1JybGY4ZTloZFgzNHVLY3c4RkZVblRyM2x6ZGRuY3hSS2hyTlp1SndRYzhNTHloZl9CbU81UEZoTm1mb1ZMZ0dLNkFwai1wZVAzSXEzOEFoaGxBZFRaUHIyV1JITUVQVVJfQ041Qkt5NGYyX042?oc=5": {
       "at": "2026-12-15T20:29:43+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMioAFBVV95cUxQTk05LUJTd2tiblJUQTU4OEVLM25laG9pNjBsZzlpVHZuejBfYmdkZHN1LXRVRklnaDFCTjJRbVMya29aZDdnQ2ZvY2NjRTJMV3l1RVZ1cnF2WE54b3NqaHVwTG5BZ1htd0R0LWNvUk1hT3lCT0FETGM3V2RoTjlpMUpES0lRLUFEMG5UT2F2bXFPX3FBWmFHMUViTnItM2Jt?oc=5": {
+      "at": "2026-12-17T21:29:24+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiogFBVV95cUxNMFB4elpsVmVTTkhWSTlmVlZrSnhWekdLTk5tU0ZuaHdtdlN5VnhZTE01UUw3MHlFR2FmcERRYlVYaGhXLU5DZTg4SlAxeEFDQ0dhRU4yQWYySk1lMURkM1ZoY0tIb2FVNkVtdTdJMkJ3d3BvTjFicUFzcThxR0NBSHRkdU1hN3g1Ump4TUh2cDh6THE5bG0xUjRfZlJsS0lBVFE?oc=5": {
@@ -15102,6 +15162,10 @@
     },
     "avengers doomsday|2026|https://screenrant.com/avengers-doomsday-movie-reviews-rotten-tomatoes-score-explained/": {
       "at": "2026-12-16T18:29:09+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://screenrant.com/avengers-doomsday-movie-spoilers/": {
+      "at": "2026-12-17T21:29:08+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://screenrant.com/avengers-doomsday-not-safe-movie-joe-anthony-russo-explained/": {
@@ -15945,6 +16009,14 @@
       "at": "2026-12-16T23:29:39+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2247561-avengers-doomsday-ending-who-dies-lives-secret-wars": {
+      "at": "2026-12-17T21:29:11+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2247562-avengers-doomsday-post-credits-scene-end-mid": {
+      "at": "2026-12-17T21:29:13+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2247592-avengers-doomsday-creates-marvel-history-in-one-of-the-worst-ways-possible": {
       "at": "2026-12-17T07:29:09+00:00",
       "status": "not_review"
@@ -15981,6 +16053,10 @@
       "at": "2026-12-17T18:29:11+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2247932-is-tony-stark-making-surprise-return-avengers-doomsday": {
+      "at": "2026-12-17T21:29:14+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2247970-avengers-doomsday-fan-reactions-dc-marvel-backlash": {
       "at": "2026-12-17T18:29:13+00:00",
       "status": "not_review"
@@ -15997,8 +16073,20 @@
       "at": "2026-12-17T19:51:41+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248134-simu-liu-anthony-mackie-viral-avengers-doomsday-comment": {
+      "at": "2026-12-17T21:29:19+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248135-avengers-doomsday-box-office-records-international-opening": {
+      "at": "2026-12-17T21:29:17+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248136-avengers-doomsday-box-office-feat-endgame": {
       "at": "2026-12-17T20:28:52+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248174-avengers-doomsday-sells-9-tickets-per-second-domestic-market": {
+      "at": "2026-12-17T21:29:16+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/reviews/2245326-avengers-doomsday-review-a-monumental-marvel-blockbuster": {
@@ -16049,6 +16137,10 @@
     },
     "avengers doomsday|2026|https://www.denofgeek.com/movies/avengers-doomsday-james-marsden-rebecca-romijn-kelsey-grammer-goodybe-x-men/": {
       "at": "2026-12-15T14:31:03+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.denofgeek.com/movies/avengers-doomsday-post-credits-scene-explained/": {
+      "at": "2026-12-17T21:29:09+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.denofgeek.com/movies/avengers-doomsday-review-doom-brings-multiversal-cure-mcu/": {
@@ -16407,6 +16499,11 @@
     "avengers doomsday|2026|https://www.kaplanvskaplan.com/new-releases/avengers-doomsday/": {
       "at": "2026-12-17T06:28:56+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.kget.com/community/ricks-reviews/avengers-doomsday-features-messy-multiverse/": {
+      "at": "2026-12-17T21:29:20+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "avengers doomsday|2026|https://www.lanacion.com.ar/espectaculos/cine/avengers-doomsday-lo-mejor-y-lo-peor-de-la-nueva-pelicula-de-marvel-sin-spoilers-nid17122026/": {
       "at": "2026-12-17T19:29:03+00:00",
@@ -18728,6 +18825,10 @@
     },
     "dune part three|2026|https://www.indiewire.com/features/interviews/dune-3-denis-villeneuve-robert-pattinson-bond-ai-1235237537/": {
       "at": "2026-12-17T20:28:46+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.indiewire.com/features/podcast/screen-talk-podcast-top-10-films-2026-1235237741/": {
+      "at": "2026-12-17T21:29:00+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.indiewire.com/news/breaking-news/avengers-doomsday-dune-3-sold-100-million-amc-tickets-1235236163/": {
