@@ -1742,6 +1742,16 @@
         "summary": "The critic calls it a murky, bloated, incoherent slog with ugly fight scenes and wasted actors, a hasty franchise salvage job.",
         "url": "https://www.newyorker.com/avengers-doomsday-is-an-apocalyptic-slog",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-17T01:29:07+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Riot-US",
+        "rating": "D",
+        "summary": "A disjointed, fan-service-heavy film that badly misunderstands Doctor Doom, wastes characters, and lacks coherent storytelling or purpose.",
+        "url": "https://riot-us.com/2026/12/16/avengers-doomsday-review-they-playing-in-my-face/",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -3084,6 +3094,16 @@
         "summary": "Visually arresting but emotionally inert, sanctimonious and narratively moribund, with a flat Chalamet and bombastic, vacuous sermonizing.",
         "url": "https://www.killermoviereviews.com/movie/dune-part-three/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-17T01:29:14+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The New York Times",
+        "rating": "",
+        "summary": "Only a listing blurb is available; it calls the film a brutal cautionary tale about power, which suggests a respectful but unclear take.",
+        "url": "https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -13989,6 +14009,10 @@
       "at": "2026-12-15T17:29:46+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMimwFBVV95cUxNM0h5UVpTWWhsbEo0RG5uZFFxTnNPTFN3WWlVbF9iYlhJZXlQdUllZHgwUEdhOTdNdVNTMGpyeGlzRVcxbEVoYTl4amFOak5xSzhfbUc1YVdBMWdObVFrZF9oSWZvWmw3ajc3NWtjQk1mZ1dkN2t6cE0zZVlFcFBFam1oTWJKRmFPR0haQlRDMlFyZ2hfd2NwU2ZPWQ?oc=5": {
+      "at": "2026-12-17T01:29:20+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMimwFBVV95cUxNVjNrUkF1ZkdfcmJmaFRNUjRMM1lGZWw4WmIwWTI5VXVQbjVrX0ZrbnFkWkYxeWxYRzY1QnFJVDA2ZkVSd1pPX3paMlctZmZ2ek41RlNvcDZjblU3bVo0YUFhWmloLUxXRDlIQWI5SjhLckpmWFdKNVpsM2xaMGw3MzZobExRdUNLWFZ3TTJjRmdaUWZ2eWt1WTFBSQ?oc=5": {
       "at": "2026-12-15T19:30:18+00:00",
       "status": "not_review"
@@ -14216,6 +14240,11 @@
       "at": "2026-12-16T01:28:40+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://riot-us.com/2026/12/16/avengers-doomsday-review-they-playing-in-my-face/": {
+      "at": "2026-12-17T01:29:07+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://screenanarchy.com/2026/12/avengers-doomsday-review-the-russos-offer-a-nostalgia-fueled-return-to-form.html": {
       "at": "2026-12-16T04:29:01+00:00",
       "status": "review",
@@ -14277,6 +14306,10 @@
     },
     "avengers doomsday|2026|https://screenrant.com/avengers-doomsday-movie-reviews-rotten-tomatoes-score-explained/": {
       "at": "2026-12-16T18:29:09+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://screenrant.com/avengers-doomsday-not-safe-movie-joe-anthony-russo-explained/": {
+      "at": "2026-12-17T01:29:16+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://screenrant.com/avengers-doomsday-poor-reviews-rotten-tomatoes-mcu-reputation-experts/": {
@@ -14675,6 +14708,10 @@
     },
     "avengers doomsday|2026|https://www.cbr.com/avengers-doomsday-joe-and-anthony-russo-jonathan-hickman-contributions/": {
       "at": "2026-12-15T18:30:14+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.cbr.com/avengers-doomsday-post-credit-scene-biggest-mcu-failure/": {
+      "at": "2026-12-17T01:29:18+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.cbr.com/avengers-doomsday-post-credits-scene-infinity-vision/": {
@@ -15420,6 +15457,10 @@
     },
     "avengers doomsday|2026|https://www.polygon.com/avengers-doomsday-doctor-who-the-return-of-doctor-mysterio-2016-christmas-special/": {
       "at": "2026-12-16T11:28:40+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.polygon.com/avengers-doomsday-ending-explained-secret-wars/": {
+      "at": "2026-12-17T01:29:09+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.polygon.com/avengers-doomsday-first-reactions/": {
@@ -16553,6 +16594,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://subcultureentertainment.com/2026/12/film-review-dune-part-three-review-2026/": {
+      "at": "2026-12-17T01:29:12+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://thecosmiccircus.com/dune-part-3-movie-review/": {
       "at": "2026-12-09T22:05:36+00:00",
       "status": "review",
@@ -17341,6 +17386,11 @@
     "dune part three|2026|https://www.nytimes.com/2026/12/07/movies/golden-globe-nominations-snubs-surprises-2027-dune.html": {
       "at": "2026-12-07T19:36:33+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://www.nytimes.com/2026/12/16/movies/dune-part-three-review.html": {
+      "at": "2026-12-17T01:29:14+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://www.otroscines.com/post/critica-de-duna-parte-tres-dune-part-three-pelicula-de-denis-villeneuve-con-timothee-chalamet-zendaya-jason-momoa-florence-pugh-anya-taylor-joy-y-robert-pattinson": {
       "at": "2026-12-11T20:28:45+00:00",
