@@ -1752,6 +1752,16 @@
         "summary": "A disjointed, fan-service-heavy film that badly misunderstands Doctor Doom, wastes characters, and lacks coherent storytelling or purpose.",
         "url": "https://riot-us.com/2026/12/16/avengers-doomsday-review-they-playing-in-my-face/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-17T02:29:04+00:00",
+        "confidence": "high",
+        "critic": "Christopher Llewellyn Reed",
+        "outlet": "Film Festival Today",
+        "rating": "0/5",
+        "summary": "Calls it cynical corporate slop: an overstuffed, bleak narrative mess retreading the Infinity Saga that undermines earlier films' emotional payoff.",
+        "url": "https://filmfestivaltoday.com/film-reviews/avengers-doomsday-ruins-everything",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -13357,6 +13367,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "avengers doomsday|2026|https://filmfestivaltoday.com/film-reviews/avengers-doomsday-ruins-everything": {
+      "at": "2026-12-17T02:29:04+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://filmthreat.com/reviews/avengers-doomsday/": {
       "at": "2026-12-15T23:04:09+00:00",
       "status": "review",
@@ -14576,6 +14591,10 @@
     },
     "avengers doomsday|2026|https://variety.com/2026/film/news/avengers-doomsday-cast-kai-cenat-livestream-backlash-1236974082/": {
       "at": "2026-12-15T13:38:30+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://variety.com/2026/film/news/avengers-doomsday-director-not-safe-made-for-fans-1236977556/": {
+      "at": "2026-12-17T02:29:02+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://variety.com/2026/film/news/avengers-doomsday-first-reactions-robert-downey-jr-1236973793/": {
@@ -16202,6 +16221,10 @@
       "at": "2026-12-14T21:28:56+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMicEFVX3lxTE9EYWotSnAtR1lSZlZIYXpQOWxKc2w1TU5rVjVtb2V2SzZXWm9RM1JXcHp5T2pnUjc4Tk5xeGhzSjh2RmlMU09QMnJBYTdlNFJvNjJqVWNwenIxUk9EdU5wS1NKMjdDZXZRQkN3eHEta2g?oc=5": {
+      "at": "2026-12-17T02:29:06+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMicEFVX3lxTE9GOU9hLVVqaWlUVVg0bFJOY05Cd3NDM0JxSy1pbHJPZFUtVkJBbVJZOVFKS2RCTTJTc3ZjX1NMNGFEYUg5MU1jRlZkaDZlMUhNXzBTR25IS2pfTngtR0hMWW5KYVdNV3RIMFEtdVRBYlA?oc=5": {
       "at": "2026-12-15T11:29:22+00:00",
