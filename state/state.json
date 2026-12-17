@@ -2062,6 +2062,16 @@
         "summary": "Only a snippet is available; the headline calls the film's multiverse 'messy,' suggesting a negative lean, but the full verdict is unclear.",
         "url": "https://www.kget.com/community/ricks-reviews/avengers-doomsday-features-messy-multiverse/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-17T23:15:29+00:00",
+        "confidence": "medium",
+        "critic": "Nell Minow",
+        "outlet": "Movie Mom",
+        "rating": "B",
+        "summary": "Overstuffed and physics-defying with a weak villain and ending, but the joy of seeing so many Marvel characters together still makes it enjoyable.",
+        "url": "https://moviemom.com/avengers-doomsday/?utm_source=rss&utm_medium=rss&utm_campaign=avengers-doomsday",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -3554,6 +3564,16 @@
         "summary": "Awe-inspiring spectacle and standout performances can't offset shallow themes, uneven pacing and a sidelined Paul-Chani arc, making a merely serviceable, disappointing finale.",
         "url": "https://sunshinestatecineplex.com/2026/12/17/review-dune-part-three-2026/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-17T23:15:34+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Third Coast Review",
+        "rating": "",
+        "summary": "An epic, visually breathtaking and wholly satisfying conclusion, anchored by Chalamet's fascinating descent and Zendaya's strong performance.",
+        "url": "https://thirdcoastreview.com/film-tv/2026/12/17/review-dune-part-3",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -13815,6 +13835,10 @@
       "at": "2026-12-17T22:29:24+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://collider.com/avengers-doomsday-post-credits-scene-only-for-infinity-vision/": {
+      "at": "2026-12-17T23:15:36+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://collider.com/avengers-doomsday-review/": {
       "at": "2026-12-15T23:04:48+00:00",
       "status": "review",
@@ -14098,12 +14122,25 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "avengers doomsday|2026|https://moviemom.com/avengers-doomsday/": {
+      "at": "2026-12-17T23:15:32+00:00",
+      "status": "duplicate"
+    },
+    "avengers doomsday|2026|https://moviemom.com/avengers-doomsday/?utm_source=rss&utm_medium=rss&utm_campaign=avengers-doomsday": {
+      "at": "2026-12-17T23:15:29+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-andrew-garfield-spider-man/": {
       "at": "2026-12-16T14:16:07+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-chris-evans-pitch/": {
       "at": "2026-12-17T18:29:19+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-doom-tony-stark-explained/": {
+      "at": "2026-12-17T23:16:05+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-ending-credits-questions/": {
@@ -15228,6 +15265,10 @@
       "at": "2026-12-16T22:13:30+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://screenrant.com/prime-video-red-one-action-movie-cast-best/": {
+      "at": "2026-12-17T23:15:37+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://screenrant.com/upcoming-marvel-movies-after-avengers-doomsday-ranked-hype/": {
       "at": "2026-12-17T19:29:11+00:00",
       "status": "not_review"
@@ -15317,8 +15358,20 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "avengers doomsday|2026|https://theholofiles.com/2026/12/17/avengers-doomsday-deaths/": {
+      "at": "2026-12-17T23:15:59+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://theholofiles.com/2026/12/17/avengers-doomsday-ending-explained/": {
+      "at": "2026-12-17T23:15:53+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://theholofiles.com/2026/12/17/avengers-doomsday-fantastic-four-post-credits-scene/": {
       "at": "2026-12-17T22:29:48+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://theholofiles.com/2026/12/17/avengers-doomsday-sandra-huller/": {
+      "at": "2026-12-17T23:15:55+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://theholofiles.com/2026/12/17/avengers-doomsday-screentime/": {
@@ -15331,6 +15384,10 @@
     },
     "avengers doomsday|2026|https://theholofiles.com/2026/12/17/mcu-projects-ranked-avengers-doomsday/": {
       "at": "2026-12-17T18:29:16+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://theholofiles.com/2026/12/17/tom-hollands-spider-man-absence-from-avengers-doomsday-explained/": {
+      "at": "2026-12-17T23:15:50+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://themovieminute.com/2026/12/16/avengers-doomsday/": {
@@ -16133,8 +16190,16 @@
       "at": "2026-12-17T21:29:16+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248211-avengers-doomsday-better-reviews-reactions-from-fans-critics": {
+      "at": "2026-12-17T23:15:43+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248231-avengers-doomsday-robert-downey-jr-doctor-doom-unmasked": {
       "at": "2026-12-17T22:29:41+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248249-hugh-jackman-wolverine-avengers-doomsday-return": {
+      "at": "2026-12-17T23:15:49+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248276-marvel-fans-question-avengers-doomsday-vision-omission": {
@@ -16143,6 +16208,18 @@
     },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248278-avengers-doomsday-cgi-fan-reactions": {
       "at": "2026-12-17T22:29:39+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248292-avengers-doomsday-sandra-huller-casting-fan-reactions": {
+      "at": "2026-12-17T23:15:41+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248310-scarlet-witch-avengers-doomsday-confirmed": {
+      "at": "2026-12-17T23:15:44+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248311-avengers-doomsday-ryan-reynolds-deadpool-appearance": {
+      "at": "2026-12-17T23:15:39+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/reviews/2245326-avengers-doomsday-review-a-monumental-marvel-blockbuster": {
@@ -18194,6 +18271,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://theholofiles.com/2026/12/17/dune-part-three-ending-explained-with-full-story-details/": {
+      "at": "2026-12-17T23:16:01+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://thenightly.com.au/culture/film/dune-part-three-c-23276219": {
       "at": "2026-12-12T21:29:23+00:00",
       "status": "review",
@@ -18260,6 +18341,11 @@
     },
     "dune part three|2026|https://thesunbreak.com/2026/12/16/dune-part-three-review/": {
       "at": "2026-12-17T04:28:55+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "dune part three|2026|https://thirdcoastreview.com/film-tv/2026/12/17/review-dune-part-3": {
+      "at": "2026-12-17T23:15:34+00:00",
       "status": "review",
       "verdict": "fresh"
     },
