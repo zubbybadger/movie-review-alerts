@@ -1782,6 +1782,56 @@
         "summary": "Despite character overload, a weak second half and grim tone, crowd-pleasing entries, cameos and Downey's menacing Doom make it paisa vasool.",
         "url": "https://www.bollywoodhungama.com/movie/avengers-doomsday-english/critic-review/avengers-doomsday-english-movie-review/avengers-doomsday-delivers-plenty-of-crowd-pleasing-moments/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-17T05:29:25+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Times of India",
+        "rating": "",
+        "summary": "Despite a rushed, convoluted plot, it's a thrilling, emotional ensemble spectacle with a revelatory Downey Jr. as Doom and cherishable nostalgia.",
+        "url": "https://timesofindia.indiatimes.com/entertainment/english/movie-reviews/avengers-doomsday/movie-review/136809933.cms",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-17T05:29:29+00:00",
+        "confidence": "low",
+        "critic": "Nandini Ramnath",
+        "outlet": "Scroll.in",
+        "rating": "",
+        "summary": "Downey Jr's Doom is memorable, but the busy, contrived fan-service plot and murky effects merely reheat the familiar Marvel multiverse formula.",
+        "url": "https://scroll.in/reel/1097795/avengers-doomsday-review-robert-downey-jrs-supervillain-steals-the-show?utm_source=rss&utm_medium=public",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-17T05:29:42+00:00",
+        "confidence": "high",
+        "critic": "Abhimanyu Mathur",
+        "outlet": "Hindustan Times",
+        "rating": "2/5",
+        "summary": "Entertaining in spots, but a soulless, rushed montage of fan service and cameos that lacks emotional heft and wastes beloved characters.",
+        "url": "https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-review-russo-brothers-fan-service-montage-stitched-as-a-film-entertaining-but-soulless-robert-downey-jr-chris-evans-chris-hemsworth-101797483079527.html",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-17T05:29:48+00:00",
+        "confidence": "medium",
+        "critic": "Sreeju Sudhakaran",
+        "outlet": "Rediff",
+        "rating": "",
+        "summary": "Despite fun fan service and a strong RDJ as Doom, a clunky script, messy multiverse rules and hollow deaths make it the weakest Avengers film.",
+        "url": "https://www.rediff.com/movies/review/avengers-doomsday-review-weakest-avenger-movie-by-miles/20261217.htm",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-17T05:29:52+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "News18",
+        "rating": "",
+        "summary": "Calls it the Russos' weakest and short of expectations, but says its surprises, emotion and returning stars make it worth watching.",
+        "url": "https://www.news18.com/movies/hollywood/avengers-doomsday-movie-review-robert-downey-jr-is-back-but-does-marvel-live-up-to-the-hype-10470905.html",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -3154,6 +3204,36 @@
         "summary": "Despite muddled storytelling and disjointed plotting, the stunning spectacle, Zendaya's heartfelt performance, and a propulsive final act make it worth seeing big.",
         "url": "https://thesunbreak.com/2026/12/16/dune-part-three-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-17T05:29:27+00:00",
+        "confidence": "medium",
+        "critic": "Nandini Ramnath",
+        "outlet": "Scroll.in",
+        "rating": "",
+        "summary": "Praises spectacular visuals and action surpassing prior films, but faults a flat, rushed ending, a timid view of Paul, and Chalamet's lack of authority.",
+        "url": "https://scroll.in/reel/1097797/review-war-games-and-mind-games-in-dune-part-three?utm_source=rss&utm_medium=public",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-17T05:29:35+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Indian Express",
+        "rating": "4/5",
+        "summary": "A marvellous, awe-inspiring visual and sonic achievement with standout turns from Pugh and Pattinson, despite thinner thematic depth.",
+        "url": "https://indianexpress.com/article/entertainment/movie-review/dune-part-three-movie-review-denis-villeneuve-film-timothee-chalamet-zendaya-treat-in-sight-sound-11009313/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-17T05:29:45+00:00",
+        "confidence": "medium",
+        "critic": "Mayur Sanap",
+        "outlet": "Rediff.com",
+        "rating": "",
+        "summary": "Despite grand spectacle and strong performances, rushed character arcs and an unengaging, emotionally hollow finale make it a disappointing conclusion.",
+        "url": "https://www.rediff.com/movies/review/dune-part-three-review-disappointing-final-chapter/20261217.htm",
+        "verdict": "rotten"
       }
     ],
     "ebenezer|2026": [
@@ -13323,6 +13403,10 @@
       "at": "2026-12-15T19:29:12+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://collider.com/paul-rudd-avengers-doomsday-marvel-halloween-6-streaming-hbo-max-december-2026/": {
+      "at": "2026-12-17T05:29:18+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://collider.com/sebastian-stan-cast-volodymyr-zelenskyy-biopic/": {
       "at": "2026-12-16T20:29:06+00:00",
       "status": "not_review"
@@ -13444,6 +13528,14 @@
     },
     "avengers doomsday|2026|https://hipertextual.com/cine-television/tiktok-disney-plus-videos-app/": {
       "at": "2026-12-15T13:39:26+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://indianexpress.com/article/entertainment/bollywood/eetha-director-calls-out-theatres-for-reducing-shows-for-avengers-doomsday-matter-of-shame-11008945/": {
+      "at": "2026-12-17T05:29:39+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-live-updates-movie-review-release-box-office-collection-robert-downey-jr-11008513/": {
+      "at": "2026-12-17T05:29:37+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-movie-review-and-release-live-updates-robert-downey-jr-chris-hemsworth-film-premieres-to-positive-reactions-11006762/": {
@@ -13953,6 +14045,10 @@
       "at": "2026-12-15T23:29:13+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMijAFBVV95cUxOUnM5SXhsV2dBSld6cWZTRGw0eER6ZVhTTXlydmtiWkV3MWhCNlhkV1hVUlBrejNpQWJCSkFoWE5xOFhzN3Mta0dkMkpudFhiSjZwcGxveWhTbVdxNHZLTW91Smk1clUzNDhSX3BnQkowTlMwNzJMY0U3Zk8xcnRKb29RSDFfbzU2X3YxVA?oc=5": {
+      "at": "2026-12-17T05:30:07+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMijAFBVV95cUxQNDhIMEpXQ0swLXduOFpSSzctVW1vQ0VQbk5fanhkSkktMlRnSGNHdGhwdHVyVDBVU0RRNVFPekx0VXI0aDVHRmdNNWFUYVRaRFdjV0tMZXc4WmJIejN0Zm5WNHdybl80M01Fc1E0M1FUbE1VVFVvZmw4YlNsWXVhWllSczhDX2Z3am1PRg?oc=5": {
       "at": "2026-12-16T22:13:54+00:00",
       "status": "not_review"
@@ -14136,6 +14232,10 @@
       "at": "2026-12-15T22:29:15+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVRYVHhzMXNodGo5Q1ZEeTJ6akxRZU5XQUFwbzNvUTV4cW5xYWRkVEVkcWxEaWtJQlpXZ2NNT3pNLVJpNlZ4SkVmaUtuOHFtNlhKYXQwNERUdUVfV3BiSGpYZXRDRW52SjZNZmZ5YUk5SERGMEQ1MHJweVE3WHF0b1h3c0VfdHhkVUFLbGFOWk9HTGhDUXU0YlY5Z0wwY3c?oc=5": {
+      "at": "2026-12-17T05:29:57+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMioAFBVV95cUxOSWJLV3JjYjVBcVU4a2JfSkhRbnVtLXI5aFZPRVVOQjBRTHNiTzBGVnQ1M1JybGY4ZTloZFgzNHVLY3c4RkZVblRyM2x6ZGRuY3hSS2hyTlp1SndRYzhNTHloZl9CbU81UEZoTm1mb1ZMZ0dLNkFwai1wZVAzSXEzOEFoaGxBZFRaUHIyV1JITUVQVVJfQ041Qkt5NGYyX042?oc=5": {
       "at": "2026-12-15T20:29:43+00:00",
       "status": "not_review"
@@ -14147,6 +14247,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiogFBVV95cUxONjV1cHlHU0xRdzc1dlRrUkJRZWpDZnFJeUdycmdmU1NXMW90Q29LbkI2ZEwtR0lkSTcxaFp3LTJhUU1mWVZ1aUJfc1Rxa0w5MElhQWEyNmJEZmhGY25weEtzS3ZTUlBzU0doN3JJSGNEWGhBdmUteHdNRm9rQ2s0TnQ5Yi1QR1VGZGR4ZkIyWnhOVjREN0JoTms0WXF6TnFGWUE?oc=5": {
       "at": "2026-12-17T03:29:01+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiogFBVV95cUxPZHpHZFpfbG0tU016R0pmQUZ3alZ5WEpFei1qc1R5dmw3cF9WYl9uZ0YtZFNUa3RXd0x5Y1QwOUZoa2RQZmhwUTJ6ZVc3cC1aYUZCYWQxSjNXUVZPdDhLQ2wwd2NEOEZEbUVIT2JzajZjY3VhcmJGalNHbFJXNmFiQTRzWDhCY0FBeFFWVXhGX1Uwb2pEaG1JNVZQUUQyM0gyYUE?oc=5": {
+      "at": "2026-12-17T05:30:02+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiowFBVV95cUxNU0JhOFBwSTFQQVlLc0dZN18tWDc0bnNvd1drUjlNRW5xWGRSQzdyT250bEpvQzROanZmNFd1YklkcUFFWU9PcDZmTFJhU2ZKbmlnUi1RMklFZzFveVB1Y25mQzAzRlhwMlNWMzRsZE1iTTBFZkpUOXpwbjNSWVA4NWFRU0FkSHFxR012a2g4YjQzd25IUWU2SFFiQ2JpZEFYb1hz?oc=5": {
@@ -14411,6 +14515,10 @@
       "at": "2026-12-16T03:29:03+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://screenrant.com/avengers-doomsday-sebastian-stan-mcu-secrecy-complaint/": {
+      "at": "2026-12-17T05:29:20+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://screenrant.com/channing-tatum-josephine-box-office-theater-removal-week-4/": {
       "at": "2026-12-15T18:29:54+00:00",
       "status": "not_review"
@@ -14430,6 +14538,15 @@
     "avengers doomsday|2026|https://screenrant.com/video/avengers-doomsday-review-a-step-back-from-endgame/": {
       "at": "2026-12-16T14:28:48+00:00",
       "status": "duplicate"
+    },
+    "avengers doomsday|2026|https://scroll.in/reel/1097795/avengers-doomsday-review-robert-downey-jrs-supervillain-steals-the-show": {
+      "at": "2026-12-17T05:29:31+00:00",
+      "status": "duplicate"
+    },
+    "avengers doomsday|2026|https://scroll.in/reel/1097795/avengers-doomsday-review-robert-downey-jrs-supervillain-steals-the-show?utm_source=rss&utm_medium=public": {
+      "at": "2026-12-17T05:29:29+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "avengers doomsday|2026|https://silverscreenriot.com/avengers-doomsday-review/": {
       "at": "2026-12-16T14:15:41+00:00",
@@ -14529,6 +14646,10 @@
       "at": "2026-12-16T16:29:34+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://theplaylist.net/joe-russo-avengers-doomsday-fan-message-20261217/": {
+      "at": "2026-12-17T05:29:17+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://theplaylist.net/kevin-feige-chris-evans-captain-america-20261215/": {
       "at": "2026-12-15T18:29:52+00:00",
       "status": "not_review"
@@ -14586,6 +14707,10 @@
       "at": "2026-12-16T10:29:04+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/avengers-doomsday-fans-share-spoilers-without-context-hunger-games-finding-nemo-and-other-memes-leave-netizens-in-splits/articleshow/136809185.cms": {
+      "at": "2026-12-17T05:29:23+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/avengers-doomsday-movie-review-release-live-update-robert-downey-jr-chris-evans-pedro-pascal-avengers-doomsday-review-and-box-office-collection/liveblog/136806465.cms": {
       "at": "2026-12-17T02:22:44+00:00",
       "status": "not_review"
@@ -14613,6 +14738,11 @@
     "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/english/movie-details/avengers-doomsday/movieshow/121155525.cms": {
       "at": "2026-12-16T19:29:19+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/english/movie-reviews/avengers-doomsday/movie-review/136809933.cms": {
+      "at": "2026-12-17T05:29:25+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/hindi/bollywood/news/akshay-kumar-and-vipul-amrutlal-shahs-samuk-first-look-promo-to-play-in-theatres-with-avengers-doomsday-reports/articleshow/136781871.cms": {
       "at": "2026-12-16T08:29:18+00:00",
@@ -14747,6 +14877,10 @@
     },
     "avengers doomsday|2026|https://www.bollywoodhungama.com/movie/avengers-doomsday-english/": {
       "at": "2026-12-15T17:29:34+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/movie/avengers-doomsday-english/box-office/": {
+      "at": "2026-12-17T05:29:56+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.bollywoodhungama.com/movie/avengers-doomsday-english/critic-review/avengers-doomsday-english-movie-review/avengers-doomsday-delivers-plenty-of-crowd-pleasing-moments/": {
@@ -15341,6 +15475,11 @@
       "at": "2026-12-17T03:28:55+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-review-russo-brothers-fan-service-montage-stitched-as-a-film-entertaining-but-soulless-robert-downey-jr-chris-evans-chris-hemsworth-101797483079527.html": {
+      "at": "2026-12-17T05:29:42+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://www.hollywoodintoto.com/avengers-doomsday-review/": {
       "at": "2026-12-16T15:29:09+00:00",
       "status": "duplicate"
@@ -15487,6 +15626,10 @@
       "at": "2026-12-15T16:30:14+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.ndtv.com/entertainment/avengers-doomsday-x-reviews-fans-praise-script-critics-slam-editing-and-visuals-12476021": {
+      "at": "2026-12-17T05:29:43+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.ndtv.com/entertainment/marvel-boss-kevin-feige-hints-at-making-mcu-film-in-india-after-meeting-ss-rajamouli-12460195": {
       "at": "2026-12-15T16:30:23+00:00",
       "status": "not_review"
@@ -15527,8 +15670,17 @@
       "at": "2026-12-15T16:30:51+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.news18.com/movies/hollywood/avengers-doomsday-movie-review-robert-downey-jr-is-back-but-does-marvel-live-up-to-the-hype-10470905.html": {
+      "at": "2026-12-17T05:29:52+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://www.news18.com/movies/hollywood/avengers-doomsday-shashwat-sachdev-jasmine-sandlas-join-hands-with-marvel-for-india-anthem-vailiyaan-de-sardaar-ws-klt-10463039.html": {
       "at": "2026-12-15T16:30:48+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.news18.com/movies/hollywood/avengers-doomsday-twitter-review-netizens-praise-robert-downey-jrs-return-but-find-storyline-all-over-the-place-ws-t-10471011.html": {
+      "at": "2026-12-17T05:29:51+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.news18.com/movies/hollywood/robert-downey-jr-calls-avengers-doomsday-return-scary-says-he-didnt-want-to-let-fans-down-ws-l-10468872.html": {
@@ -15641,6 +15793,11 @@
       "at": "2026-12-15T20:29:01+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.rediff.com/movies/review/avengers-doomsday-review-weakest-avenger-movie-by-miles/20261217.htm": {
+      "at": "2026-12-17T05:29:48+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://www.rediff.com/movies/review/avengers-doomsday-trailer-breakdown-doctor-doom-captain-america-x-men-and-marvels-biggest-gamble-yet-video/20260721.htm": {
       "at": "2026-12-15T16:30:29+00:00",
       "status": "not_review"
@@ -15750,6 +15907,10 @@
       "at": "2026-12-16T14:16:01+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.the-independent.com/arts-entertainment/films/news/doomsday-post-credit-scene-explained-avengers-infinity-vision-b3104260.html": {
+      "at": "2026-12-17T05:29:12+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.the-independent.com/arts-entertainment/films/news/marvel-doomsday-kai-cenat-livestream-b3102886.html": {
       "at": "2026-12-15T18:29:40+00:00",
       "status": "not_review"
@@ -15766,6 +15927,10 @@
       "at": "2026-12-15T23:24:01+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://www.the-independent.com/arts-entertainment/films/reviews/avengers-doomsday-review-marvel-robert-downey-jr-chris-evans-b3104255.html": {
+      "at": "2026-12-17T05:29:14+00:00",
+      "status": "duplicate"
     },
     "avengers doomsday|2026|https://www.theglobeandmail.com/culture/film-and-tv/film/article-avengers-doomsday-film-review/": {
       "at": "2026-12-15T23:23:58+00:00",
@@ -16076,6 +16241,11 @@
     "dune part three|2026|https://hipertextual.com/cine-television/todo-lo-que-debes-recordar-antes-de-ver-el-final-de-la-saga-dune/": {
       "at": "2026-12-07T19:36:27+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://indianexpress.com/article/entertainment/movie-review/dune-part-three-movie-review-denis-villeneuve-film-timothee-chalamet-zendaya-treat-in-sight-sound-11009313/": {
+      "at": "2026-12-17T05:29:35+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://inreviewonline.com/2026/12/15/dune-part-three-review/": {
       "at": "2026-12-15T20:28:58+00:00",
@@ -16733,6 +16903,15 @@
     "dune part three|2026|https://screenrant.com/video/dune-3-zendaya-timothee-chalamet-anya-taylor-joy-interview/": {
       "at": "2026-12-15T15:29:10+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://scroll.in/reel/1097797/review-war-games-and-mind-games-in-dune-part-three": {
+      "at": "2026-12-17T05:29:33+00:00",
+      "status": "duplicate"
+    },
+    "dune part three|2026|https://scroll.in/reel/1097797/review-war-games-and-mind-games-in-dune-part-three?utm_source=rss&utm_medium=public": {
+      "at": "2026-12-17T05:29:27+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://silverscreenriot.com/dune-part-three-review/": {
       "at": "2026-12-09T22:04:12+00:00",
@@ -17568,6 +17747,11 @@
     "dune part three|2026|https://www.polygon.com/dune-part-three-lowest-critic-reviews/": {
       "at": "2026-12-10T12:28:44+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://www.rediff.com/movies/review/dune-part-three-review-disappointing-final-chapter/20261217.htm": {
+      "at": "2026-12-17T05:29:45+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "dune part three|2026|https://www.reelingreviews.com/reviews/dune-part-three/": {
       "at": "2026-12-09T22:04:24+00:00",
