@@ -1852,6 +1852,16 @@
         "summary": "Despite polished CGI, fan service and RDJ's strong Doom, the film is rushed, lazily written, and wastes its cast.",
         "url": "https://www.theweek.in/review/movies/2026/12/17/avengers-doomsday-movie-review.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-17T08:29:15+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "BRWC (Battle Royale With Cheese)",
+        "rating": "7.5/10",
+        "summary": "Overstuffed and unfocused at times, but largely entertaining and action-packed, with a strong, menacing Robert Downey Jr. as Doom.",
+        "url": "https://battleroyalewithcheese.com/2026/12/avengers-doomsday-the-brwc-review/",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -12214,6 +12224,10 @@
       "at": "2026-12-05T05:29:02+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://indianexpress.com/article/education/college-teachers-artificial-intelligence-era-71-9-learn-skills-on-their-own-6-per-cent-get-training-11009692/": {
+      "at": "2026-12-17T08:29:19+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://indianexpress.com/article/technology/artificial-intelligence/anthropic-dario-amodei-global-ai-pause-us-china-10996048/": {
       "at": "2026-12-08T03:28:59+00:00",
       "status": "not_review"
@@ -13335,6 +13349,15 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "avengers doomsday|2026|https://battleroyalewithcheese.com/2026/12/5-essential-marvel-comics-to-read-before-avengers-doomsday/": {
+      "at": "2026-12-17T08:29:17+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://battleroyalewithcheese.com/2026/12/avengers-doomsday-the-brwc-review/": {
+      "at": "2026-12-17T08:29:15+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://boundingintocomics.com/movies/movie-news/avengers-doomsday-casts-kai-cenat-stream-draws-backlash-with-kai-telling-them-to-shut-the-fk-up": {
       "at": "2026-12-15T13:39:10+00:00",
       "status": "not_review"
@@ -13790,6 +13813,10 @@
       "at": "2026-12-15T23:14:36+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiaEFVX3lxTE1fTGRubDI4SS15T0tGbEg1RDJhU3pocThwMDVvY1VEM3VTaHkxUlRRV200UFlqc2tsRjI3Q0Fld2hqQy15M005bDIwZy1qS1lvNlRyMzktY0lpMTc4bnAyZy1mbXoxU2dM0gFuQVVfeXFMUEdGcUlrQmZxOEV3Y3BYVm1lMUVfZDQtdUxKdGlfb2k1Ym9Dd2lMUk9TbW5GcGdzX195LUZLOFNSVmVObmxvV0J5eE0weHM3NXF4ZzVSZkxTOUgwT1lNOXpwUk1nQkl4aXdTSUcydUE?oc=5": {
+      "at": "2026-12-17T08:29:30+00:00",
+      "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jaEpjeVllZXBpREFtRTZMR1JmeEJyM081U29RUDBwbXE1SXZTRUlBZGhBTnllRENaNkV3ZnNNM3RJNWlFR3hqOEZKd0hRQm9SV1FLZFB5U19UdUJTOFJoUFhjSmtJTll6?oc=5": {
       "at": "2026-12-16T21:30:27+00:00",
@@ -14948,6 +14975,10 @@
       "at": "2026-12-15T17:29:05+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/exclusive-distributors-of-shah-rukh-khans-king-demand-all-shows-in-single-screens-and-6-out-of-7-screens-in-multiplexes-opt-for-ramayana-style-ticket-pricing-6-am-shows-permitted/": {
+      "at": "2026-12-17T08:29:24+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/exclusive-inside-shah-rukh-khans-grand-king-bash-for-exhibitors-srk-screens-4-minutes-of-unseen-footage-requests-over-18000-shows-a-day/": {
       "at": "2026-12-16T04:29:04+00:00",
       "status": "not_review"
@@ -15523,6 +15554,10 @@
       "at": "2026-12-16T05:28:56+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-collection-day-1-marvel-film-sets-new-record-125-crore-opening-beat-dhurandhar-baahubali-kgf-mcu-robert-downey-jr-doom-101797491275621.html": {
+      "at": "2026-12-17T08:29:20+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.hindustantimes.com/entertainment/hollywood/avengers-doomsday-box-office-prediction-marvel-film-set-for-record-125-crore-opening-better-than-dhurandhar-baahubali-kgf-mcu-robert-downey-jr-101797410729887.html": {
       "at": "2026-12-16T10:29:09+00:00",
       "status": "not_review"
@@ -16024,6 +16059,10 @@
     },
     "avengers doomsday|2026|https://www.theweek.in/news/entertainment/2026/12/16/srk-king-movie-advance-booking-overseas-pre-sales-opening-day-weekend.html": {
       "at": "2026-12-16T13:28:54+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.theweek.in/news/entertainment/2026/12/17/avengers-doomsday-china-box-office-advance-bookings.html": {
+      "at": "2026-12-17T08:29:22+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.theweek.in/review/movies/2026/12/17/avengers-doomsday-movie-review.html": {
@@ -16565,6 +16604,10 @@
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMibkFVX3lxTE9KbUpYVGhNUzJyXzdfTDdkY2ppQnVPaVpRalltM0FMUmxsb2NnUHFCYzNsdTdhTjZqZG1Tb3AtbndhXzFqUW40aEttaU9mWmRmaXlTZmNxcExSejF6S1Bmd05OVnUxTEVaS3E2U2xR?oc=5": {
       "at": "2026-12-16T05:29:03+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMibkFVX3lxTFA1MnExeUkwU1I1Y3RWc2lfbzZjSXk5X0txbEJPMGZ3Nm92YVdGakR3SmV0VUZ3TWFvX2FPdTBkN3RnaDVLVW80ME93Q2JUYmFCN2NmWm5vV3haaDgtamhWVUp6cVRCQ1kta1VCbjln?oc=5": {
+      "at": "2026-12-17T08:29:32+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMic0FVX3lxTE96UnExLXVaVkxEcnVCOF84eWZfQ1ZwR3NvTnRVNkh0dzV2TkF0N3dUcU1TZmFEMHVOWVdmN0RJbW9vdnJyUlB0ZE13VDEtSlhfRHFWbnd4clRtcHRCNl93SDlFMHJ5Q3BBcEg5VTUwOG5lSnc?oc=5": {
@@ -17291,6 +17334,10 @@
     },
     "dune part three|2026|https://www.bollywoodhungama.com/news/features/december-first-week-blockbuster-streak-breaks-eetha-maatrubhumi-together-deliver-less-than-half-of-dhurandhars-opening-weekend/": {
       "at": "2026-12-08T13:28:42+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.bollywoodhungama.com/news/features/exclusive-dune-part-three-editor-joe-walker-on-ending-the-trilogy-theres-a-sense-of-completion-in-every-way-and-to-feel-like-its-wrapped-is-very-satisfying/": {
+      "at": "2026-12-17T08:29:26+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.bollywoodhungama.com/news/features/exclusive-rebecca-ferguson-on-reprising-lady-jessica-in-dune-part-three-i-was-a-little-bit-nervous-coming-back-because/": {
