@@ -1832,6 +1832,16 @@
         "summary": "Calls it the Russos' weakest and short of expectations, but says its surprises, emotion and returning stars make it worth watching.",
         "url": "https://www.news18.com/movies/hollywood/avengers-doomsday-movie-review-robert-downey-jr-is-back-but-does-marvel-live-up-to-the-hype-10470905.html",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-17T06:29:12+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "NDTV",
+        "rating": "2.5/5",
+        "summary": "The headline faults it for crowding in too many superheroes and lacking Endgame's emotional magic; the 2.5/5 score comes from the URL.",
+        "url": "https://www.ndtv.com/entertainment/avengers-doomsday-review-too-many-superheroes-too-little-of-endgames-emotional-magic-2-5-stars-12476191",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -13463,6 +13473,14 @@
       "at": "2026-12-15T13:39:12+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://elpais.com/videos/2026-12-17/dune-y-vengadores-doomsday-comparten-estreno-por-casualidad-o-se-busca-replicar-el-fenomeno-barbenheimmer.html": {
+      "at": "2026-12-17T06:28:58+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://elpais.com/videos/2026-12-17/dune-y-vengadores-doomsday-comparten-estreno-por-casualidad-o-se-busca-replicar-el-fenomeno-barbenheimmer.html?autoplay=1": {
+      "at": "2026-12-17T06:29:00+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://es.rollingstone.com/avengers-doomsday-no-es-una-pelicula-es-un-combo-extragrande-de-fan-service-de-marvel/": {
       "at": "2026-12-16T22:13:27+00:00",
       "status": "review",
@@ -13637,6 +13655,10 @@
     },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-secret-wars-plans/": {
       "at": "2026-12-15T16:29:44+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-ten-rings/": {
+      "at": "2026-12-17T06:29:06+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://movieweb.com/marvel-cast-avengers-doomsday/": {
@@ -14932,6 +14954,10 @@
       "at": "2026-12-15T17:29:31+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/features/avengers-doomsday-creates-history-in-bihar-motihari-theatre-records-70-occupancy-at-1205-am-despite-biting-cold/": {
+      "at": "2026-12-17T06:29:13+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.bollywoodhungama.com/news/features/kevin-feige-calls-s-s-rajamoulis-rrr-mind-blowing-says-making-a-film-like-it-is-aspirational-for-marvel-studios/": {
       "at": "2026-12-15T17:29:32+00:00",
       "status": "not_review"
@@ -15572,6 +15598,10 @@
       "at": "2026-12-16T22:13:13+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.kaplanvskaplan.com/new-releases/avengers-doomsday/": {
+      "at": "2026-12-17T06:28:56+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.lanacion.com.ar/espectaculos/dunesday-la-batalla-que-promete-llenar-de-nuevo-los-cines-tendra-en-la-argentina-un-capitulo-nid15122026/": {
       "at": "2026-12-15T19:28:59+00:00",
       "status": "not_review"
@@ -15617,6 +15647,11 @@
     "avengers doomsday|2026|https://www.ndtv.com/entertainment/avengers-doomsday-premiere-robert-downey-jr-pedro-pascal-florence-pugh-lead-star-studded-affair-12465595": {
       "at": "2026-12-15T16:30:15+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.ndtv.com/entertainment/avengers-doomsday-review-too-many-superheroes-too-little-of-endgames-emotional-magic-2-5-stars-12476191": {
+      "at": "2026-12-17T06:29:12+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "avengers doomsday|2026|https://www.ndtv.com/entertainment/avengers-doomsday-vs-dune-3-box-office-marvel-film-takes-massive-lead-in-advance-bookings-12461034": {
       "at": "2026-12-15T16:30:18+00:00",
@@ -15901,6 +15936,10 @@
     },
     "avengers doomsday|2026|https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-reviews-reactions-release-date-b3102842.html": {
       "at": "2026-12-15T18:29:46+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-rotten-tomatoes-score-marvel-b3104259.html": {
+      "at": "2026-12-17T06:29:03+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.the-independent.com/arts-entertainment/films/news/avengers-doomsday-vue-tickets-record-b3103752.html": {
@@ -17344,6 +17383,10 @@
       "at": "2026-12-16T22:13:34+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.comingsoon.net/movies/news/2247582-dune-part-three-3-ending-who-dies-lives": {
+      "at": "2026-12-17T06:29:05+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.comingsoon.net/movies/reviews/2241284-dune-part-three-review-timothee-chalamet-robert-pattinson-shine-in-sci-fi-movie": {
       "at": "2026-12-09T22:05:22+00:00",
       "status": "review",
@@ -17694,6 +17737,10 @@
       "at": "2026-12-15T12:29:03+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.ndtv.com/entertainment/dune-part-three-x-reviews-fans-call-denis-villeneuves-film-a-visual-masterpiece-12476060": {
+      "at": "2026-12-17T06:29:10+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.ndtv.com/entertainment/robert-pattinsons-scytale-the-shapeshifting-villain-of-dune-3-explained-12421507": {
       "at": "2026-12-07T20:28:53+00:00",
       "status": "not_review"
@@ -17877,6 +17924,10 @@
     },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/jason-momoa-son-nakoa-wolf-dune-3-b3100838.html": {
       "at": "2026-12-11T12:28:55+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/robert-pattinson-james-bond-denis-villeneuve-dune-3-b3104288.html": {
+      "at": "2026-12-17T06:29:02+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.the-independent.com/arts-entertainment/films/news/zendaya-dune-premiere-alexander-mcqueen-dress-outfit-b3100219.html": {
