@@ -14198,6 +14198,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-rotten-tomatoes-audience-score/": {
+      "at": "2026-12-18T01:29:25+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-rotten-tomatoes/": {
       "at": "2026-12-15T23:48:41+00:00",
       "status": "not_review"
@@ -14744,6 +14748,10 @@
       "at": "2026-12-15T15:30:31+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikgFBVV95cUxOS2ZvMmUwYnJTejZoMTVGdmFSYlhvM2o5QVIwMzVLWndHQzdxWlhSYk1ONFExNHVkdjV3VDBfejQzLWVFc0thMXpCMnAzVVluYWtvWkROSXZRdWJsWWdOUHFCREdzbmxLTTRzQzJiM1VhTi1zMmxldHV4UUJLdlFEZG5KUEJYSVJDNzBLZXY2UEM5dw?oc=5": {
+      "at": "2026-12-18T01:29:24+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikgFBVV95cUxOamFVZ3JNNl9hSndPU1lRczZYeERja0hkVWNheXNsNkZXZEtLcEZLWVhDd3Z2ZlY0cEllZnExYW5Zd0pTVDNnQjFMdDVhbXZfQUJSZ21xWnh4VndtQm9MT2JJazZqbHJBZ0FOLUlQYUpTalpTdkRMMjlxMzdXRjNTVXJNYldRMjJPajNlUnI0ckkxUQ?oc=5": {
       "at": "2026-12-15T17:29:36+00:00",
       "status": "not_review"
@@ -14754,6 +14762,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnhFb3VaRElzQXU2STRYalZQSDdSSkZCMThEUy1fUzVudWw1MnpoMGJyWjNCUmhEa3IwOU5EdnZTdi1aX25IbjR4bXAyTm84Qk5qUjdrQV9Sa0ZPMnZSdnE4WjlrOTdLZUdidzFiX1FtRkFwNFI0d2I4VjBQSG9uaHl3eURJM2xLenQ2alJYbklRT1E?oc=5": {
       "at": "2026-12-15T21:30:03+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikwFBVV95cUxOV0M1aGhrTkpKSEJKbXpZRm1od0lTVllHak9xVzg1TEVGYkl4ZE9nMkxFT3JITjZJODl2VWFPeTVqelQ5RTEzY3h0bVF0bk9obTNhSmt3TWw1YVNJamV5STlwNUNJbHdmU2pjd3pHN1lIYm9teVFVSmM5eFIxN3pkb3p5cnNZS0VKWWszVXFwa29uV0E?oc=5": {
+      "at": "2026-12-18T01:29:21+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikwFBVV95cUxOcDBENm1XcVN2VG5fc29tVWRIRWNlWjFZUXVCMlZDZEZFTlNpTk5ZMktyVGcxWjROVmREOXpLYy0zTm9FY25OV1M0Xzlaa1R5UEtNZzZmQTF3YVA1Sl9VaEJfRWdZUHIybWNBckp5RzRRbDdBdERBSUdISm81X3N4dmJuUnRaZGdVWkJDTnlTUmE2ZlU?oc=5": {
@@ -15404,6 +15416,14 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "avengers doomsday|2026|https://theholofiles.com/2026/12/17/avengers-doomsday-best-moments/": {
+      "at": "2026-12-18T01:29:15+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://theholofiles.com/2026/12/17/avengers-doomsday-cameos-surprises/": {
+      "at": "2026-12-18T01:29:13+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://theholofiles.com/2026/12/17/avengers-doomsday-deaths/": {
       "at": "2026-12-17T23:15:59+00:00",
       "status": "not_review"
@@ -15416,12 +15436,20 @@
       "at": "2026-12-17T22:29:48+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://theholofiles.com/2026/12/17/avengers-doomsday-post-credits-scene/": {
+      "at": "2026-12-18T01:29:19+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://theholofiles.com/2026/12/17/avengers-doomsday-sandra-huller/": {
       "at": "2026-12-17T23:15:55+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://theholofiles.com/2026/12/17/avengers-doomsday-screentime/": {
       "at": "2026-12-17T22:29:46+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://theholofiles.com/2026/12/17/avengers-doomsday-tobey-maguire-spider-man-death/": {
+      "at": "2026-12-18T01:29:17+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://theholofiles.com/2026/12/17/avengers-doomsday-tributes/": {
@@ -15530,6 +15558,10 @@
     },
     "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/avengers-doomsday-advance-booking-crosses-rs-225-crore-in-india-set-for-historic-rs-100-crore-opening/articleshow/136745187.cms": {
       "at": "2026-12-15T16:29:47+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/avengers-doomsday-box-office-collection-day-1-robert-downey-jr-chris-hemsworth-starrer-storms-past-rs-150-crore-mark-in-india-records-biggest-ever-opening-for-an-english-film/articleshow/136836263.cms": {
+      "at": "2026-12-18T01:29:27+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/english/hollywood/news/avengers-doomsday-directors-clap-back-at-critics-after-poor-reviews-joe-russo-tells-fans-this-one-was-made-for-you-watch/articleshow/136805369.cms": {
@@ -16300,6 +16332,10 @@
       "at": "2026-12-18T00:29:36+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248330-doctor-doom-three-witches-identities-avengers-doomsday": {
+      "at": "2026-12-18T01:29:11+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248339-thor-avengers-doomsday-role-mcu-fans-excited": {
       "at": "2026-12-18T00:29:38+00:00",
       "status": "not_review"
@@ -16314,6 +16350,10 @@
     },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248373-lokis-avengers-doomsday-role-disappointing-mcu-fans": {
       "at": "2026-12-18T00:29:30+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248377-avengers-doomsday-cillian-murphy-rumors-doctor-doom": {
+      "at": "2026-12-18T01:29:10+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/reviews/2245326-avengers-doomsday-review-a-monumental-marvel-blockbuster": {
@@ -16696,6 +16736,10 @@
     },
     "avengers doomsday|2026|https://www.independent.co.uk/bulletin/culture/avengers-doomsday-kai-cenat-anthony-mackie-b3103073.html": {
       "at": "2026-12-15T15:29:04+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.indiatoday.in/movies/hollywood/story/avengers-doomsday-india-box-office-day-1-marvel-delivers-a-historic-opening-3063707-2026-12-18": {
+      "at": "2026-12-18T01:29:29+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/": {
@@ -17878,6 +17922,10 @@
       "at": "2026-12-07T20:29:03+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMickFVX3lxTFBhbXc1eFB0WmloNEZVNVVlY0trQ0RkRlpIUzd5Z0RDclZEZ3VVQzVQOFE0NWFma25wc3pfS1JqLXNqZXAxZlJTd1VIX3R4Nl9yNmFWajNpWl82aG5WaTJ6dXo2YjBjVF9PQ1ozdGk4aTZfQQ?oc=5": {
+      "at": "2026-12-18T01:29:23+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMid0FVX3lxTE9IVklTOTZiVXhsQkdacXBpTHNMVVVILWhLUFpfRl9pSnhXNXl6SDZBV1JxRTFfUE5TTXR0YlRJWU1JVHdxQ2p2bVA0Z3Z0cWY4Zl92YkEwQkFPMnFPOTNvRG5qdk5LVnBRdU9ReHY1NkhRcEJpejRn?oc=5": {
       "at": "2026-12-11T21:28:49+00:00",
       "status": "review",
@@ -19041,6 +19089,10 @@
       "at": "2026-12-09T22:06:03+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/news/denis-villeneuve-nathan-fielder-bond-villain-b3104826.html": {
+      "at": "2026-12-18T01:29:08+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/news/jason-momoa-son-dune-3-b3103325.html": {
       "at": "2026-12-16T00:34:12+00:00",
