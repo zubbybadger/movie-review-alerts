@@ -2082,6 +2082,36 @@
         "summary": "Occasionally buckles under its weight but is often engrossing and moving, with enough old Marvel magic to make it enticing.",
         "url": "https://www.sfchronicle.com/entertainment/movies-tv/article/avengers-doomsday-review-marvel-22572644.php",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-18T05:29:13+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "El Pa\u00eds",
+        "rating": "",
+        "summary": "A chaotic, styleless bore overloaded with heroes and tedious multiverse exposition, lacking character depth, humor or grandeur.",
+        "url": "https://elpais.com/cultura/cine/2026-12-18/vengadores-doomsday-el-multiverso-destruyo-la-frescura-superheroica.html",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-18T05:29:15+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "KKFI Freeze Frame",
+        "rating": "",
+        "summary": "Admittedly spectacular, but dark, depressing and overstuffed with cameos, ending on a cliffhanger; superhero movies used to be fun.",
+        "url": "https://kkfi.org/program-episodes/freeze-frame-avengers-doomsday-pg-13-dune-part-three-pg-13-ray-gun-pg/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-18T05:29:27+00:00",
+        "confidence": "high",
+        "critic": "Mark",
+        "outlet": "Movies With Mark",
+        "rating": "",
+        "summary": "An overcrowded, underwritten retread relying on hollow cameos, with no character arcs, chemistry, or real consequences.",
+        "url": "https://movieswithmark.com/avengers-doomsday-review/?utm_source=rss&utm_medium=rss&utm_campaign=avengers-doomsday-review",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -3603,6 +3633,16 @@
         "rating": "",
         "summary": "Visually stunning, spry and punchy, with a standout Pattinson; despite an uneven Paul arc, it's a cinematic phenomenon of art and spectacle.",
         "url": "https://www.cambridgeday.com/2026/12/17/dune-3-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-18T05:29:18+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "KKFI Freeze Frame",
+        "rating": "",
+        "summary": "Visually stunning with a spectacular opening battle and worth it for fans, but emotionally dry and a slog for average viewers.",
+        "url": "https://kkfi.org/program-episodes/freeze-frame-avengers-doomsday-pg-13-dune-part-three-pg-13-ray-gun-pg/",
         "verdict": "fresh"
       }
     ],
@@ -12974,6 +13014,10 @@
       "at": "2026-11-30T15:59:28+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.bollywoodhungama.com/news/bollywood/exclusive-firoz-a-nadiadwallah-plans-mega-film-mahabharata-from-lord-krishnas-point-of-view-avengers-doomsday-second-unit-director-action-and-creative-teams-shortlisted/": {
+      "at": "2026-12-18T05:29:43+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.bollywoodhungama.com/news/features/akshay-kumar-jokingly-suggests-he-wants-to-make-garam-masala-2-on-nvidia-ceo-jensen-huang/": {
       "at": "2026-12-01T05:28:36+00:00",
       "status": "not_review"
@@ -13894,8 +13938,16 @@
       "at": "2026-12-15T19:29:11+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/": {
+      "at": "2026-12-18T05:29:24+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://collider.com/marvel-movies-streamed-1-billion-hours-avengers-doomsday-december-2026/": {
       "at": "2026-12-17T13:29:28+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://collider.com/mcu-movies-directed-by-russo-brothers-ranked/": {
+      "at": "2026-12-18T05:29:26+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://collider.com/mcu-strongest-avengers-ranked/": {
@@ -13961,6 +14013,10 @@
       "at": "2026-12-16T10:28:47+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/": {
+      "at": "2026-12-18T05:29:19+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://deadline.com/2026/12/box-office-dune-part-three-1237252966/": {
       "at": "2026-12-17T10:29:03+00:00",
       "status": "not_review"
@@ -13983,6 +14039,11 @@
     },
     "avengers doomsday|2026|https://discussingfilm.net/2026/12/15/avengers-doomsday-review-marvel/": {
       "at": "2026-12-16T01:29:10+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://elpais.com/cultura/cine/2026-12-18/vengadores-doomsday-el-multiverso-destruyo-la-frescura-superheroica.html": {
+      "at": "2026-12-18T05:29:13+00:00",
       "status": "review",
       "verdict": "rotten"
     },
@@ -14112,6 +14173,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "avengers doomsday|2026|https://kkfi.org/program-episodes/freeze-frame-avengers-doomsday-pg-13-dune-part-three-pg-13-ray-gun-pg/": {
+      "at": "2026-12-18T05:29:15+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://lamplightreview.com/avengers-doomsday-movie-review-for-the-fans/": {
       "at": "2026-12-17T12:29:03+00:00",
       "status": "duplicate"
@@ -14196,6 +14262,15 @@
       "at": "2026-12-17T23:15:29+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "avengers doomsday|2026|https://movieswithmark.com/avengers-doomsday-review/": {
+      "at": "2026-12-18T05:29:30+00:00",
+      "status": "duplicate"
+    },
+    "avengers doomsday|2026|https://movieswithmark.com/avengers-doomsday-review/?utm_source=rss&utm_medium=rss&utm_campaign=avengers-doomsday-review": {
+      "at": "2026-12-18T05:29:27+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-andrew-garfield-spider-man/": {
       "at": "2026-12-16T14:16:07+00:00",
@@ -14735,6 +14810,10 @@
       "at": "2026-12-17T16:30:02+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiigFBVV95cUxPMWRPSjVHRV8yTkhWNWNtM2VTMFh6WktfaU5KbTZORURkWUN5X2ZELUFfVFhueThHNTQ1Z1ZrejBCTnZMUmhzY2xXalFicl94SXhBdTV4ZFZDZ2FIdVRNc09pYnhYcGNpTFVlVG0tOUpkUXNESm1iWE1TcXp3Q1UyUHBXeUZ2T1hRSXc?oc=5": {
+      "at": "2026-12-18T05:29:35+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiigFBVV95cUxPRUppdFZkdDh5c3pSMGdrR21MWDFCTUl0ZFM0U29lV3lsWFRQX2o1cFNVQVFxWS15cUIwcjU0Rjkyb2g3UUgxbGlhUVdXSDZMQnNFNFR2akVxem9IeV9iX3dmWkM3Q0pySVRlWF9LeGVMd2FrUzNDd3c0WEZyU2g1Q0lxMHVYdjhVdEE?oc=5": {
       "at": "2026-12-15T19:29:49+00:00",
       "status": "not_review"
@@ -14790,6 +14869,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMijwFBVV95cUxPT3NPNnNZakVjaTJ5bF9Oc0FKSmpsSS0xTE9qdHBiNWRYYjZNZjVpcmdSaUFjWWtOU21BRTh1TmxVdlhXNHpvY3BsSm9sbENKZHpUQUtaWHZCNUhLWWk4OFRoc2lnMDVGRXItVWwtZ3RJWXV1Uk81eE1ndVFGMjQ0MndBNVQxQkwzekZRY094Zw?oc=5": {
       "at": "2026-12-16T21:30:35+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGdYWm1ScTlZQ2hxTENxNWFWbGI4TXVsekxlMnJJSnVTeHVRMFlTMGs5TWZocG5DQ0g2bnpTazRGVF9fckh6NEhkWGRYaXlyMldWOFBUYjFKNEQyUlFTYVN0SGJHU28yMlpnNjNJMGtJalRxUlhjcFJPXzFsSHJUOERrY0ljQlRUNWlqTUczUQ?oc=5": {
+      "at": "2026-12-18T05:29:33+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMijwFBVV95cUxPVG8xZmpXYk5OWHFPcXJhT1hkTmc3V1BKWE04RFEtcnlTaDl0X29uVUQ4T2hoTTUyandrbklRWEZQVDFXcXVyWlZoUVJRV0tJWl9nQXJEdi1ScTR5MVp6Q2QzTHptU3AyX1NMZHdmb0tyUkdUN0puM3Q2TEwwRTFqdE5tQW4yRGhGUWRvc3QzWQ?oc=5": {
@@ -15172,6 +15255,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMitgFBVV95cUxQNmM0TW1IcW5yZkJoYjc0YmlTMl9jN01fa3R0MmxNeHVfNUlWZFAwX2xtNnBZNW9HNGMtNkx1aHlfU0Z1XzY2ZTNTbkNNcFBlYWxPc1N1cnh4MVA1YnlWdXZJZzFDd0NtR1JLN3IwbkdRU2dFNGtsdjN4OUswWEFsUzNTU01EXzIydU5KbUhZR0FXcUg5VkxvX1B5dE9iRG1FSDBLQUhycE5rcUd3MjlaVzNGWC1BQQ?oc=5": {
       "at": "2026-12-16T02:29:07+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDNDLWtPNzY1NXpHVVBOay1TS1J4QTJzMEdmSWdzc096U21iQXFva3FEa0kzZGVJZGYxRkdoa0FkMnpHSU5jR09KVFhfMldpMkpqRnM3OHhCVlRKUzc4U2F5TGVBZ29yQVBYSG0wUXRaUTZKTzhueEhVcDZ1bG1fLVFzU1FnM2hvVlBuTjN2dWpaSlJEbFdUOG1DVy1MWEJNd3pVVFVlcEp1c3laa1BwenR0bm15d1FG?oc=5": {
+      "at": "2026-12-18T05:29:36+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd0xmUlZzMDYwNGwyQUczS1NBS196SE1aRkk2WmstYjZVZ1JVR0lQWDRHc1RwTTBFdTd0blAtdHBVYkpzZzFHaVR2S21TdG1ZTUFZZm1zUi1uWFZHRmxtaC1JTmhTRTRydkhtOXZHMGJmRHg5T28wZ3R6YzJTWU1HckVMNkE4RGVDeHlCdWZzTmdJNEtuZW1UV25MVWtoazEtT2VBT3dRc1hsMEJSb09iTUdSYTg1V3dv?oc=5": {
@@ -15624,6 +15711,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "avengers doomsday|2026|https://time.com/article/2026/12/18/everyone-who-dies-in-avengers-doomsday/": {
+      "at": "2026-12-18T05:29:22+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/english/hollywood/box-office/avengers-doomsday-advance-booking-robert-downey-jr-and-chris-evans-starrer-hits-rs-250-crore-in-india-becomes-first-hollywood-film-with-rs-100-crore-opening/articleshow/136774438.cms": {
       "at": "2026-12-16T01:28:55+00:00",
       "status": "not_review"
@@ -15918,6 +16009,10 @@
       "at": "2026-12-17T08:29:24+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/exclusive-firoz-a-nadiadwallah-plans-mega-film-mahabharata-from-lord-krishnas-point-of-view-avengers-doomsday-second-unit-director-action-and-creative-teams-shortlisted/": {
+      "at": "2026-12-18T05:29:41+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/exclusive-inside-shah-rukh-khans-grand-king-bash-for-exhibitors-srk-screens-4-minutes-of-unseen-footage-requests-over-18000-shows-a-day/": {
       "at": "2026-12-16T04:29:04+00:00",
       "status": "not_review"
@@ -15958,6 +16053,10 @@
       "at": "2026-12-15T17:29:32+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/features/mahesh-babu-son-gautam-ghattamaneni-reviews-avengers-doomsday-calls-marvel-film-a-predictable-nothing-burger/": {
+      "at": "2026-12-18T05:29:45+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.bollywoodhungama.com/news/features/samuk-first-look-akshay-kumar-faces-an-alien-threat-in-a-sci-fi-action-thriller/": {
       "at": "2026-12-17T07:29:20+00:00",
       "status": "not_review"
@@ -15970,6 +16069,10 @@
       "at": "2026-12-15T23:04:38+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://www.cbr.com/avengers-doomsday-audience-score-rotten-tomatoes/": {
+      "at": "2026-12-18T05:29:38+00:00",
+      "status": "not_review"
     },
     "avengers doomsday|2026|https://www.cbr.com/avengers-doomsday-breaks-china-box-office-record/": {
       "at": "2026-12-17T18:29:21+00:00",
@@ -16475,6 +16578,10 @@
     },
     "avengers doomsday|2026|https://www.comingsoon.net/tv/news/2247921-spider-man-10-hour-release-today-avengers-doomsday-related": {
       "at": "2026-12-17T18:29:12+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.deccanherald.com/entertainment/avengers-doomsday-box-office-day-1-marvel-film-mints-rs-13150-crore-nett-in-india-surpasses-dhurandhar-2-baahubali-2-kgf-2-4258873": {
+      "at": "2026-12-18T05:29:40+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.deccanherald.com/entertainment/avengers-doomsday-review-a-case-of-cinematic-indigestion-4258002": {
@@ -17636,6 +17743,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://deadline.com/2026/12/box-office-avengers-doomsday-dune-3-1237254065/": {
+      "at": "2026-12-18T05:29:21+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://deadline.com/2026/12/box-office-dune-part-three-1237252966/": {
       "at": "2026-12-17T10:29:05+00:00",
       "status": "not_review"
@@ -17770,6 +17881,11 @@
       "at": "2026-12-10T11:28:47+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "dune part three|2026|https://kkfi.org/program-episodes/freeze-frame-avengers-doomsday-pg-13-dune-part-three-pg-13-ray-gun-pg/": {
+      "at": "2026-12-18T05:29:18+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://manofmany.com/entertainment/movies-tv/dune-part-three-review": {
       "at": "2026-12-12T21:29:32+00:00",
@@ -18254,6 +18370,10 @@
       "at": "2026-12-10T01:28:42+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWc5MXJOUjRzZWpyNUc4ZmFhVTNzbVFtNXhDeDFjdUpmVHE3UjZDNkdvR29fOUVLOFlhdm1wMGV4NWQ4R3VpZnRXZzBGcUdFOEhBY0hLdmhfWkdaR2hDMEdFSy1YNDJzbmh5blM5LVZWZHBtLUE5YUQ4NEVDRFVrbll4YldLVTVjU0lpSUN4VlhSOU45ZjM3MkJTTzJCOUU?oc=5": {
+      "at": "2026-12-18T05:29:48+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMioAFBVV95cUxNYUNYaXVyaVQzcmd6S3Z2QmxBbmN0RlcwaEpicG9sRFVYNlNQNmtDZ3FrOFl0Y0RtdWEtNmwyWWt3dUNESHFmNDVic1RWaTVjcW9CZVpjUHcwbnpQS19QUWd1SWlRTFVoN1RwLVUxaFlIdER5aU9wZ21BcHVObmtrWDJKcktQbGRvbTFWa2ZGTmJjOG1SMElub1RuODBoQ1Za?oc=5": {
       "at": "2026-12-14T19:28:59+00:00",
