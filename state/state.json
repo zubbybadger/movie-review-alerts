@@ -3594,6 +3594,16 @@
         "summary": "Only the headline was available, so the critic's opinion of the film cannot be determined from the text.",
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA5TXRTNk5nY2dxdzdrVXJIamlzY0JWSDZabTJLeHJxV0tPRHZJVFBINzdyVWNhTy05QWRNd0c3d3hWWHZsc1pSeTV0eHRHeGVUUUVTX0JSbzExd2F5N1NpVTFxeUlmaDV4WXBSQkxMWFQ3UQ?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-18T04:29:16+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Cambridge Day",
+        "rating": "",
+        "summary": "Visually stunning, spry and punchy, with a standout Pattinson; despite an uneven Paul arc, it's a cinematic phenomenon of art and spectacle.",
+        "url": "https://www.cambridgeday.com/2026/12/17/dune-3-review/",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -12566,6 +12576,10 @@
       "at": "2026-12-08T03:28:59+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://indianexpress.com/article/technology/artificial-intelligence/anthropic-makes-claude-more-useful-with-voice-commands-and-multilingual-support-11010771/": {
+      "at": "2026-12-18T04:29:28+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://indianexpress.com/article/technology/artificial-intelligence/apple-upgrades-siri-ai-and-safari-introduces-a-redesigned-health-app-11006797/": {
       "at": "2026-12-15T11:29:19+00:00",
       "status": "not_review"
@@ -13831,6 +13845,10 @@
       "at": "2026-12-15T17:28:57+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://collider.com/avengers-doomsday-dr-doom-tony-stark-variant-theory-marvel/": {
+      "at": "2026-12-18T04:29:20+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://collider.com/avengers-doomsday-dune-3-box-office-projections-billion/": {
       "at": "2026-12-16T10:28:50+00:00",
       "status": "not_review"
@@ -13913,6 +13931,10 @@
       "at": "2026-12-15T14:31:14+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://consequence.net/2026/12/russo-brothers-avengers-doomsday-backlash/": {
+      "at": "2026-12-18T04:29:21+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://culturemixonline.com/review-avengers-doomsday-starring-robert-downey-jr-chris-evans-chris-hemsworth-pedro-pascal-paul-rudd-anthony-mackie-florence-pugh-vanessa-kirby-ian-mckellen-and-patrick-stewart/": {
       "at": "2026-12-16T00:19:16+00:00",
       "status": "review",
@@ -13930,6 +13952,10 @@
       "at": "2026-12-15T23:04:27+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "avengers doomsday|2026|https://deadline.com/2026/12/avengers-doomsday-russo-brothers-interview-1237253814/": {
+      "at": "2026-12-18T04:29:18+00:00",
+      "status": "not_review"
     },
     "avengers doomsday|2026|https://deadline.com/2026/12/avengers-doomsday-what-the-critics-are-saying-marvel-1237251886/": {
       "at": "2026-12-16T10:28:47+00:00",
@@ -14726,12 +14752,20 @@
       "at": "2026-12-15T23:29:13+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMijAFBVV95cUxOUXR0UmFHRXlDd01Hb0hrb0h2a1g0TG9TQm4wdDZqdzdoNk1zazBKdVJUNDlUeXdmUE5Hclg5WV9wNENKQzYzWDJ0REdZMlctOXAwa2QyclN4ZUhTUGNjS0RIQ2hfM1FqQVk5ZGVIRFRGSFNBQXBnQUo3Z3FId05zLWpobHZ4QmtZQ2lPdQ?oc=5": {
+      "at": "2026-12-18T04:29:33+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMijAFBVV95cUxOUnM5SXhsV2dBSld6cWZTRGw0eER6ZVhTTXlydmtiWkV3MWhCNlhkV1hVUlBrejNpQWJCSkFoWE5xOFhzN3Mta0dkMkpudFhiSjZwcGxveWhTbVdxNHZLTW91Smk1clUzNDhSX3BnQkowTlMwNzJMY0U3Zk8xcnRKb29RSDFfbzU2X3YxVA?oc=5": {
       "at": "2026-12-17T05:30:07+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMijAFBVV95cUxQNDhIMEpXQ0swLXduOFpSSzctVW1vQ0VQbk5fanhkSkktMlRnSGNHdGhwdHVyVDBVU0RRNVFPekx0VXI0aDVHRmdNNWFUYVRaRFdjV0tMZXc4WmJIejN0Zm5WNHdybl80M01Fc1E0M1FUbE1VVFVvZmw4YlNsWXVhWllSczhDX2Z3am1PRg?oc=5": {
       "at": "2026-12-16T22:13:54+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMijAFBVV95cUxQS3hNZEZLWFhBM2wwbzlGTVYxWjRpU1Y4bXR5Y2NQTzFqcTRWU0JvdUc2Q2gzYXJmbzhwX0lRTzBFVnd6WWVkQ0Rjd3JlNVEtQ3kzUzYxS2hLSHd0WGZnZXBZOWM0Q2llRFpGaHhROVRiTUtXRjI0S2VETTU3Y1IxQU1kUUQwU1Q0eW5Hdg?oc=5": {
+      "at": "2026-12-18T04:29:34+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMijgFBVV95cUxNM082WmJ5Uy1GOFlpNEEwcGJMQ2xETnlHWmtSMG9PSTlGNXhFSnk1TDBkT25DUVpHZTN3cE51Q0RQT1ZsQl9xVE9IRkVkODVFSWhoVmJ1Y3FnYnRlUkZDbTdJNFR0QVlQeUFOSGstNHdKdFphWWpFZWFOVFByZHZDQkxrZ3Y3RWVBcHctXzNB?oc=5": {
@@ -14780,6 +14814,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikAFBVV95cUxOWVk3MFVTMUw3QkJHb0tfaEpDZDhUbUJkWlZxaUs0UlBjb1BHTnRFTngzUDMyM1BfU3NwdkNzRmFLcnN0SFVzZUtSaXpxM0Vra1Z0UDYtSHpWdl9SMzJSR0pNSUlOYUFJVVM0LTRoU1gxbWVqMjk3dUwxWVdzeHd2RGd0ZzBORWI3bjhpUTRKaWo?oc=5": {
       "at": "2026-12-17T21:29:26+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikAFBVV95cUxQS2daV2FIVF9vMmRVakxFZUtuVjJlZmtCcWdmUWk3UHctTzc3di0tRmdZdktNMHdUNHB6ZDhHVEZGY0VjLWtXbkdXZzRuc1M4ckc5NzRKMFFTSWNhYUJfX2tCQVBUYktnM09YTXVlVHFad1JGbHZuQV9UdDhpdW5fWVlpNWNiVGZtTXBjMFpqeTU?oc=5": {
+      "at": "2026-12-18T04:29:31+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikAFBVV95cUxQTk9sSm9scUVvdlBUOHYxaWlJSWZhWW5GWm5iSGV4Y0dBLWVyRk1scFoxMDNUejdoSm9qZm5vbVJHV0JBLWVYay1FUGZVbUxOQ2pOQUZENFl2bG15dWY3Vkg3dHh6MmNxVHJHWXRneWxwRlhCWUdsUEt0N2VRSFpiaXBoQWdxNlVEcDZfUE55Mko?oc=5": {
@@ -15679,6 +15717,10 @@
       "at": "2026-12-16T02:29:06+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://timesofindia.indiatimes.com/entertainment/telugu/movies/news/mahesh-babus-son-gautam-ghattamaneni-slams-avengers-doomsday-as-a-predictable-nothing-burger-says-he-cant-believe-he-woke-up-at-6-am-for-it/articleshow/136838955.cms": {
+      "at": "2026-12-18T04:29:26+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://timesofindia.indiatimes.com/videos/entertainment/english/avengers-doomsday-official-trailer/videoshow/136157171.cms": {
       "at": "2026-12-15T16:29:57+00:00",
       "status": "not_review"
@@ -15774,6 +15816,10 @@
     },
     "avengers doomsday|2026|https://variety.com/lists/avengers-doomsday-cameos-wolverine-tobey-maguire/": {
       "at": "2026-12-18T00:29:17+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://variety.com/lists/avengers-doomsday-cast-deaths-thor-ant-man/": {
+      "at": "2026-12-18T04:29:13+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://variety.com/lists/avengers-doomsday-ending-tony-stark-red-hulk-credits-scene-explained/": {
@@ -16891,6 +16937,10 @@
     },
     "avengers doomsday|2026|https://www.ndtv.com/entertainment/avengers-doomsday-becomes-hollywoods-biggest-opener-in-india-with-rs-197-crore-advance-sales-12458893": {
       "at": "2026-12-15T16:30:25+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.ndtv.com/entertainment/avengers-doomsday-box-office-collection-day-1-film-becomes-hollywoods-biggest-opener-in-india-with-rs-131-crore-despite-backlash-12480903": {
+      "at": "2026-12-18T04:29:30+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.ndtv.com/entertainment/avengers-doomsday-eyes-rs-130-crore-opening-in-india-despite-poor-reviews-dune-3-may-earn-just-rs-12-crore-12472029": {
@@ -18082,6 +18132,10 @@
       "at": "2026-12-17T19:29:28+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMihwFBVV95cUxOTUpZZlg3S1U3NVNTUUMxakJMeFM5UWc5MmdTSXUtWkJod0pRVzZCM09jbU11TnRGZHlTSFU0TkJ1ck1Bd3hjNjFrNUxsV3pvaU13SzhTeGFGRUlUMVkzOGd5VFFaWERTSkdWNFFxSmZFQUxiSE1xeEtaXzl1NF9HbjViY2VQdzQ?oc=5": {
+      "at": "2026-12-18T04:29:24+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMihwFBVV95cUxPNGFHRnY3QmhTajg4NUluMkhOR2xDT3RaVmRlZlVKNnpfQ0ZVbmFTRU5uZ3FTamVRd3FHT0lWT1VsOVg5VExnelNWWEloY1ZMRjhMc0JrZ09RMlNhRFg4dklnbUdqeEYyWi1ZZVZOV2lTUThTTVRSUzBSWVczM0ExZkJYMWNSQ28?oc=5": {
       "at": "2026-12-15T07:40:26+00:00",
       "status": "not_review"
@@ -18211,6 +18265,10 @@
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMioAFBVV95cUxPME5BZ3VzMjZRbGdyVVpRek9PNUE1ZEUyaG55QmoydWcyakpxdnluNWhFMjJ0UzdkLUk2X3Zvdk04eVJOWUxSMmcyZTFGcWoyZmxkZmZ2MUswbUhwZmxjck5iZFJnZUZkVDQzZ3E1SldoM3BjdVlScFUwQkNCeFVpaUZvOHlhS0dtYm4wTUFtMVlvMDNCRGhldzBNQ1ZuZGcy?oc=5": {
       "at": "2026-12-09T02:29:05+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMioAFBVV95cUxQeHhmcnZCbXVybElQRmNab2dLazJUeU5CSk0ybnhGd01NUlpRQ2tTZ0owVXpPOHJRYkpSekhuQVZhVm94WEZYdE12X3d1WFFoY21IVFp1QzJKNk9zOFFybGlIX2E4X2tHYWRNRW5HRlk4VjROZU1GY2JkZWtWTWJGVXIzX3VJaHM0c2JSTlpJblhVTWdmblZ6U1JiOTBhaWla?oc=5": {
+      "at": "2026-12-18T04:29:23+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMiogFBVV95cUxPN3VBYWFqa1FBTlBpZC1IVnp5MHZMRjVyeGI5ckhoNWNNMFFvLWZ4Y0UzbmRXLVVzcWFwcS1aRk1Hb3E5QVVITjdjVUlsU3VVcHExejE2Wi1uOTZCRHowa2M5bTBtRGZVVVBhd3JtSEZMZ1JMYWxzaWVIWTFJQ2RMUjZ6UG16Q0VhTGpndUhsWmd4S0VaZ1Y0RTZCRi1sTHdkQmfSAacBQVVfeXFMUC0wQVlGQzJmNjhCb3lqNEJhWTRXNWVTOGlaZGIyTEVQUVZFMjdiOWMyRmJvTzdyODN1cFVKWGpETTN0dEdZSWJhd0FvMkFKVHNFNU1HZjdvSFdXQ2xhelJSZXJyRXhXYzFrWDl3MnVfc0NidDBuLWNxTG1BVHIxSS12TlB5X0lXWTRjdWxpWGlNZVJxT3p4bWs3Y0ItakMtV2RVMmRaaHM?oc=5": {
@@ -18798,6 +18856,11 @@
     "dune part three|2026|https://www.bostonglobe.com/2026/12/14/arts/dune-avengers-doomsday-opening-weekend/": {
       "at": "2026-12-14T19:28:55+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://www.cambridgeday.com/2026/12/17/dune-3-review/": {
+      "at": "2026-12-18T04:29:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://www.cbr.com/avengers-doomsday-dune-part-three-set-to-break-all-time-box-office-record/": {
       "at": "2026-12-16T16:29:54+00:00",
