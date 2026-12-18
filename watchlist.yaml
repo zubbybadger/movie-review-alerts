@@ -12,6 +12,7 @@ movies:
       - https://www.metacritic.com/movie/avengers-doomsday/critic-reviews/
     review_urls:
       - https://discussingfilm.net/2026/12/15/avengers-doomsday-review-marvel/
+      - https://techaeris.com/2026/12/17/avengers-doomsday-review/
   - title: "Dune: Part Three"
     year: 2026
     also_known_as: ["Dune Part Three", "Dune: Part 3", "Dune Part 3", "Dune 3", "Dune: Parte Tres", "Duna: Parte Tres"]
@@ -23,6 +24,7 @@ movies:
       - https://www.ksl.com/article/51650911/review-dune-part-three-full-of-depth-and-suspense
       - https://thenightly.com.au/culture/film/dune-part-three-c-23276219
       - https://au.variety.com/2026/film/reviews/dune-part-three-review-43498/
+      - https://411mania.com/movies/dune-part-three-review/
       - https://digitaltrends.com/movies/dune-part-three-review-exclusive
       - https://manofmany.com/entertainment/movies-tv/dune-part-three-review
       - https://winteriscoming.net/review-dune-part-three-astonishing-frustrating-equal-measure
@@ -417,3 +419,6 @@ sites:
   - https://news.google.com/rss/search?q=site:thelaglobe.com&hl=en-US&gl=US&ceid=US:en
   # Added 2026-12-13 by the daily sweep (Zero A.D. review from an unwatched outlet).
   - https://news.google.com/rss/search?q=site:commonsensemedia.org&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-18 by the daily sweep (Avengers and Dune reviews from unwatched outlets).
+  - https://news.google.com/rss/search?q=site:techaeris.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:411mania.com&hl=en-US&gl=US&ceid=US:en
