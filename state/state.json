@@ -2112,6 +2112,26 @@
         "summary": "An overcrowded, underwritten retread relying on hollow cameos, with no character arcs, chemistry, or real consequences.",
         "url": "https://movieswithmark.com/avengers-doomsday-review/?utm_source=rss&utm_medium=rss&utm_campaign=avengers-doomsday-review",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-18T06:29:20+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "High On Films",
+        "rating": "",
+        "summary": "The critic calls it an underwritten, visually ugly, overstuffed mess with incoherent action, despite good work from Downey, Evans, and Pugh.",
+        "url": "https://www.highonfilms.com/avengers-doomsday-2026-movie-review/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-18T06:29:25+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "India Today",
+        "rating": "",
+        "summary": "Loud, nostalgic spectacle with a compelling Robert Downey Jr. rewards fans; not Endgame-level, but far from Marvel's worst.",
+        "url": "https://www.indiatoday.in/movies/standpoint/story/i-watched-avengers-doomsday-and-i-dont-agree-its-marvels-worst-film-robert-downey-junior-3063875-2026-12-18",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -3643,6 +3663,16 @@
         "rating": "",
         "summary": "Visually stunning with a spectacular opening battle and worth it for fans, but emotionally dry and a slog for average viewers.",
         "url": "https://kkfi.org/program-episodes/freeze-frame-avengers-doomsday-pg-13-dune-part-three-pg-13-ray-gun-pg/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-18T06:29:14+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Spectrum Culture",
+        "rating": "",
+        "summary": "Despite a sometimes confusing narrative, Villeneuve's uncompromising vision, world building and unparalleled spectacle make it a voyage worth taking.",
+        "url": "https://spectrumculture.com/2026/12/17/dune-part-three-review/",
         "verdict": "fresh"
       }
     ],
@@ -13499,6 +13529,10 @@
       "at": "2026-12-05T14:28:53+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/nearly-40-us-unemployment-systems-under-cyberattack-how-hackers-could-steal-data-and-divert-benefit-payments-11797569622514.html": {
+      "at": "2026-12-18T06:29:28+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/nvidia-microsoft-openai-to-form-a-consortium-to-make-ai-agents-interoperable-what-we-know-so-far-11796702912649.html": {
       "at": "2026-12-08T04:28:53+00:00",
       "status": "not_review"
@@ -14961,6 +14995,10 @@
       "at": "2026-12-15T20:30:29+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMilAFBVV95cUxQMGNDSTZ5Wmw4aEpmU2w4bVdZSHlkMVRRVmRwUHcyNWNueC1NNk9ZVTVmZURPVTBxcmpaUkQ2MUxrdEFxV0x3NFY2d0NPYkx1WjBFVXV4MDlFTDRhWFZkTjlEdkpHMEtCV1lPd0VWNk4tc0ZNZ2M4TEZUaFIxa0RLNTVabU9WdDgzbEtzb3JHWFE1djZn?oc=5": {
+      "at": "2026-12-18T06:29:23+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMilAFBVV95cUxQNDc5WkcwcVVNWHFjR2NfNFlrNkFfSnYxdGlUTDNvczFETWoteTRudDVLSVlScmxndnRsMmYxZGRUQTRLTEdpVUhlNENhczFaOGVpMVNPREpxc0xUWlNBVVh5Tzhma1BUZDltVEUyV2NUYmxhd2g0S2pEWW5tTGs3SFBLaXMyel9rSVcwS1JQNGpZWS1o?oc=5": {
       "at": "2026-12-16T22:13:59+00:00",
       "status": "not_review"
@@ -15171,6 +15209,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMipAFBVV95cUxQVWNrcXUyUGotS1k3UHVaSGFENlRBUHBZSXo1d251RF9lczY3ZHl3MzFRRWNRTkpuN1pMTDB4SDFzYzY2dER3WjJELVpJTWxFQTl1OTVjMm1RY0JRYXVRa2NHdlhha1cyN2hsQlVqWFFBYmlvVFNYRThhZFpHQkJKYmVZaDVRNkdXS1NZdFcyaHBxamVKcGw4S2RXY24yVWptdm9kSA?oc=5": {
       "at": "2026-12-15T18:30:53+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMipgFBVV95cUxOcEtSaFQ3dy1xZlhxWHRjOGhIVWlEZS1DaTFHdnNsWUtkamtkZUFsR3VNQWkwOG1KTjF1SWxoWVFUY0ZIU3dkOE5ySnoySlVtSm83MkRQSE5weEVGU01DTmR1dUlsdWFpZWNvUW55V1ctTWI5N1pYcHpUR3I2STJjZnFLSUpyQlNmLVpyV1BqWTV2Zk9XVWd6TnhFNTRSeWdCZC1RVm1n?oc=5": {
+      "at": "2026-12-18T06:29:29+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMipwFBVV95cUxNR29NT3A0NDhsUUV3MFU0YU51RUR3ZlRGYS1YZ2pwNVFOWkZCdzhOU0puUWJrVEFGaVRBWWE0MmxZR0JWaHNMXzhoUlRlQzY1TzVvejQ0UW05Yl9Va093b2hNSEJqcEVKaGNhWnp2dWFfWXgtWDlITGpPRmxYUERMYklyM3gzZWE3OHp3SDJudks4TzBTejdILW52Yk04MnRMYy1PMnJOUQ?oc=5": {
@@ -16563,6 +16605,10 @@
       "at": "2026-12-18T01:29:10+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2248406-avengers-doomsday-missing-mcu-heroes-characters-marvel": {
+      "at": "2026-12-18T06:29:18+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/reviews/2245326-avengers-doomsday-review-a-monumental-marvel-blockbuster": {
       "at": "2026-12-15T23:05:03+00:00",
       "status": "review",
@@ -16837,6 +16883,15 @@
       "at": "2026-12-15T14:30:47+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.highonfilms.com/avengers-doomsday-2026-movie-review/": {
+      "at": "2026-12-18T06:29:20+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://www.highonfilms.com/is-there-a-post-credit-scene-in-doomsday-avengers-doomsday-ending-explained/": {
+      "at": "2026-12-18T06:29:22+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.hindustantimes.com/entertainment/bollywood/laxman-utekar-disappointed-as-eetha-loses-all-single-screen-shows-in-mumbai-despite-good-run-due-to-avengers-doomsday-release-shraddha-kapoor-101797394361362.html": {
       "at": "2026-12-16T05:28:56+00:00",
       "status": "not_review"
@@ -16953,6 +17008,11 @@
       "at": "2026-12-18T01:29:29+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.indiatoday.in/movies/standpoint/story/i-watched-avengers-doomsday-and-i-dont-agree-its-marvels-worst-film-robert-downey-junior-3063875-2026-12-18": {
+      "at": "2026-12-18T06:29:25+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "avengers doomsday|2026|https://www.indiewire.com/criticism/movies/avengers-doomsday-movie-review-1235236613/": {
       "at": "2026-12-15T23:04:07+00:00",
       "status": "review",
@@ -17020,6 +17080,10 @@
       "at": "2026-12-15T21:29:32+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.latimes.com/entertainment-arts/movies/story/2026-12-17/avengers-doomsday-post-credits-secret-wars-battleworld-explained": {
+      "at": "2026-12-18T06:29:16+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.latimes.com/entertainment-arts/movies/story/2026-12-17/avengers-doomsday-review-robert-downey-jr-chris-evans-chris-hemsworth-pedro-pascal-florence-pugh": {
       "at": "2026-12-17T17:29:18+00:00",
       "status": "review",
@@ -17056,6 +17120,10 @@
     },
     "avengers doomsday|2026|https://www.ndtv.com/entertainment/avengers-doomsday-first-reviews-jaw-dropping-for-some-creatively-bankrupt-for-others-12468591": {
       "at": "2026-12-15T16:30:12+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.ndtv.com/entertainment/avengers-doomsday-is-not-a-safe-movie-joe-russo-responds-to-critics-negative-reviews-12481136": {
+      "at": "2026-12-18T06:29:26+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.ndtv.com/entertainment/avengers-doomsday-premiere-robert-downey-jr-pedro-pascal-florence-pugh-lead-star-studded-affair-12465595": {
@@ -18628,6 +18696,11 @@
     },
     "dune part three|2026|https://silverscreenriot.com/dune-part-three-review/": {
       "at": "2026-12-09T22:04:12+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "dune part three|2026|https://spectrumculture.com/2026/12/17/dune-part-three-review/": {
+      "at": "2026-12-18T06:29:14+00:00",
       "status": "review",
       "verdict": "fresh"
     },
