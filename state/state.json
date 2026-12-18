@@ -3694,6 +3694,16 @@
         "summary": "Praises Chalamet and the immersive visual spectacle, but feels the film lacks emotional heart.",
         "url": "https://www.ndtv.com/entertainment/dune-part-three-review-timothee-chalamet-is-perfect-in-denis-villeneuves-visual-spectacle-but-heart-is-missing-3-stars-12481610",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-18T09:29:00+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Beyond the Cinerama Dome",
+        "rating": "",
+        "summary": "Thrilling battles and grand scale, but the finale skips Paul's darkest arc and abandons the saga's political critique for spectacle.",
+        "url": "https://beyondthecineramadome.com/movie-reviews/dune-part-three-film-review",
+        "verdict": "rotten"
       }
     ],
     "ebenezer|2026": [
@@ -14872,6 +14882,10 @@
       "at": "2026-12-17T07:29:25+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaS1VM0tSRXNjREhtZUp2N1gwMEFSQVlfMjI1NnN6aHI2UHNTa3NLWEx3eFZIdFhJYmNJWEZhUkgxRWUxVW02VmdnMXBSWV9IdzBXNkNrSl9ZS0YxbkxvVm9uSG4zZUZZU1ItcUJqS0ZIUmlOTENLd2xxTDQwSE9qZmpKdzRTNXV6?oc=5": {
+      "at": "2026-12-18T09:29:09+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiigFBVV95cUxNT0NUSFBlb0gxR1ZQTG8xa01Xc2IxZlRad0ZBRWhlTlhkX3RCeWxIMm5vVFo3eXVrWjNoVmxUR1FES3VMbFlIUWtVNnlUVkZjUmlheW04MGFHSkoxZnBwcnFrcGZKYXFaQTNKMTMwZUxhOVJGT3hUTG11SFd1R3d6NHI2TlA0d3hjZ0E?oc=5": {
       "at": "2026-12-15T15:30:27+00:00",
       "status": "not_review"
@@ -16848,6 +16862,10 @@
       "at": "2026-12-17T14:28:59+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.fotogramas.es/noticias-cine/a74733729/vengadores-doomsday-endgame-capitan-america-que-paso-chris-evans-steve-rogers/": {
+      "at": "2026-12-18T09:28:59+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.fotogramas.es/noticias-cine/g44572798/barbie-oppenheimer-estreno-duelos-epicos-taquilla-cine-vengadores-dune-3/": {
       "at": "2026-12-16T14:15:49+00:00",
       "status": "not_review"
@@ -16939,6 +16957,14 @@
       "at": "2026-12-18T06:29:20+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://www.highonfilms.com/avengers-secret-wars-release-date-when-does-the-next-avengers-movie-hit-theaters/": {
+      "at": "2026-12-18T09:29:03+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.highonfilms.com/dr-dooms-plan-avengers-doomsday-explained-superhero-dies/": {
+      "at": "2026-12-18T09:29:05+00:00",
+      "status": "not_review"
     },
     "avengers doomsday|2026|https://www.highonfilms.com/dune-3-vs-avengers-doomsday-box-office-weekend/": {
       "at": "2026-12-18T08:28:45+00:00",
@@ -17194,6 +17220,10 @@
     "avengers doomsday|2026|https://www.ndtv.com/entertainment/avengers-doomsday-first-reviews-jaw-dropping-for-some-creatively-bankrupt-for-others-12468591": {
       "at": "2026-12-15T16:30:12+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.ndtv.com/entertainment/avengers-doomsday-is-a-total-disaster-but-why-i-still-cant-hate-it-as-a-marvel-fan-12482096": {
+      "at": "2026-12-18T09:29:07+00:00",
+      "status": "duplicate"
     },
     "avengers doomsday|2026|https://www.ndtv.com/entertainment/avengers-doomsday-is-not-a-safe-movie-joe-russo-responds-to-critics-negative-reviews-12481136": {
       "at": "2026-12-18T06:29:26+00:00",
@@ -17767,6 +17797,11 @@
     "dune part three|2026|https://au.variety.com/2026/film/reviews/dune-part-three-review-43498/": {
       "at": "2026-12-12T21:29:26+00:00",
       "status": "duplicate"
+    },
+    "dune part three|2026|https://beyondthecineramadome.com/movie-reviews/dune-part-three-film-review": {
+      "at": "2026-12-18T09:29:00+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "dune part three|2026|https://boundingintocomics.com/movies/movie-news/dune-part-three-debuts-at-76-on-rotten-tomatoes-lowest-of-villeneuves-trilogy": {
       "at": "2026-12-11T14:28:53+00:00",
@@ -19043,6 +19078,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "dune part three|2026|https://www.20minutos.es/cinemania/criticas/critica-dune-3-villeneuve-chalamet-paul-atreides-estreno_7071845_3.html": {
+      "at": "2026-12-18T09:28:55+00:00",
+      "status": "duplicate"
+    },
     "dune part three|2026|https://www.20minutos.es/cinemania/criticas/critica-dune-3-villeneuve-chalamet-paul-atreides_7071845_3.html": {
       "at": "2026-12-10T16:28:51+00:00",
       "status": "review",
@@ -19452,6 +19491,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "dune part three|2026|https://www.hindustantimes.com/entertainment/hollywood/hans-zimmer-says-making-movies-with-timothee-chalamet-from-interstellar-to-completing-the-dune-trilogy-feels-like-family-101797582536547.html": {
+      "at": "2026-12-18T09:29:06+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.hindustantimes.com/entertainment/hollywood/oscar-shortlists-feature-digger-dune-part-three-taylor-swift-and-a-lot-of-the-odyssey-101797368540163.html": {
       "at": "2026-12-15T21:29:59+00:00",
       "status": "not_review"
@@ -19750,6 +19793,10 @@
       "at": "2026-12-14T17:28:40+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.polygon.com/dune-3-glossary-ghola-face-dancer-bene-tleilax-stone-burner/": {
+      "at": "2026-12-18T09:28:58+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.polygon.com/dune-part-3-review/": {
       "at": "2026-12-09T22:04:27+00:00",
       "status": "review",
@@ -19783,6 +19830,10 @@
     },
     "dune part three|2026|https://www.rollingstone.com/tv-movies/tv-movie-news/robert-pattinson-james-bond-interview-dune-part-three-1235673333/": {
       "at": "2026-12-10T09:28:47+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.rollingstone.com/tv-movies/tv-movie-news/timothee-chalamet-rap-battle-mikey-day-snl-promo-1235679001/": {
+      "at": "2026-12-18T09:29:02+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.rollingstone.com/tv-movies/tv-movie-reviews/dune-part-3-review-timothee-chalamet-florence-pugh-1235659058/": {
