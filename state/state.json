@@ -590,6 +590,16 @@
         "summary": "Calls it one of the year's best: hilarious, terrifying, tense, with electric performances, though overly cynical and anti-AI.",
         "url": "https://movieweb.com/artificial-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-18T11:29:52+00:00",
+        "confidence": "high",
+        "critic": "Richard Brody",
+        "outlet": "The New Yorker",
+        "rating": "",
+        "summary": "Despite snappy performances, the film's characters are ciphers and its cautious bio-pic approach yields a neutered, remote drama.",
+        "url": "https://www.newyorker.com/magazine/2026/12/28/artificial-movie-review",
+        "verdict": "rotten"
       }
     ],
     "avengers doomsday|2026": [
@@ -2152,6 +2162,26 @@
         "summary": "A playful guide calling Doomsday an intentional but muddled, murky clusterfest whose character deaths feel meaningless and that is merely a cliffhanger setup.",
         "url": "https://www.npr.org/2026/12/18/nx-s1-6071888/dune-part-three-avengers-doomsday-dunesday-guide",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-18T11:30:10+00:00",
+        "confidence": "low",
+        "critic": "Collin Garbarino",
+        "outlet": "WORLD",
+        "rating": "",
+        "summary": "Calls it disappointing, overstuffed and 'a bit of a mess,' though nostalgia and fun moments gave him a good time.",
+        "url": "https://wng.org/podcasts/doom-or-dune-1797531232",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-18T11:30:16+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Absolute Geeks",
+        "rating": "",
+        "summary": "Despite being messy, the critic finds the Marvel ensemble event enjoyable enough that you'll still want to attend.",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3VaRlB4Z19Cb2FfMTdWeGNaeHBURDRWZHVCc1paREJqVE5hOE5tZk83RUZTSEhaRzRid3RjM0R3SW51TVRkT0dPQUNvV3RDSUt2ekZ4NlFBUDlfUUh4OWRsZDNHQUt5a3dwak1jSlRyai03a2J0d2sxSV9lX1oxcWlSVkRocjFQYkFjODNCNmxydW50MEc2dkoyUlRhUmJyZHk0Mkx3T2JMMGJEZUZabEJoSmRuQlE?oc=5",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -3724,6 +3754,16 @@
         "summary": "Stunning visuals, but Villeneuve's heart seems absent; the narrow focus leaves the epic hollow and the ending unsatisfying.",
         "url": "https://www.npr.org/2026/12/18/nx-s1-6071888/dune-part-three-avengers-doomsday-dunesday-guide",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-18T11:30:15+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Absolute Geeks",
+        "rating": "",
+        "summary": "The headline hails the film as completing one of cinema's greatest sci-fi trilogies, exploring the cost of becoming a Messiah.",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUlpoUXZ4SDl6Nzhjc25hS1BLdXVvU29aeV91VlhfQ2YyX2xpNWZhcXpTVm9FTzRrcmlodk50ZW5JVzVoZXE0Qi1wd2c3Rl9XUWlFdnlSMlc2cTRpVnFBcWpUeDdhYlhtMUhacF8tVVg3TnRHNTdZRzg3a3IwT0RQUG5BRTdGTU1zaVBZZ0xabUlaMUdjYVZwYS12ZXoxRV9ieHVhZFJDWTlyT0x3M0xzY2MtVUJBakJrdHhiTVppMFp5eTFKN2U2MjAxaTZYT3poWFdnWVlIMG9EMTA?oc=5",
+        "verdict": "fresh"
       }
     ],
     "ebenezer|2026": [
@@ -13644,6 +13684,15 @@
       "at": "2026-12-01T12:29:18+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.newyorker.com/magazine/2026/12/28/artificial-movie-review": {
+      "at": "2026-12-18T11:29:52+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "artificial|2026|https://www.newyorker.com/news/q-and-a/a-mathematician-on-the-end-of-math": {
+      "at": "2026-12-18T11:29:51+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.nme.com/news/music/damon-albarn-shares-unorthodox-new-tracks-the-saddest-song-and-panphallic-from-soaringly-beautiful-artificial-soundtrack-3977776": {
       "at": "2026-12-04T14:29:04+00:00",
       "status": "not_review"
@@ -14017,6 +14066,10 @@
       "at": "2026-12-17T22:29:24+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://collider.com/avengers-doomsday-post-credits-scene-infinity-vision-exclusive/": {
+      "at": "2026-12-18T11:29:55+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://collider.com/avengers-doomsday-post-credits-scene-only-for-infinity-vision/": {
       "at": "2026-12-17T23:15:36+00:00",
       "status": "not_review"
@@ -14032,6 +14085,10 @@
     },
     "avengers doomsday|2026|https://collider.com/avengers-doomsday-x-men-winston-duke-rebecca-romijn-kathryn-newton/": {
       "at": "2026-12-15T19:29:11+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://collider.com/disney-hexed-removed-from-1400-theaters-box-office/": {
+      "at": "2026-12-18T11:29:57+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/": {
@@ -14241,6 +14298,14 @@
     },
     "avengers doomsday|2026|https://indianexpress.com/article/entertainment/bollywood/eetha-director-calls-out-theatres-for-reducing-shows-for-avengers-doomsday-matter-of-shame-11008945/": {
       "at": "2026-12-17T05:29:39+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://indianexpress.com/article/entertainment/bollywood/shah-rukh-khan-addresses-king-clash-with-avengers-doomsday-11011404/": {
+      "at": "2026-12-18T11:30:05+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-box-office-collection-day-1-live-updates-india-worldwide-11010492/": {
+      "at": "2026-12-18T11:30:02+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://indianexpress.com/article/entertainment/hollywood/avengers-doomsday-co-director-joe-russo-responds-to-negative-reviews-form-your-own-opinions-11010439/": {
@@ -14753,6 +14818,10 @@
       "at": "2026-12-15T15:30:13+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiekFVX3lxTFA0NUh2MTc5cDRvcFpFYzQzQWJ6WGhRMDRDRjBhelhUOG1DdDFmdExzcjZ6enhDUDV5SXoxZDNGbUtFVlJpaEV3OFI0bUxlZzhhTVgyME44aDVWYzNDMWNKdFUxbnk3emk4Y3RlcVVISWtDUi1aWE1ncmpB?oc=5": {
+      "at": "2026-12-18T11:30:18+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiekFVX3lxTFB0ZUN0LTFUMnRrSnlxTlhPOGpMcWtFUkxwTjU4a2paXzJTRmRaZ1J5SUxJcmNCb3U0ck9fUFRYTlVmcWJCRGdfRWlDbWtVaDR5Mi1adXJWaFc2bXBNdDUzOWU1UzY5eUdOU0JteWRzNTJSeHJsYU1XRk9R?oc=5": {
       "at": "2026-12-15T23:05:18+00:00",
       "status": "review",
@@ -14813,6 +14882,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMigwFBVV95cUxNbWdBRVJldkNPOXliWklfZzhpajhpTE5pR1BtVjA3aFY5aWw5NEFCdGhKTVdXS3VaM2FIMHNLSl9zQTl0UE92UVNpSDNCOW1reGZuTXNTQ1NVeDBYVXJsNjBWTGd0bXdPVWdJck1JYkhFUExnYXEyaWF4LVBpdkl5VzhVNA?oc=5": {
       "at": "2026-12-15T17:30:40+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMigwFBVV95cUxPLWxlb1Q3N0pZZkRZOVlBT0dDMV9jRjZwNnlld19tODRaNUUyR1JyTzc0OEdYZWdfWldpMnBZZUhOTS1JZk9Ma0FZWEFXVjM2UUhSX2tQZXZiV1JiWkpnczVEcTV1UWFGSGtMaXpjOFA3LXVaMm5VT3NtWjZ6YmtNVHlOYw?oc=5": {
+      "at": "2026-12-18T11:30:14+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMihAFBVV95cUxOZldhZUktR1J3VzJ1ODk4VFlKUjRUcEJnYWl0allMMUlJVWNDY05sRWJNenZVT2lidXNEcU81RG5JRjJOaXNReGxPUUw5RXc5azBiZllSNjF4TmIyVXVNRnlFMjZTNHBubUtEYmM4SjRCQnJ5UU5LWWI4MXJYQW1Nbm0yZVk?oc=5": {
@@ -15384,6 +15457,11 @@
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMitgFBVV95cUxQNmM0TW1IcW5yZkJoYjc0YmlTMl9jN01fa3R0MmxNeHVfNUlWZFAwX2xtNnBZNW9HNGMtNkx1aHlfU0Z1XzY2ZTNTbkNNcFBlYWxPc1N1cnh4MVA1YnlWdXZJZzFDd0NtR1JLN3IwbkdRU2dFNGtsdjN4OUswWEFsUzNTU01EXzIydU5KbUhZR0FXcUg5VkxvX1B5dE9iRG1FSDBLQUhycE5rcUd3MjlaVzNGWC1BQQ?oc=5": {
       "at": "2026-12-16T02:29:07+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMitwFBVV95cUxQS3VaRlB4Z19Cb2FfMTdWeGNaeHBURDRWZHVCc1paREJqVE5hOE5tZk83RUZTSEhaRzRid3RjM0R3SW51TVRkT0dPQUNvV3RDSUt2ekZ4NlFBUDlfUUh4OWRsZDNHQUt5a3dwak1jSlRyai03a2J0d2sxSV9lX1oxcWlSVkRocjFQYkFjODNCNmxydW50MEc2dkoyUlRhUmJyZHk0Mkx3T2JMMGJEZUZabEJoSmRuQlE?oc=5": {
+      "at": "2026-12-18T11:30:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiuAFBVV95cUxNaDNDLWtPNzY1NXpHVVBOay1TS1J4QTJzMEdmSWdzc096U21iQXFva3FEa0kzZGVJZGYxRkdoa0FkMnpHSU5jR09KVFhfMldpMkpqRnM3OHhCVlRKUzc4U2F5TGVBZ29yQVBYSG0wUXRaUTZKTzhueEhVcDZ1bG1fLVFzU1FnM2hvVlBuTjN2dWpaSlJEbFdUOG1DVy1MWEJNd3pVVFVlcEp1c3laa1BwenR0bm15d1FG?oc=5": {
       "at": "2026-12-18T05:29:36+00:00",
@@ -16047,6 +16125,11 @@
     },
     "avengers doomsday|2026|https://washingtoncitypaper.com/article/799611/avengers-doomsday-is-an-entertaining-but-ultimately-hollow-spectacle/": {
       "at": "2026-12-17T20:28:48+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "avengers doomsday|2026|https://wng.org/podcasts/doom-or-dune-1797531232": {
+      "at": "2026-12-18T11:30:10+00:00",
       "status": "review",
       "verdict": "rotten"
     },
@@ -16906,6 +16989,10 @@
       "at": "2026-12-18T09:28:59+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.fotogramas.es/noticias-cine/a74739919/florence-pugh-actriz-espana-vengadores-doomsday-entrevista/": {
+      "at": "2026-12-18T11:29:47+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.fotogramas.es/noticias-cine/g44572798/barbie-oppenheimer-estreno-duelos-epicos-taquilla-cine-vengadores-dune-3/": {
       "at": "2026-12-16T14:15:49+00:00",
       "status": "not_review"
@@ -16995,6 +17082,10 @@
     },
     "avengers doomsday|2026|https://www.gamesradar.com/entertainment/marvel-movies/the-russos-confirm-avengers-doomsday-actors-got-fake-scripts-with-fake-situations-to-stop-spoilers-from-leaking/": {
       "at": "2026-12-15T14:30:47+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.gamesradar.com/entertainment/marvel-movies/the-russos-discover-something-to-help-with-secret-wars-every-time-they-rewatch-avengers-doomsday/": {
+      "at": "2026-12-18T11:29:54+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.highonfilms.com/avengers-doomsday-2026-movie-review/": {
@@ -17098,6 +17189,10 @@
     },
     "avengers doomsday|2026|https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-first-reactions-1236776874/": {
       "at": "2026-12-15T13:40:03+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-global-critics-scores-1236779972/": {
+      "at": "2026-12-18T11:29:48+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-pharrell-joopiter-comics-memorabilia-1236777211/": {
@@ -17227,6 +17322,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "avengers doomsday|2026|https://www.latimes.com/entertainment-arts/movies/story/2026-12-18/patrick-stewart-final-performance-avengers-doomsday-complete-details": {
+      "at": "2026-12-18T11:29:50+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.livemint.com/market/stock-market-news/pvr-inox-shares-up-81-in-6-months-can-avengers-doomsday-dune-part-three-king-fuel-next-rally-experts-decode-11797516339276.html": {
       "at": "2026-12-17T15:23:34+00:00",
       "status": "not_review"
@@ -17332,6 +17431,10 @@
     },
     "avengers doomsday|2026|https://www.news18.com/movies/bollywood/laxman-utekar-upset-as-shraddha-kapoors-eetha-loses-all-mumbai-single-screen-shows-to-avengers-doomsday-10469217.html": {
       "at": "2026-12-16T06:29:36+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.news18.com/movies/bollywood/shah-rukh-khan-reacts-to-kings-box-office-clash-with-avengers-doomsday-main-darr-nahi-dehshat-hoon-ws-klt-10473368.html": {
+      "at": "2026-12-18T11:30:07+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.news18.com/movies/hollywood/avengers-doomsday-box-office-collection-day-1-marvel-film-opens-to-rs-131-50-crore-despite-mixed-reviews-ws-kl-10472444.html": {
@@ -17757,6 +17860,10 @@
       "at": "2026-12-17T17:30:03+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.theweek.in/news/entertainment/2026/12/18/avengers-doomsday-opening-day-collection.html": {
+      "at": "2026-12-18T11:30:08+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.theweek.in/review/movies/2026/12/17/avengers-doomsday-movie-review.html": {
       "at": "2026-12-17T07:29:11+00:00",
       "status": "review",
@@ -17952,6 +18059,10 @@
     },
     "dune part three|2026|https://collider.com/james-bond-denis-villeneuve-imax-film-cameras-full-frame/": {
       "at": "2026-12-08T20:28:54+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://collider.com/mrbeast-beast-games-season-3-christopher-nolan/": {
+      "at": "2026-12-18T11:29:59+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://collider.com/project-hail-mary-box-office-rerelease-december-2026/": {
@@ -18170,6 +18281,10 @@
       "at": "2026-12-07T19:37:04+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://mashable.com/tech/ultrahuman-ring-pro-dune-part-three-edition-how-to-buy": {
+      "at": "2026-12-18T11:30:01+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://megustaelcine.com/critica-duna-parte-tres-fanatismo-galactico/": {
       "at": "2026-12-14T06:28:54+00:00",
       "status": "duplicate"
@@ -18242,6 +18357,11 @@
     "dune part three|2026|https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOHlWUG15N2xSeU84NXNFdW9ONlZ2OTgwN2k2c1lCLWpwY1hvR21VdmlRdVBZMXdIWmpyUVFoZFJSa0ZhTEdLbDF6aWhycGxNamVPejhOQms3YnNoM0xTVFF5ZmlkRFRXOEZpbXFoQjh3cmJJX2NvajFPMF83eHBCbUJLUENvbVFXbjNHNHJtLV9OUHpHNkhrTUdmMzFQSDRGeGs0cU5pZjFFblpENkh0Qm5QaXR5czJTVkxVM1pnaGRLZ3V5OUoxNm83eHZ4T21SdG5BcFE0QVpJUQ?oc=5": {
       "at": "2026-12-10T23:28:56+00:00",
       "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUlpoUXZ4SDl6Nzhjc25hS1BLdXVvU29aeV91VlhfQ2YyX2xpNWZhcXpTVm9FTzRrcmlodk50ZW5JVzVoZXE0Qi1wd2c3Rl9XUWlFdnlSMlc2cTRpVnFBcWpUeDdhYlhtMUhacF8tVVg3TnRHNTdZRzg3a3IwT0RQUG5BRTdGTU1zaVBZZ0xabUlaMUdjYVZwYS12ZXoxRV9ieHVhZFJDWTlyT0x3M0xzY2MtVUJBakJrdHhiTVppMFp5eTFKN2U2MjAxaTZYT3poWFdnWVlIMG9EMTA?oc=5": {
+      "at": "2026-12-18T11:30:15+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMi6wFBVV95cUxNa3JicVp0aVlxN2UzNVctM19WMmJvQkRyaWZlRjlxcWpVcGZueDk2emI3WWJEX1MxU3I4NUJpWkFlTHJqWl9hRWw1NlBDWExDUUVBRU9QNjZvSG5DOEdVa2xSU0NHVEJIYWtRMjk1WW5WR1ZYbncwTzF3VnBLcWdTV01KTUg0RDhmejZ4bWRMZEdfVnVqUk5kNHRkWldGNkk5RlR2M0EySE1qWDNVSWZVcWlSRzF1MnhteHJYMEZhby0zSFo2dFpRZUpObHFSNE1sZFdQRnRRUGZmTHBqYWFTNzFCdjF1RnhXVWZV?oc=5": {
       "at": "2026-12-10T03:28:56+00:00",
@@ -19139,6 +19259,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "dune part three|2026|https://wng.org/podcasts/doom-or-dune-1797531232": {
+      "at": "2026-12-18T11:30:12+00:00",
+      "status": "duplicate"
+    },
     "dune part three|2026|https://www.20minutos.es/cinemania/criticas/critica-dune-3-villeneuve-chalamet-paul-atreides-estreno_7071845_3.html": {
       "at": "2026-12-18T09:28:55+00:00",
       "status": "duplicate"
@@ -19437,6 +19561,10 @@
     "dune part three|2026|https://www.espinof.com/criticas/dune-parte-tres-no-cierre-que-merecia-trilogia-espectaculo-audiovisual-arrollador-que-descarrila-su-gestion-punto-vista": {
       "at": "2026-12-17T19:29:01+00:00",
       "status": "duplicate"
+    },
+    "dune part three|2026|https://www.espinof.com/directores-y-guionistas/denis-villeneuve-director-dune-3-se-rinde-a-javis-bola-negra-pelicula-extraordinaria": {
+      "at": "2026-12-18T11:29:43+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.espinof.com/estrenos/entradas-para-ver-vengadores-doomsday-dune-3-seran-caras-que-resto-peliculas-precios-dinamicos-llegan-a-cines-estados-unidos": {
       "at": "2026-12-08T20:28:51+00:00",
@@ -19886,6 +20014,10 @@
     },
     "dune part three|2026|https://www.polygon.com/dune-part-three-lowest-critic-reviews/": {
       "at": "2026-12-10T12:28:44+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.polygon.com/dune-part-three-pee-break-guide/": {
+      "at": "2026-12-18T11:29:45+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.polygon.com/dune-part-three-post-credits-scene/": {
