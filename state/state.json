@@ -2402,6 +2402,16 @@
         "summary": "An overcrowded, underwritten pile-up of corporate IP with murky visuals, wasted actors and little sense of stakes.",
         "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/19/multiverse-of-starpower-cant-save-sludgy-underwritten-avengers-doomsday",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-19T11:29:08+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Fortress of Solitude (via Bounding Into Comics)",
+        "rating": "",
+        "summary": "Calls it rushed, incoherent, soulless slop with a broken script, poor effects, undone Endgame stakes, and greedy post-credits gimmicks.",
+        "url": "https://boundingintocomics.com/movies/movie-news/avengers-doomsday-is-the-film-that-made-one-critic-quit-the-mcu-for-good",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -14414,6 +14424,11 @@
       "at": "2026-12-16T23:29:06+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://boundingintocomics.com/movies/movie-news/avengers-doomsday-is-the-film-that-made-one-critic-quit-the-mcu-for-good": {
+      "at": "2026-12-19T11:29:08+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://boundingintocomics.com/movies/movie-news/avengers-doomsday-post-credits-scene-will-only-play-in-infinity-vision-screenings-disney-confirms": {
       "at": "2026-12-16T23:29:04+00:00",
       "status": "not_review"
@@ -15601,6 +15616,10 @@
       "at": "2026-12-15T22:29:19+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFpOdHBZbXhWQ2ZHS0Z0WjJBcGwzQWlpSWVqTGxYeU5GdlgtSzJVeHRxQmozY1V4ZklJb2xVb2o1dW54TllWX2h0OTNYX2pGQlBRTzd6b3c3X2dkTndGN2ZqYndndHRseTIxc09FWGhCaWV2cWhRUTJDT05JcGsyamhPWkpYUQ?oc=5": {
+      "at": "2026-12-19T11:29:30+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMihgFBVV95cUxPS0pleUNhQXJlLVdZNkVUYTJWT2tkeElscTFnX0lqSkJNUDlIN1N1dktHSU9TLUc3SGdLajlnY0RxazM3U1RpOGt4M3FIa3ZKVGlUckdHYjBCcUt6bkNKMjJKT3J6d1MyRGJwUXpfNFFZSzJCZ3hneGswNm1pa1Zxb3lTSzRBUQ?oc=5": {
       "at": "2026-12-15T20:29:51+00:00",
       "status": "not_review"
@@ -15860,6 +15879,10 @@
       "at": "2026-12-15T17:30:01+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikwFBVV95cUxNRV9vanNlYXVHd1lDYkRpR1JvYkRXUi1FWnd0cktCcVN1QktSVkxZYkd5cngyU0kwUkFTTnhhTkZkLXZ3dmt6TG5DTmVUT3BFcXNmWG1iVUVCYnFNX3hwZVA4c013YThraDFhd3ppYWs3RS04ZXJERDNkendNSHFfRFJFTGFTelVUM2hjVTJSaWJOQ2c?oc=5": {
+      "at": "2026-12-19T11:29:18+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMikwFBVV95cUxNSnhFb3VaRElzQXU2STRYalZQSDdSSkZCMThEUy1fUzVudWw1MnpoMGJyWjNCUmhEa3IwOU5EdnZTdi1aX25IbjR4bXAyTm84Qk5qUjdrQV9Sa0ZPMnZSdnE4WjlrOTdLZUdidzFiX1FtRkFwNFI0d2I4VjBQSG9uaHl3eURJM2xLenQ2alJYbklRT1E?oc=5": {
       "at": "2026-12-15T21:30:03+00:00",
       "status": "not_review"
@@ -16002,6 +16025,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMimwFBVV95cUxNM0h5UVpTWWhsbEo0RG5uZFFxTnNPTFN3WWlVbF9iYlhJZXlQdUllZHgwUEdhOTdNdVNTMGpyeGlzRVcxbEVoYTl4amFOak5xSzhfbUc1YVdBMWdObVFrZF9oSWZvWmw3ajc3NWtjQk1mZ1dkN2t6cE0zZVlFcFBFam1oTWJKRmFPR0haQlRDMlFyZ2hfd2NwU2ZPWQ?oc=5": {
       "at": "2026-12-17T01:29:20+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMimwFBVV95cUxNTlY3NU1lbW1hSWJtdDY3QVZJcU5UOW9ubE9EMUJKZmJqYXNNZkVwbjNleFpnazZzRkRXWm1uSUtPWFVOeHZaQ0Q0eVFUcHJpQ3RCWU5HLUwyMDdNUlQwdkJnQlBVS2duampFNHdzc3dncG1hQ043OEc0eHVXVDlNLXc5elh2U2JfdkFHMjBKaVlMN0tyTEZnN2o1aw?oc=5": {
+      "at": "2026-12-19T11:29:27+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMimwFBVV95cUxNVjNrUkF1ZkdfcmJmaFRNUjRMM1lGZWw4WmIwWTI5VXVQbjVrX0ZrbnFkWkYxeWxYRzY1QnFJVDA2ZkVSd1pPX3paMlctZmZ2ek41RlNvcDZjblU3bVo0YUFhWmloLUxXRDlIQWI5SjhLckpmWFdKNVpsM2xaMGw3MzZobExRdUNLWFZ3TTJjRmdaUWZ2eWt1WTFBSQ?oc=5": {
@@ -16442,6 +16469,10 @@
     },
     "avengers doomsday|2026|https://screenrant.com/avengers-doomsday-cut-fight-scenes-letitia-wright/": {
       "at": "2026-12-17T22:29:31+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://screenrant.com/avengers-doomsday-deleted-scenes/": {
+      "at": "2026-12-19T11:29:16+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://screenrant.com/avengers-doomsday-ending-explained/": {
@@ -17235,6 +17266,10 @@
       "at": "2026-12-17T07:29:18+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/features/can-king-challenge-marvel-and-hollywood-on-indian-screens-why-shah-rukh-khans-christmas-release-is-bigger-than-a-bollywood-battle/": {
+      "at": "2026-12-19T11:29:24+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.bollywoodhungama.com/news/features/is-king-a-two-part-film-shah-rukh-khan-gives-a-playful-response-during-asksrk/": {
       "at": "2026-12-18T14:30:14+00:00",
       "status": "not_review"
@@ -17302,6 +17337,10 @@
     },
     "avengers doomsday|2026|https://www.cbr.com/avengers-doomsday-dune-part-three-set-to-break-all-time-box-office-record/": {
       "at": "2026-12-16T16:29:50+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.cbr.com/avengers-doomsday-every-character-death-list/": {
+      "at": "2026-12-19T11:29:21+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.cbr.com/avengers-doomsday-first-social-media-reactions/": {
@@ -18272,6 +18311,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "avengers doomsday|2026|https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-fails-the-multiverse-saga-because-it-ignores-too-much-of-marvels-last-seven-years/": {
+      "at": "2026-12-19T11:29:13+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-is-now-the-lowest-rated-mcu-release-on-rotten-tomatoes-below-ant-man-3-and-secret-invasion/": {
       "at": "2026-12-17T11:29:19+00:00",
       "status": "not_review"
@@ -18323,6 +18366,10 @@
     },
     "avengers doomsday|2026|https://www.gamesradar.com/entertainment/marvel-movies/kevin-feige-says-avengers-endgame-was-rereleased-in-theaters-to-remind-people-what-the-experience-was-like-leading-up-to-avengers-doomsday/": {
       "at": "2026-12-15T14:30:51+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.gamesradar.com/entertainment/marvel-movies/letitia-wright-says-she-always-wants-more-for-shuri-after-avengers-doomsday-but-shes-trusting-the-process/": {
+      "at": "2026-12-19T11:29:14+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.gamesradar.com/entertainment/marvel-movies/marvel-fans-are-debating-the-original-plan-to-release-avengers-doomsday-and-secret-wars-six-months-apart/": {
@@ -20213,6 +20260,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMihgFBVV95cUxPNFpOdHBZbXhWQ2ZHS0Z0WjJBcGwzQWlpSWVqTGxYeU5GdlgtSzJVeHRxQmozY1V4ZklJb2xVb2o1dW54TllWX2h0OTNYX2pGQlBRTzd6b3c3X2dkTndGN2ZqYndndHRseTIxc09FWGhCaWV2cWhRUTJDT05JcGsyamhPWkpYUQ?oc=5": {
+      "at": "2026-12-19T11:29:31+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMihgFBVV95cUxPenJ5TUljek1DUG1JZ2g3bmRlQ2dUOEVJaUlwMFBzNnFYMGJ0YXd3RlBJRUpOcEZSNEtDMkJCbjNrS2p6cnJSSHZTZ0V6clBJbGY5Y3d3dmRXSS0yWlZqWHpjZE53SGlBdi1NeVJEektCd2h6Q2tIQmk5ZmFZdkdlUGpwXzFJdw?oc=5": {
       "at": "2026-12-17T19:29:28+00:00",
       "status": "not_review"
@@ -20285,6 +20336,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMikAFBVV95cUxQVUR1T19HRE5lQWptWGhyZTdqZkRqdm8zX2l4YXFzRHpxZXZwRUozRGNJdi12UW9kZzdER2RFZW1tc1dzYXI0dkw1djhzYVdxMHJUb1o1VFZ5TFlmV1FEclBIZ3JFNkFKLW11bXk1YUZVNHByNGNYU05yU3haQUw1ekY4VUxQdS1uTk5IMnlCOGY?oc=5": {
+      "at": "2026-12-19T11:29:19+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMikgFBVV95cUxOSkV3c3VFSFNLQzM1SmFPM0dyaEdwZ0xOUHlheTlhWEpuWm9aS05ZdW5GSWxQZjBfR29mZFFyQzNHV0JvdkNWTmk1Vk01VURiRVEzYUNoenhLSWRZSUVPODVYaF9VUHFfMUJNRUhQLTU4QnltMTlFRndiMlV3ZDNfcEYwY09PbzVic3NOYVBZUlVYdw?oc=5": {
       "at": "2026-12-11T21:28:53+00:00",
       "status": "not_review"
@@ -20328,6 +20383,10 @@
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMimgFBVV95cUxPaGZiVnA0X3FtWjNINm43ZTR2cnQyQjVCZmZ1WlZ1aEFEYmRqYUxXY0lXbDl6R0preTFNaW9VVEh4T01CS05iX0MxeF9ueFFkT2NneTQ4Q0tVaThqRGJpS2JUSWpESmJTLVZmN0ZSdEN4VXlvZHNqV19salhOOW1NYUxSdTBGV3ZxcExjQ2FYVDM4cUtIQ1g0RnVR?oc=5": {
       "at": "2026-12-19T07:49:51+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMimwFBVV95cUxNTlY3NU1lbW1hSWJtdDY3QVZJcU5UOW9ubE9EMUJKZmJqYXNNZkVwbjNleFpnazZzRkRXWm1uSUtPWFVOeHZaQ0Q0eVFUcHJpQ3RCWU5HLUwyMDdNUlQwdkJnQlBVS2duampFNHdzc3dncG1hQ043OEc0eHVXVDlNLXc5elh2U2JfdkFHMjBKaVlMN0tyTEZnN2o1aw?oc=5": {
+      "at": "2026-12-19T11:29:29+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMimwFBVV95cUxQS20yWkxOMFNvZmtIWWhGcHZ3VmVLeC1TQXljUEJmQ0FUNE1fekJGTzBiRVdiYmdyTVliaUVwa1Z6a1hwcmVhem5XVmtORmRPQ2lkMmJoa0lsdm90d1FaVzliS2hSSkJyME1PMVhCRHJOV2tHaFh5ZTBtZ3RtODBKd0N4Y1djODFjMWQ5RkYtTUhEaG5KclBQXzBUNA?oc=5": {
@@ -21040,6 +21099,10 @@
       "at": "2026-12-15T07:28:40+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.bollywoodhungama.com/news/features/can-king-challenge-marvel-and-hollywood-on-indian-screens-why-shah-rukh-khans-christmas-release-is-bigger-than-a-bollywood-battle/": {
+      "at": "2026-12-19T11:29:26+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.bollywoodhungama.com/news/features/december-first-week-blockbuster-streak-breaks-eetha-maatrubhumi-together-deliver-less-than-half-of-dhurandhars-opening-weekend/": {
       "at": "2026-12-08T13:28:42+00:00",
       "status": "not_review"
@@ -21067,6 +21130,10 @@
     },
     "dune part three|2026|https://www.bostonglobe.com/2026/12/14/arts/dune-avengers-doomsday-opening-weekend/": {
       "at": "2026-12-14T19:28:55+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.bostonglobe.com/2026/12/19/world/dune-part-three-premiere-canceled-in-china/": {
+      "at": "2026-12-19T11:29:10+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.cambridgeday.com/2026/12/17/dune-3-review/": {
@@ -21243,6 +21310,10 @@
       "at": "2026-12-09T22:05:22+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.deccanherald.com/entertainment/china-cancels-premiere-early-screenings-of-dune-part-three-over-reported-dalai-lama-link-4260520": {
+      "at": "2026-12-19T11:29:23+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.deccanherald.com/entertainment/dune-part-three-movie-review-the-spice-that-still-flows-4259422": {
       "at": "2026-12-18T12:29:18+00:00",
