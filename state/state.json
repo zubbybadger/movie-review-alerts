@@ -2382,6 +2382,16 @@
         "summary": "Fun fights and a sensible catalyst can't save a disorganized, unfinished-feeling, convoluted script that needed much more development.",
         "url": "https://thereader.com/2026/12/18/avengers-doomsday-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-19T00:33:24+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Sunshine State Cineplex",
+        "rating": "",
+        "summary": "Despite fun nostalgic team-ups, the critic finds it a vapid, contrived, convoluted rehash with an underdeveloped Doom and no emotional weight.",
+        "url": "https://sunshinestatecineplex.com/2026/12/18/review-avengers-doomsday-1218/",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -12933,6 +12943,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://deadline.com/2026/12/andrew-garfield-making-artificial-without-ai-passion-life-1237254755/": {
+      "at": "2026-12-19T00:33:25+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://deadline.com/2026/12/artificial-damon-albarn-interview-1237247495/": {
       "at": "2026-12-11T00:28:56+00:00",
       "status": "not_review"
@@ -14979,6 +14993,10 @@
       "at": "2026-12-17T14:29:06+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-post-credits-scene-details/": {
+      "at": "2026-12-19T00:33:33+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-post-credits-scene-infinity-vision-screenings/": {
       "at": "2026-12-16T12:28:54+00:00",
       "status": "not_review"
@@ -16448,6 +16466,11 @@
       "at": "2026-12-15T13:39:50+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://sunshinestatecineplex.com/2026/12/18/review-avengers-doomsday-1218/": {
+      "at": "2026-12-19T00:33:24+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://techaeris.com/2026/12/17/avengers-doomsday-review/": {
       "at": "2026-12-18T21:29:42+00:00",
       "status": "review",
@@ -16585,6 +16608,10 @@
       "at": "2026-12-15T23:04:46+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "avengers doomsday|2026|https://theplaylist.net/avengers-doomsday-troubled-production-script-rewrites-20261218/": {
+      "at": "2026-12-19T00:33:27+00:00",
+      "status": "not_review"
     },
     "avengers doomsday|2026|https://theplaylist.net/dune-part-three-project-hail-mary-digger-the-odyssey-electrify-2027-oscars-visual-effects-shortlist-20261215/": {
       "at": "2026-12-15T20:29:22+00:00",
@@ -17793,6 +17820,14 @@
       "at": "2026-12-18T23:28:52+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2249032-anthony-mackie-captain-america-avengers-doomsday-backlash": {
+      "at": "2026-12-19T00:33:30+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2249035-thor-love-and-thunder-avengers-doomsday-rewatch": {
+      "at": "2026-12-19T00:33:31+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/reviews/2245326-avengers-doomsday-review-a-monumental-marvel-blockbuster": {
       "at": "2026-12-15T23:05:03+00:00",
       "status": "review",
@@ -17974,6 +18009,10 @@
     },
     "avengers doomsday|2026|https://www.espinof.com/estrenos/he-visto-escena-post-creditos-vengadores-doomsday-te-explico-que-significa-para-secret-wars-merece-pena-quedarse-a-verla": {
       "at": "2026-12-17T18:28:45+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.espinof.com/estrenos/malas-criticas-no-importan-vengadores-doomsday-hace-historia-taquilla-recauda-318-millones-su-primer-dia-cines": {
+      "at": "2026-12-19T00:33:20+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.espinof.com/estrenos/no-podremos-ver-vengadores-doomsday-al-completo-no-vamos-a-pantallas-que-quiere-disney-escena-post-creditos-ha-sido-mutilada-pases-normales": {
@@ -18512,6 +18551,10 @@
     },
     "avengers doomsday|2026|https://www.ndtv.com/entertainment/shraddha-kapoors-eetha-loses-mumbai-single-screens-to-avengers-doomsday-director-reacts-12472213": {
       "at": "2026-12-16T13:28:53+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.news18.com/explainers/avengers-doomsday-collides-with-dune-3-why-we-buy-tickets-popcorn-to-watch-the-world-burn-ws-lrt-10473942.html": {
+      "at": "2026-12-19T00:33:36+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.news18.com/movies/bollywood/eetha-box-office-day-13-shraddha-kapoors-film-crosses-rs-100-cr-despite-losing-screens-to-avengers-doomsday-10470893.html": {
@@ -19570,6 +19613,10 @@
       "at": "2026-12-09T22:59:07+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://movieweb.com/dune-part-three-biggest-book-changes/": {
+      "at": "2026-12-19T00:33:34+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://movieweb.com/dune-part-three-ending-explained-biggest-questions/": {
       "at": "2026-12-17T22:29:52+00:00",
       "status": "not_review"
@@ -20259,6 +20306,10 @@
     },
     "dune part three|2026|https://screenrant.com/dune-part-three-china-screenings-canceled-dalai-lama-costumes/": {
       "at": "2026-12-18T17:29:34+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://screenrant.com/dune-part-three-josh-brolin-gurney-halleck-missing-explained-denis-villeneuve/": {
+      "at": "2026-12-19T00:33:28+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://screenrant.com/dune-part-three-prequel-trilogy-legends-the-butlerian-jihad/": {
@@ -21325,6 +21376,10 @@
     },
     "dune part three|2026|https://www.ndtv.com/entertainment/robert-pattinsons-scytale-the-shapeshifting-villain-of-dune-3-explained-12421507": {
       "at": "2026-12-07T20:28:53+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.news18.com/explainers/avengers-doomsday-collides-with-dune-3-why-we-buy-tickets-popcorn-to-watch-the-world-burn-ws-lrt-10473942.html": {
+      "at": "2026-12-19T00:33:37+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.news18.com/movies/hollywood/dune-part-three-review-timothee-chalamet-zendaya-are-compelling-in-a-dazzling-but-uneven-epic-saga-finale-ws-l-10466708.html": {
