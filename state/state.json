@@ -2392,6 +2392,16 @@
         "summary": "Despite fun nostalgic team-ups, the critic finds it a vapid, contrived, convoluted rehash with an underdeveloped Doom and no emotional weight.",
         "url": "https://sunshinestatecineplex.com/2026/12/18/review-avengers-doomsday-1218/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-19T07:29:02+00:00",
+        "confidence": "high",
+        "critic": "Alison Gillmor",
+        "outlet": "Winnipeg Free Press",
+        "rating": "",
+        "summary": "An overcrowded, underwritten pile-up of corporate IP with murky visuals, wasted actors and little sense of stakes.",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/19/multiverse-of-starpower-cant-save-sludgy-underwritten-avengers-doomsday",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -15414,6 +15424,10 @@
       "at": "2026-12-15T20:30:05+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMie0FVX3lxTE8tZ2NmZGNPQkJuVWNMSTdMUi1meE1FdExIeVZ5LVBIWXhteE1IRWxTZG1GXzFrN296V2Qxd2g4NURFeGVtSFREMGxvV1RZVWtJNDR5VUFnVlpSc1Vnano3dzBNeEZ4dUdTX0E0YkRCNTY1SElVSEpsUWEySQ?oc=5": {
+      "at": "2026-12-19T07:29:04+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMie0FVX3lxTE9CeWtZUDNWdmVRdFkyOHdJZkNkZjcxTkJRWXh3a3pCYVhxNzdJRWdCVEFUQWZ2WExHUmdTa2NqdnVqZFNqdVUtTGR0NHRNWDVSM1RxRFhpX0ZkS1NZMkNtSGxTaV9aU0VoRDJrRG5BTmFsaU1qTXJ5OThTSQ?oc=5": {
       "at": "2026-12-18T16:29:45+00:00",
       "status": "review",
@@ -15589,6 +15603,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMihgFBVV95cUxQa2ctbWNlVnhKM09zUF9zbTY1V09HWERjZG5MUUNCMWNwTjlkcFlDX09XbVl0d01qb2UwMVZnZnljaTdoQWV1eld3SUFkSjc5cVoxa3ZWbDRNZGRjcFNOZGhmYi1nVGg2dmRVeGdGd1RjdndPcnJsR3MyVzQ0cGFWSEwtMEpiQdIBiwFBVV95cUxNUjVyLXBaTjNfMEEyU2xuRFRscUJ4bHlIWER2cHNwRlloQU5yaFlZalpxNi1NcnZsS3pLOVdlNHVsTmkyakZkRzAwMkF0VGJaaGJ0UnI1VHJCeThGN1d3QkVOWlRUajNNVjlXTHVhSWp1ZndCbUpvMU1QdHp0OVNIR1UyT083SVRjaUZ3?oc=5": {
       "at": "2026-12-17T19:29:25+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMihwFBVV95cUxNUElMOGN3eFJacWhoN1NjQlZ4X0Y0Q040UDNKX3pkOElTYmNaZ2xEUU9hR0lFc2xDOEZwcmQtZF91YjY5XzExUy1KZk9tRlhmODRCR0h0dGVxX2lHRkdkVjRoaElfRlB3T2NsVFd6bkFxYVhkMTRXa2V4Smh3WnRxZ3pUWlBxeFk?oc=5": {
+      "at": "2026-12-19T07:29:07+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMihwFBVV95cUxOckhlVmVmWUtJcFZXdkNLaktPVlk0X3JXeTJNM2ZPUjhpUEpBazY1NW9meGJBendJeG4yVGZHZ01uSUU5MnZ5YmxrQUJVOW9lZHB4ZU9EbnJrSUstNjludlRYTmp5MzhmVGlOQzdKYmc5ZFJaT181ZmpMWTQxMTNZREtnT0FqS1k?oc=5": {
@@ -19299,6 +19317,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "avengers doomsday|2026|https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/19/multiverse-of-starpower-cant-save-sludgy-underwritten-avengers-doomsday": {
+      "at": "2026-12-19T07:29:02+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "dune part three|2026|http://moviefreak.com/dune-3-2026-movie-review/": {
       "at": "2026-12-18T17:29:12+00:00",
       "status": "review",
@@ -20048,6 +20071,10 @@
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMie0FVX3lxTE1jdnRGRWd5OWtwMDVURmQzM3J3b3Q0NUo5alAyeEl6eE5rMzNoUmtTRmhmZ1g5bVRBbGxmRl9hczV2VUlLYzZaMGo4VGN4ZlE3elZFRE5xaTRIUkxLOUVSbEZGY0NSci0tQXdCVEdEZ0JiX2VRU0hHeE9aSQ?oc=5": {
       "at": "2026-12-19T05:29:22+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMie0FVX3lxTE8tZ2NmZGNPQkJuVWNMSTdMUi1meE1FdExIeVZ5LVBIWXhteE1IRWxTZG1GXzFrN296V2Qxd2g4NURFeGVtSFREMGxvV1RZVWtJNDR5VUFnVlpSc1Vnano3dzBNeEZ4dUdTX0E0YkRCNTY1SElVSEpsUWEySQ?oc=5": {
+      "at": "2026-12-19T07:29:06+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://news.google.com/rss/articles/CBMie0FVX3lxTE9HaDBid2NqR3dxWDIzNi01SThSWG1hUE5uajhNd1NWeDRaQWk3Z0sydkY3UGpjRFRWNEh2djVpMzJ0WWJ5aC1IVDFiMUIyYUNXSXE0NlJHaEZleVAyb2xRODI4bV90c1J5c3lxRjN3ZkJDZ2VEc0JNclFnaw?oc=5": {
