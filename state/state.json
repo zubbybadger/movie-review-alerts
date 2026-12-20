@@ -2452,6 +2452,16 @@
         "summary": "Only the headline is available, so the critic's opinion cannot be determined from the page text.",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NdWFkQjJHbWNScnhjY1owNWlRMzJ0QWhwbVBKcUdxRWhYajZ6SVQwOFhDbnVmMTdtYXgxNl9YdkMwSVFCY0ZHWmhNLW1BbjRQOW1xSlQ4NFBhSDc5SHh0QnBSVks?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-20T12:28:53+00:00",
+        "confidence": "high",
+        "critic": "Alejandro Alem\u00e1n",
+        "outlet": "El Universal",
+        "rating": "",
+        "summary": "Calls it an absolute disaster: a weak Doom villain, wasted cast, inane script, ugly dark visuals, and an endless corporate prologue.",
+        "url": "https://www.eluniversal.com.mx/opinion/alejandro-aleman/avengers-doomsday-el-anticine/",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -14954,6 +14964,10 @@
       "at": "2026-12-15T13:39:40+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://hipertextual.com/cine-television/5-razones-por-las-que-avengers-doomsday-acaba-de-cambiar-el-cine-de-superheroes-a-pesar-de-las-criticas/": {
+      "at": "2026-12-20T12:28:50+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://hipertextual.com/cine-television/avengers-doomsday-critica/": {
       "at": "2026-12-16T01:28:45+00:00",
       "status": "review",
@@ -15926,6 +15940,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdmJaWmtjbUpHdzdPVmpDWEplTXdFNDR4WmZic052b3VZcU43YTVmUGc2WGtLc25FblVLbXFuSDJMdUNOYUVpNnI3VVdoelZaZXlvRUx6R0lTT2phWFNZWnVpWlU0QmY2Wm1pTWxHQ0prN1FhbHh0dXVtRGh6eDZycE5fak9vS3JY?oc=5": {
       "at": "2026-12-19T10:29:26+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU2xwYmc0WHRaSWpRNDUyZE50dm9lc3Qwc2lCZVhJeWNRODBjdUNpR0hVLUZIc3JENThZZE9RRmRuZjRRNk9PTzdFaDUtdl8xRDVDZXlxNFVSaFFacmo5U2RXYW9sVW9PN3NuLXVKNzg4VVR4aWVUbk0tWEJlQVpKM1VBbGdXTUIw?oc=5": {
+      "at": "2026-12-20T12:28:54+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbXRrSFRmQXFpdzZqU1ZXZmYtenM5aDAtQmN6bkQ4LUVfRXhMZUR5YUpSYjlIbFJFRzBNdTRtSHNTWnoyM2h0Y3RPY3d0YWU1OXhUODVlc1A1QkxjQ1dGelNGUV9QOGI3VUFnd0V2T1JfWS1jRWNyVDJ2eENZVThNdWNhcmZlclFZ?oc=5": {
@@ -18542,6 +18560,11 @@
       "at": "2026-12-15T13:38:46+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.eluniversal.com.mx/opinion/alejandro-aleman/avengers-doomsday-el-anticine/": {
+      "at": "2026-12-20T12:28:53+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://www.empireonline.com/movies/news/avengers-doomsday-doom-sue-storm-scene-very-close-to-the-comics-exclusive/": {
       "at": "2026-12-15T14:30:28+00:00",
       "status": "not_review"
@@ -20902,6 +20925,10 @@
       "at": "2026-12-12T21:28:53+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://news.google.com/rss/articles/CBMilwFBVV95cUxOdkEwUjR1dHk4TVlNYWhvZk5kVEYtSm9ubVotSVdyOHRwQ0E2X200b2IwakQ3WEU0OUxqY1Q1eUZmV0JoaEVORTdDQlZXRTgxbHRiaGUzMXp5ZjBvN0N5bDB1dzluR2dVMjI1dkU0N01OQUZsYmo4UXFHc3dCMlFRcnZ3RVZNYXFlS1pscnhiUzV4by1od3k0?oc=5": {
+      "at": "2026-12-20T12:28:56+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://news.google.com/rss/articles/CBMilwFBVV95cUxPWDlxZnI4cVlhLU9XUm1rTWZwYXdIMUh1bnh4TGRxVkpYWUg0N0FUcnlUX2tXTjJubmQweUFtMEp4SHBjdFhoblhuMUdDbjI4M3p0N0YtTEJGT3dwYXlVY1RmYUExQ0ZlRkVJbm9hOUZ6SjBBR2NvRElNYTV1aldMRkp5aWt1RTF4X3dfVk40SzcxRTdzXzZJ?oc=5": {
       "at": "2026-12-18T17:30:03+00:00",
       "status": "review",
@@ -22587,6 +22614,10 @@
       "at": "2026-12-09T22:04:27+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "dune part three|2026|https://www.polygon.com/dune-part-three-changes-dune-messiah/": {
+      "at": "2026-12-20T12:28:48+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.polygon.com/dune-part-three-ending-explained-paul-chani/": {
       "at": "2026-12-17T15:23:17+00:00",
