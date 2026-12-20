@@ -2442,6 +2442,16 @@
         "summary": "Only the headline loaded; it hints the critic may push back on negative buzz, but the actual verdict is unclear.",
         "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE53ZXVNVFV4czMtNHhCYXZtQXY4TkFrQVQ1bVJJMVlEUTdSd2ZxSE03QVZhNjFVbUh2d1o3UDdTb3lrX0lyV3lITzBGZmZ4d1RYdXFFanlnaldxc3V5Wm9aZGl0RjJJYVRaOVlyZGQwVnNOWTNSRUxxQ1FB?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-20T02:11:32+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Cinefied",
+        "rating": "",
+        "summary": "Only the headline is available, so the critic's opinion cannot be determined from the page text.",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NdWFkQjJHbWNScnhjY1owNWlRMzJ0QWhwbVBKcUdxRWhYajZ6SVQwOFhDbnVmMTdtYXgxNl9YdkMwSVFCY0ZHWmhNLW1BbjRQOW1xSlQ4NFBhSDc5SHh0QnBSVks?oc=5",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -15126,6 +15136,10 @@
       "at": "2026-12-18T00:29:47+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-doctor-doom-flashback/": {
+      "at": "2026-12-20T02:11:30+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-doom-tony-stark-explained/": {
       "at": "2026-12-17T23:16:05+00:00",
       "status": "not_review"
@@ -15367,6 +15381,11 @@
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CUzdDY05EOXVIREpxX1AwNkxYcUtLdFk4VTA3clNhemR1ejhZQUp2ZzY5eS04TXc2SmoxWTU2SFU3MFVsME5uUkFqVllVQUJ1ZWs3bnFSV3phQmg2RDIyTGdnUUHSAWpBVV95cUxNZi0zS09nblZMd2xaTk1xLU9XVVR4WUcwZ1pLN3pITUVfTW1uTWNJT2VSeDVwd0dTaGE4NzlHWEhkcWFCUXlXUFV4RGw3RHUxR3o2bzV0ZzhwN2MzTkNiVTJ4VGFtc3ByMTh3?oc=5": {
       "at": "2026-12-15T17:30:20+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTE9NdWFkQjJHbWNScnhjY1owNWlRMzJ0QWhwbVBKcUdxRWhYajZ6SVQwOFhDbnVmMTdtYXgxNl9YdkMwSVFCY0ZHWmhNLW1BbjRQOW1xSlQ4NFBhSDc5SHh0QnBSVks?oc=5": {
+      "at": "2026-12-20T02:11:32+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMiZkFVX3lxTE9TNkZYNUthVmZTWk9fbDQ1Z1VXc203VF9PVjU4QVVOSlZUcS1xd3d3VFRrdGhIZVNhTXUycTl0M2lMMGgydU9RUG9RYTRyR3owNF84R0tYRkVWb2U3Qi1vX0lBRW5fdw?oc=5": {
       "at": "2026-12-15T19:29:40+00:00",
@@ -16444,6 +16463,10 @@
       "at": "2026-12-15T15:30:33+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMisAFBVV95cUxPNTFxR3NlUzN4eFNfcFNKNVZWejdhMzYtalMxVko4a0I5ZS1UMUlQaTY1VjNMNTJJLUxSSGtvV2M4RXJMQ2o1eks5M3ZQRTBpNExhaFdlaVVNY3pGOEI2M3c4ckFDalU4bklONWF0UnZBX0EtRjdCNkRRUjZtSGtvOW04bHU0dFRsVG1ybW0xMXhXRGJKZlM2eGxWbHdlQVBoNEdGWjJndUl0U1FjRXhOYg?oc=5": {
+      "at": "2026-12-20T02:11:33+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMisAFBVV95cUxPOFVxZHJ3QXJoeElDbDlDS1ZzaFA0UXRfT1loZjRyWFFvcDdMaktFM1kzMXZOcHduTV9FZHotT19mandVeEJvRmZoYW5VWC1hTDJQNU1UeG5wMEUxU2tUYU5RRHd6R0xNRlFWWElaTmZqSVh1eWxXU3RMNlp4bTZvbUtYZ3dpdjdDd1BDbHVZR0hybGhtc2tJZXp5SVNyajNQZVVtRG1aa3ZSSXhuQ3pOQQ?oc=5": {
       "at": "2026-12-19T22:29:11+00:00",
       "status": "not_review"
@@ -16796,6 +16819,10 @@
     },
     "avengers doomsday|2026|https://screenrant.com/essential-doctor-doom-comics-read-before-doomsday/": {
       "at": "2026-12-16T00:34:14+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://screenrant.com/god-emperor-doom-avengers-doomsday/": {
+      "at": "2026-12-20T02:11:27+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://screenrant.com/iron-man-tony-stark-rdj-return-avengers-doomsday-secret-wars/": {
