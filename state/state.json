@@ -13965,6 +13965,10 @@
       "at": "2026-12-14T17:28:49+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.independent.co.uk/news/uk/home-news/scientists-fighting-ai-pandemics-biological-warfare-b3103962.html": {
+      "at": "2026-12-20T11:28:56+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.independent.co.uk/news/uk/politics/andy-burnham-ai-encryption-threat-anthropic-open-ai-b3096148.html": {
       "at": "2026-12-03T13:28:53+00:00",
       "status": "not_review"
@@ -20237,6 +20241,10 @@
       "at": "2026-12-20T10:29:10+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://elpais.com/cultura/cine/2026-12-20/china-suspende-la-proyeccion-anticipada-de-dune-parte-tres.html": {
+      "at": "2026-12-20T11:28:52+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://elpais.com/smoda/famosos/2026-12-10/zendaya-desata-la-locura-en-londres-con-los-zapatos-armadillo-de-mcqueen-que-llevo-lady-gaga.html": {
       "at": "2026-12-10T12:28:41+00:00",
       "status": "not_review"
@@ -22241,6 +22249,10 @@
     "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-denis-villeneuve-b3100835.html": {
       "at": "2026-12-11T09:31:53+00:00",
       "status": "duplicate"
+    },
+    "dune part three|2026|https://www.independent.co.uk/news/china-dalai-lama-tibet-beijing-timothee-chalamet-b3105858.html": {
+      "at": "2026-12-20T11:28:54+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.independent.co.uk/news/denis-villeneuve-popcorn-imax-new-york-knoxville-b3102578.html": {
       "at": "2026-12-14T18:28:41+00:00",
