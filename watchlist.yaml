@@ -13,6 +13,7 @@ movies:
     review_urls:
       - https://discussingfilm.net/2026/12/15/avengers-doomsday-review-marvel/
       - https://techaeris.com/2026/12/17/avengers-doomsday-review/
+      - https://pjmedia.com/scott-pinsker/2026/12/18/your-avengers-doomsday-review-and-yeah-its-a-really-bad-movie-n4960535
   - title: "Dune: Part Three"
     year: 2026
     also_known_as: ["Dune Part Three", "Dune: Part 3", "Dune Part 3", "Dune 3", "Dune: Parte Tres", "Duna: Parte Tres"]
@@ -422,3 +423,5 @@ sites:
   # Added 2026-12-18 by the daily sweep (Avengers and Dune reviews from unwatched outlets).
   - https://news.google.com/rss/search?q=site:techaeris.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:411mania.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-20 by the daily sweep (Avengers review from an unwatched outlet).
+  - https://news.google.com/rss/search?q=site:pjmedia.com&hl=en-US&gl=US&ceid=US:en
