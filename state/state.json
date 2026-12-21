@@ -640,6 +640,16 @@
         "summary": "Witty script, breakneck pacing, and Garfield's chilling Altman make this OpenAI biopic a gripping, darkly fun tech thriller.",
         "url": "https://screencrush.com/artificial-2026-movie-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T18:29:41+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Looper",
+        "rating": "",
+        "summary": "Only the headline is available; it suggests Garfield's Sam Altman portrayal makes for an unsettling, effective doomsday tale.",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TSEx3TkF4TEFHNS0wODZPcUJIQXpnWUZqaEF3MVVzUGVmVFBfYUdONlVjd0dXWFNhTGYzOGJ3bktiNExuTWxRN1QzZXJRSTFzdWFJMEdWLWJnd3dyU2EtTjJXcmlCZw?oc=5",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -8538,6 +8548,16 @@
         "summary": "Predictable and clich\u00e9-bound, but Corenswet's charismatic lead, charming romance, and sincere, well-paced direction make it a worthy, heartfelt sports drama.",
         "url": "https://www.highonfilms.com/mr-irrelevant-2026-movie-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T18:29:46+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The Seattle Times",
+        "rating": "",
+        "summary": "Corenswet charms and his scenes with Shannon shine, but the biopic is predictable and formulaic, with no surprises.",
+        "url": "https://www.seattletimes.com/entertainment/movies/mr-irrelevant-review-david-corenswet-charms-in-so-so-biopic/",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -8650,6 +8670,26 @@
         "summary": "A cute, warm, easy family watch with gentle messaging and humor for adults, though unremarkable and unsurprising.",
         "url": "https://www.thewrap.com/creative-content/movies/angry-birds-3-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T18:29:43+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Movieguide",
+        "rating": "",
+        "summary": "Only the headline loaded, so the critic's opinion is unknown; the verdict is a low-confidence guess.",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56enpqZEpCRW16N1BPSF9fU1ZEOXpOUV9zcHQ5NTlXZFNFYmJUMG5LZHpyLW1WZnJZVXVqUkJGM2MtQkY1YkhHa09MZXc2ZERjQ3o0WFdEOTR6N3JFbVRYcEZoMTB5UWdiQmFjTlJZQk0?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T18:29:45+00:00",
+        "confidence": "high",
+        "critic": "Mike McCahill",
+        "outlet": "The Guardian",
+        "rating": "",
+        "summary": "The third outing loses the laughs and goofy fun, replacing them with weary neuroses, and the birds no longer seem angry.",
+        "url": "https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation",
+        "verdict": "rotten"
       }
     ],
     "the cat in the hat|2026": [
@@ -13478,6 +13518,10 @@
       "at": "2026-12-16T19:29:04+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://hipertextual.com/inteligencia-artificial/agentes-ia-openai-crean-hija-boda-virtual/": {
+      "at": "2026-12-21T18:29:36+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://hipertextual.com/inteligencia-artificial/cambio-gpt-6-2-agota-limite-mas-rapido/": {
       "at": "2026-11-30T15:58:13+00:00",
       "status": "not_review"
@@ -13744,6 +13788,11 @@
       "at": "2026-11-30T17:29:36+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TSEx3TkF4TEFHNS0wODZPcUJIQXpnWUZqaEF3MVVzUGVmVFBfYUdONlVjd0dXWFNhTGYzOGJ3bktiNExuTWxRN1QzZXJRSTFzdWFJMEdWLWJnd3dyU2EtTjJXcmlCZw?oc=5": {
+      "at": "2026-12-21T18:29:41+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMia0FVX3lxTE1tSE5hQjJVNWMzdDBuQ0ljVDJiSzVXRVl2N3Nhak1QLXBXMXQydlhNai1PQ25QV09Da2N6aXI4YUtUeHItay0zRG14VXRmMmlwSW5MdkE0TjMzelhFT0dFOURpOEdaZUJGdG1r?oc=5": {
       "at": "2026-12-16T23:29:43+00:00",
       "status": "duplicate",
@@ -13773,6 +13822,10 @@
     "artificial|2026|https://news.google.com/rss/articles/CBMikwFBVV95cUxOZlNyUEk4Ulc1NDhYMmc4YTBCWExkUnpyTjlDWVo3VlZOMjY2TkRZT0U3SEo4bDl0ZDc4ZjZJQ3hZU25jZkhwWFlqM3dTTlFEcktwc2ZlSWdXSmJ6TVBteV84QTBXLUJIc3R5bktnU25fQXl3WjRzSDlxazVIN2hxOEV2Ykl4cEZtVUw0VEEzZU5weHc?oc=5": {
       "at": "2026-12-16T13:29:03+00:00",
       "status": "duplicate"
+    },
+    "artificial|2026|https://news.google.com/rss/articles/CBMinwFBVV95cUxOSF95NGpjS2lxSnAwRHZTOEJMUFBIOEJXZExTWjhRZEJzbi1SSmh6VzdDa0ZfSzFsZFZSNWhMa1p6UDFMSHUxWUo5T2MzWW16UzRTREZnVENXNXBVTkl1dWtyYjNLYW5Gbk1BUEJfR3J0bEN3MndHYXVfQjFVRU5icGFHbHNIUEJfTjNQZkhtU093OTBsS0ZlOWp0OXduM2M?oc=5": {
+      "at": "2026-12-21T18:29:42+00:00",
+      "status": "not_review"
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMioAFBVV95cUxQUDJyZjMzc0Qycmk3c2JHdUZ5eUpxSHRkOVBrZ3NpVVZ1eElyZ1cwX1E2cjFvU24xZVJaNkhUampVanI5dkFlZDNZSlhIbWRhNnpHeWhZbTVJVC0yaDhIRTIxVDRCczloNFE3NXNOXzc4ZjFxbFZHRVF4Y3ZYOVVZdGFQdTZ1bkVkVHM2Z0J3eHdFRVQ4LUF1YS1xYWJJMnVU?oc=5": {
       "at": "2026-11-30T15:59:18+00:00",
@@ -14384,6 +14437,10 @@
     },
     "artificial|2026|https://www.independent.co.uk/news/openai-anthropic-national-security-agency-american-british-b3097419.html": {
       "at": "2026-12-06T02:28:48+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.independent.co.uk/news/uk/home-news/ai-pandemic-biological-warfare-artificial-intelligence-b3106509.html": {
+      "at": "2026-12-21T18:29:39+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.independent.co.uk/news/uk/home-news/judges-courts-ai-artificial-intelligence-self-representation-b3102517.html": {
@@ -28632,6 +28689,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "mr irrelevant|2026|https://www.hollywoodreporter.com/movies/movie-features/isabel-may-interview-mr-irrelevant-1236777755/": {
+      "at": "2026-12-21T18:29:38+00:00",
+      "status": "not_review"
+    },
     "mr irrelevant|2026|https://www.hollywoodreporter.com/movies/movie-reviews/mr-irrelevant-review-david-corenswet-1236780252/": {
       "at": "2026-12-21T14:20:49+00:00",
       "status": "review",
@@ -28639,6 +28700,11 @@
     },
     "mr irrelevant|2026|https://www.rogerebert.com/reviews/mr-irrelevant-david-corenswet-michael-shannon-movie-review-2026": {
       "at": "2026-12-21T14:20:35+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "mr irrelevant|2026|https://www.seattletimes.com/entertainment/movies/mr-irrelevant-review-david-corenswet-charms-in-so-so-biopic/": {
+      "at": "2026-12-21T18:29:46+00:00",
       "status": "review",
       "verdict": "rotten"
     },
@@ -28681,6 +28747,11 @@
     "the angry birds movie 3||https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-12-21T14:29:05+00:00",
       "status": "not_review"
+    },
+    "the angry birds movie 3||https://news.google.com/rss/articles/CBMicEFVX3lxTE56enpqZEpCRW16N1BPSF9fU1ZEOXpOUV9zcHQ5NTlXZFNFYmJUMG5LZHpyLW1WZnJZVXVqUkJGM2MtQkY1YkhHa09MZXc2ZERjQ3o0WFdEOTR6N3JFbVRYcEZoMTB5UWdiQmFjTlJZQk0?oc=5": {
+      "at": "2026-12-21T18:29:43+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "the angry birds movie 3||https://nextbestpicture.com/the-angry-birds-movie-3/": {
       "at": "2026-12-21T17:04:16+00:00",
@@ -28726,6 +28797,11 @@
     },
     "the angry birds movie 3||https://www.irishtimes.com/culture/film/review/2026/12/21/the-angry-birds-movie-3-review-nothing-unpleasant-and-nothing-to-stay-in-the-brain-once-the-credits-roll/": {
       "at": "2026-12-21T17:17:21+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "the angry birds movie 3||https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation": {
+      "at": "2026-12-21T18:29:45+00:00",
       "status": "review",
       "verdict": "rotten"
     },
