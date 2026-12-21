@@ -2482,6 +2482,16 @@
         "summary": "The headline calls Avengers: Doomsday a really bad movie; the full text was unavailable to explain why.",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOUTNWNGNaVy1aenlSVUZQR2ZEYUxpTGNPT2tzQldvVGkyamwyZTB0T3J0YUdma0NPRXNHZWx5LXpfYlBsQ0ZBMk9Ma2NubWxQdkk3MGFBWEZMdFdYcXVyQzl5Y3ktRG11eEczcEFsSEJrZGV0eERKQWFubWcwaVlJbzFyVThDbGhPU1Y1aHlyNEQ0TEo1S2pRU3hVbzZ0VkhCN2R2cWVmb0RELUwydTBQdXFrSUNZdw?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-21T02:29:03+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Battle Royale With Cheese",
+        "rating": "",
+        "summary": "Despite confusing density, weak apocalypse spectacle and ugly effects, the critic praises the Russos' crowd-pleasing roller-coaster and RDJ's commanding Doom.",
+        "url": "https://battleroyalewithcheese.com/2026/12/avengers-doomsday-review-the-last-bullet-of-a-dying-franchise/",
+        "verdict": "fresh"
       }
     ],
     "dune part three|2026": [
@@ -14189,6 +14199,10 @@
       "at": "2026-12-05T03:28:42+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/give-defenders-a-head-start-amid-spike-in-cyberattacks-nadella-calls-for-experts-to-get-priority-access-to-ai-models-11797818510102.html": {
+      "at": "2026-12-21T02:29:10+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/microsoft-co-founder-bill-gates-warns-cyberattacks-could-occur-every-week-in-2027-calls-for-tighter-regulation-of-ai-11797038810480.html": {
       "at": "2026-12-12T02:51:06+00:00",
       "status": "not_review"
@@ -14527,6 +14541,11 @@
     "avengers doomsday|2026|https://battleroyalewithcheese.com/2026/12/5-essential-marvel-comics-to-read-before-avengers-doomsday/": {
       "at": "2026-12-17T08:29:17+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://battleroyalewithcheese.com/2026/12/avengers-doomsday-review-the-last-bullet-of-a-dying-franchise/": {
+      "at": "2026-12-21T02:29:03+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "avengers doomsday|2026|https://battleroyalewithcheese.com/2026/12/avengers-doomsday-the-brwc-review/": {
       "at": "2026-12-17T08:29:15+00:00",
@@ -15361,6 +15380,10 @@
       "at": "2026-12-21T01:29:07+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-reasons-failed/": {
+      "at": "2026-12-21T02:29:06+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://movieweb.com/avengers-doomsday-review/": {
       "at": "2026-12-15T23:05:15+00:00",
       "status": "review",
@@ -16051,6 +16074,10 @@
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMihwFBVV95cUxNUElMOGN3eFJacWhoN1NjQlZ4X0Y0Q040UDNKX3pkOElTYmNaZ2xEUU9hR0lFc2xDOEZwcmQtZF91YjY5XzExUy1KZk9tRlhmODRCR0h0dGVxX2lHRkdkVjRoaElfRlB3T2NsVFd6bkFxYVhkMTRXa2V4Smh3WnRxZ3pUWlBxeFk?oc=5": {
       "at": "2026-12-19T07:29:07+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://news.google.com/rss/articles/CBMihwFBVV95cUxONzdaNENzRThpTFhjYlhCczhHeV9JMXM0ZGg4aG9WOEdMYzl3dC1keG1aOUZQa2RxUW0xazJ1SkhSSzFkdW5uYmhZeG4zTVREZWxKR3FMVG1VbXBhblJJaUIzMHp4TGtZbS1PV2ljZXg3VjE1UnVIbHhxMG5Fd2tYSHR2SHVrZmM?oc=5": {
+      "at": "2026-12-21T02:29:11+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://news.google.com/rss/articles/CBMihwFBVV95cUxOb0xMblpTOVVoVW1SZmJ2OTBUeTh6YUx2aklzRjh1UGZpWkJCWTBZUF85OHppOThOdHZYYWcybzBqbG90Rjg5TVBFaEszNFBBT2UtU3Z6UkY2V1EzNmFNeUphbmk1UUlIcDZqb1AyanVHTWs3MnhBQml0Ti1SUmJEcTNtY3djeEU?oc=5": {
@@ -22685,6 +22712,10 @@
     },
     "dune part three|2026|https://www.hindustantimes.com/entertainment/hollywood/robert-pattinson-says-director-denis-villeneuve-presented-him-with-the-look-for-scytale-just-weeks-before-dune-part-three-shoot-began-101797347054258.html": {
       "at": "2026-12-15T16:30:06+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.hindustantimes.com/entertainment/hollywood/timothe-chalamet-goes-off-script-during-saturday-night-live-closing-with-anti-ai-message-urges-those-in-power-to-introduce-safeguards-dune-part-three-101797815915587.html": {
+      "at": "2026-12-21T02:29:08+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.hindustantimes.com/entertainment/hollywood/timothe-chalamet-shares-2019-dune-table-read-tape-with-zendaya-ahead-of-dune-part-three-paul-atreides-denis-villeneuve-101797398392327.html": {
