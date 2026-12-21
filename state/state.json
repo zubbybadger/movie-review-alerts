@@ -2492,6 +2492,26 @@
         "summary": "Despite confusing density, weak apocalypse spectacle and ugly effects, the critic praises the Russos' crowd-pleasing roller-coaster and RDJ's commanding Doom.",
         "url": "https://battleroyalewithcheese.com/2026/12/avengers-doomsday-review-the-last-bullet-of-a-dying-franchise/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T06:28:56+00:00",
+        "confidence": "high",
+        "critic": "Sebasti\u00e1n Zavala Kahn",
+        "outlet": "Me Gusta El Cine",
+        "rating": "",
+        "summary": "Overstuffed, chaotic and incoherent, with clumsy action and wasted characters; Downey's Doom and some moments can't save a desperate, disappointing film.",
+        "url": "https://megustaelcine.com/critica-avengers-doomsday-cinco-peliculas-en-una/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-21T06:28:58+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Cocalecas",
+        "rating": "",
+        "summary": "A bloated, nostalgia-dependent spectacle with overcrowded cast and incoherent action that fails to make audiences care about its characters.",
+        "url": "https://cocalecas.net/2026/12/avengers-doomsday-critica/",
+        "verdict": "rotten"
       }
     ],
     "dune part three|2026": [
@@ -14686,6 +14706,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "avengers doomsday|2026|https://cocalecas.net/2026/12/avengers-doomsday-critica/": {
+      "at": "2026-12-21T06:28:58+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "avengers doomsday|2026|https://collider.com/avengers-doomsday-1-billion-global-box-office-opening-weekend/": {
       "at": "2026-12-20T16:29:10+00:00",
       "status": "not_review"
@@ -15271,6 +15296,11 @@
     "avengers doomsday|2026|https://mashable.com/life/kai-cenat-avengers-doomsday-livestream-backlash-what-happened": {
       "at": "2026-12-15T14:31:38+00:00",
       "status": "not_review"
+    },
+    "avengers doomsday|2026|https://megustaelcine.com/critica-avengers-doomsday-cinco-peliculas-en-una/": {
+      "at": "2026-12-21T06:28:56+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "avengers doomsday|2026|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-12-15T20:30:32+00:00",
@@ -17932,6 +17962,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/after-inox-r-city-mall-fda-cracks-down-on-cinepolis-seawoods-over-food-safety-violations-eetha-shows-cancelled-fb-sales-reportedly-resume-with-avengers-doomsday/": {
+      "at": "2026-12-21T06:29:33+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.bollywoodhungama.com/news/bollywood/breaking-77-minutes-gone-akshay-kumar-saif-ali-khan-starrer-haiwaan-gets-re-certified-with-drastically-reduced-runtime-of-just-86-57-minutes-priyadarshan-unaware-of-the-new-version/": {
       "at": "2026-12-16T10:29:17+00:00",
       "status": "not_review"
@@ -18832,6 +18866,10 @@
       "at": "2026-12-21T05:29:08+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2249133-tom-cruise-dunesday-promotes-avengers-doomsday-dune-3": {
+      "at": "2026-12-21T06:29:29+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/reviews/2245326-avengers-doomsday-review-a-monumental-marvel-blockbuster": {
       "at": "2026-12-15T23:05:03+00:00",
       "status": "review",
@@ -19422,8 +19460,16 @@
       "at": "2026-12-20T19:59:04+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.independent.co.uk/arts-entertainment/films/news/avengers-doomsday-dune-part-3-box-office-b3106100.html": {
+      "at": "2026-12-21T06:29:25+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.independent.co.uk/arts-entertainment/films/news/avengers-doomsday-marvel-betting-spoilers-b3103399.html": {
       "at": "2026-12-16T00:34:08+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.independent.co.uk/arts-entertainment/films/news/avengers-doomsday-mf-doom-son-king-malachi-tribute-b3106102.html": {
+      "at": "2026-12-21T06:29:22+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.independent.co.uk/arts-entertainment/films/news/avengers-doomsday-mf-doom-son-tribute-b3105941.html": {
@@ -19432,6 +19478,10 @@
     },
     "avengers doomsday|2026|https://www.independent.co.uk/arts-entertainment/films/news/avengers-doomsday-spiderman-box-office-b3105425.html": {
       "at": "2026-12-19T01:29:02+00:00",
+      "status": "not_review"
+    },
+    "avengers doomsday|2026|https://www.independent.co.uk/arts-entertainment/films/news/avengers-doomsday-tom-cruise-marvel-reviews-screening-b3106113.html": {
+      "at": "2026-12-21T06:29:21+00:00",
       "status": "not_review"
     },
     "avengers doomsday|2026|https://www.independent.co.uk/arts-entertainment/films/news/robert-downey-jr-avengers-doomsday-b3103167.html": {
@@ -22562,6 +22612,10 @@
       "at": "2026-12-21T05:29:09+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.comingsoon.net/movies/news/2249133-tom-cruise-dunesday-promotes-avengers-doomsday-dune-3": {
+      "at": "2026-12-21T06:29:30+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.comingsoon.net/movies/reviews/2241284-dune-part-three-review-timothee-chalamet-robert-pattinson-shine-in-sci-fi-movie": {
       "at": "2026-12-09T22:05:22+00:00",
       "status": "review",
@@ -22892,6 +22946,10 @@
       "at": "2026-12-20T19:59:05+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/news/avengers-doomsday-dune-part-3-box-office-b3106100.html": {
+      "at": "2026-12-21T06:29:26+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/news/denis-villeneuve-nathan-fielder-bond-villain-b3104826.html": {
       "at": "2026-12-18T01:29:08+00:00",
       "status": "not_review"
@@ -22919,6 +22977,14 @@
     "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/reviews/dune-3-review-zendaya-timothee-chalamet-denis-villeneuve-b3100835.html": {
       "at": "2026-12-11T09:31:53+00:00",
       "status": "duplicate"
+    },
+    "dune part three|2026|https://www.independent.co.uk/arts-entertainment/tv/news/timothee-chalamet-snl-ai-dune-part-3-b3106105.html": {
+      "at": "2026-12-21T06:29:23+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.independent.co.uk/asia/china/dune-part-3-china-paul-atreides-dalai-lama-costume-b3106099.html": {
+      "at": "2026-12-21T06:29:28+00:00",
+      "status": "not_review"
     },
     "dune part three|2026|https://www.independent.co.uk/news/china-dalai-lama-tibet-beijing-timothee-chalamet-b3105858.html": {
       "at": "2026-12-20T11:28:54+00:00",
@@ -23562,6 +23628,10 @@
     },
     "dune part three|2026|https://www.theweek.in/news/entertainment/2026/12/19/dune-3-costume-designer-dalai-lama-comments.html": {
       "at": "2026-12-19T09:28:46+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.theweek.in/news/entertainment/2026/12/21/dune-part-three-global-box-office-opening-weekend.html": {
+      "at": "2026-12-21T06:29:31+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.theweek.in/review/movies/2026/12/16/dune-part-three-movie-review.html": {
