@@ -650,6 +650,26 @@
         "summary": "Only the headline is available; it suggests Garfield's Sam Altman portrayal makes for an unsettling, effective doomsday tale.",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5TSEx3TkF4TEFHNS0wODZPcUJIQXpnWUZqaEF3MVVzUGVmVFBfYUdONlVjd0dXWFNhTGYzOGJ3bktiNExuTWxRN1QzZXJRSTFzdWFJMEdWLWJnd3dyU2EtTjJXcmlCZw?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T21:29:36+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Cinema Scholars",
+        "rating": "",
+        "summary": "Praises Oscar-worthy turns from Garfield and Borisov and a thought-provoking look at AI greed, despite a cartoonish Musk and script flaws.",
+        "url": "https://cinemascholars.com/artificial-review-the-artifice-of-greed/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T21:29:39+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "City Life Org",
+        "rating": "",
+        "summary": "Calls it one of the year's best, praising Garfield's brilliant Sam Altman and a fascinating look at tech billionaires' lives.",
+        "url": "https://thecitylife.org/2026/12/20/artificial-a-movie-by-luca-guadagnino-starring-andrew-garfield-yura-borisov-and-monica-barbaro/",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -8558,6 +8578,66 @@
         "summary": "Corenswet charms and his scenes with Shannon shine, but the biopic is predictable and formulaic, with no surprises.",
         "url": "https://www.seattletimes.com/entertainment/movies/mr-irrelevant-review-david-corenswet-charms-in-so-so-biopic/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-21T21:29:14+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Movieguide",
+        "rating": "",
+        "summary": "Only the headline was available, so the critic's reasoning is unknown; the verdict is a low-confidence guess.",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pS1NIMUZaZEFmdmVSRk56eUVqOU16UGN3Ui1EcUUtU3MydTZXS2lPN013Y3BlbXBVaEJRR2xoX08wM1cxdTdNUEF3aTZpZzA5ZTduTnlmeXc0cEtZN3hSZDZNQQ?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T21:29:18+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Nerdtropolis",
+        "rating": "",
+        "summary": "The headline praises the film as a powerful story of perseverance; the full text was unavailable.",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE16eDdDVkJBM1RJTkVsRzNZaGtYWXpYTEVLRUZJOTNUZDdSYkFzNEFiT2xLTVAtRnJjZ1h5QWZpRndIZ0hoZWVGRlFXaEZPVDA4SG1iOFUzM2dNN1V1NnNwUG5R?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T21:29:20+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Popped News",
+        "rating": "",
+        "summary": "Headline praises David Corenswet's standout performance in what it calls an inspiring sports biopic.",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE85dmJISXVxRVBidld6akFKcGdLckEwQWE4ZEptLXNtZnlzU2gxQUZib0lYN3MxcmtyaEJYV01BQXhVYVYtMS1haTBNNEd6WFRPc3J2cTMtWkRNWWhlMFVBR21WVERPeGVhMzl3N1ZEaTBLaGlrVHBLb0s1WQ?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T21:29:30+00:00",
+        "confidence": "high",
+        "critic": "Christopher Gallardo",
+        "outlet": "Popternative",
+        "rating": "4/5",
+        "summary": "David Corenswet's outstanding performance and the film's message of perseverance make it a great, moving sports biopic despite predictable pacing.",
+        "url": "https://popternative.com/entertainment/mr-irrelevant-review-david-corenswet-impresses-in-one-of-the-best-sports-autobios-of-the-decade/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T21:29:33+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "ClutchPoints",
+        "rating": "B-",
+        "summary": "Corenswet's charm and strong character dynamics, especially with Shannon, carry a familiar but inspiring biopic despite a stumbling ending.",
+        "url": "https://clutchpoints.com/entertainment/mr-irrelevant-review-david-corenswet-2026-football-movie",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T21:29:35+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "JoBlo",
+        "rating": "",
+        "summary": "The page content could not be loaded, so the critic's opinion is unknown; the verdict is a low-confidence guess.",
+        "url": "https://www.joblo.com/mr-irrelevant-review/",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -8689,6 +8769,26 @@
         "rating": "",
         "summary": "The third outing loses the laughs and goofy fun, replacing them with weary neuroses, and the birds no longer seem angry.",
         "url": "https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-21T21:29:16+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Nerdtropolis",
+        "rating": "",
+        "summary": "Only the headline is available; 'Fatherhood Takes Flight' suggests a positive take on the film's fatherhood theme.",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Sk83NGRRWXZaS3A2OTZjbVpRaVZLSElZSDZxbjZHcTlqVU1TSG5TYVV3SmczSUdUeVdHX0pvc0VuS1pVWXdTRzNCZDh3VUJYNHVyTzFNMlp1RlIwdXpxd3huRmlFTWs?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T21:29:25+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Loud and Clear Reviews",
+        "rating": "",
+        "summary": "Calls it the nadir of animated cinema: a lazy, predictable Mr. Mom retread full of dated brainrot jokes, despite good voice work.",
+        "url": "https://loudandclearreviews.com/angry-birds-movie-3/",
         "verdict": "rotten"
       }
     ],
@@ -13410,6 +13510,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "artificial|2026|https://cinemascholars.com/artificial-review-the-artifice-of-greed/": {
+      "at": "2026-12-21T21:29:36+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://cineramafilm.com/2026/12/05/zoma-berlinale/": {
       "at": "2026-12-05T14:28:50+00:00",
       "status": "not_review"
@@ -13773,6 +13878,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMi6gFBVV95cUxQb1dMNTBZeDZVbzFKVmNtLVUzMTFDQ2I5MG9aZ2ppZ2tfQ3NpMzMycHVZcEhGWlNkd2hoaDhRTmRLMXR0c1lHcS1hanRDdFpJMDFYQzFwQlpvNkJoSmpOZTRQMlBqaHpJazUwXzJoekY2N2N5M00wT2J0UU9JOThzVXJfZFFfVTZLbm40bVM4RVZ5SjNqdXdZQ0ozbjQybUZlV0ZfRFNnUHlWdXRBbkhUdGRfVjFmbjhCNG9KTEJnUk12X0tJTlgwY2xaVF9WWHJTLWFtRWxqOWNDWDZXRmVySUpNdjhyZmVTM2c?oc=5": {
+      "at": "2026-12-21T21:29:22+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZUdvSGlUV0dTM1R2Y3N3aHlxREdFNmFtU0plenBLdU5qaDFGNlp6b1JUeEVJYlNjTTZQZFdYUEJBbXlJWFFha3p1bzczMkxBR2x2al9qdnAxaGt0Q1JjdGl2OXZidTJ1R0Q4OHhkOTJHUXRLSGJ4QjdOUGpSbGQwN3h2ckNPeE9EM2pfMktWd3hMX2FzWlljSDJtYzg1TDhyakl3ZXNVLVg4TkZtLXI1UV9Iblh0cl9rTGtiTkFpbGQ1QnRFWkFnQnN5dVY3OGlnY1ZreTVwbFFjRVlGTWljaFpPcEpqbmNDSWJueUhvVDEwWHc?oc=5": {
       "at": "2026-12-16T15:29:21+00:00",
       "status": "not_review"
@@ -13872,6 +13981,10 @@
       "at": "2026-12-01T03:28:48+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMiygFBVV95cUxOcmpoYV9OVDByN3VFY2F2NjNEemVzdmpnb3Y3YktkbGtvRHQyRms4QTZqWmM2QVZTazZZUzRvRFlOdl9rVW42RXpkelhxM3dtOXVUYU45QmRBM3U0NjhFSlpCRHVUd0hFdjVzeGpRT3N4cHNiemNESUxQMVAwMVYxLWRfdFFzRkpCaFV2RXFIMjFtNHFadGZ2U3dnWUdDa1pvSmljWnFtQkxKOUs3T2gzdnJER28zMnRnT2FJMVlCLUY1blJpcS1nX0p3?oc=5": {
+      "at": "2026-12-21T21:29:23+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://nextbestpicture.com/artificial/": {
       "at": "2026-11-30T16:41:19+00:00",
       "status": "review",
@@ -13945,6 +14058,11 @@
     },
     "artificial|2026|https://thecinemagroup.co/2026/10/06/nyff-review-artificial-makes-sam-altman-cinemas-scariest-monster/": {
       "at": "2026-11-30T16:53:33+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://thecitylife.org/2026/12/20/artificial-a-movie-by-luca-guadagnino-starring-andrew-garfield-yura-borisov-and-monica-barbaro/": {
+      "at": "2026-12-21T21:29:39+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -28594,6 +28712,11 @@
       "at": "2026-12-21T14:20:59+00:00",
       "status": "not_review"
     },
+    "mr irrelevant|2026|https://clutchpoints.com/entertainment/mr-irrelevant-review-david-corenswet-2026-football-movie": {
+      "at": "2026-12-21T21:29:33+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "mr irrelevant|2026|https://collider.com/mr-irrelevant-movie-review-david-corenswet/": {
       "at": "2026-12-21T14:21:07+00:00",
       "status": "review",
@@ -28638,12 +28761,27 @@
       "at": "2026-12-21T14:21:21+00:00",
       "status": "not_review"
     },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pS1NIMUZaZEFmdmVSRk56eUVqOU16UGN3Ui1EcUUtU3MydTZXS2lPN013Y3BlbXBVaEJRR2xoX08wM1cxdTdNUEF3aTZpZzA5ZTduTnlmeXc0cEtZN3hSZDZNQQ?oc=5": {
+      "at": "2026-12-21T21:29:14+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiYkFVX3lxTE16eDdDVkJBM1RJTkVsRzNZaGtYWXpYTEVLRUZJOTNUZDdSYkFzNEFiT2xLTVAtRnJjZ1h5QWZpRndIZ0hoZWVGRlFXaEZPVDA4SG1iOFUzM2dNN1V1NnNwUG5R?oc=5": {
+      "at": "2026-12-21T21:29:18+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YWHg0V2lqYTVuODl4cUk4QnpnQ1pmczRFNzdmZ0pNYTBUTXZVTm1QcVh2TlpjbFdseUJhMjR1dmNTZEEyNUVVRDNmNUlLYllKeWF2Y3BmSG03TjFaT2hPeGxR0gFnQVVfeXFMTlg4MGZZRzJzRHRrWnA4cmhra1NrVVNaYWJubEMxS2xSZDJJVkNzNWZHdzcyUmhLNUdvcGlDZDhXckRGQnNBckx1bllhMXZ3MmtlQkV4UUNnVWxGQno5dHZGX21UQzlJSQ?oc=5": {
       "at": "2026-12-21T14:21:22+00:00",
       "status": "not_review"
     },
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMidEFVX3lxTFAxSmhLU1dKQnVwb1RSUVp0Uzd6NndueE5hVGgtMWpYVWpZVzByWXBENkVzcEpHSlVENVhmckVGeHdwR2NfRTRjTTUzLW43NkFuX2pPV3prV1pHd0JGYUctb1lYSHVmUnk1UHV2UF9sb05GbWFf?oc=5": {
       "at": "2026-12-21T14:21:23+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMie0FVX3lxTE85dmJISXVxRVBidld6akFKcGdLckEwQWE4ZEptLXNtZnlzU2gxQUZib0lYN3MxcmtyaEJYV01BQXhVYVYtMS1haTBNNEd6WFRPc3J2cTMtWkRNWWhlMFVBR21WVERPeGVhMzl3N1ZEaTBLaGlrVHBLb0s1WQ?oc=5": {
+      "at": "2026-12-21T21:29:20+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -28661,6 +28799,15 @@
     },
     "mr irrelevant|2026|https://nextbestpicture.com/mr-irrelevant/": {
       "at": "2026-12-21T14:28:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://poppednews.com/2026/12/21/mr-irrelevant-review-david-corenswet/": {
+      "at": "2026-12-21T21:29:27+00:00",
+      "status": "duplicate"
+    },
+    "mr irrelevant|2026|https://popternative.com/entertainment/mr-irrelevant-review-david-corenswet-impresses-in-one-of-the-best-sports-autobios-of-the-decade/": {
+      "at": "2026-12-21T21:29:30+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -28703,6 +28850,11 @@
     },
     "mr irrelevant|2026|https://www.hollywoodreporter.com/movies/movie-reviews/mr-irrelevant-review-david-corenswet-1236780252/": {
       "at": "2026-12-21T14:20:49+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://www.joblo.com/mr-irrelevant-review/": {
+      "at": "2026-12-21T21:29:35+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -28752,14 +28904,32 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "the angry birds movie 3||https://loudandclearreviews.com/angry-birds-movie-3/": {
+      "at": "2026-12-21T21:29:25+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "the angry birds movie 3||https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-12-21T14:29:05+00:00",
       "status": "not_review"
+    },
+    "the angry birds movie 3||https://nerdtropolis.com/the-angry-birds-movie-3-review/": {
+      "at": "2026-12-21T21:29:24+00:00",
+      "status": "duplicate"
+    },
+    "the angry birds movie 3||https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Sk83NGRRWXZaS3A2OTZjbVpRaVZLSElZSDZxbjZHcTlqVU1TSG5TYVV3SmczSUdUeVdHX0pvc0VuS1pVWXdTRzNCZDh3VUJYNHVyTzFNMlp1RlIwdXpxd3huRmlFTWs?oc=5": {
+      "at": "2026-12-21T21:29:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "the angry birds movie 3||https://news.google.com/rss/articles/CBMicEFVX3lxTE56enpqZEpCRW16N1BPSF9fU1ZEOXpOUV9zcHQ5NTlXZFNFYmJUMG5LZHpyLW1WZnJZVXVqUkJGM2MtQkY1YkhHa09MZXc2ZERjQ3o0WFdEOTR6N3JFbVRYcEZoMTB5UWdiQmFjTlJZQk0?oc=5": {
       "at": "2026-12-21T18:29:43+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "the angry birds movie 3||https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVVFanJmdXFkSUZNa0pfaFo0SGJJREJDZUdRZ0pjUGNNUFQ3N3dJTzFNc194UnpKSVhtVHdCSHV0V1JXcl9BcjdfZElLWU5DQnZyTFR1Q3BrUVpqU3hoTTU3YkhuUkhpME9BVjM3bW1zNVJ2Qm5OaUZIUWFsWnVZVlNUS1o5RHU5QjRHd1NhbDFsRVJWeFE?oc=5": {
+      "at": "2026-12-21T21:29:19+00:00",
+      "status": "not_review"
     },
     "the angry birds movie 3||https://nextbestpicture.com/the-angry-birds-movie-3/": {
       "at": "2026-12-21T17:04:16+00:00",
