@@ -11,12 +11,20 @@ movies:
     review_pages:
       - https://www.rottentomatoes.com/m/the_angry_birds_movie_3/reviews
       - https://www.metacritic.com/movie/the-angry-birds-movie-3/critic-reviews/
+    review_urls:
+      - https://nerdtropolis.com/the-angry-birds-movie-3-review/
+      - https://loudandclearreviews.com/angry-birds-movie-3/
   - title: "Mr. Irrelevant"
     year: 2026
     also_known_as: ["Mr Irrelevant", "Mr. Irrelevant: The John Tuggle Story", "Mr Irrelevant The John Tuggle Story"]
     review_pages:
       - https://www.rottentomatoes.com/m/mr_irrelevant_2026/reviews
       - https://www.metacritic.com/movie/mr-irrelevant/critic-reviews/
+    review_urls:
+      - https://poppednews.com/2026/12/21/mr-irrelevant-review-david-corenswet/
+      - https://popternative.com/entertainment/mr-irrelevant-review-david-corenswet-impresses-in-one-of-the-best-sports-autobios-of-the-decade/
+      - https://clutchpoints.com/entertainment/mr-irrelevant-review-david-corenswet-2026-football-movie
+      - https://www.joblo.com/mr-irrelevant-review/
   - title: "Artificial"
     year: 2026
     # review_pages: pages listing this movie's reviews; every outside link on them is checked.
@@ -38,6 +46,8 @@ movies:
       - https://www.movierecsbylex.com/reviews/artificial
       - https://thecinemagroup.co/2026/10/06/nyff-review-artificial-makes-sam-altman-cinemas-scariest-monster/
       - https://themoviegoerjournal.substack.com/p/artificial-lff-review
+      - https://cinemascholars.com/artificial-review-the-artifice-of-greed/
+      - https://thecitylife.org/2026/12/20/artificial-a-movie-by-luca-guadagnino-starring-andrew-garfield-yura-borisov-and-monica-barbaro/
       - https://www.ioncinema.com/reviews/luca-guadagnino-artificial-movie-review
       - https://filmhounds.co.uk/2026/10/12/artificial-london-film-festival-2026-review/
       - https://vaguevisages.com/2026/10/29/artificial-review-movie-film-amazon-apple-disney-hbo-max-hulu-luca-guadagnino/
@@ -405,3 +415,9 @@ sites:
   - https://news.google.com/rss/search?q=site:411mania.com&hl=en-US&gl=US&ceid=US:en
   # Added 2026-12-20 by the daily sweep (Avengers review from an unwatched outlet).
   - https://news.google.com/rss/search?q=site:pjmedia.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-21 by the daily sweep (Angry Birds 3, Mr. Irrelevant and Artificial reviews from unwatched outlets).
+  - https://news.google.com/rss/search?q=site:nerdtropolis.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:poppednews.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:popternative.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:cinemascholars.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thecitylife.org&hl=en-US&gl=US&ceid=US:en
