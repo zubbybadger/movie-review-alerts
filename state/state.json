@@ -8530,6 +8530,16 @@
         "summary": "Weakest of the trilogy and overly frenetic, but still entertaining for families, with likable characters and sharp observations about parenting.",
         "url": "https://es.rollingstone.com/critica-the-angry-birds-movie-3/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T16:12:53+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Bounding Into Comics",
+        "rating": "",
+        "summary": "Lacks an antagonist and story, sidelines the funniest characters, and delivers cringe, unfunny humor compared to the first two films.",
+        "url": "https://boundingintocomics.com/movies/movie-reviews/the-angry-birds-movie-3",
+        "verdict": "rotten"
       }
     ],
     "the cat in the hat|2026": [
@@ -28504,6 +28514,11 @@
     "the angry birds movie 3||https://attractionsmagazine.com/angry-birds-movie-3-popcorn-buckets/": {
       "at": "2026-12-21T14:29:00+00:00",
       "status": "not_review"
+    },
+    "the angry birds movie 3||https://boundingintocomics.com/movies/movie-reviews/the-angry-birds-movie-3": {
+      "at": "2026-12-21T16:12:53+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "the angry birds movie 3||https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
       "at": "2026-12-21T14:28:53+00:00",
