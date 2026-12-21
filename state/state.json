@@ -8368,6 +8368,138 @@
         "verdict": "fresh"
       }
     ],
+    "mr irrelevant|2026": [
+      {
+        "at": "2026-12-21T14:20:35+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "RogerEbert.com",
+        "rating": "",
+        "summary": "Despite its 125-minute runtime, the film never fully reveals who its protagonist Tuggle is, suggesting thin characterization.",
+        "url": "https://www.rogerebert.com/reviews/mr-irrelevant-david-corenswet-michael-shannon-movie-review-2026",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-21T14:20:37+00:00",
+        "confidence": "medium",
+        "critic": "Owen Gleiberman",
+        "outlet": "Variety",
+        "rating": "",
+        "summary": "Corenswet's magnetic, lived-in performance carries an old-fashioned, affecting underdog drama, though its final arc loses force by shifting toward faith.",
+        "url": "https://variety.com/2026/film/reviews/mr-irrelevant-review-david-corenswet-1236980734/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T14:20:40+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Silver Screen Riot",
+        "rating": "B",
+        "summary": "A familiar but effective, sentimental crowd-pleaser carried by a dazzling David Corenswet, despite a telegraphed, overly inspirational coda.",
+        "url": "https://silverscreenriot.com/mr-irrelevant-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T14:20:42+00:00",
+        "confidence": "high",
+        "critic": "Don Shanahan",
+        "outlet": "Every Movie Has a Lesson",
+        "rating": "4 stars",
+        "summary": "An appealing, inspiring biopic with a marvelous David Corenswet lead, strong supporting turns, and Jonathan Levine's empathetic handling of cancer drama.",
+        "url": "https://everymoviehasalesson.com/blog/2026/12/movie-review-mr-irrelevant",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T14:20:48+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Beyond the Cinerama Dome",
+        "rating": "",
+        "summary": "Though paint-by-numbers, it's the best version of a feel-good tearjerker, elevated by Corenswet's optimism and Isabel May's standout performance.",
+        "url": "https://beyondthecineramadome.com/movie-reviews/mr-irrelevant-film-review",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T14:20:49+00:00",
+        "confidence": "high",
+        "critic": "Frank Scheck",
+        "outlet": "The Hollywood Reporter",
+        "rating": "",
+        "summary": "Despite familiar disease-of-the-week beats, Corenswet's charisma, humor and strong supporting turns make this true-life football tearjerker effective.",
+        "url": "https://www.hollywoodreporter.com/movies/movie-reviews/mr-irrelevant-review-david-corenswet-1236780252/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T14:20:53+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Deadline",
+        "rating": "",
+        "summary": "Despite clich\u00e9s, excess montages and low stakes, captivating performances and stellar football scenes make it an exciting, poignant, smooth watch.",
+        "url": "https://deadline.com/2026/12/mr-irrelevant-review-david-corenswet-sports-movie-1237255397/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T14:20:56+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Slant Magazine",
+        "rating": "",
+        "summary": "Formulaic underdog sports drama, but a nuanced, grounded romance, strong performances, and well-placed humor make it an enjoyable crowd-pleaser.",
+        "url": "https://www.slantmagazine.com/film/mr-irrelevant-review-jonathan-levine/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T14:20:58+00:00",
+        "confidence": "low",
+        "critic": "Jacob Oller",
+        "outlet": "The A.V. Club",
+        "rating": "",
+        "summary": "A competent but bloated, schmaltz-prone underdog cancer biopic that runs its predictable drama straight up the middle, less effective than the 30 For 30 short.",
+        "url": "https://www.avclub.com/mr-irrelevant-review-john-tuggle-nfl-david-corenswet-football-biopic",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-21T14:21:07+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Collider",
+        "rating": "",
+        "summary": "Corenswet's powerful, charming lead performance and Levine's inventive direction elevate a solid, if uneven and NFL-promotional, throwback sports drama.",
+        "url": "https://collider.com/mr-irrelevant-movie-review-david-corenswet/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T14:21:15+00:00",
+        "confidence": "high",
+        "critic": "George & Josh Bate",
+        "outlet": "The Holo Files",
+        "rating": "9/10",
+        "summary": "A deeply moving, sincere tear-jerker anchored by David Corenswet's Oscar-worthy performance and Levine's deft handling of tone.",
+        "url": "https://theholofiles.com/2026/12/21/mr-irrelevant-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T14:21:19+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "MovieWeb",
+        "rating": "",
+        "summary": "Predictable, by-the-numbers sports drama, but Corenswet's exceptional, charming performance and the love story make it heartwarming and satisfying.",
+        "url": "https://movieweb.com/mr-irrelevant-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T14:21:23+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "FlickDirect",
+        "rating": "",
+        "summary": "Headline praises David Corenswet's lead performance as John Tuggle, suggesting a positive take; full text unavailable.",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxSmhLU1dKQnVwb1RSUVp0Uzd6NndueE5hVGgtMWpYVWpZVzByWXBENkVzcEpHSlVENVhmckVGeHdwR2NfRTRjTTUzLW43NkFuX2pPV3prV1pHd0JGYUctb1lYSHVmUnk1UHV2UF9sb05GbWFf?oc=5",
+        "verdict": "fresh"
+      }
+    ],
     "the cat in the hat|2026": [
       {
         "at": "2026-11-03T17:31:42+00:00",
@@ -14036,6 +14168,10 @@
       "at": "2026-12-15T10:28:47+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.independent.co.uk/extras/indybest/christmasgifts/balsam-hill-boxing-day-sale-b3106285.html": {
+      "at": "2026-12-21T14:21:04+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.independent.co.uk/news/andy-burnham-donald-trump-london-g20-manchester-b3094035.html": {
       "at": "2026-11-30T16:29:30+00:00",
       "status": "not_review"
@@ -18957,6 +19093,10 @@
       "at": "2026-12-21T07:29:12+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2249191-avengers-doomsday-binary-captain-marvel-monica-rambeau-cut-reactions": {
+      "at": "2026-12-21T14:21:12+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2249221-avengers-doomsday-bts-mess-report-reasons-for-issues": {
       "at": "2026-12-21T12:29:27+00:00",
       "status": "not_review"
@@ -19251,6 +19391,10 @@
       "at": "2026-12-16T21:29:13+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "avengers doomsday|2026|https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-artist-defends-vfx-work-after-being-given-little-time-to-deliver/": {
+      "at": "2026-12-21T14:21:03+00:00",
+      "status": "not_review"
     },
     "avengers doomsday|2026|https://www.gamesradar.com/entertainment/marvel-movies/avengers-doomsday-box-office-opening-weekend/": {
       "at": "2026-12-21T11:29:04+00:00",
@@ -20045,6 +20189,10 @@
       "at": "2026-12-15T23:14:39+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "avengers doomsday|2026|https://www.otroscines.com/post/avengers-doomsday-supero-el-millon-de-espectadores-en-5-dias-y-se-quedo-con-el-91-del-publico-en-los-cines-argentinos": {
+      "at": "2026-12-21T14:20:46+00:00",
+      "status": "not_review"
     },
     "avengers doomsday|2026|https://www.otroscines.com/post/critica-de-avengers-doomsday-pelicula-de-anthony-y-joe-russo": {
       "at": "2026-12-15T23:28:59+00:00",
@@ -20926,6 +21074,10 @@
     },
     "dune part three|2026|https://deadline.com/2026/12/indie-films-opening-the-debut-ink-george-michael-faith-tour-1237248525/": {
       "at": "2026-12-11T21:28:38+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://deadline.com/2026/12/javier-bardem-interview-dune-next-bond-villain-politics-1237255521/": {
+      "at": "2026-12-21T14:20:51+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://deadline.com/2026/12/michael-b-jordan-thomas-crown-affair-1237253348/": {
@@ -22791,6 +22943,10 @@
       "at": "2026-12-21T06:29:30+00:00",
       "status": "not_review"
     },
+    "dune part three|2026|https://www.comingsoon.net/movies/news/2249191-avengers-doomsday-binary-captain-marvel-monica-rambeau-cut-reactions": {
+      "at": "2026-12-21T14:21:13+00:00",
+      "status": "not_review"
+    },
     "dune part three|2026|https://www.comingsoon.net/movies/reviews/2241284-dune-part-three-review-timothee-chalamet-robert-pattinson-shine-in-sci-fi-movie": {
       "at": "2026-12-09T22:05:22+00:00",
       "status": "review",
@@ -23135,6 +23291,10 @@
     },
     "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/news/denis-villeneuve-nathan-fielder-bond-villain-b3104826.html": {
       "at": "2026-12-18T01:29:08+00:00",
+      "status": "not_review"
+    },
+    "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/news/dune-3-movie-doomsday-denis-villenueve-b3106263.html": {
+      "at": "2026-12-21T14:21:05+00:00",
       "status": "not_review"
     },
     "dune part three|2026|https://www.independent.co.uk/arts-entertainment/films/news/jason-momoa-son-dune-3-b3103325.html": {
@@ -28117,6 +28277,115 @@
     "i play rocky||https://www.winnipegfreepress.com/sports/basketball/2026/11/21/we-watch-rocky-lebron-james-organizes-76ers-movie-night-with-screening-of-i-play-rocky": {
       "at": "2026-11-21T23:29:02+00:00",
       "status": "not_review"
+    },
+    "mr irrelevant|2026|https://beyondthecineramadome.com/movie-reviews/mr-irrelevant-film-review": {
+      "at": "2026-12-21T14:20:48+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
+      "at": "2026-12-21T14:20:59+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://collider.com/mr-irrelevant-movie-review-david-corenswet/": {
+      "at": "2026-12-21T14:21:07+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://collider.com/tag/movie/mr-irrelevant-the-john-tuggle-story/": {
+      "at": "2026-12-21T14:21:09+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://deadline.com/2026/12/mr-irrelevant-review-david-corenswet-sports-movie-1237255397/": {
+      "at": "2026-12-21T14:20:53+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://deadline.com/print-article/1237255397?KeepThis=1&TB_iframe=1&height=500&width=750": {
+      "at": "2026-12-21T14:20:54+00:00",
+      "status": "duplicate"
+    },
+    "mr irrelevant|2026|https://everymoviehasalesson.com/blog/2026/12/movie-review-mr-irrelevant": {
+      "at": "2026-12-21T14:20:42+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://everymoviehasalesson.com/blog/tag/Mr.+Irrelevant": {
+      "at": "2026-12-21T14:20:44+00:00",
+      "status": "duplicate"
+    },
+    "mr irrelevant|2026|https://metacritichelp.zendesk.com/hc/en-us": {
+      "at": "2026-12-21T14:21:26+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://movieweb.com/mr-irrelevant-review/": {
+      "at": "2026-12-21T14:21:19+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://movieweb.com/tag/movie/mr-irrelevant-the-john-tuggle-story/": {
+      "at": "2026-12-21T14:21:21+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiYkFVX3lxTE1YWHg0V2lqYTVuODl4cUk4QnpnQ1pmczRFNzdmZ0pNYTBUTXZVTm1QcVh2TlpjbFdseUJhMjR1dmNTZEEyNUVVRDNmNUlLYllKeWF2Y3BmSG03TjFaT2hPeGxR0gFnQVVfeXFMTlg4MGZZRzJzRHRrWnA4cmhra1NrVVNaYWJubEMxS2xSZDJJVkNzNWZHdzcyUmhLNUdvcGlDZDhXckRGQnNBckx1bllhMXZ3MmtlQkV4UUNnVWxGQno5dHZGX21UQzlJSQ?oc=5": {
+      "at": "2026-12-21T14:21:22+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMidEFVX3lxTFAxSmhLU1dKQnVwb1RSUVp0Uzd6NndueE5hVGgtMWpYVWpZVzByWXBENkVzcEpHSlVENVhmckVGeHdwR2NfRTRjTTUzLW43NkFuX2pPV3prV1pHd0JGYUctb1lYSHVmUnk1UHV2UF9sb05GbWFf?oc=5": {
+      "at": "2026-12-21T14:21:23+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMigAJBVV95cUxOYzJicDhIeXdBaThvbUdVa09veDlsRGsyenFTZktid3RZLW90NHVLT05FZUhHYnRFYzRuSlZoa1Y5MExPMHhBa0t0aVFXYXM2Z01ZWmRoQXhVTk9XQlFUeWwybXFScnFfQmZpTUNEYW5rTUxwSmtiNjVyQzhkZl9wQXV3Y0Nfc3pZM2lXNUpKTFRtWTc1OTFWTjBoQXZpNzVoTWwxazlLeW5DU3hsbl9HR1d3X3g0Q2NOM3ktQlktV19xYzNzNUYySDlnaTA2Ti1rVkQtdTZBdkxNY29FOXpPZjkxTWlidkwzQ2IxblFnT2l1XzB0WEtIMXpuTEFvWUZ2?oc=5": {
+      "at": "2026-12-21T14:21:18+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiugFBVV95cUxPOURPMFNNZ0JxbmNVNXRZWnAzTVluSkowRUhCZW5DWUJJUlYwN0ZmdlBXdDRwREE1MHZ4d1pYcFQ1T3FNMlQybkFrZnlaSTdLZnFTbk55bWgtVXlESXp0YXlOdHRRS2RxaU5OQXd5U2trWXZ5N2RMa2kzVDlaSEhNSGdzdnpaTzZ4Z2RiN2owQVhKVllsX08za3owN3g3UWFva2FqUk56WDBwdEFvd1pZaTlDVFgzOTI0cEE?oc=5": {
+      "at": "2026-12-21T14:21:25+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://screenrant.com/mr-irrelevant-biopic-david-corenswet-isabel-may-jonathan-levin-interview/": {
+      "at": "2026-12-21T14:21:10+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://silverscreenriot.com/mr-irrelevant-review/": {
+      "at": "2026-12-21T14:20:40+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://theholofiles.com/2026/12/21/mr-irrelevant-review/": {
+      "at": "2026-12-21T14:21:15+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://variety.com/2026/film/features/david-corenswet-mr-irrelevant-superman-man-of-tomorrow-dc-drama-1236975787/": {
+      "at": "2026-12-21T14:20:39+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://variety.com/2026/film/reviews/mr-irrelevant-review-david-corenswet-1236980734/": {
+      "at": "2026-12-21T14:20:37+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://www.avclub.com/mr-irrelevant-review-john-tuggle-nfl-david-corenswet-football-biopic": {
+      "at": "2026-12-21T14:20:58+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "mr irrelevant|2026|https://www.hollywoodreporter.com/movies/movie-reviews/mr-irrelevant-review-david-corenswet-1236780252/": {
+      "at": "2026-12-21T14:20:49+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://www.rogerebert.com/reviews/mr-irrelevant-david-corenswet-michael-shannon-movie-review-2026": {
+      "at": "2026-12-21T14:20:35+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "mr irrelevant|2026|https://www.slantmagazine.com/film/mr-irrelevant-review-jonathan-levine/": {
+      "at": "2026-12-21T14:20:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "the cat in the hat|2026|http://moviefreak.com/cat-in-the-hat-2026-movie-review/": {
       "at": "2026-11-06T08:37:17+00:00",
