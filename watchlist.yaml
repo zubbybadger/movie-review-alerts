@@ -5,15 +5,6 @@
 # movies that share a title.
 movies:
   # also_known_as lists other titles a movie goes by (e.g. on Spanish-language sites).
-  - title: "Avengers: Doomsday"
-    year: 2026
-    also_known_as: ["Avengers Doomsday", "Avengers - Doomsday", "Vengadores: Doomsday", "Avengers 5"]
-    review_pages:
-      - https://www.metacritic.com/movie/avengers-doomsday/critic-reviews/
-    review_urls:
-      - https://discussingfilm.net/2026/12/15/avengers-doomsday-review-marvel/
-      - https://techaeris.com/2026/12/17/avengers-doomsday-review/
-      - https://pjmedia.com/scott-pinsker/2026/12/18/your-avengers-doomsday-review-and-yeah-its-a-really-bad-movie-n4960535
   - title: "The Angry Birds Movie 3"
     # no year: release moved from Jan 2027 to Dec 2026
     also_known_as: ["Angry Birds Movie 3", "Angry Birds 3", "Angry Birds 3: La película", "Angry Birds 3: La Pelicula"]
@@ -26,29 +17,6 @@ movies:
     review_pages:
       - https://www.rottentomatoes.com/m/mr_irrelevant_2026/reviews
       - https://www.metacritic.com/movie/mr-irrelevant/critic-reviews/
-  - title: "Dune: Part Three"
-    year: 2026
-    also_known_as: ["Dune Part Three", "Dune: Part 3", "Dune Part 3", "Dune 3", "Dune: Parte Tres", "Duna: Parte Tres"]
-    review_pages:
-      - https://www.metacritic.com/movie/dune-part-three/critic-reviews/
-    review_urls:
-      - https://www.yahoo.com/entertainment/movies/articles/dune-part-three-review-timoth-220004012.html
-      - https://artsandvoices.com/articles/dune-part-three-review-villeneuve-s-trilogy-fumbles-its-finale
-      - https://www.ksl.com/article/51650911/review-dune-part-three-full-of-depth-and-suspense
-      - https://thenightly.com.au/culture/film/dune-part-three-c-23276219
-      - https://au.variety.com/2026/film/reviews/dune-part-three-review-43498/
-      - https://411mania.com/movies/dune-part-three-review/
-      - https://digitaltrends.com/movies/dune-part-three-review-exclusive
-      - https://manofmany.com/entertainment/movies-tv/dune-part-three-review
-      - https://winteriscoming.net/review-dune-part-three-astonishing-frustrating-equal-measure
-      - https://www.thebulwark.com/p/dune-part-three-review
-      - https://fandomwire.com/dune-part-three-review/
-      - https://thedirect.com/reviews-ratings/dune-part-three-review-denis-villeneuve-caps-an-all-time-great-trilogy-with-a-satisfying-yet
-      - https://scmp.com/lifestyle/entertainment/article/3377367/dune-part-three-movie-review-denis-villeneuves-trilogy-closer-striking-yet-downbeat
-      - https://ratingsgamemusic.com/2026/12/09/dune-part-three-is-masterful-until-it-isnt-movie-review/
-      - https://thephrasemaker.com/2026/12/09/dune-part-three-movie-review/
-      - https://gizmodo.com/dune-part-three-is-a-muted-end-to-an-iconic-series-2000847523
-      - https://www.sfchronicle.com/entertainment/movies-tv/article/dune-part-three-review-22567564.php
   - title: "Artificial"
     year: 2026
     # review_pages: pages listing this movie's reviews; every outside link on them is checked.
