@@ -5,6 +5,17 @@
 # movies that share a title.
 movies:
   # also_known_as lists other titles a movie goes by (e.g. on Spanish-language sites).
+  - title: "Jumanji: Open World"
+    year: 2026
+    also_known_as: ["Jumanji Open World", "Jumanji 3", "Jumanji: Mundo Abierto", "Jumanji: Mundo Aberto"]
+    review_pages:
+      - https://www.rottentomatoes.com/m/jumanji_open_world/reviews
+      - https://www.metacritic.com/movie/jumanji-open-world/critic-reviews/
+  - title: "Werwulf"
+    year: 2026
+    review_pages:
+      - https://www.rottentomatoes.com/m/werwulf/reviews
+      - https://www.metacritic.com/movie/werwulf/critic-reviews/
   - title: "The Angry Birds Movie 3"
     # no year: release moved from Jan 2027 to Dec 2026
     also_known_as: ["Angry Birds Movie 3", "Angry Birds 3", "Angry Birds 3: La película", "Angry Birds 3: La Pelicula"]
