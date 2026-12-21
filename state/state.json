@@ -8498,6 +8498,28 @@
         "summary": "Headline praises David Corenswet's lead performance as John Tuggle, suggesting a positive take; full text unavailable.",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxSmhLU1dKQnVwb1RSUVp0Uzd6NndueE5hVGgtMWpYVWpZVzByWXBENkVzcEpHSlVENVhmckVGeHdwR2NfRTRjTTUzLW43NkFuX2pPV3prV1pHd0JGYUctb1lYSHVmUnk1UHV2UF9sb05GbWFf?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T14:28:56+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Next Best Picture",
+        "rating": "",
+        "summary": "Corenswet's magnetic lead and strong ensemble make an endearing crowd-pleaser, though a hokey, sentimental second half holds it back.",
+        "url": "https://nextbestpicture.com/mr-irrelevant/",
+        "verdict": "fresh"
+      }
+    ],
+    "the angry birds movie 3|": [
+      {
+        "at": "2026-12-21T14:28:47+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Rolling Stone (en Espa\u00f1ol)",
+        "rating": "",
+        "summary": "Weakest of the trilogy and overly frenetic, but still entertaining for families, with likable characters and sharp observations about parenting.",
+        "url": "https://es.rollingstone.com/critica-the-angry-birds-movie-3/",
+        "verdict": "fresh"
       }
     ],
     "the cat in the hat|2026": [
@@ -19097,6 +19119,10 @@
       "at": "2026-12-21T14:21:12+00:00",
       "status": "not_review"
     },
+    "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2249199-kevin-feige-avengers-doomsday-real-heroes-of-box-office": {
+      "at": "2026-12-21T14:28:59+00:00",
+      "status": "not_review"
+    },
     "avengers doomsday|2026|https://www.comingsoon.net/movies/news/2249221-avengers-doomsday-bts-mess-report-reasons-for-issues": {
       "at": "2026-12-21T12:29:27+00:00",
       "status": "not_review"
@@ -28344,6 +28370,11 @@
       "at": "2026-12-21T14:21:25+00:00",
       "status": "not_review"
     },
+    "mr irrelevant|2026|https://nextbestpicture.com/mr-irrelevant/": {
+      "at": "2026-12-21T14:28:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "mr irrelevant|2026|https://screenrant.com/mr-irrelevant-biopic-david-corenswet-isabel-may-jonathan-levin-interview/": {
       "at": "2026-12-21T14:21:10+00:00",
       "status": "not_review"
@@ -28382,10 +28413,39 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "mr irrelevant|2026|https://www.slantmagazine.com/film/mr-irrelevant-review-david-corenswet/": {
+      "at": "2026-12-21T14:28:52+00:00",
+      "status": "duplicate"
+    },
     "mr irrelevant|2026|https://www.slantmagazine.com/film/mr-irrelevant-review-jonathan-levine/": {
       "at": "2026-12-21T14:20:56+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "the angry birds movie 3||https://attractionsmagazine.com/angry-birds-movie-3-popcorn-buckets/": {
+      "at": "2026-12-21T14:29:00+00:00",
+      "status": "not_review"
+    },
+    "the angry birds movie 3||https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
+      "at": "2026-12-21T14:28:53+00:00",
+      "status": "not_review"
+    },
+    "the angry birds movie 3||https://es.rollingstone.com/critica-the-angry-birds-movie-3/": {
+      "at": "2026-12-21T14:28:47+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "the angry birds movie 3||https://metacritichelp.zendesk.com/hc/en-us": {
+      "at": "2026-12-21T14:29:05+00:00",
+      "status": "not_review"
+    },
+    "the angry birds movie 3||https://thefutureoftheforce.com/2026/12/16/olly-and-fuzzy-save-christmas-with-the-new-animated-short-ahead-of-the-opening-of-the-angry-birds-movie-3/": {
+      "at": "2026-12-21T14:29:02+00:00",
+      "status": "not_review"
+    },
+    "the angry birds movie 3||https://www.bollywoodhungama.com/movie/the-angry-birds-movie-3-english/": {
+      "at": "2026-12-21T14:29:03+00:00",
+      "status": "not_review"
     },
     "the cat in the hat|2026|http://moviefreak.com/cat-in-the-hat-2026-movie-review/": {
       "at": "2026-11-06T08:37:17+00:00",
