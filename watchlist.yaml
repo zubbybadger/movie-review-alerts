@@ -14,6 +14,12 @@ movies:
       - https://discussingfilm.net/2026/12/15/avengers-doomsday-review-marvel/
       - https://techaeris.com/2026/12/17/avengers-doomsday-review/
       - https://pjmedia.com/scott-pinsker/2026/12/18/your-avengers-doomsday-review-and-yeah-its-a-really-bad-movie-n4960535
+  - title: "The Angry Birds Movie 3"
+    # no year: release moved from Jan 2027 to Dec 2026
+    also_known_as: ["Angry Birds Movie 3", "Angry Birds 3", "Angry Birds 3: La película", "Angry Birds 3: La Pelicula"]
+    review_pages:
+      - https://www.rottentomatoes.com/m/the_angry_birds_movie_3/reviews
+      - https://www.metacritic.com/movie/the-angry-birds-movie-3/critic-reviews/
   - title: "Mr. Irrelevant"
     year: 2026
     also_known_as: ["Mr Irrelevant", "Mr. Irrelevant: The John Tuggle Story", "Mr Irrelevant The John Tuggle Story"]
