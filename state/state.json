@@ -630,6 +630,16 @@
         "summary": "The headline praises the film as a timely and terrifying cautionary tale; the full text was unavailable.",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRkpJZ1ZHclhBTHdOX3BDU1BWbGt2bkpXMEEwenlzcDgtVGJOcFc1RXlZUzVsS05tT0t3NmkxeFY3ZUlNOHhtWkI4cDFYUENMYk15ZUpiUWhEamNNMWxLRFU3SmRBSVpwbmxnTUN0cC1kTGNKX29vRGJ3MUEtUEdZUnc2U2F3RzdHZFFnUlpuNkVDMkpjLXFyNjFwLWhLN2NTdmtOMTlWcw?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T17:04:14+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "ScreenCrush",
+        "rating": "8/10",
+        "summary": "Witty script, breakneck pacing, and Garfield's chilling Altman make this OpenAI biopic a gripping, darkly fun tech thriller.",
+        "url": "https://screencrush.com/artificial-2026-movie-review/",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -8518,6 +8528,16 @@
         "summary": "Corenswet's magnetic lead and strong ensemble make an endearing crowd-pleaser, though a hokey, sentimental second half holds it back.",
         "url": "https://nextbestpicture.com/mr-irrelevant/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T17:04:18+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "High On Films",
+        "rating": "",
+        "summary": "Predictable and clich\u00e9-bound, but Corenswet's charismatic lead, charming romance, and sincere, well-paced direction make it a worthy, heartfelt sports drama.",
+        "url": "https://www.highonfilms.com/mr-irrelevant-2026-movie-review/",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -8539,6 +8559,66 @@
         "rating": "",
         "summary": "Lacks an antagonist and story, sidelines the funniest characters, and delivers cringe, unfunny humor compared to the first two films.",
         "url": "https://boundingintocomics.com/movies/movie-reviews/the-angry-birds-movie-3",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-21T17:04:01+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Variety",
+        "rating": "",
+        "summary": "Defanged sitcom-style family setup lacks the earlier films' manic wit, with boilerplate storytelling, few big laughs, and weaker animation.",
+        "url": "https://variety.com/2026/film/news/the-angry-birds-movie-3-review-1236981186/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-21T17:04:07+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The Hollywood Reporter",
+        "rating": "",
+        "summary": "Pun-heavy and visually unremarkable, but its underlying sweetness and terrific voice cast make it hard to resist for families and fans.",
+        "url": "https://www.hollywoodreporter.com/movies/movie-reviews/the-angry-birds-movie-3-review-jason-sudeikis-josh-gad-1236778671/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T17:04:08+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Deadline",
+        "rating": "",
+        "summary": "A well-written, enthusiastically voiced, warm and cozy family animation with surprising world-building, despite labored puns and less refined visuals.",
+        "url": "https://deadline.com/2026/12/the-angry-birds-movie-3-review-1237255688/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T17:04:16+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Next Best Picture",
+        "rating": "",
+        "summary": "A tired, regressive inept-dad premise and a disjointed, underdeveloped disaster plot sink the film despite Josh Gad's funny Chuck.",
+        "url": "https://nextbestpicture.com/the-angry-birds-movie-3/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-21T17:04:20+00:00",
+        "confidence": "high",
+        "critic": "Carl",
+        "outlet": "The Future of the Force",
+        "rating": "",
+        "summary": "A delightfully funny, touching family film with strong voice work, standout new characters, and heartfelt themes of fatherhood.",
+        "url": "https://thefutureoftheforce.com/2026/12/21/review-the-angry-birds-movie-3-2026/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T17:04:22+00:00",
+        "confidence": "medium",
+        "critic": "Eric Goldman",
+        "outlet": "IGN",
+        "rating": "5/10",
+        "summary": "Its barrage of silly gags occasionally earns chuckles but ultimately feels exhausting and overstays its welcome.",
+        "url": "https://www.ign.com/articles/the-angry-birds-movie-3-review",
         "verdict": "rotten"
       }
     ],
@@ -13721,6 +13801,15 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://screenanarchy.com/2026/12/opening-this-week-werwulf-horror-artificial-intelligence-coward-tenderness.html": {
+      "at": "2026-12-21T17:04:05+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://screencrush.com/artificial-2026-movie-review/": {
+      "at": "2026-12-21T17:04:14+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://screenrant.com/artificial-2026-horror-humor-yura-borisov-ike-barinholtz-cooper-hoffman-interview/": {
       "at": "2026-12-18T20:28:55+00:00",
       "status": "not_review"
@@ -14030,6 +14119,10 @@
     },
     "artificial|2026|https://www.bostonglobe.com/2026/12/20/opinion/letters-artificial-intelligence-fluency-gap/": {
       "at": "2026-12-20T08:00:22+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.bostonglobe.com/2026/12/21/business/ai-jargon-glossary-openai-anthropic/": {
+      "at": "2026-12-21T17:04:12+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.cbr.com/10-anime-with-overpowered-tech-that-makes-superpowers-obsolete/": {
@@ -28492,6 +28585,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "mr irrelevant|2026|https://www.highonfilms.com/mr-irrelevant-2026-movie-review/": {
+      "at": "2026-12-21T17:04:18+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "mr irrelevant|2026|https://www.hollywoodreporter.com/movies/movie-reviews/mr-irrelevant-review-david-corenswet-1236780252/": {
       "at": "2026-12-21T14:20:49+00:00",
       "status": "review",
@@ -28524,6 +28622,15 @@
       "at": "2026-12-21T14:28:53+00:00",
       "status": "not_review"
     },
+    "the angry birds movie 3||https://deadline.com/2026/12/the-angry-birds-movie-3-review-1237255688/": {
+      "at": "2026-12-21T17:04:08+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "the angry birds movie 3||https://deadline.com/print-article/1237255688?KeepThis=1&TB_iframe=1&height=500&width=750": {
+      "at": "2026-12-21T17:04:10+00:00",
+      "status": "duplicate"
+    },
     "the angry birds movie 3||https://es.rollingstone.com/critica-the-angry-birds-movie-3/": {
       "at": "2026-12-21T14:28:47+00:00",
       "status": "review",
@@ -28533,13 +28640,42 @@
       "at": "2026-12-21T14:29:05+00:00",
       "status": "not_review"
     },
+    "the angry birds movie 3||https://nextbestpicture.com/the-angry-birds-movie-3/": {
+      "at": "2026-12-21T17:04:16+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "the angry birds movie 3||https://thefutureoftheforce.com/2026/12/16/olly-and-fuzzy-save-christmas-with-the-new-animated-short-ahead-of-the-opening-of-the-angry-birds-movie-3/": {
       "at": "2026-12-21T14:29:02+00:00",
       "status": "not_review"
     },
+    "the angry birds movie 3||https://thefutureoftheforce.com/2026/12/21/review-the-angry-birds-movie-3-2026/": {
+      "at": "2026-12-21T17:04:20+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "the angry birds movie 3||https://variety.com/2026/film/news/the-angry-birds-movie-3-review-1236981186/": {
+      "at": "2026-12-21T17:04:01+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "the angry birds movie 3||https://variety.com/2026/film/reviews/the-angry-birds-movie-3-review-1236981186/": {
+      "at": "2026-12-21T17:04:03+00:00",
+      "status": "duplicate"
+    },
     "the angry birds movie 3||https://www.bollywoodhungama.com/movie/the-angry-birds-movie-3-english/": {
       "at": "2026-12-21T14:29:03+00:00",
       "status": "not_review"
+    },
+    "the angry birds movie 3||https://www.hollywoodreporter.com/movies/movie-reviews/the-angry-birds-movie-3-review-jason-sudeikis-josh-gad-1236778671/": {
+      "at": "2026-12-21T17:04:07+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "the angry birds movie 3||https://www.ign.com/articles/the-angry-birds-movie-3-review": {
+      "at": "2026-12-21T17:04:22+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "the cat in the hat|2026|http://moviefreak.com/cat-in-the-hat-2026-movie-review/": {
       "at": "2026-11-06T08:37:17+00:00",
