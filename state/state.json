@@ -8638,6 +8638,26 @@
         "summary": "The page content could not be loaded, so the critic's opinion is unknown; the verdict is a low-confidence guess.",
         "url": "https://www.joblo.com/mr-irrelevant-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T22:29:26+00:00",
+        "confidence": "medium",
+        "critic": "Marshall Shaffer",
+        "outlet": "The Playlist",
+        "rating": "B-",
+        "summary": "Corenswet's charm and his chemistry with Isabel May make it affecting, though the cancer-drama turn is predictable and short on surprises.",
+        "url": "https://theplaylist.net/mr-irrelevant-review-david-corenswet-20261221/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T22:29:56+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "FilmSpeak",
+        "rating": "",
+        "summary": "The headline calls the film a winning, heartfelt crowd-pleaser; only the listing text was available.",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2pTbHRpZ2RIZzQ2M0J1ckRjZmxGaUxxaHR1eUQ4ZGtWTGhuRTFDdGdIbVNCZUFxcGxMT1hzaENXdzNKa1J1dWtPbnVXOGJkbHlzZ0xjUVpELW1xZ2Q4c0wxU0xlTVhMdkdhQUItdmNmZUkzSGJYTVhKN1lYdU83LVJmQ3c1WmxybDFGUlozcC01WDhDNjJMNUxLZkF2dDdyNHNJ?oc=5",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -8789,6 +8809,16 @@
         "rating": "",
         "summary": "Calls it the nadir of animated cinema: a lazy, predictable Mr. Mom retread full of dated brainrot jokes, despite good voice work.",
         "url": "https://loudandclearreviews.com/angry-birds-movie-3/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-21T22:29:24+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Globe and Mail",
+        "rating": "",
+        "summary": "An unambitious diversion with a few adult gags that left even the critic's kids passive; a flightless dodo fit for extinction.",
+        "url": "https://www.theglobeandmail.com/culture/film-and-tv/film/article-the-angry-birds-movie-3-review-jason-sudeikis/",
         "verdict": "rotten"
       }
     ],
@@ -11984,6 +12014,28 @@
         "verdict": "rotten"
       }
     ],
+    "werwulf|2026": [
+      {
+        "at": "2026-12-21T22:29:15+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Rolling Stone en Espa\u00f1ol",
+        "rating": "",
+        "summary": "Calls it a masterpiece and the definitive werewolf film, praising Taylor-Johnson's physical performance, Blaschke's cinematography and its primal folktale dread.",
+        "url": "https://es.rollingstone.com/critica-el-hombre-lobo-werwulf/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-21T22:29:20+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Chicago Reader",
+        "rating": "",
+        "summary": "Eggers's atmosphere is effective, but the film borders on self-parody: plotless, emotionally void, and easier to admire than enjoy.",
+        "url": "https://chicagoreader.com/film-tv/movie-review/review-werwulf/",
+        "verdict": "rotten"
+      }
+    ],
     "wicker|": [
       {
         "at": "2026-10-24T13:55:38+00:00",
@@ -13647,6 +13699,10 @@
       "at": "2026-12-18T20:28:52+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://hipertextual.com/inteligencia-artificial/claude-duplica-limites-uso-navidad-2026/": {
+      "at": "2026-12-21T22:29:07+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://hipertextual.com/inteligencia-artificial/estudio-chatbots-ia-problema-seguridad/": {
       "at": "2026-12-18T22:29:05+00:00",
       "status": "not_review"
@@ -14105,6 +14161,10 @@
     },
     "artificial|2026|https://theplaylist.net/artificial-teaser-yura-borisov-ilya-sutskever-luca-guadagnino-20261130/": {
       "at": "2026-11-30T17:29:31+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://theplaylist.net/david-fincher-ai-filmmaking-social-network-alien-3-20261221/": {
+      "at": "2026-12-21T22:29:27+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://theplaylist.net/david-fincher-alberto-mielgo-robert-towne-chinatown-prequel-20261212/": {
@@ -28703,6 +28763,54 @@
       "at": "2026-11-21T23:29:02+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMcjc4OXNEUUdSVmZDMnNtVXJUdXVyWG5WYnhYeUxjOGw2OThUQk5QM2pVd2lxa3hYamlBWWRfM1VIcy15MlBQOWFsb0p5UjBuU3N4eV9GcERmMjBBVmFJWC1SYUFXd9IBa0FVX3lxTE1Xak84MG5PaU80ZDU3QjBkRDhKQUxoQTJHeEszMmJPQzlyV1pUVWRiWUZvUURremFzMW9YbGlqckZhVmxkZGFQMV9BNERkWGltbS1ONFVlTXV1RjJYNnI1ZXNldzdWc05venpN?oc=5": {
+      "at": "2026-12-21T22:29:45+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BZGR6emhIaFBmaEY5LWQ1V0VSVUZjeUttQVdURWhKODRSS1lvTjhRUGFpOU9PQUxyUjA1amQ4Rm04cEV3TmdrdmJXMnZzM2dnYXZQMkhlT0lUS3J5ZkU5TGxSZXJuYkh60gFuQVVfeXFMTW1qc01LUV9UdWdNdFlKZ3BPR1NkWTdvRUl6Y1l0R1pfWW9TcFYyNGllankxTEtqQ1IwNTB3cDB1MDU2bkNzbEFENEFFcENfY0szSEF1bWRQQmszQVBpYmMxOV80VXkzS1NOeVRnRkE?oc=5": {
+      "at": "2026-12-21T22:29:47+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMidkFVX3lxTE9CMHZZWGNuQ0lmT2hfUDByQi15SENvQXBXWFpEejlMTlA5RU4zZ0RIeXVnNWE3OGFDWFRQZXdFQWxBS05ZalNDYm1STmkwbVdRdHJBcFhnM2c1ZDk2UVV5alVvRnU3WkdCTXVkdG02RjctNkllQnc?oc=5": {
+      "at": "2026-12-21T22:29:59+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMilwFBVV95cUxObUF5OG1MaU42NDFfdmNXWFpmTENIT1A5ZEE3a2pDQW9IM2VBQ3Vfck1ibVIweGh1c2dqRFZZWi02ck43bTV3ekRiQUdCSGhPZEt5OXhRTjlYaVZJbVJyMmlYV01ZdzZPSGd0VU1xNmc5QTRsc01jU1ptX25WY19HTDlCenh0cmpObUFLUjB6anNvNXBNVEVB?oc=5": {
+      "at": "2026-12-21T22:29:43+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMimwFBVV95cUxNTk12RE0waUxYQkRtakU4T2oxcUE3MFVwVS1Wd3FWZ1d6QmZidXA2U2hBUFV5dVVCemFZVFk4LXMtQU5rV2tjekliai1tUHdzUFNldWNZanY3OG1BbHpxOUlxN0s2VERnTzRiT0pGc0ZrSk5LOXJyUURnWTJXZ2RLNGo3Nzg4Yjl4RVpac2VpQ2cxeXA5dWJ4Y0JaVQ?oc=5": {
+      "at": "2026-12-21T22:29:49+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnZaOTNRS2lZSW1wc0lmRFIyS0w2ek1EM2lQSmJ0ZHVmdW95b0ltT0ZIT2JDQklwbDRJbTlDbmpzSkJYTnFYSnFrOVhEY1RHYmFZbHloU0JGVHpFTW1rTU1iaXpmMHFZNjJsR19kYjhXVFlPMDl1eFY0bWg1Ymh3QUxocmRMMWVDMmlFMm95WnJLdGpHSkdhZTRtNEMxQnRvXzBDZzNmV0dvLUpESldBWFc2SThIUnNI?oc=5": {
+      "at": "2026-12-21T22:30:04+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdWd4TDZWSm9PVDZVdFVKRmRxTlhENTYtaVJhcllWZzlRRWhEeHBqRF9Nb0hfQ2h2S0FpMmh5Zm9NbGFKQnFiYjRKemduUTJZSXdIdlpCN3A1bzQ0MU5mTm56aDFPd0VGT3NEVkxiY2ZDa3ZKYmJDb19na19CSkFmQzc1WGE0ZlVPYW5BaEZNcDh6SERDQUlYRmdIcFZGSUt4S01PU0l2T3BrQ3dvZ3Nwb2ZYSjNCSlZ4c2pv?oc=5": {
+      "at": "2026-12-21T22:30:02+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMivwFBVV95cUxOTnpXbENPTUNsb09sTGRpaFEwWldkdTJLUTVvRGg5MzF6RTRPMVR0bTROUG1FX3BHOGVYUFJ2cjExWTJDVUJlZVhjc0MzTUQyRzBLdDJiR2RxTTZGWTBjN1l6MUw2dXpaU2FCUGtXcmFnQnpRY3VGUjljdVVuRjdodTcycGF6WGhOTGZVOEFqN2kteXFSUUFIU0lTUnJkLWxlWW9HaWVGMkZJcVdXQUhYTUVndks1eE9iNUNEWERIRQ?oc=5": {
+      "at": "2026-12-21T22:29:52+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMivwFBVV95cUxPZ0VXMGw5UFVETTZYNXNVd2JOcVNOd3FZdHNfeXdvRDF2SGh3VDVIdl9WNHNlWk1nYkhRSmt5V1ZRNmw2RHdIX1E1RGgyd1FGTGRjamgzRnRNYUNYLUFCUDhFR0o3X3FEek9xRmlxbHRpc0s2M1o0WWtNWjcwa0RiY0phRzg1ZEczdkJlQ1FaNmNDSGpCSDNIZW5uV0pINWRRb1pOLVA3NHh1cUs1c1ExLXh2WnNHVzRuR1VkWFJZdw?oc=5": {
+      "at": "2026-12-21T22:29:53+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://www.avclub.com/jumanji-open-world-end-franchise-kevin-hart-dwayne-johnson?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-open-world-end-franchise-kevin-hart-dwayne-johnson": {
+      "at": "2026-12-21T22:29:19+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://www.bollywoodhungama.com/movie/jumanji-open-world-english/": {
+      "at": "2026-12-21T22:29:42+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://www.sensacine.com/peliculas/pelicula-274111/": {
+      "at": "2026-12-21T22:29:08+00:00",
+      "status": "not_review"
+    },
     "mr irrelevant|2026|https://beyondthecineramadome.com/movie-reviews/mr-irrelevant-film-review": {
       "at": "2026-12-21T14:20:48+00:00",
       "status": "review",
@@ -28761,6 +28869,10 @@
       "at": "2026-12-21T14:21:21+00:00",
       "status": "not_review"
     },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kdnBHMmEyYlVPekJtR0xMWldZcjRfTFdUZkl4NEpnWEc2ZlgwWE9wVjVPbVI4SDBpVXUzTUZYM1JXSjlLb0R5ZW1NVzd6LXRLVmxzQTln0gFbQVVfeXFMUGZrTXBiOXZnb29tZEFkZ3ptRjZBcTBpekZ0YkNqbWFsOG1EZl93dEVtbEFUeDlBeTVfMUFKcnd0X0hHd3RsNF94NC16NTBIV0Y3elB0VllHbDNRRQ?oc=5": {
+      "at": "2026-12-21T22:29:48+00:00",
+      "status": "duplicate"
+    },
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pS1NIMUZaZEFmdmVSRk56eUVqOU16UGN3Ui1EcUUtU3MydTZXS2lPN013Y3BlbXBVaEJRR2xoX08wM1cxdTdNUEF3aTZpZzA5ZTduTnlmeXc0cEtZN3hSZDZNQQ?oc=5": {
       "at": "2026-12-21T21:29:14+00:00",
       "status": "review",
@@ -28788,6 +28900,11 @@
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMigAJBVV95cUxOYzJicDhIeXdBaThvbUdVa09veDlsRGsyenFTZktid3RZLW90NHVLT05FZUhHYnRFYzRuSlZoa1Y5MExPMHhBa0t0aVFXYXM2Z01ZWmRoQXhVTk9XQlFUeWwybXFScnFfQmZpTUNEYW5rTUxwSmtiNjVyQzhkZl9wQXV3Y0Nfc3pZM2lXNUpKTFRtWTc1OTFWTjBoQXZpNzVoTWwxazlLeW5DU3hsbl9HR1d3X3g0Q2NOM3ktQlktV19xYzNzNUYySDlnaTA2Ti1rVkQtdTZBdkxNY29FOXpPZjkxTWlidkwzQ2IxblFnT2l1XzB0WEtIMXpuTEFvWUZ2?oc=5": {
       "at": "2026-12-21T14:21:18+00:00",
       "status": "not_review"
+    },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2pTbHRpZ2RIZzQ2M0J1ckRjZmxGaUxxaHR1eUQ4ZGtWTGhuRTFDdGdIbVNCZUFxcGxMT1hzaENXdzNKa1J1dWtPbnVXOGJkbHlzZ0xjUVpELW1xZ2Q4c0wxU0xlTVhMdkdhQUItdmNmZUkzSGJYTVhKN1lYdU83LVJmQ3c1WmxybDFGUlozcC01WDhDNjJMNUxLZkF2dDdyNHNJ?oc=5": {
+      "at": "2026-12-21T22:29:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMipgFBVV95cUxOZlJNTmx2ZEU1a0ViZFV3V01uWG80emhUSXlWV0g0ajlJZkVKQnhzUFFmSVBWUzhCX2t5RnE0SVdyRC10Q1Z0NGxQRUJiem0xN096cU1XbU9EZEt0SG1xaWZYMDQxM1o1NXdJbVpxNUdPSDc2MFptZGltVkZEUFJWS3ZWWGdoUUxPb3l1LTljTklVMm44M1BZR2c5ZHNVeF9ZdXNxU1hR?oc=5": {
       "at": "2026-12-21T17:17:20+00:00",
@@ -28822,6 +28939,11 @@
     },
     "mr irrelevant|2026|https://theholofiles.com/2026/12/21/mr-irrelevant-review/": {
       "at": "2026-12-21T14:21:15+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://theplaylist.net/mr-irrelevant-review-david-corenswet-20261221/": {
+      "at": "2026-12-21T22:29:26+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -28967,6 +29089,10 @@
       "at": "2026-12-21T14:29:03+00:00",
       "status": "not_review"
     },
+    "the angry birds movie 3||https://www.comingsoon.net/movies/news/2249643-angry-birds-movie-3-brainrot-cinema-critics-reviews": {
+      "at": "2026-12-21T22:29:37+00:00",
+      "status": "not_review"
+    },
     "the angry birds movie 3||https://www.hollywoodreporter.com/movies/movie-reviews/the-angry-birds-movie-3-review-jason-sudeikis-josh-gad-1236778671/": {
       "at": "2026-12-21T17:04:07+00:00",
       "status": "review",
@@ -28979,6 +29105,11 @@
     },
     "the angry birds movie 3||https://www.irishtimes.com/culture/film/review/2026/12/21/the-angry-birds-movie-3-review-nothing-unpleasant-and-nothing-to-stay-in-the-brain-once-the-credits-roll/": {
       "at": "2026-12-21T17:17:21+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "the angry birds movie 3||https://www.theglobeandmail.com/culture/film-and-tv/film/article-the-angry-birds-movie-3-review-jason-sudeikis/": {
+      "at": "2026-12-21T22:29:24+00:00",
       "status": "review",
       "verdict": "rotten"
     },
@@ -32630,6 +32761,92 @@
       "at": "2026-12-03T20:29:01+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "werwulf|2026|https://attractionsmagazine.com/werwulf-popcorn-bucket-2026/": {
+      "at": "2026-12-21T22:29:39+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
+      "at": "2026-12-21T22:29:22+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://chicagoreader.com/film-tv/movie-review/review-werwulf/": {
+      "at": "2026-12-21T22:29:20+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "werwulf|2026|https://es.rollingstone.com/critica-el-hombre-lobo-werwulf/": {
+      "at": "2026-12-21T22:29:15+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiakFVX3lxTE16SUQtUTgwMDVKX1M1d24xeEFla1Z4Y1FYRHIwU0llSmZNN0VrTEEzZlBpeTVIRXNqcGlaNzAxNE9VWThPZm9nejRRYzhNWjJ4OU13ZmIycjZuYkEwOXcyVzNtcXZSQmN1UUE?oc=5": {
+      "at": "2026-12-21T22:29:44+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiakFVX3lxTFBOSVF4VUhhNzQ5UE5zcUwzQnpWbmM5UU81SVRRMk1KOFlxZk9Ic2pudkRmbjNOZXdwN3ZObmFYczRpMks4Y29sVDdRNzNaUHhtYWVOcFJIVTZCSmV2Wm9CdEZpS3JPX0FBbmc?oc=5": {
+      "at": "2026-12-21T22:30:01+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiggJBVV95cUxNeXVjdFZodlZqRFhnRXlWYS1tNFExRFQ0bWRvNm0zeHJQSUNtSFBiTjJiMHZpc1BkMDVwQ2ZZZDBfQ0NhZmZSaUZkNWl2UmZRaG9zRHdGcmpFUWx4dXF4aHp3enBTM1NwRFlJR0h5UU1HR0lka2VXLWVhRXhEdU1tV0tsM2JtV1lyZUU4cTVNWm5aTXlxYXpDSTcxX2RMVV9ZY1RPYUcxYldTaHJ5aWZlU2duSVc1bHBFNWZ0R1d1Q0lFd2I5Z3F5U0c2UjdudDVUOW9HZl9ocXJlMi1YODNFRUNfT093d25mVlJUWVk5MVhGQjBsRnZqS05mVEtRTzZQbEE?oc=5": {
+      "at": "2026-12-21T22:29:54+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiigFBVV95cUxORUZFVDZ5WXVKWm1iSEd1V2w0NzJ0emxqeFIzSThWbER0ZWFMNldDWGg4LXJYU3dLeWE0MWxTZlRjWmQ5eHgxUlRPbXJ5cGI3dVo1MU1mVGNXUmJoN1Q5MzZxNDFJX0g1ZlhEaEQtZ3RDOUZQLWRuTjZIYXdia09qNEpWMUMzX051Tnc?oc=5": {
+      "at": "2026-12-21T22:30:05+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiowFBVV95cUxNWDlNb3RreEpHV2NHMElIeC11d3VVWEdSMTFBYWJsd0pTVnhUX2h2MkotcnMyOUdXejRPS1RrTDNMdm9jMU45dWFEdFI0NURsdnZlV2N0c1V6Nkx4S2JfUkdlYUZoUFhFQ3loNFhWcUFLRG9RaDB5RWt6dmJ4UGd5dmxHaXVScUV6Si0wdWlEMm01a0J2RkxzdEliQVB2ek82aG1j?oc=5": {
+      "at": "2026-12-21T22:29:57+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYVRmM0VheENWelBOcXZhUzhnVE4xc2JPa1hTM2J5cS1yVWNwVTVJaHpHRTdubG1CdDhVLVpMd3M4RXEyb21LRWZTM3pjWXk3cS1yeEhfLUhfUXBOTFhOeUN1UEwwZlA2dkd6a2dtWWlTdTBjcXJvV1R2RGNhbWFxTmlwaUhZeW9xUmVWa2V4MXQ5aUFmUXc0ZFFMUkJGRjQ4UFFQYUYtTzJ3S2c?oc=5": {
+      "at": "2026-12-21T22:29:40+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMirwFBVV95cUxOSUpQY29SaGdnSWdwWTRKTVd6NmNCRk5Fcko4QzY0aUpKOHFGdTRZZEVsZ1BhTXhHNGQ0cHI2NG4yWDFCalVTTDNUdlZjdWJSV0gzeUJ1c0xyV3RIWkx3dkdIRGpUaDFRanFkWUZ5VEVxU19OSWJxc2RvYmRBVG9WQTliNjhsbEtMYTd1QUtVMHczOHltUFdaNF9MZFJsRTRMT1ZaVWJfbzFOcVFIUm1r?oc=5": {
+      "at": "2026-12-21T22:29:50+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMitAFBVV95cUxPRnA2QTZDUmxTS19HWEtDbnpLQ0daWHRMWm5sOEZSYjNjRUhqdjF4WFlfWk5zZVFsQmdJZEY0MTVEQXp3cDV3Yk9qdlZ0ZUtITkZjYWdiSUk0bUVxamJsOHlyWUtGeDQwY2xkNHdpdmRiUkJPTU9WbEFPQWt4VFVUYnJBdnRIcmRnLXROQ0xRZE1EQWZLbHhSTkgtOGd5ZWFmTlRKaGRSMU9sdnc2S3BMZ1dSVnU?oc=5": {
+      "at": "2026-12-21T22:29:58+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://screenanarchy.com/2026/12/opening-this-week-werwulf-horror-artificial-intelligence-coward-tenderness.html": {
+      "at": "2026-12-21T22:29:09+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://theplaylist.net/robert-eggers-werwulf-interview-willem-dafoe-roles-20261218/": {
+      "at": "2026-12-21T22:29:31+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://theplaylist.net/werwulf-robert-eggers-interview-aaron-taylor-johnson-romeo-juliet-20261221/": {
+      "at": "2026-12-21T22:29:29+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.cambridgeday.com/2026/12/10/bergman-werwulf-watch-cult-cinema/": {
+      "at": "2026-12-21T22:29:11+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.comingsoon.net/movies/news/2249684-werwulf-horror-movie-hour-long-spin-off-full-jump-scares": {
+      "at": "2026-12-21T22:29:36+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.denofgeek.com/culture/real-werewolves-trials-killers-legends-behind-werwulf/": {
+      "at": "2026-12-21T22:29:32+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.denofgeek.com/movies/werwulf-exclusive-look-robert-eggers-career/": {
+      "at": "2026-12-21T22:29:34+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.scifinow.co.uk/interviews/werwulf-aaron-taylor-johnson-lily-rose-depp-willem-dafoe-robert-eggers-werewolf/": {
+      "at": "2026-12-21T22:29:05+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.smh.com.au/culture/movies/official-trailer-for-werwulf-20261217-p61nep.html": {
+      "at": "2026-12-21T22:29:13+00:00",
+      "status": "not_review"
     },
     "wicker||http://www.markreviewsmovies.com/reviews/W/wicker.htm": {
       "at": "2026-10-24T13:55:40+00:00",
