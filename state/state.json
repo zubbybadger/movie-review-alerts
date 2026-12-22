@@ -9160,6 +9160,16 @@
         "summary": "The critic finds the film well-meaning but says it overdoes the inspirational messaging.",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZjFfSFVBMHk4NEFkSHZDMEdYTEdFTkFSQjhlbEhsWlVSNG1UeE5PaHRQNVl3TWgxbGxuOUlFRTdRRGdsV2hYUlpPMThMZE1pc2U5Mmt3bDFLd3p1WlEtSDN6TFVFbS1oUWhkNWN2SldqRHFHUmFoUUt1VC1TQzRoUDU3WllPZFNzTlhrN0phV3phdkhXVUt1YkpyOFZCZ9IBowFBVV95cUxOUk52UjJ3SFpScm82TnRzWHdMWXJYTUtCZF84QVpXZURxM1d3SWM2X1VGWmloT0NNdzNweFFmN05SNlBUTExwMlo5V1gwVEtjWmJWZk5ralpEaEEtUU00d0JsdVZLTlVfRlJfVVQzVHB0Szd6SHhjVnhXUXB5UTlNRXc3Z0Ftbi1nRHVKODRMMVgtcmQyYjliX0FXaHh5bmZwWHU4?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T20:29:17+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The Latino Slant",
+        "rating": "",
+        "summary": "Headline suggests the critic sees the film as richer than a typical underdog story, implying a positive take.",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNWjg3X01NQzhSX29IeFNQR2R1am40LXByYjBDQXF4M29TbVF6SDVGb1FlUnQxWWU4TmR2Tmg1SnVCSzZsX08wMXJNSDEtUTJuU0pxUjBuXzNGcWcteDRPb3c4eEtvbk8xZ2s1S21kRTJrbFlBUFYyRHBGSXRsZHY0d0dmbnRHRzctNVpNSUxOcGctalk?oc=5",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -14324,6 +14334,10 @@
     },
     "artificial|2026|https://hipertextual.com/inteligencia-artificial/meta-muse-app-windows/": {
       "at": "2026-12-15T21:29:21+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://hipertextual.com/inteligencia-artificial/moto-ai-pin-filtracion-camara-4k-inteligencia-artificial/": {
+      "at": "2026-12-22T20:29:15+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://hipertextual.com/inteligencia-artificial/openai-skydive-que-es-como-funciona/": {
@@ -29824,6 +29838,11 @@
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMijgFBVV95cUxNU0ZZb1NmUXhWdzB6VlU3dnFOOTRUVS1sN3IyRHdNeWxMZ1RUYkpRMVJ2V3ZYSDhQNzNqaU15Vy16TnhoOUR6UzlZdUNFTXR5bVRBLWd4Y0JNOVE1ejZrcGp0Wm53ellaLXVxalNfcnJzUHRQODI0TEdra3ZsOGxlUHpPNGUzLTRaX0dweXdB?oc=5": {
       "at": "2026-12-22T00:28:55+00:00",
       "status": "duplicate"
+    },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMikwFBVV95cUxNWjg3X01NQzhSX29IeFNQR2R1am40LXByYjBDQXF4M29TbVF6SDVGb1FlUnQxWWU4TmR2Tmg1SnVCSzZsX08wMXJNSDEtUTJuU0pxUjBuXzNGcWcteDRPb3c4eEtvbk8xZ2s1S21kRTJrbFlBUFYyRHBGSXRsZHY0d0dmbnRHRzctNVpNSUxOcGctalk?oc=5": {
+      "at": "2026-12-22T20:29:17+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMingFBVV95cUxNZjFfSFVBMHk4NEFkSHZDMEdYTEdFTkFSQjhlbEhsWlVSNG1UeE5PaHRQNVl3TWgxbGxuOUlFRTdRRGdsV2hYUlpPMThMZE1pc2U5Mmt3bDFLd3p1WlEtSDN6TFVFbS1oUWhkNWN2SldqRHFHUmFoUUt1VC1TQzRoUDU3WllPZFNzTlhrN0phV3phdkhXVUt1YkpyOFZCZ9IBowFBVV95cUxOUk52UjJ3SFpScm82TnRzWHdMWXJYTUtCZF84QVpXZURxM1d3SWM2X1VGWmloT0NNdzNweFFmN05SNlBUTExwMlo5V1gwVEtjWmJWZk5ralpEaEEtUU00d0JsdVZLTlVfRlJfVVQzVHB0Szd6SHhjVnhXUXB5UTlNRXc3Z0Ftbi1nRHVKODRMMVgtcmQyYjliX0FXaHh5bmZwWHU4?oc=5": {
       "at": "2026-12-22T17:29:25+00:00",
