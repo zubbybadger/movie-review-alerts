@@ -8838,6 +8838,16 @@
         "summary": "Despite the stars' fun body-swap impressions, the bland in-game plot, villain and effects-heavy sequel narrative make it plainly disappointing.",
         "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/22/movie-review-jumanji-open-world-cant-level-up",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T22:30:10+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "TheWrap",
+        "rating": "",
+        "summary": "Headline says the film loses the franchise's winning formula, suggesting a negative take; only the headline was available.",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWS1MX2xzYjlQcHd2RnlIdGhwNTcwQU44dkJLQWVldFZTOG5mZFZFQU1TSmtDaGtSN2Fzc0dkUkFObTlBRzU4TDlGQnMzRW5wQ3hBcENEeUk3NC1tdF9fQkxMeFFVdXVseXQwZFRkVXFycTFBS0Z5NHRrdE9kM25rdlJncmtnVWZXUWhMMGRsRVR0TUFJUEY0ZEpsZFVUTHE3U1E?oc=5",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -9199,6 +9209,16 @@
         "rating": "",
         "summary": "Only the headline is available; it calls the film an inspirational but tragic tale, suggesting a positive lean.",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kMWMyY1pzWTRkM19ZSy1jM1NQaGpsQWRYNDBVbzJvWnVOYXYwYzc4NWVtMmZXMVVtUFRsTXRZMzRSdGVEZmxGaFlwU0lqNzB6bklXZ3pqaUIzRWhIS2c?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T22:29:39+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Winnipeg Free Press",
+        "rating": "2.5/4",
+        "summary": "Familiar, thin script, but Corenswet's charm and chemistry with Isabel May make the tragic football biopic engaging enough.",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/22/movie-review-david-corenswet-displays-his-winning-ways-in-football-biopic-mr-irrelevant",
         "verdict": "fresh"
       }
     ],
@@ -14346,6 +14366,10 @@
     },
     "artificial|2026|https://hipertextual.com/inteligencia-artificial/google-gemini-titanium-ia-ciberseguridad/": {
       "at": "2026-12-16T18:28:57+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://hipertextual.com/inteligencia-artificial/google-ia-reduce-trafico-web/": {
+      "at": "2026-12-22T22:30:04+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://hipertextual.com/inteligencia-artificial/grupos-criminales-robo-equipos-ia/": {
@@ -29600,6 +29624,11 @@
       "at": "2026-12-21T22:29:49+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMiogFBVV95cUxPWS1MX2xzYjlQcHd2RnlIdGhwNTcwQU44dkJLQWVldFZTOG5mZFZFQU1TSmtDaGtSN2Fzc0dkUkFObTlBRzU4TDlGQnMzRW5wQ3hBcENEeUk3NC1tdF9fQkxMeFFVdXVseXQwZFRkVXFycTFBS0Z5NHRrdE9kM25rdlJncmtnVWZXUWhMMGRsRVR0TUFJUEY0ZEpsZFVUTHE3U1E?oc=5": {
+      "at": "2026-12-22T22:30:10+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnZaOTNRS2lZSW1wc0lmRFIyS0w2ek1EM2lQSmJ0ZHVmdW95b0ltT0ZIT2JDQklwbDRJbTlDbmpzSkJYTnFYSnFrOVhEY1RHYmFZbHloU0JGVHpFTW1rTU1iaXpmMHFZNjJsR19kYjhXVFlPMDl1eFY0bWg1Ymh3QUxocmRMMWVDMmlFMm95WnJLdGpHSkdhZTRtNEMxQnRvXzBDZzNmV0dvLUpESldBWFc2SThIUnNI?oc=5": {
       "at": "2026-12-21T22:30:04+00:00",
       "status": "not_review"
@@ -29669,6 +29698,14 @@
       "at": "2026-12-22T15:29:22+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://www.cbr.com/jumanji-open-world-rotten-tomatoes-score/": {
+      "at": "2026-12-22T22:30:12+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://www.comingsoon.net/movies/news/2250691-jumanji-box-office-update-open-world-avengers-doomsday-2nd-week": {
+      "at": "2026-12-22T22:30:09+00:00",
+      "status": "not_review"
     },
     "jumanji open world|2026|https://www.comingsoon.net/movies/reviews/2250004-jumanji-open-world-review-kevin-harts-hilarious-action-adventure": {
       "at": "2026-12-22T14:04:21+00:00",
@@ -30015,6 +30052,14 @@
       "at": "2026-12-22T04:28:48+00:00",
       "status": "not_review"
     },
+    "mr irrelevant|2026|https://www.comingsoon.net/movies/news/2250706-david-corenswet-movie-oscar-buzz-rt-score-superman": {
+      "at": "2026-12-22T22:30:08+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://www.comingsoon.net/movies/news/2250830-man-of-tomorrow-dcu-superman-changes-big-way-david-corenswet-reveals": {
+      "at": "2026-12-22T22:30:06+00:00",
+      "status": "not_review"
+    },
     "mr irrelevant|2026|https://www.highonfilms.com/mr-irrelevant-2026-movie-review/": {
       "at": "2026-12-21T17:04:18+00:00",
       "status": "review",
@@ -30074,6 +30119,11 @@
     },
     "mr irrelevant|2026|https://www.thewrap.com/creative-content/movies/mr-irrelevant-review-david-corenswet/": {
       "at": "2026-12-21T23:00:51+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/22/movie-review-david-corenswet-displays-his-winning-ways-in-football-biopic-mr-irrelevant": {
+      "at": "2026-12-22T22:29:39+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -30221,6 +30271,10 @@
       "at": "2026-12-21T23:00:45+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "the angry birds movie 3||https://www.fwweekly.com/2026/12/22/422429/": {
+      "at": "2026-12-22T22:29:42+00:00",
+      "status": "not_review"
     },
     "the angry birds movie 3||https://www.hollywoodreporter.com/movies/movie-reviews/the-angry-birds-movie-3-review-jason-sudeikis-josh-gad-1236778671/": {
       "at": "2026-12-21T17:04:07+00:00",
@@ -34003,6 +34057,10 @@
     },
     "werwulf|2026|https://www.denofgeek.com/movies/werwulf-exclusive-look-robert-eggers-career/": {
       "at": "2026-12-21T22:29:34+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.hollywoodreporter.com/movies/movie-features/werwulf-robert-eggers-deleted-scene-1236782528/": {
+      "at": "2026-12-22T22:30:05+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://www.latimes.com/entertainment-arts/awards/story/2026-12-22/willem-dafoe-werwulf-tenzing-late-fame-digital-cover": {
