@@ -700,6 +700,16 @@
         "summary": "Only the headline was available, so the critic's opinion of the film cannot be determined from the page.",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNURacHRLMHBSeEVSQ1hjV2dzS09ISFRnbTVfNVVsSHl4NjB3a08xeGRIUXJUMW9aLWtKRlJxMzFkY0FxY1g1ZUd1eGlWem9pSHJJckw5Q01IOFFWelVmNlpZUXBzM3gtQVFhSQ?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T13:29:15+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "/Film",
+        "rating": "6/10",
+        "summary": "Despite strong turns from Borisov and Garfield, Guadagnino's dry, low-energy telling only comes alive in its final minutes.",
+        "url": "https://www.slashfilm.com/2352780/artificial-review-andrew-garfield-luca-guadagnino-movie/",
+        "verdict": "rotten"
       }
     ],
     "avengers doomsday|2026": [
@@ -8718,6 +8728,16 @@
         "summary": "A formulaic inspirational sports drama elevated by winning performances from Corenswet, May and Shannon that make the familiar journey worthwhile.",
         "url": "https://moviecricket.net/blog/2026/12/22/review-mr-irrelevant-follows-the-well-worn-path-of-inspirational-sports-movies-but-stars-david-corenswet-isabel-may-and-michael-shannon-make-the-cliches-palatable",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T13:29:13+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Screen Rant",
+        "rating": "",
+        "summary": "Corenswet's irresistibly likable turn makes this heartwarming, funny sports drama a worthy heir to Rudy despite thin supporting characters.",
+        "url": "https://screenrant.com/mr-irrelevant-movie-review/",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -15112,6 +15132,11 @@
     "artificial|2026|https://www.slantmagazine.com/film/artificial-trailer-andrew-garfield-yura-borisov-luca-guadagnino/": {
       "at": "2026-11-30T15:58:37+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.slashfilm.com/2352780/artificial-review-andrew-garfield-luca-guadagnino-movie/": {
+      "at": "2026-12-22T13:29:15+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "artificial|2026|https://www.telegraph.co.uk/films/2026/10/11/artificial-review-andrew-garfield/": {
       "at": "2026-11-30T16:41:02+00:00",
@@ -29117,6 +29142,11 @@
       "at": "2026-12-21T23:29:07+00:00",
       "status": "not_review"
     },
+    "mr irrelevant|2026|https://screenrant.com/mr-irrelevant-movie-review/": {
+      "at": "2026-12-22T13:29:13+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "mr irrelevant|2026|https://silverscreenriot.com/mr-irrelevant-review/": {
       "at": "2026-12-21T14:20:40+00:00",
       "status": "review",
@@ -32968,6 +32998,10 @@
     },
     "werwulf|2026|https://attractionsmagazine.com/werwulf-popcorn-bucket-2026/": {
       "at": "2026-12-21T22:29:39+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://boundingintocomics.com/movies/movie-news/aaron-taylor-johnson-reveals-the-extreme-lengths-he-went-to-for-robert-eggers-werwulf": {
+      "at": "2026-12-22T13:29:11+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
