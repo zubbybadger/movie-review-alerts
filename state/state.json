@@ -8608,6 +8608,76 @@
         "summary": "Likable and funny in its familiar unassuming way, a refreshingly low-key comic alternative to massive mythic franchises.",
         "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T14:28:56+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "RogerEbert.com",
+        "rating": "",
+        "summary": "Shallow in ideas, but still fun enough to enjoy.",
+        "url": "https://www.rogerebert.com/reviews/jumanji-3-open-world-dwayne-johnson-movie-review-2026",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T14:28:57+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Screen Daily",
+        "rating": "",
+        "summary": "A flat, illogical, humourless sequel with incoherent character switches and low tension; only the production design impresses.",
+        "url": "https://www.screendaily.com/reviews/jumanji-open-world-review-flat-fantasy-adventure-fails-to-level-up-the-video-game-franchise/5223596.article",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T14:29:01+00:00",
+        "confidence": "medium",
+        "critic": "Zaki Hasan",
+        "outlet": "San Francisco Chronicle",
+        "rating": "75",
+        "summary": "Praises how the film builds emotional investment in Wolff's Spencer, showing the franchise's well-developed human protagonists beyond the action.",
+        "url": "https://www.sfchronicle.com/entertainment/movies-tv/article/jumanji-open-world-review-22584163.php",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T14:29:02+00:00",
+        "confidence": "high",
+        "critic": "Tara Bennett",
+        "outlet": "IGN",
+        "rating": "5/10",
+        "summary": "The video game avatar premise feels played out, and a dense, exposition-heavy script smothers the cast's comedic chemistry.",
+        "url": "https://www.ign.com/articles/jumanji-open-world-review",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T14:29:04+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "AwardsWatch",
+        "rating": "C-",
+        "summary": "Despite Johnson and Hart's chemistry, a bloated cast, convoluted twists, forced sentimentality and cheap laughs leave the tired franchise without suspense.",
+        "url": "https://awardswatch.com/jumanji-open-world-review-its-game-over-for-tired-franchise-that-rolls-the-dice-and-unleashes-meta-beta-sloppiness-c/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T14:29:06+00:00",
+        "confidence": "high",
+        "critic": "Kevin Maher",
+        "outlet": "The Times",
+        "rating": "",
+        "summary": "A listless, box-ticking screenplay delivers narrative padding, retreads of earlier films, and repetitive one-note comedy set pieces.",
+        "url": "https://www.thetimes.com/culture/film/article/jumanji-open-world-review-dwayne-johnson-wpk2z9c5r",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T14:29:09+00:00",
+        "confidence": "medium",
+        "critic": "James Mottram",
+        "outlet": "Radio Times",
+        "rating": "",
+        "summary": "Despite amusing moments and competent direction, this middling third entry wastes its premise and cast, feeling past its sell-by date.",
+        "url": "https://www.radiotimes.com/movies/jumanji-open-world-review/",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -14264,6 +14334,10 @@
       "at": "2026-12-05T21:29:06+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "artificial|2026|https://news.google.com/rss/articles/CBMifEFVX3lxTE1sZ3BZVm12cjg1MFJaZDlyQ2t6WDlneEU0VGxhZ3dNRFRYWm9kMHNXYWtJYVNLS2JnZExRdHRkdC1xRVk2WWx4ZmI3aE1JX1d4WEtzZlk3VnZEXy1SUXoxZm9WbEpJWmVST3ZFS3Q2TG5hS0E2VDFZNUpVRnE?oc=5": {
+      "at": "2026-12-22T14:28:59+00:00",
+      "status": "not_review"
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnotNzVXVG5OeWw1LWtRVm84QmNiQUZWbEx2VXhrRkIwVXNDOXZqemlaYUdiTUNUWWJESmhvcXVydlpsYjRmQWpuZGRNS2RnSjlfOEdfY0lFTGhhSW5CMjN4RTJPTzhRbmQ3cUtDYlAtWDBXMjRLZ2NHaERZN0xXalVpdmM?oc=5": {
       "at": "2026-12-12T12:29:10+00:00",
@@ -29103,6 +29177,11 @@
       "at": "2026-11-21T23:29:02+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://awardswatch.com/jumanji-open-world-review-its-game-over-for-tired-franchise-that-rolls-the-dice-and-unleashes-meta-beta-sloppiness-c/": {
+      "at": "2026-12-22T14:29:04+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://collider.com/jumanji-open-world-review/": {
       "at": "2026-12-22T14:04:16+00:00",
       "status": "review",
@@ -29221,6 +29300,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "jumanji open world|2026|https://www.ign.com/articles/jumanji-open-world-review": {
+      "at": "2026-12-22T14:29:02+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/": {
       "at": "2026-12-22T14:04:10+00:00",
       "status": "review",
@@ -29231,9 +29315,24 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://www.radiotimes.com/movies/jumanji-open-world-review/": {
+      "at": "2026-12-22T14:29:09+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://www.reelingreviews.com/reviews/jumanji-open-world/": {
       "at": "2026-12-22T01:29:13+00:00",
       "status": "not_review"
+    },
+    "jumanji open world|2026|https://www.rogerebert.com/reviews/jumanji-3-open-world-dwayne-johnson-movie-review-2026": {
+      "at": "2026-12-22T14:28:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://www.screendaily.com/reviews/jumanji-open-world-review-flat-fantasy-adventure-fails-to-level-up-the-video-game-franchise/5223596.article": {
+      "at": "2026-12-22T14:28:57+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "jumanji open world|2026|https://www.sensacine.com/noticias/cine/noticia-1000238372/": {
       "at": "2026-12-22T10:29:22+00:00",
@@ -29242,6 +29341,11 @@
     "jumanji open world|2026|https://www.sensacine.com/peliculas/pelicula-274111/": {
       "at": "2026-12-21T22:29:08+00:00",
       "status": "not_review"
+    },
+    "jumanji open world|2026|https://www.sfchronicle.com/entertainment/movies-tv/article/jumanji-open-world-review-22584163.php": {
+      "at": "2026-12-22T14:29:01+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "jumanji open world|2026|https://www.telegraph.co.uk/films/2026/12/22/jumanji-open-world-review/": {
       "at": "2026-12-22T14:04:14+00:00",
@@ -29257,6 +29361,11 @@
       "at": "2026-12-22T14:20:37+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://www.thetimes.com/culture/film/article/jumanji-open-world-review-dwayne-johnson-wpk2z9c5r": {
+      "at": "2026-12-22T14:29:06+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "mr irrelevant|2026|https://beyondthecineramadome.com/movie-reviews/mr-irrelevant-film-review": {
       "at": "2026-12-21T14:20:48+00:00",
@@ -29457,6 +29566,10 @@
       "at": "2026-12-21T21:29:35+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://www.rogerebert.com/interviews/mr-irrelevant-michael-shannon-interview": {
+      "at": "2026-12-22T14:28:54+00:00",
+      "status": "not_review"
     },
     "mr irrelevant|2026|https://www.rogerebert.com/reviews/mr-irrelevant-david-corenswet-michael-shannon-movie-review-2026": {
       "at": "2026-12-21T14:20:35+00:00",
