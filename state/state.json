@@ -8558,6 +8558,56 @@
         "summary": "Only the headline is available; it calls the film a pleasant holiday surprise, suggesting a positive take.",
         "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ySVZjX0VhaEdrR2Z0Wnl6RHpqb19LSmJwUzBCY2hkRHlMcU9HWkE2bEFlajVqQ2x5dGdEeG9Dam1sS2U3S3lvcXF1Y18yazNHcjJDaGZPdEhCdGhjdXBjR2JVS0M4Qy0yTGVyTnpyaWYwMEdoazhybFJyYw?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T14:20:14+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Espinof",
+        "rating": "",
+        "summary": "A decent, effective pastime with a dignified ending where the comedy and cast work, though visually ugly and the weakest of the trilogy.",
+        "url": "https://www.espinof.com/criticas/digno-final-para-trilogias-entretenidas-jumanji-mundo-abierto-pasatiempo-eficaz-donde-comedia-funciona-mejor-que-aventura",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T14:20:32+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The New York Times",
+        "rating": "",
+        "summary": "The critic frames the film as closing a trilogy emblematic of a decade of Hollywood misses, suggesting a negative take.",
+        "url": "https://www.nytimes.com/2026/12/22/movies/jumanji-open-world-review.html",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T14:20:33+00:00",
+        "confidence": "medium",
+        "critic": "Jesse Hassenger",
+        "outlet": "The A.V. Club",
+        "rating": "",
+        "summary": "Inventive body-swap performances amuse, but the dutiful, listless sequel and two-hour runtime exhaust the franchise's playability.",
+        "url": "https://www.avclub.com/jumanji-open-world-review-dwayne-johnson-jack-black-sequel",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T14:20:34+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Globe and Mail",
+        "rating": "",
+        "summary": "Needless but harmless; the familiar cast's bickering and Hart and Black's laughs make it an entertaining family holiday watch despite a messy plot.",
+        "url": "https://www.theglobeandmail.com/culture/film-and-tv/film/article-needless-but-harmless-sequel-jumanji-open-world/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T14:20:37+00:00",
+        "confidence": "medium",
+        "critic": "Peter Bradshaw",
+        "outlet": "The Guardian",
+        "rating": "",
+        "summary": "Likable and funny in its familiar unassuming way, a refreshingly low-key comic alternative to massive mythic franchises.",
+        "url": "https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -9032,6 +9082,16 @@
         "summary": "The headline suggests the critic found the film funny and charming enough to want its plush spider merchandise.",
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10TjBwbGdySnFORmQ2blQzZ1JLb1lPRWE4elpBN0pLWWdXMUZ1azd4T0k3bkdBalgwZGxWYWNOZzNMSkxGS1FYSUppVzlaRnE5XzlhUlU5R3Ata0Y4Tm1wM201cGJKNkVQ?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T14:20:16+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Filmfeeder",
+        "rating": "",
+        "summary": "A painfully unfunny, hyperactive sequel leaning on stale sitcom tropes and puns, offering nothing for viewers of any age.",
+        "url": "https://filmfeeder.co.uk/film-reviews/the-angry-birds-movie-3-dir-john-rice?utm_source=rss&utm_medium=rss&utm_campaign=the-angry-birds-movie-3-dir-john-rice",
+        "verdict": "rotten"
       }
     ],
     "the cat in the hat|2026": [
@@ -29137,6 +29197,11 @@
       "at": "2026-12-21T22:29:19+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://www.avclub.com/jumanji-open-world-review-dwayne-johnson-jack-black-sequel": {
+      "at": "2026-12-22T14:20:33+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://www.bollywoodhungama.com/movie/jumanji-open-world-english/": {
       "at": "2026-12-21T22:29:42+00:00",
       "status": "not_review"
@@ -29151,8 +29216,18 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "jumanji open world|2026|https://www.espinof.com/criticas/digno-final-para-trilogias-entretenidas-jumanji-mundo-abierto-pasatiempo-eficaz-donde-comedia-funciona-mejor-que-aventura": {
+      "at": "2026-12-22T14:20:14+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "jumanji open world|2026|https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/": {
       "at": "2026-12-22T14:04:10+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "jumanji open world|2026|https://www.nytimes.com/2026/12/22/movies/jumanji-open-world-review.html": {
+      "at": "2026-12-22T14:20:32+00:00",
       "status": "review",
       "verdict": "rotten"
     },
@@ -29170,6 +29245,16 @@
     },
     "jumanji open world|2026|https://www.telegraph.co.uk/films/2026/12/22/jumanji-open-world-review/": {
       "at": "2026-12-22T14:04:14+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://www.theglobeandmail.com/culture/film-and-tv/film/article-needless-but-harmless-sequel-jumanji-open-world/": {
+      "at": "2026-12-22T14:20:34+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://www.theguardian.com/film/2026/dec/22/jumanji-open-world-review-dwayne-johnson-rumble-in-the-jungle": {
+      "at": "2026-12-22T14:20:37+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -29428,6 +29513,15 @@
       "at": "2026-12-21T14:28:47+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "the angry birds movie 3||https://filmfeeder.co.uk/film-reviews/the-angry-birds-movie-3-dir-john-rice": {
+      "at": "2026-12-22T14:20:24+00:00",
+      "status": "duplicate"
+    },
+    "the angry birds movie 3||https://filmfeeder.co.uk/film-reviews/the-angry-birds-movie-3-dir-john-rice?utm_source=rss&utm_medium=rss&utm_campaign=the-angry-birds-movie-3-dir-john-rice": {
+      "at": "2026-12-22T14:20:16+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "the angry birds movie 3||https://loudandclearreviews.com/angry-birds-movie-3/": {
       "at": "2026-12-21T21:29:25+00:00",
