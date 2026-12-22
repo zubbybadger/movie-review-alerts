@@ -750,6 +750,16 @@
         "summary": "A terrific, precise takedown of Silicon Valley with strong performances, sharp details and a marvelous score, despite simplifications.",
         "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-22/artificial-review-yura-borisov-andrew-garfield-monica-barbaro-luca-guadagnino",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T21:05:10+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Showbiz Junkies",
+        "rating": "B",
+        "summary": "Despite overlong runtime and intrusive stylistic flourishes, strong performances and sharp satire of tech bros make it strike a nerve.",
+        "url": "https://www.showbizjunkies.com/movies/artificial-review/",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -15213,6 +15223,10 @@
       "at": "2026-12-11T12:28:52+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.hollywoodreporter.com/lifestyle/lifestyle-news/andrew-garfield-father-late-mother-grieving-national-tv-1236782474/": {
+      "at": "2026-12-22T21:05:07+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.hollywoodreporter.com/lifestyle/lifestyle-news/universal-tours-fake-earthquake-1236766510/": {
       "at": "2026-12-02T18:29:55+00:00",
       "status": "not_review"
@@ -15659,6 +15673,11 @@
     "artificial|2026|https://www.sensacine.com/noticias/cine/noticia-1000236501/": {
       "at": "2026-12-10T21:28:40+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.showbizjunkies.com/movies/artificial-review/": {
+      "at": "2026-12-22T21:05:10+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www.slantmagazine.com/film/artificial-review-andrew-garfield-luca-guadagnino/": {
       "at": "2026-11-30T16:54:19+00:00",
@@ -30147,6 +30166,10 @@
     },
     "the angry birds movie 3||https://www.comingsoon.net/movies/news/2249643-angry-birds-movie-3-brainrot-cinema-critics-reviews": {
       "at": "2026-12-21T22:29:37+00:00",
+      "status": "not_review"
+    },
+    "the angry birds movie 3||https://www.comingsoon.net/movies/news/2250503-angry-birds-movie-3-rotten-tomatoes-franchise-record": {
+      "at": "2026-12-22T21:05:09+00:00",
       "status": "not_review"
     },
     "the angry birds movie 3||https://www.eyeforfilm.co.uk/review/the-angry-birds-movie-3-2026-film-review-by-andrew-robertson": {
