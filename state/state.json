@@ -8768,6 +8768,16 @@
         "summary": "The critic calls it a fun adventure outing whose familiarity is reassuring rather than a drawback.",
         "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5aUVBvVHJJakJNSWpRdE0wLTB2eUs4WDdzNWVWUjhPcXRpVGNPRWVuZlBheU52M2lLLXlEVF9QTTNkR1pXLUpleDZBR3NhSkRLN3FKZ1FpYmtDakVWN1hQYjc3c3VlMU94VDlheFo3aTZ2Ujg?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T17:47:37+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Deadline",
+        "rating": "",
+        "summary": "A dull, repetitive retread of familiar Jumanji plots, with wearing CG chaos and an unbearable body-swap stretch that wastes everyone's talent.",
+        "url": "https://deadline.com/2026/12/jumanji-open-world-review-franchise-reboot-threequel-1237256603/",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -29378,6 +29388,15 @@
       "at": "2026-12-22T14:04:18+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://deadline.com/2026/12/jumanji-open-world-review-franchise-reboot-threequel-1237256603/": {
+      "at": "2026-12-22T17:47:37+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "jumanji open world|2026|https://deadline.com/print-article/1237256603?KeepThis=1&TB_iframe=1&height=500&width=750": {
+      "at": "2026-12-22T17:47:40+00:00",
+      "status": "duplicate"
+    },
     "jumanji open world|2026|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-12-21T23:00:48+00:00",
       "status": "not_review"
@@ -29446,6 +29465,10 @@
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnZaOTNRS2lZSW1wc0lmRFIyS0w2ek1EM2lQSmJ0ZHVmdW95b0ltT0ZIT2JDQklwbDRJbTlDbmpzSkJYTnFYSnFrOVhEY1RHYmFZbHloU0JGVHpFTW1rTU1iaXpmMHFZNjJsR19kYjhXVFlPMDl1eFY0bWg1Ymh3QUxocmRMMWVDMmlFMm95WnJLdGpHSkdhZTRtNEMxQnRvXzBDZzNmV0dvLUpESldBWFc2SThIUnNI?oc=5": {
       "at": "2026-12-21T22:30:04+00:00",
       "status": "not_review"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMiugFBVV95cUxQcWdzLUN5Z0ZNUTlDc0sxQ2FTbkVMckFtbWJZWWxtUFhGRVU3N2d6dU1TVkxTZVd0a3VWTy1ZWE5QWGV2WjR5ZmhPOEwzbEZhcGc2d25ZTXEwenI0VTd3bDJuTmhCLVdrdG1pZ2I3X1dGTy1LQ1VBeXgweDFjeFZFYWtmTWxvcW8wNk5pem1vc0pDSm1HMExrdUpVMmRFQ1R6N25OSU9sXzgyTWJqOW9YYWh1VERDaGQtcEE?oc=5": {
+      "at": "2026-12-22T17:47:41+00:00",
+      "status": "duplicate"
     },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdWd4TDZWSm9PVDZVdFVKRmRxTlhENTYtaVJhcllWZzlRRWhEeHBqRF9Nb0hfQ2h2S0FpMmh5Zm9NbGFKQnFiYjRKemduUTJZSXdIdlpCN3A1bzQ0MU5mTm56aDFPd0VGT3NEVkxiY2ZDa3ZKYmJDb19na19CSkFmQzc1WGE0ZlVPYW5BaEZNcDh6SERDQUlYRmdIcFZGSUt4S01PU0l2T3BrQ3dvZ3Nwb2ZYSjNCSlZ4c2pv?oc=5": {
       "at": "2026-12-21T22:30:02+00:00",
