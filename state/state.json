@@ -8870,6 +8870,16 @@
         "summary": "Disjointed, more childish than its predecessors, with jokes that don't land; the critic advises saving your time and seeing something else.",
         "url": "https://www.eyeforfilm.co.uk/review/the-angry-birds-movie-3-2026-film-review-by-andrew-robertson",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T05:28:55+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Geek Vibes Nation",
+        "rating": "",
+        "summary": "The headline suggests the critic found the film funny and charming enough to want its plush spider merchandise.",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE10TjBwbGdySnFORmQ2blQzZ1JLb1lPRWE4elpBN0pLWWdXMUZ1azd4T0k3bkdBalgwZGxWYWNOZzNMSkxGS1FYSUppVzlaRnE5XzlhUlU5R3Ata0Y4Tm1wM201cGJKNkVQ?oc=5",
+        "verdict": "fresh"
       }
     ],
     "the cat in the hat|2026": [
@@ -29163,6 +29173,11 @@
     },
     "the angry birds movie 3||https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Sk83NGRRWXZaS3A2OTZjbVpRaVZLSElZSDZxbjZHcTlqVU1TSG5TYVV3SmczSUdUeVdHX0pvc0VuS1pVWXdTRzNCZDh3VUJYNHVyTzFNMlp1RlIwdXpxd3huRmlFTWs?oc=5": {
       "at": "2026-12-21T21:29:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "the angry birds movie 3||https://news.google.com/rss/articles/CBMiaEFVX3lxTE10TjBwbGdySnFORmQ2blQzZ1JLb1lPRWE4elpBN0pLWWdXMUZ1azd4T0k3bkdBalgwZGxWYWNOZzNMSkxGS1FYSUppVzlaRnE5XzlhUlU5R3Ata0Y4Tm1wM201cGJKNkVQ?oc=5": {
+      "at": "2026-12-22T05:28:55+00:00",
       "status": "review",
       "verdict": "fresh"
     },
