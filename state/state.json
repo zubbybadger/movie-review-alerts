@@ -8848,6 +8848,16 @@
         "summary": "Headline says the film loses the franchise's winning formula, suggesting a negative take; only the headline was available.",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWS1MX2xzYjlQcHd2RnlIdGhwNTcwQU44dkJLQWVldFZTOG5mZFZFQU1TSmtDaGtSN2Fzc0dkUkFObTlBRzU4TDlGQnMzRW5wQ3hBcENEeUk3NC1tdF9fQkxMeFFVdXVseXQwZFRkVXFycTFBS0Z5NHRrdE9kM25rdlJncmtnVWZXUWhMMGRsRVR0TUFJUEY0ZEpsZFVUTHE3U1E?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T23:29:29+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "FandomWire",
+        "rating": "",
+        "summary": "Headline says the trilogy-ending reboot tries but fails to reinvigorate the franchise formula.",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE90RHVFQ1lNUjRPTHFsNXZzY0otUHdEQVNTY25OMDlSSDNpWERZR1AzUURYbkFwM0dybHV0TlY5NUdkYzhLcnNnd2VIZFFBSzNJdkc0YzRYNWxtVzhUanc?oc=5",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -9219,6 +9229,36 @@
         "rating": "2.5/4",
         "summary": "Familiar, thin script, but Corenswet's charm and chemistry with Isabel May make the tragic football biopic engaging enough.",
         "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/22/movie-review-david-corenswet-displays-his-winning-ways-in-football-biopic-mr-irrelevant",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T23:29:11+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "FlixChatter",
+        "rating": "",
+        "summary": "Corenswet's soulful charm and a strong cast lift a predictable, overlong football biopic into a moving underdog story.",
+        "url": "https://flixchatter.net/2026/12/22/flixchatter-review-mr-irrelevant-2026-corenswets-soulful-charm-lifts-a-familiar-football-story-into-a-moving-underdog-triumph/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T23:29:28+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Nexus Point News",
+        "rating": "",
+        "summary": "The critic calls it a classic underdog story that hits hard, suggesting a positive take; only the headline was available.",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FTjg1ZkM3NzRfNmVMOThDVGo2RVg4RGV4X21TcTZteHBzd0gxcXpzYjNfYjNXSHdCOVktMFVBcUM4WlE4TFZ6OWY1U1Z2U2VUb0Q3ZFlQMDJlYWJu?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T23:29:32+00:00",
+        "confidence": "medium",
+        "critic": "Andrew Lawrence",
+        "outlet": "The Guardian",
+        "rating": "",
+        "summary": "The critic calls it a tearjerking Christmas sports film that will have hard-hearted viewers moved by the meaning of football.",
+        "url": "https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet",
         "verdict": "fresh"
       }
     ],
@@ -15447,6 +15487,10 @@
       "at": "2026-12-11T09:28:47+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.indiewire.com/awards/consider-this/artificial-screenwriter-simon-rich-compares-oppenheimer-1235238745/": {
+      "at": "2026-12-22T23:29:04+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.indiewire.com/awards/consider-this/damon-albarn-interview-artificial-score-1235234933/": {
       "at": "2026-12-09T23:58:59+00:00",
       "status": "not_review"
@@ -15751,6 +15795,10 @@
       "at": "2026-11-30T16:41:02+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "artificial|2026|https://www.the-independent.com/arts-entertainment/films/news/andrew-garfield-artificial-film-amazon-b3107127.html": {
+      "at": "2026-12-22T23:29:08+00:00",
+      "status": "not_review"
     },
     "artificial|2026|https://www.themovieblog.com/2026/11/artificial-review-a-terrifyingly-brilliant-thriller/": {
       "at": "2026-11-30T16:54:08+00:00",
@@ -29585,6 +29633,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMiXkFVX3lxTE90RHVFQ1lNUjRPTHFsNXZzY0otUHdEQVNTY25OMDlSSDNpWERZR1AzUURYbkFwM0dybHV0TlY5NUdkYzhLcnNnd2VIZFFBSzNJdkc0YzRYNWxtVzhUanc?oc=5": {
+      "at": "2026-12-22T23:29:29+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMcjc4OXNEUUdSVmZDMnNtVXJUdXVyWG5WYnhYeUxjOGw2OThUQk5QM2pVd2lxa3hYamlBWWRfM1VIcy15MlBQOWFsb0p5UjBuU3N4eV9GcERmMjBBVmFJWC1SYUFXd9IBa0FVX3lxTE1Xak84MG5PaU80ZDU3QjBkRDhKQUxoQTJHeEszMmJPQzlyV1pUVWRiWUZvUURremFzMW9YbGlqckZhVmxkZGFQMV9BNERkWGltbS1ONFVlTXV1RjJYNnI1ZXNldzdWc05venpN?oc=5": {
       "at": "2026-12-21T22:29:45+00:00",
       "status": "not_review"
@@ -29711,6 +29764,10 @@
       "at": "2026-12-22T22:30:09+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://www.comingsoon.net/movies/news/2250815-jumanji-open-world-rt-score-franchise-low-critics-hate-it": {
+      "at": "2026-12-22T23:29:09+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://www.comingsoon.net/movies/reviews/2250004-jumanji-open-world-review-kevin-harts-hilarious-action-adventure": {
       "at": "2026-12-22T14:04:21+00:00",
       "status": "review",
@@ -29812,6 +29869,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://www.thewrap.com/creative-content/movies/jumanji-open-world-review-dwayne-johnson-jack-black/": {
+      "at": "2026-12-22T23:29:31+00:00",
+      "status": "duplicate"
+    },
     "jumanji open world|2026|https://www.vulture.com/article/jumanji-open-world-movie-review-not-good.html": {
       "at": "2026-12-22T16:29:01+00:00",
       "status": "review",
@@ -29867,6 +29928,39 @@
       "at": "2026-12-21T14:20:44+00:00",
       "status": "duplicate"
     },
+    "mr irrelevant|2026|https://flixchatter.net/2026/12/22/flixchatter-review-mr-irrelevant-2026-corenswets-soulful-charm-lifts-a-familiar-football-story-into-a-moving-underdog-triumph/": {
+      "at": "2026-12-22T23:29:11+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://flixchatter.net/2026/12/22/flixchatter-review-mr-irrelevant-2026-corenswets-soulful-charm-lifts-a-familiar-football-story-into-a-moving-underdog-triumph/?share=facebook": {
+      "at": "2026-12-22T23:29:21+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://flixchatter.net/2026/12/22/flixchatter-review-mr-irrelevant-2026-corenswets-soulful-charm-lifts-a-familiar-football-story-into-a-moving-underdog-triumph/?share=linkedin": {
+      "at": "2026-12-22T23:29:14+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://flixchatter.net/2026/12/22/flixchatter-review-mr-irrelevant-2026-corenswets-soulful-charm-lifts-a-familiar-football-story-into-a-moving-underdog-triumph/?share=pinterest": {
+      "at": "2026-12-22T23:29:26+00:00",
+      "status": "duplicate"
+    },
+    "mr irrelevant|2026|https://flixchatter.net/2026/12/22/flixchatter-review-mr-irrelevant-2026-corenswets-soulful-charm-lifts-a-familiar-football-story-into-a-moving-underdog-triumph/?share=print": {
+      "at": "2026-12-22T23:29:12+00:00",
+      "status": "duplicate"
+    },
+    "mr irrelevant|2026|https://flixchatter.net/2026/12/22/flixchatter-review-mr-irrelevant-2026-corenswets-soulful-charm-lifts-a-familiar-football-story-into-a-moving-underdog-triumph/?share=reddit": {
+      "at": "2026-12-22T23:29:24+00:00",
+      "status": "duplicate"
+    },
+    "mr irrelevant|2026|https://flixchatter.net/2026/12/22/flixchatter-review-mr-irrelevant-2026-corenswets-soulful-charm-lifts-a-familiar-football-story-into-a-moving-underdog-triumph/?share=tumblr": {
+      "at": "2026-12-22T23:29:17+00:00",
+      "status": "duplicate"
+    },
+    "mr irrelevant|2026|https://flixchatter.net/2026/12/22/flixchatter-review-mr-irrelevant-2026-corenswets-soulful-charm-lifts-a-familiar-football-story-into-a-moving-underdog-triumph/?share=twitter": {
+      "at": "2026-12-22T23:29:19+00:00",
+      "status": "duplicate"
+    },
     "mr irrelevant|2026|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-12-21T14:21:26+00:00",
       "status": "not_review"
@@ -29901,6 +29995,11 @@
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiVkFVX3lxTE1kdnBHMmEyYlVPekJtR0xMWldZcjRfTFdUZkl4NEpnWEc2ZlgwWE9wVjVPbVI4SDBpVXUzTUZYM1JXSjlLb0R5ZW1NVzd6LXRLVmxzQTln0gFbQVVfeXFMUGZrTXBiOXZnb29tZEFkZ3ptRjZBcTBpekZ0YkNqbWFsOG1EZl93dEVtbEFUeDlBeTVfMUFKcnd0X0hHd3RsNF94NC16NTBIV0Y3elB0VllHbDNRRQ?oc=5": {
       "at": "2026-12-21T22:29:48+00:00",
       "status": "duplicate"
+    },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FTjg1ZkM3NzRfNmVMOThDVGo2RVg4RGV4X21TcTZteHBzd0gxcXpzYjNfYjNXSHdCOVktMFVBcUM4WlE4TFZ6OWY1U1Z2U2VUb0Q3ZFlQMDJlYWJu?oc=5": {
+      "at": "2026-12-22T23:29:28+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kMWMyY1pzWTRkM19ZSy1jM1NQaGpsQWRYNDBVbzJvWnVOYXYwYzc4NWVtMmZXMVVtUFRsTXRZMzRSdGVEZmxGaFlwU0lqNzB6bklXZ3pqaUIzRWhIS2c?oc=5": {
       "at": "2026-12-22T21:29:04+00:00",
@@ -30121,6 +30220,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "mr irrelevant|2026|https://www.theguardian.com/film/2026/dec/22/mr-irrelevant-movie-review-david-corenswet": {
+      "at": "2026-12-22T23:29:32+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "mr irrelevant|2026|https://www.thewrap.com/creative-content/movies/mr-irrelevant-review-david-corenswet/": {
       "at": "2026-12-21T23:00:51+00:00",
       "status": "review",
@@ -30134,6 +30238,10 @@
     "the angry birds movie 3||https://attractionsmagazine.com/angry-birds-movie-3-popcorn-buckets/": {
       "at": "2026-12-21T14:29:00+00:00",
       "status": "not_review"
+    },
+    "the angry birds movie 3||https://boundingintocomics.com/movies/movie-news/review-the-angry-birds-movie-3-wont-ruffle-feathers-but-it-will-make-you-laugh": {
+      "at": "2026-12-22T23:29:06+00:00",
+      "status": "duplicate"
     },
     "the angry birds movie 3||https://boundingintocomics.com/movies/movie-reviews/the-angry-birds-movie-3": {
       "at": "2026-12-21T16:12:53+00:00",
