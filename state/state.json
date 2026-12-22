@@ -8698,6 +8698,16 @@
         "summary": "Johnson and Hart's on-screen dynamic brings fresh energy, though the action-adventure otherwise feels overly familiar.",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PNmhKNmJRQThNZEtuMk9xQ2FOSHRmdVVXZWkxWFVaVEZUOEU3UTRkR3FmTm5nY3Zta2hZNmhYS0hZdFA0X0ctN2xXM01VY2pMQ3lSRTMxWWRnQWpQV1Rsc01peExvNm5CbEE?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T15:29:22+00:00",
+        "confidence": "low",
+        "critic": "Odie Henderson",
+        "outlet": "The Boston Globe",
+        "rating": "2.5/4",
+        "summary": "Despite a rough first hour, it's a watchable, passable entertainment with fun set design, good action scenes and a game cast.",
+        "url": "https://www.bostonglobe.com/2026/12/22/arts/jumanji-open-world/",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -15000,6 +15010,10 @@
       "at": "2026-12-22T03:29:41+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "artificial|2026|https://www.independent.co.uk/arts-entertainment/films/news/andrew-garfield-artificial-film-amazon-b3107127.html": {
+      "at": "2026-12-22T15:29:24+00:00",
+      "status": "not_review"
     },
     "artificial|2026|https://www.independent.co.uk/arts-entertainment/music/news/chanticleer-brahmam-okate-performance-meaning-youtube-b3097640.html": {
       "at": "2026-12-07T03:29:05+00:00",
@@ -29325,6 +29339,11 @@
       "at": "2026-12-21T22:29:42+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://www.bostonglobe.com/2026/12/22/arts/jumanji-open-world/": {
+      "at": "2026-12-22T15:29:22+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "jumanji open world|2026|https://www.comingsoon.net/movies/reviews/2250004-jumanji-open-world-review-kevin-harts-hilarious-action-adventure": {
       "at": "2026-12-22T14:04:21+00:00",
       "status": "review",
@@ -29542,6 +29561,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "mr irrelevant|2026|https://riot-us.com/2026/12/22/mr-irrelevant-a-tuggle-on-your-heartstrings/": {
+      "at": "2026-12-22T15:29:20+00:00",
+      "status": "duplicate"
+    },
     "mr irrelevant|2026|https://screenrant.com/mr-irrelevant-biopic-david-corenswet-isabel-may-jonathan-levin-interview/": {
       "at": "2026-12-21T14:21:10+00:00",
       "status": "not_review"
@@ -29583,6 +29606,10 @@
       "at": "2026-12-21T14:20:58+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "mr irrelevant|2026|https://www.cbr.com/video/mr-irrelevant-isabel-may-calls-corenswet-a-real-superman/": {
+      "at": "2026-12-22T15:29:26+00:00",
+      "status": "not_review"
     },
     "mr irrelevant|2026|https://www.comingsoon.net/movies/news/2250007-mr-irrelevant-reviews-david-corenswet-biopic-movie-superman": {
       "at": "2026-12-22T04:28:48+00:00",
