@@ -8458,6 +8458,108 @@
         "verdict": "fresh"
       }
     ],
+    "jumanji open world|2026": [
+      {
+        "at": "2026-12-22T14:04:08+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Variety",
+        "rating": "",
+        "summary": "A thrill-free, frivolously empty body-swap rehash with clich\u00e9 comedy, no stakes, and CGI critters that give the action no teeth.",
+        "url": "https://variety.com/2026/film/reviews/jumanji-open-world-review-dwayne-johnson-jack-black-1236981726/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T14:04:10+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "IndieWire",
+        "rating": "",
+        "summary": "A listless, creatively uninspired sequel with underbaked emotion, wasted villains, and outdated video game humor, despite colorful set pieces.",
+        "url": "https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T14:04:12+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Empire",
+        "rating": "",
+        "summary": "Despite a muddled start and repetitive gameplay, the committed cast and escalating silliness make it a solidly amusing trilogy capper.",
+        "url": "https://www.empireonline.com/movies/reviews/jumanji-open-world/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T14:04:14+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Telegraph",
+        "rating": "",
+        "summary": "Unambitious and formulaic, but funny, pacey and coherent, with an especially amusing body-swap configuration that makes it a respectable finale.",
+        "url": "https://www.telegraph.co.uk/films/2026/12/22/jumanji-open-world-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T14:04:16+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Collider",
+        "rating": "",
+        "summary": "An unambitious but confident, funny family adventure with great cast chemistry, especially Kevin Hart, though the villain and world are underexplored.",
+        "url": "https://collider.com/jumanji-open-world-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T14:04:19+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Screen Rant",
+        "rating": "",
+        "summary": "The committed cast charms, but a muddled, overstuffed plot with stunted arcs and tired direction makes this finale a mess.",
+        "url": "https://screenrant.com/jumanji-open-world-movie-review/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T14:04:21+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "ComingSoon.net",
+        "rating": "7/10",
+        "summary": "Doesn't fully use its real-world premise, but the cast chemistry, comedy, and action make it a satisfying, enjoyable trilogy conclusion.",
+        "url": "https://www.comingsoon.net/movies/reviews/2250004-jumanji-open-world-review-kevin-harts-hilarious-action-adventure",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T14:04:23+00:00",
+        "confidence": "high",
+        "critic": "George Bate",
+        "outlet": "The Holofiles",
+        "rating": "5/10",
+        "summary": "Weakest of the trilogy: an unfunny first act and bland third act, with only Kevin Hart's body-swap middle section delivering laughs.",
+        "url": "https://theholofiles.com/2026/12/22/jumanji-open-world-review/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T14:04:25+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "MovieWeb",
+        "rating": "",
+        "summary": "The cast's remarkable avatar performances deliver a fun, funny, family-friendly romp, despite little real-world action and a confusing opening.",
+        "url": "https://movieweb.com/jumanji-open-world-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T14:04:29+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "FlickDirect",
+        "rating": "",
+        "summary": "Only the headline is available; it calls the film a pleasant holiday surprise, suggesting a positive take.",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5ySVZjX0VhaEdrR2Z0Wnl6RHpqb19LSmJwUzBCY2hkRHlMcU9HWkE2bEFlajVqQ2x5dGdEeG9Dam1sS2U3S3lvcXF1Y18yazNHcjJDaGZPdEhCdGhjdXBjR2JVS0M4Qy0yTGVyTnpyaWYwMEdoazhybFJyYw?oc=5",
+        "verdict": "fresh"
+      }
+    ],
     "mr irrelevant|2026": [
       {
         "at": "2026-12-21T14:20:35+00:00",
@@ -8737,6 +8839,16 @@
         "rating": "",
         "summary": "Corenswet's irresistibly likable turn makes this heartwarming, funny sports drama a worthy heir to Rudy despite thin supporting characters.",
         "url": "https://screenrant.com/mr-irrelevant-movie-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T14:04:32+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Daily Beast",
+        "rating": "",
+        "summary": "Despite clumsy direction and maudlin clich\u00e9s, Corenswet's charismatic performance makes it a good-enough, touching holiday weepie for sports fans.",
+        "url": "https://www.thedailybeast.com/obsessed/mr-irrelevant-the-movie-for-men-who-need-a-good-holiday-season-cry",
         "verdict": "fresh"
       }
     ],
@@ -13647,6 +13759,10 @@
     },
     "artificial|2026|https://boundingintocomics.com/video-games/video-game-news/fortnite-maker-epic-is-all-in-on-ai-ceo-tim-sweeney-says-after-artwork-backlash": {
       "at": "2026-12-08T17:28:49+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://boundingintocomics.com/video-games/video-game-news/gears-of-war-creator-says-vast-majority-of-developers-he-knows-use-ai-but-nobodys-willing-to-admit-it": {
+      "at": "2026-12-22T14:04:11+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
@@ -28927,12 +29043,30 @@
       "at": "2026-11-21T23:29:02+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://collider.com/jumanji-open-world-review/": {
+      "at": "2026-12-22T14:04:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://collider.com/tag/movie/jumanji-4/": {
+      "at": "2026-12-22T14:04:18+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-12-21T23:00:48+00:00",
       "status": "not_review"
     },
     "jumanji open world|2026|https://movieweb.com/jumanji-open-world-box-office-competition/": {
       "at": "2026-12-22T12:29:04+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://movieweb.com/jumanji-open-world-review/": {
+      "at": "2026-12-22T14:04:25+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://movieweb.com/tag/movie/jumanji-4/": {
+      "at": "2026-12-22T14:04:27+00:00",
       "status": "not_review"
     },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiZkFVX3lxTFBMcjc4OXNEUUdSVmZDMnNtVXJUdXVyWG5WYnhYeUxjOGw2OThUQk5QM2pVd2lxa3hYamlBWWRfM1VIcy15MlBQOWFsb0p5UjBuU3N4eV9GcERmMjBBVmFJWC1SYUFXd9IBa0FVX3lxTE1Xak84MG5PaU80ZDU3QjBkRDhKQUxoQTJHeEszMmJPQzlyV1pUVWRiWUZvUURremFzMW9YbGlqckZhVmxkZGFQMV9BNERkWGltbS1ONFVlTXV1RjJYNnI1ZXNldzdWc05venpN?oc=5": {
@@ -28946,6 +29080,11 @@
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMidkFVX3lxTE9CMHZZWGNuQ0lmT2hfUDByQi15SENvQXBXWFpEejlMTlA5RU4zZ0RIeXVnNWE3OGFDWFRQZXdFQWxBS05ZalNDYm1STmkwbVdRdHJBcFhnM2c1ZDk2UVV5alVvRnU3WkdCTXVkdG02RjctNkllQnc?oc=5": {
       "at": "2026-12-21T22:29:59+00:00",
       "status": "not_review"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMie0FVX3lxTE5ySVZjX0VhaEdrR2Z0Wnl6RHpqb19LSmJwUzBCY2hkRHlMcU9HWkE2bEFlajVqQ2x5dGdEeG9Dam1sS2U3S3lvcXF1Y18yazNHcjJDaGZPdEhCdGhjdXBjR2JVS0M4Qy0yTGVyTnpyaWYwMEdoazhybFJyYw?oc=5": {
+      "at": "2026-12-22T14:04:29+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHd2Unotd0VUeFUzdVUzVS04NG5vdVdCYWY1UnRHOFptc3dsWmxlS1lENGtyVEltbVVza0ktRUk4WFd4U1JDaGVrLUotaDhTYm5TY1lnNG1qNFJ2bGNzSDQ3ZXU2eDFUTDlQLVA1aGdHY2R2RXItSndGY0pHTXBsUDdDQk9UUFMw?oc=5": {
       "at": "2026-12-21T23:00:47+00:00",
@@ -28979,6 +29118,21 @@
       "at": "2026-12-22T03:43:45+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://screenrant.com/jumanji-open-world-movie-review/": {
+      "at": "2026-12-22T14:04:19+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "jumanji open world|2026|https://theholofiles.com/2026/12/22/jumanji-open-world-review/": {
+      "at": "2026-12-22T14:04:23+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "jumanji open world|2026|https://variety.com/2026/film/reviews/jumanji-open-world-review-dwayne-johnson-jack-black-1236981726/": {
+      "at": "2026-12-22T14:04:08+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://www.avclub.com/jumanji-open-world-end-franchise-kevin-hart-dwayne-johnson?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-open-world-end-franchise-kevin-hart-dwayne-johnson": {
       "at": "2026-12-21T22:29:19+00:00",
       "status": "not_review"
@@ -28986,6 +29140,21 @@
     "jumanji open world|2026|https://www.bollywoodhungama.com/movie/jumanji-open-world-english/": {
       "at": "2026-12-21T22:29:42+00:00",
       "status": "not_review"
+    },
+    "jumanji open world|2026|https://www.comingsoon.net/movies/reviews/2250004-jumanji-open-world-review-kevin-harts-hilarious-action-adventure": {
+      "at": "2026-12-22T14:04:21+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://www.empireonline.com/movies/reviews/jumanji-open-world/": {
+      "at": "2026-12-22T14:04:12+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://www.indiewire.com/criticism/movies/jumanji-open-world-movie-review-1235238570/": {
+      "at": "2026-12-22T14:04:10+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "jumanji open world|2026|https://www.reelingreviews.com/reviews/jumanji-open-world/": {
       "at": "2026-12-22T01:29:13+00:00",
@@ -28998,6 +29167,11 @@
     "jumanji open world|2026|https://www.sensacine.com/peliculas/pelicula-274111/": {
       "at": "2026-12-21T22:29:08+00:00",
       "status": "not_review"
+    },
+    "jumanji open world|2026|https://www.telegraph.co.uk/films/2026/12/22/jumanji-open-world-review/": {
+      "at": "2026-12-22T14:04:14+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "mr irrelevant|2026|https://beyondthecineramadome.com/movie-reviews/mr-irrelevant-film-review": {
       "at": "2026-12-21T14:20:48+00:00",
@@ -29215,6 +29389,11 @@
     },
     "mr irrelevant|2026|https://www.slantmagazine.com/film/mr-irrelevant-review-jonathan-levine/": {
       "at": "2026-12-21T14:20:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://www.thedailybeast.com/obsessed/mr-irrelevant-the-movie-for-men-who-need-a-good-holiday-season-cry": {
+      "at": "2026-12-22T14:04:32+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -33040,6 +33219,10 @@
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiigFBVV95cUxORUZFVDZ5WXVKWm1iSEd1V2w0NzJ0emxqeFIzSThWbER0ZWFMNldDWGg4LXJYU3dLeWE0MWxTZlRjWmQ5eHgxUlRPbXJ5cGI3dVo1MU1mVGNXUmJoN1Q5MzZxNDFJX0g1ZlhEaEQtZ3RDOUZQLWRuTjZIYXdia09qNEpWMUMzX051Tnc?oc=5": {
       "at": "2026-12-21T22:30:05+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMilAFBVV95cUxPWXZfQ0VFWjA0ZFp0WnE0OHY1QkMzY3lIakNSNkFNSDYwTFZOVk1nSFJyX0h4UGc3NVdwRHMyVThSSE9zelRQeHN3R2VfSWdzMXNPN1V5NXBMVVBUeWExTGJfbkVnYnpmWkFnQ0VieE0tRVUtVFlKOE1VNUxHdnZKb2lQV2NGdENkclhrbGYxYllFTW1U?oc=5": {
+      "at": "2026-12-22T14:04:30+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiowFBVV95cUxNWDlNb3RreEpHV2NHMElIeC11d3VVWEdSMTFBYWJsd0pTVnhUX2h2MkotcnMyOUdXejRPS1RrTDNMdm9jMU45dWFEdFI0NURsdnZlV2N0c1V6Nkx4S2JfUkdlYUZoUFhFQ3loNFhWcUFLRG9RaDB5RWt6dmJ4UGd5dmxHaXVScUV6Si0wdWlEMm01a0J2RkxzdEliQVB2ek82aG1j?oc=5": {
