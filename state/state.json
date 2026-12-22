@@ -720,6 +720,16 @@
         "summary": "The headline says the film effectively explains and condemns AI, suggesting a positive take.",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYXNoUWdoQVpzb2JIdkdSQUJhOGlCRkVqTXBTalViY1E5SzFsYkFLWnF4VWtIUnBDRXl1OVVOODhsc0ZEZkViRDhaeU85Y25QNkRTeEIwRDA1ZEIwcnBhbjN3dGdxUUdlU2hmVk02OUJTRG84NWoxSWszWm5YRFhyMDFfMHprVGY1ajhuMFgxN0w4QUhyaFJaOXYwMlJ2VXPSAaQBQVVfeXFMTXRzUmw3djYzWFZEcGV2QV9SSGtEc0trTGFXUVlEeFdteHJnT1NWMWVvdldDSUpkaDF1Qkl3bmZCVHVIRU1TdF9ucmJRV0Z0aFJUMzczellwaDhfUFNERXlqeV9nRjdqa1Zaa3NORTJGeHVSX1AyU0pTM2Q3N2R2UkU0ZXEtWFJaSlk3aVp5cmFNX3ktend2bWwzMmg4Vm9FWldLQ0Q?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T18:29:37+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "ScreenAnarchy",
+        "rating": "",
+        "summary": "Despite Garfield's strong turn as Altman, the film neglects its characters, oversimplifies reality, and Guadagnino's showy direction overwhelms a preachy script.",
+        "url": "https://screenanarchy.com/2026/12/artificial-review-based-on-its-own-version-of-reality.html",
+        "verdict": "rotten"
       }
     ],
     "avengers doomsday|2026": [
@@ -8778,6 +8788,26 @@
         "summary": "A dull, repetitive retread of familiar Jumanji plots, with wearing CG chaos and an unbearable body-swap stretch that wastes everyone's talent.",
         "url": "https://deadline.com/2026/12/jumanji-open-world-review-franchise-reboot-threequel-1237256603/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T18:29:33+00:00",
+        "confidence": "high",
+        "critic": "Drew",
+        "outlet": "Riot-US",
+        "rating": "B",
+        "summary": "Fun returning cast, upgraded action and a heartfelt self-reliance theme let the franchise go out on a high note.",
+        "url": "https://riot-us.com/2026/12/22/jumanji-open-world-closes-the-book/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T18:29:34+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Winnipeg Free Press",
+        "rating": "1.5/4",
+        "summary": "Despite the stars' fun body-swap impressions, the bland in-game plot, villain and effects-heavy sequel narrative make it plainly disappointing.",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/22/movie-review-jumanji-open-world-cant-level-up",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -9321,6 +9351,16 @@
         "rating": "",
         "summary": "Headline suggests the film misfires, aiming its slingshot in the wrong direction; full text unavailable.",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE83Nl9hVnByMFhMUGE5SmlsSDFoMUVJQ3VDci1maEhPS2c0T3pNYVhnc3N4M3N1cE15MVRveGJYQV9BbFZaR3hMLTZETlYtc0VCeUtiY293czUzbTBfMG1EaUt5SUF4dnUzTVN5Y2wzajJMWk1JaHU1X3V1QWkxUQ?oc=5",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T18:29:29+00:00",
+        "confidence": "high",
+        "critic": "Carla Hay",
+        "outlet": "Culture Mix",
+        "rating": "",
+        "summary": "A misguided, overstuffed sequel that abandons the franchise's concept for a muddled family-sitcom plot, sidelining beloved characters and wasting its cast.",
+        "url": "https://culturemixonline.com/review-the-angry-birds-movie-3-starring-the-voices-of-jason-sudeikis-josh-gad-emma-myers-rachel-bloom-walker-scobell-danny-mcbride-and-tim-robinson/",
         "verdict": "rotten"
       }
     ],
@@ -14592,6 +14632,11 @@
       "at": "2026-11-30T16:54:13+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "artificial|2026|https://screenanarchy.com/2026/12/artificial-review-based-on-its-own-version-of-reality.html": {
+      "at": "2026-12-22T18:29:37+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "artificial|2026|https://screenanarchy.com/2026/12/opening-this-week-werwulf-horror-artificial-intelligence-coward-tenderness.html": {
       "at": "2026-12-21T17:04:05+00:00",
@@ -29486,6 +29531,11 @@
       "at": "2026-12-22T03:43:45+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://riot-us.com/2026/12/22/jumanji-open-world-closes-the-book/": {
+      "at": "2026-12-22T18:29:33+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "jumanji open world|2026|https://screenrant.com/jumanji-open-world-movie-review/": {
       "at": "2026-12-22T14:04:19+00:00",
       "status": "review",
@@ -29495,6 +29545,10 @@
       "at": "2026-12-22T14:04:23+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "jumanji open world|2026|https://variety.com/2026/film/box-office/jumanji-open-world-box-office-avengers-doomsday-dune-3-1236981714/": {
+      "at": "2026-12-22T18:29:26+00:00",
+      "status": "not_review"
     },
     "jumanji open world|2026|https://variety.com/2026/film/reviews/jumanji-open-world-review-dwayne-johnson-jack-black-1236981726/": {
       "at": "2026-12-22T14:04:08+00:00",
@@ -29622,6 +29676,11 @@
     },
     "jumanji open world|2026|https://www.vulture.com/article/jumanji-open-world-movie-review-not-good.html": {
       "at": "2026-12-22T16:29:01+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "jumanji open world|2026|https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/22/movie-review-jumanji-open-world-cant-level-up": {
+      "at": "2026-12-22T18:29:34+00:00",
       "status": "review",
       "verdict": "rotten"
     },
@@ -29910,6 +29969,11 @@
     "the angry birds movie 3||https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
       "at": "2026-12-21T14:28:53+00:00",
       "status": "not_review"
+    },
+    "the angry birds movie 3||https://culturemixonline.com/review-the-angry-birds-movie-3-starring-the-voices-of-jason-sudeikis-josh-gad-emma-myers-rachel-bloom-walker-scobell-danny-mcbride-and-tim-robinson/": {
+      "at": "2026-12-22T18:29:29+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "the angry birds movie 3||https://deadline.com/2026/12/the-angry-birds-movie-3-review-1237255688/": {
       "at": "2026-12-21T17:04:08+00:00",
