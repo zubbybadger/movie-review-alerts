@@ -730,6 +730,26 @@
         "summary": "Despite Garfield's strong turn as Altman, the film neglects its characters, oversimplifies reality, and Guadagnino's showy direction overwhelms a preachy script.",
         "url": "https://screenanarchy.com/2026/12/artificial-review-based-on-its-own-version-of-reality.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-22T19:29:21+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Beyond the Cinerama Dome",
+        "rating": "",
+        "summary": "A Social Network successor and an unsettling alarm bell about AI, anchored by Andrew Garfield's profoundly unnerving turn as Sam Altman.",
+        "url": "https://beyondthecineramadome.com/movie-reviews/artificial-film-review",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-22T19:29:24+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Los Angeles Times",
+        "rating": "",
+        "summary": "A terrific, precise takedown of Silicon Valley with strong performances, sharp details and a marvelous score, despite simplifications.",
+        "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-22/artificial-review-yura-borisov-andrew-garfield-monica-barbaro-luca-guadagnino",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -14065,6 +14085,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://beyondthecineramadome.com/movie-reviews/artificial-film-review": {
+      "at": "2026-12-22T19:29:21+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://blogcritics.org/new-york-film-festival-2026-review-luca-guadagninos-superb-artificial-with-andrew-garfield/": {
       "at": "2026-11-30T16:53:21+00:00",
       "status": "review",
@@ -15409,6 +15434,11 @@
     "artificial|2026|https://www.latimes.com/entertainment-arts/awards/story/2026-12-01/oscars-yura-borisov-artificial-sam-altman-anora": {
       "at": "2026-12-01T11:28:46+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.latimes.com/entertainment-arts/movies/story/2026-12-22/artificial-review-yura-borisov-andrew-garfield-monica-barbaro-luca-guadagnino": {
+      "at": "2026-12-22T19:29:24+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www.latimes.com/environment/story/2026-12-01/house-approves-largest-overhaul-of-permitting-rules-since-clean-energy-era-began": {
       "at": "2026-12-01T23:29:49+00:00",
@@ -29541,6 +29571,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://screenrant.com/jumanji-open-world-rotten-tomatoes-score-franchise-record/": {
+      "at": "2026-12-22T19:29:27+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://theholofiles.com/2026/12/22/jumanji-open-world-review/": {
       "at": "2026-12-22T14:04:23+00:00",
       "status": "review",
@@ -29864,6 +29898,10 @@
       "at": "2026-12-22T16:29:07+00:00",
       "status": "not_review"
     },
+    "mr irrelevant|2026|https://theplaylist.net/david-corenswet-teases-man-of-tomorrow-horror-elements-20261222/": {
+      "at": "2026-12-22T19:29:25+00:00",
+      "status": "not_review"
+    },
     "mr irrelevant|2026|https://theplaylist.net/mr-irrelevant-review-david-corenswet-20261221/": {
       "at": "2026-12-21T22:29:26+00:00",
       "status": "review",
@@ -29885,6 +29923,10 @@
     },
     "mr irrelevant|2026|https://www.cbr.com/video/mr-irrelevant-isabel-may-calls-corenswet-a-real-superman/": {
       "at": "2026-12-22T15:29:26+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://www.cbr.com/video/mr-irrelevant-michael-shannon-on-corenswet-s-dedication/": {
+      "at": "2026-12-22T19:29:29+00:00",
       "status": "not_review"
     },
     "mr irrelevant|2026|https://www.cbr.com/video/mr-irrelevant-the-true-story-behind-the-football-drama/": {
@@ -30030,6 +30072,10 @@
       "at": "2026-12-21T18:29:43+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "the angry birds movie 3||https://news.google.com/rss/articles/CBMickFVX3lxTE5VZ2x5UlpwMXNtek80OThwQ3pGb3pNejY2TktwRUVZVk9WN184THBZM1puMHZNLU14Yll2Rll6OEJaS1lxZlpMZmxreGtrNUtiM3RiU2Fsa0tiQmJCZmJkRXVNMXE2M2hhRkhtQy1aMkhXd9IBd0FVX3lxTE5PY2E0Y3Z1bHhuQTIyV21vTXFLS2tPZ0kzX1p0blZzYnBxUjZfdmtjUk1sYkMyb1M1TTJmSHNMT0xvN2NMYlJidUthTVdWMXhKMENuUjkyTHhWTEJ4bE5kVmlraGoweU40UnRwOXpVMTBLN3UxVy1J?oc=5": {
+      "at": "2026-12-22T19:29:30+00:00",
+      "status": "not_review"
     },
     "the angry birds movie 3||https://news.google.com/rss/articles/CBMieEFVX3lxTE1KNG5VM3pwUkJhaWNJdXJLTlIzWVRfSjNIX1FpS0FxVi1JV2lHR0dmT3Q0ODgtcE81dHJDRHhYX2xpZWxWUUstSTFHbnJfVUFiblF4ZmNkelo3WHZVeWMtWE9EVzZqV3A1ZFR1WmFRdWJCR2dBMmhnVQ?oc=5": {
       "at": "2026-12-22T17:29:21+00:00",
