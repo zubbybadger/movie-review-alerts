@@ -461,3 +461,7 @@ sites:
   # The page above answers the bot with 502 errors, so also read it through Google News.
   - https://news.google.com/rss/search?q=site:weliveentertainment.com&hl=en-US&gl=US&ceid=US:en
   - https://reeltalkwithchuckandpam.com/category/review/
+  # Added 2026-12-23 by the daily sweep (Jumanji and Artificial reviews from unwatched outlets).
+  - https://news.google.com/rss/search?q=site:scottmendelson.substack.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:reelviews.net&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:mxdwn.com&hl=en-US&gl=US&ceid=US:en

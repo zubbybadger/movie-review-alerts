@@ -830,6 +830,36 @@
         "summary": "An urgent, entertaining tragicomic fairy tale with excellent performances from Rylance, Borisov and Garfield, though sometimes blunt and repetitive.",
         "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/23/movie-review-artificial-is-a-tragicomic-portrait-of-progress-betrayal-and-the-birth-of-openai",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T20:43:02+00:00",
+        "confidence": "high",
+        "critic": "Josh Bell",
+        "outlet": "Tom's Guide",
+        "rating": "3.5/5",
+        "summary": "Stylish and engaging, if sometimes bogged down in jargon.",
+        "url": "https://www.tomsguide.com/entertainment/movies/artificial-review-i-walked-out-of-luca-guadagninos-openai-drama-about-sam-altman-filled-with-despair",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T20:43:02+00:00",
+        "confidence": "high",
+        "critic": "James Berardinelli",
+        "outlet": "ReelViews",
+        "rating": "",
+        "summary": "Fails both as a docudrama and as an examination of AI.",
+        "url": "https://www.reelviews.net/reelviews/artificial",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T20:43:02+00:00",
+        "confidence": "high",
+        "critic": "Eric Hernandez",
+        "outlet": "mxdwn",
+        "rating": "3.5/5",
+        "summary": "Understatedly personal, with strong performances.",
+        "url": "https://www.newsbreak.com/mxdwn-com-335519640/5084201578631-movie-review-luca-guadagnino-s-artificial-is-understatedly-human",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -8951,13 +8981,13 @@
       },
       {
         "at": "2026-12-23T03:29:05+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "medium",
+        "critic": "Roberto Tyler Ortiz",
         "outlet": "Geek Vibes Nation",
-        "rating": "",
-        "summary": "Only the headline is available; 'One Last Adventure' hints at a mildly positive send-off, but the critic's actual verdict is unknown.",
+        "rating": "5",
+        "summary": "A decent enough time, but hard to feel enthusiastic about.",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wbmlGbXBuclplZk5TTU5DUzFkZnk0bFhUMTZManMyUGlKSE01ajZaSGd0Q0x6amFfdENxNjZPV2RvcmhDbXVjaW9oYWpDelMwSkRkdjE1NUZVS05jV0lPTzUtRFI?oc=5",
-        "verdict": "fresh"
+        "verdict": "rotten"
       },
       {
         "at": "2026-12-23T15:04:27+00:00",
@@ -9008,6 +9038,36 @@
         "summary": "Enjoyed the wacky accents and some action, but the set pieces lack creativity and energy.",
         "url": "https://weliveentertainment.com/welivefilm/house-reviews-187-jumanji-open-world-mr-irrelevant-ink-minotaur/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T20:43:02+00:00",
+        "confidence": "high",
+        "critic": "Johnny Oleksinski",
+        "outlet": "New York Post",
+        "rating": "",
+        "summary": "The worst of the three; the same stuff again, only dumber.",
+        "url": "https://nypost.com/2026/12/22/entertainment/jumanji-open-world-review-the-final-chapter-thank-god-is-the-worst-one-yet/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T20:43:02+00:00",
+        "confidence": "high",
+        "critic": "Scott Mendelson",
+        "outlet": "The Outside Scoop",
+        "rating": "",
+        "summary": "Another delightful comic adventure.",
+        "url": "https://scottmendelson.substack.com/p/jumanji-open-world-review",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T20:43:02+00:00",
+        "confidence": "high",
+        "critic": "Maxance Vincent",
+        "outlet": "Loud and Clear Reviews",
+        "rating": "",
+        "summary": "Keeps entertaining and makes us laugh.",
+        "url": "https://loudandclearreviews.com/jumanji-open-world/",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -9133,11 +9193,11 @@
       },
       {
         "at": "2026-12-21T14:21:23+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Allison Rose",
         "outlet": "FlickDirect",
-        "rating": "",
-        "summary": "Headline praises David Corenswet's lead performance as John Tuggle, suggesting a positive take; full text unavailable.",
+        "rating": "4/5",
+        "summary": "Recommends everyone see it; Corenswet is perfectly cast.",
         "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxSmhLU1dKQnVwb1RSUVp0Uzd6NndueE5hVGgtMWpYVWpZVzByWXBENkVzcEpHSlVENVhmckVGeHdwR2NfRTRjTTUzLW43NkFuX2pPV3prV1pHd0JGYUctb1lYSHVmUnk1UHV2UF9sb05GbWFf?oc=5",
         "verdict": "fresh"
       },
@@ -9721,6 +9781,26 @@
         "rating": "",
         "summary": "An empty, dull sitcom-style story abandons the game's premise, with characterless bumbling heroes and toilet humor; the franchise has run its creative course.",
         "url": "http://www.markreviewsmovies.com/reviews/A/angrybirdsmovie3.htm",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T20:43:02+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The People's Movies",
+        "rating": "",
+        "summary": "Headline calls it a mind-numbingly lazy sequel.",
+        "url": "https://thepeoplesmovies.com/angry-birds-3-review-mind-numbingly-lazy",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T20:43:02+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "JoBlo",
+        "rating": "",
+        "summary": "Headline calls it clucking terrible.",
+        "url": "https://www.joblo.com/the-angry-birds-movie-3-review/",
         "verdict": "rotten"
       }
     ],
@@ -13666,6 +13746,16 @@
         "summary": "The headline praises Werwulf as ferociously performed and beautifully repulsive, a compelling descent into human depravity.",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rd19FbmxldF9KZWxzWENvbnJKOUVfMEZReTBZUC1uYnFqcGFmSC1ac2NOeEFHcTFHWGpTQ2x1bVptdUk0djU2eDcxOEtXV1MzVFFlMGMwaWR4OTBheXU1QmlSVmE?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T20:43:02+00:00",
+        "confidence": "high",
+        "critic": "Johnny Oleksinski",
+        "outlet": "New York Post",
+        "rating": "",
+        "summary": "Style dialed up to silliness, with long listless stretches.",
+        "url": "https://nypost.com/2026/12/23/entertainment/werwulf-review-aaron-taylor-johnsons-horror-movie-isnt-scary-till-the-end-when-its-shockingly-brutal/",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -16712,6 +16802,11 @@
       "at": "2026-12-01T12:29:18+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.newsbreak.com/mxdwn-com-335519640/5084201578631-movie-review-luca-guadagnino-s-artificial-is-understatedly-human": {
+      "at": "2026-12-23T20:43:02+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://www.newyorker.com/magazine/2026/12/28/artificial-movie-review": {
       "at": "2026-12-18T11:29:52+00:00",
       "status": "review",
@@ -16756,6 +16851,11 @@
     "artificial|2026|https://www.reelreviews.com/intheaters/artificial-movie-review": {
       "at": "2026-12-11T21:28:34+00:00",
       "status": "duplicate"
+    },
+    "artificial|2026|https://www.reelviews.net/reelviews/artificial": {
+      "at": "2026-12-23T20:43:02+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "artificial|2026|https://www.rogerebert.com/interviews/artificial-luca-guadagnino-yura-borisov-interview": {
       "at": "2026-12-23T14:29:41+00:00",
@@ -16858,6 +16958,11 @@
     },
     "artificial|2026|https://www.thewrap.com/creative-content/movies/artificial-review-new-york-film-festival/": {
       "at": "2026-11-30T16:41:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.tomsguide.com/entertainment/movies/artificial-review-i-walked-out-of-luca-guadagninos-openai-drama-about-sam-altman-filled-with-despair": {
+      "at": "2026-12-23T20:43:02+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -30650,6 +30755,11 @@
       "at": "2026-12-22T17:47:40+00:00",
       "status": "duplicate"
     },
+    "jumanji open world|2026|https://loudandclearreviews.com/jumanji-open-world/": {
+      "at": "2026-12-23T20:43:02+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "jumanji open world|2026|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-12-21T23:00:48+00:00",
       "status": "not_review"
@@ -30693,7 +30803,7 @@
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wbmlGbXBuclplZk5TTU5DUzFkZnk0bFhUMTZManMyUGlKSE01ajZaSGd0Q0x6amFfdENxNjZPV2RvcmhDbXVjaW9oYWpDelMwSkRkdjE1NUZVS05jV0lPTzUtRFI?oc=5": {
       "at": "2026-12-23T03:29:05+00:00",
       "status": "review",
-      "verdict": "fresh"
+      "verdict": "rotten"
     },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVNWdUWTJrLTZLbXN5c0V6eFZGeGRjZXFCMHlTS3diYVNvRGU3WFprOTNGSVlZWVNGdDhSamkzY0NtVENXdjE2YjF6QV8wYVdiSEVhYkdCOFRGcVVaVW5KSGNRMUc?oc=5": {
       "at": "2026-12-23T00:29:18+00:00",
@@ -30806,8 +30916,18 @@
       "at": "2026-12-23T12:29:05+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://nypost.com/2026/12/22/entertainment/jumanji-open-world-review-the-final-chapter-thank-god-is-the-worst-one-yet/": {
+      "at": "2026-12-23T20:43:02+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://riot-us.com/2026/12/22/jumanji-open-world-closes-the-book/": {
       "at": "2026-12-22T18:29:33+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://scottmendelson.substack.com/p/jumanji-open-world-review": {
+      "at": "2026-12-23T20:43:02+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -31522,6 +31642,11 @@
       "at": "2026-12-23T07:29:21+00:00",
       "status": "not_review"
     },
+    "the angry birds movie 3||https://thepeoplesmovies.com/angry-birds-3-review-mind-numbingly-lazy": {
+      "at": "2026-12-23T20:43:02+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "the angry birds movie 3||https://thirdcoastreview.com/film-tv/2026/12/22/review-angry-birds-3": {
       "at": "2026-12-22T21:29:00+00:00",
       "status": "review",
@@ -31574,6 +31699,11 @@
     },
     "the angry birds movie 3||https://www.irishtimes.com/culture/film/review/2026/12/21/the-angry-birds-movie-3-review-nothing-unpleasant-and-nothing-to-stay-in-the-brain-once-the-credits-roll/": {
       "at": "2026-12-21T17:17:21+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "the angry birds movie 3||https://www.joblo.com/the-angry-birds-movie-3-review/": {
+      "at": "2026-12-23T20:43:02+00:00",
       "status": "review",
       "verdict": "rotten"
     },
@@ -35541,6 +35671,11 @@
       "at": "2026-12-23T15:05:03+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "werwulf|2026|https://nypost.com/2026/12/23/entertainment/werwulf-review-aaron-taylor-johnsons-horror-movie-isnt-scary-till-the-end-when-its-shockingly-brutal/": {
+      "at": "2026-12-23T20:43:02+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "werwulf|2026|https://screenanarchy.com/2026/12/opening-this-week-werwulf-horror-artificial-intelligence-coward-tenderness.html": {
       "at": "2026-12-21T22:29:09+00:00",
