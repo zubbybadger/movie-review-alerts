@@ -13316,6 +13316,26 @@
         "summary": "Bleak, immersive, meticulously researched horror with Taylor-Johnson's powerful near-silent performance and absolute atmosphere; Eggers elevates ugliness to art.",
         "url": "https://moviecrypt.com/2026/12/23/review-werwulf-aske-ye-and-ye-schulen-take/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T15:59:19+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Algo M\u00e1s Que Cine",
+        "rating": "4.5/5",
+        "summary": "Eggers's darkest, most visceral film, with an extraordinary Aaron Taylor-Johnson performance and impeccable craft; one of 2026's best.",
+        "url": "https://algomasquecine.com/werwulf-robert-eggers-y-la-naturaleza-mas-perturbadora-del-horror/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T15:59:22+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Film Stage",
+        "rating": "",
+        "summary": "A punishing, repellent masterstroke with magnificent cinematography and career-best performances, fusing the grotesque with the highest cinematic art.",
+        "url": "https://thefilmstage.com/werwulf-review-the-feel-bad-triumph-of-the-decade/",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -34797,6 +34817,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "werwulf|2026|https://algomasquecine.com/werwulf-robert-eggers-y-la-naturaleza-mas-perturbadora-del-horror/": {
+      "at": "2026-12-23T15:59:19+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://attractionsmagazine.com/werwulf-popcorn-bucket-2026/": {
       "at": "2026-12-21T22:29:39+00:00",
       "status": "not_review"
@@ -34991,6 +35016,11 @@
       "at": "2026-12-23T15:29:53+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "werwulf|2026|https://thefilmstage.com/werwulf-review-the-feel-bad-triumph-of-the-decade/": {
+      "at": "2026-12-23T15:59:22+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://theholofiles.com/2026/12/23/werwulf-review/": {
       "at": "2026-12-23T15:05:17+00:00",
