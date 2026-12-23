@@ -13179,11 +13179,11 @@
       },
       {
         "at": "2026-12-23T15:18:57+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "medium",
+        "critic": "Clint Worthington",
         "outlet": "RogerEbert.com",
         "rating": "",
-        "summary": "Only a teaser is available; calling it the holiday season's 'feel-bad movie' suggests bleakness but the overall verdict is unclear.",
+        "summary": "Masterfully, unrelentingly bleak; that bleakness will make or break it for viewers.",
         "url": "https://www.rogerebert.com/reviews/werwulf-aaron-taylor-johnson-robert-eggers-willem-dafoe-film-review-2026",
         "verdict": "fresh"
       },
@@ -13429,31 +13429,31 @@
       },
       {
         "at": "2026-12-23T17:50:19+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Jason Adams",
         "outlet": "Pajiba",
         "rating": "",
-        "summary": "Only the headline is available; its playful Bradbury allusion suggests a favorable take, but the verdict is uncertain.",
+        "summary": "Dark-hearted, ferocious and gleefully grotesque.",
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVFpTZDh1RU5Qd3VTcS1HMTkxSUs1dTkyQzJWNmRMRVFUa0lmWmxKTnZWODlxbTUxQU1POUplelRiai1jaGktS1N5ZVRZcThJT2IyakxNbF9YTS11blJiaUFUMzcwTmFxc2k5XzRxcFVPbC1ZSTI4ZzRNYW9ERVNYcFlITWtsd2FaOHI0?oc=5",
         "verdict": "fresh"
       },
       {
         "at": "2026-12-23T17:50:20+00:00",
-        "confidence": "medium",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Rebecca Sayce",
         "outlet": "FILMHOUNDS Magazine",
         "rating": "",
-        "summary": "The headline calls the film unrelentingly bleak and disturbing but ultimately magnificent.",
+        "summary": "Unrelentingly bleak yet magnificent; harsh but masterfully made.",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5DeFFuZ3pyS194cC1DanpxMmY3UUFmdjFGSEFPVDhDbC1taU43azdoNGpJSTg2NTFHZ09KYVF2Nm8wbEl5OElVT0ZnQ1NSU3JkMzFOZDRQRGttcDllemg1cHFmQmN5ZDQ?oc=5",
         "verdict": "fresh"
       },
       {
         "at": "2026-12-23T17:50:22+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "medium",
+        "critic": "Adam Nayman",
         "outlet": "The Ringer",
         "rating": "",
-        "summary": "Only the headline is available; it suggests admiration for Eggers's dark, intense take on the werewolf myth.",
+        "summary": "Punishing and persuasive, though a limit case for Eggers.",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSzJfR3k0dzc3X1lqWWtBTWkxSUxHbE5SWDNxeW1fVll4STBMUmgzc1ozODNYRDFjVFVvSGx5YXhLcHlSZW9NdWdGNnBlXzJvR2VUcUZobEdOT2kycy1nVEEwS2x5amRreFZOdnBpX3l6MkNnZkp4RkQwN000MTBETmlZd2w5TjVKQ0Fpb2g4Y3Z2Z0daMWVsT2xxMl94TzVGWmc?oc=5",
         "verdict": "fresh"
       },
@@ -13469,11 +13469,11 @@
       },
       {
         "at": "2026-12-23T17:50:37+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Don Kaye",
         "outlet": "Moviefone",
-        "rating": "",
-        "summary": "Only the headline was available, so the critic's opinion of Werwulf cannot be determined from the page.",
+        "rating": "80/100",
+        "summary": "Taxing and alienating, but a howling success as horror.",
         "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE01WEZGNnhfMTdqbVpTSnRoYjR3TDFVQWpjZlg2RWFNRHRCMUxVNEt4SWxmVnNZdkpQQ0V4SlFrbWRMZERmelNGZEU5dFZQeUo3S25MMzZad3pIakc5eU83M0lR?oc=5",
         "verdict": "fresh"
       },
@@ -13486,16 +13486,6 @@
         "summary": "Per the URL, the critic found Eggers's Nosferatu follow-up a total bore that fails to deliver what it promises.",
         "url": "https://www.yahoo.com/entertainment/movies/article/werwulf-review-robert-eggerss-follow-up-to-nosferatu-is-a-total-bore-that-does-not-deliver-what-it-promises-150000976.html",
         "verdict": "rotten"
-      },
-      {
-        "at": "2026-12-23T17:50:48+00:00",
-        "confidence": "low",
-        "critic": "",
-        "outlet": "Film Hounds",
-        "rating": "",
-        "summary": "Page content unavailable; only the URL and headline indicate a review, so the verdict is a low-confidence guess.",
-        "url": "https://filmhounds.co.uk/2026/12/23/werwulf-film-review/",
-        "verdict": "fresh"
       },
       {
         "at": "2026-12-23T17:50:51+00:00",
@@ -13519,11 +13509,11 @@
       },
       {
         "at": "2026-12-23T17:50:59+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Seth Fox",
         "outlet": "Mama's Geeky",
-        "rating": "",
-        "summary": "Page content unavailable; the URL and headline indicate a review, but the critic's opinion cannot be determined.",
+        "rating": "4.5/5",
+        "summary": "Grotesque, emotionally devastating folk horror with a great wordless lead performance.",
         "url": "https://mamasgeeky.com/2026/12/werwulf-movie-review.html",
         "verdict": "fresh"
       },
@@ -13569,13 +13559,13 @@
       },
       {
         "at": "2026-12-23T17:51:09+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "medium",
+        "critic": "Linda Marric",
         "outlet": "HeyUGuys",
-        "rating": "",
-        "summary": "Page content unavailable; verdict cannot be determined from text, defaulting with low confidence.",
+        "rating": "3/5",
+        "summary": "Impressive craft, but relentless bleakness turns repetitive and strands the themes and characters.",
         "url": "https://www.heyuguys.com/werwulf-review/",
-        "verdict": "fresh"
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -35186,7 +35176,7 @@
     },
     "werwulf|2026|https://filmhounds.co.uk/2026/12/23/werwulf-film-review/": {
       "at": "2026-12-23T17:50:48+00:00",
-      "status": "review",
+      "status": "duplicate",
       "verdict": "fresh"
     },
     "werwulf|2026|https://gizmodo.com/werwulf-review-robert-eggers-movie-film-aaron-taylor-johnson-2000851419": {
@@ -35530,7 +35520,7 @@
     "werwulf|2026|https://www.heyuguys.com/werwulf-review/": {
       "at": "2026-12-23T17:51:09+00:00",
       "status": "review",
-      "verdict": "fresh"
+      "verdict": "rotten"
     },
     "werwulf|2026|https://www.highonfilms.com/werwulf-2026-movie-review/": {
       "at": "2026-12-23T15:05:10+00:00",
