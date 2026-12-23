@@ -820,6 +820,16 @@
         "summary": "An effective, fascinating warning about unchecked power in AI, with riveting performances, despite an overly saintly protagonist and glossed-over sexism.",
         "url": "https://culturemixonline.com/review-artificial-2026-starring-andrew-garfield-yura-borisov-monica-barbaro-cooper-hoffman-jason-schwartzman-chris-odowd-ike-barinholtz-and-mark-rylance/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T19:29:19+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Winnipeg Free Press",
+        "rating": "3/4",
+        "summary": "An urgent, entertaining tragicomic fairy tale with excellent performances from Rylance, Borisov and Garfield, though sometimes blunt and repetitive.",
+        "url": "https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/23/movie-review-artificial-is-a-tragicomic-portrait-of-progress-betrayal-and-the-birth-of-openai",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -15311,6 +15321,10 @@
       "at": "2026-12-21T18:29:36+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/": {
+      "at": "2026-12-23T19:29:23+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://hipertextual.com/inteligencia-artificial/cambio-gpt-6-2-agota-limite-mas-rapido/": {
       "at": "2026-11-30T15:58:13+00:00",
       "status": "not_review"
@@ -16833,6 +16847,11 @@
     "artificial|2026|https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/22/in-artificial-garfield-and-guadagnino-find-the-human-story-behind-the-rise-of-an-ai-giant": {
       "at": "2026-12-22T11:46:34+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/23/movie-review-artificial-is-a-tragicomic-portrait-of-progress-betrayal-and-the-birth-of-openai": {
+      "at": "2026-12-23T19:29:19+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www.winnipegfreepress.com/arts-and-life/life/2026/12/10/real-vs-artificial-trees-sustainable-gift-wrapping-experts-share-tips-for-greener-holidays": {
       "at": "2026-12-10T14:28:48+00:00",
@@ -30708,6 +30727,10 @@
       "at": "2026-12-21T22:29:43+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMimAFBVV95cUxOTmFQSGE3aHUwSW5MMjN3ZktiTFNHOThNX2FuZnhsazBGeW1mUWZCWURvNXg3blUwNHZSU1FuUE5JMkhmQ3ZIOEk2d05OcnVTczUyNkdHRl8tSld3V0I2R3labE1YaGZzNnJpb3ZmX2lsd2VjLVI3ZnpaZVJZOXhQaFlnSmZRX1NRM3RwdTVFVDZfVXJzV3FXbw?oc=5": {
+      "at": "2026-12-23T19:29:26+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMimwFBVV95cUxNTk12RE0waUxYQkRtakU4T2oxcUE3MFVwVS1Wd3FWZ1d6QmZidXA2U2hBUFV5dVVCemFZVFk4LXMtQU5rV2tjekliai1tUHdzUFNldWNZanY3OG1BbHpxOUlxN0s2VERnTzRiT0pGc0ZrSk5LOXJyUURnWTJXZ2RLNGo3Nzg4Yjl4RVpac2VpQ2cxeXA5dWJ4Y0JaVQ?oc=5": {
       "at": "2026-12-21T22:29:49+00:00",
       "status": "not_review"
@@ -35315,6 +35338,10 @@
     "werwulf|2026|https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcTlFX2FsQmdpNVVLeUNleVhRMXVob2tuRlFWZkpTNFgzUmxyUDRqM0RDS1V5U3BxRUZrd1Z6WVljU0tNeW01SzJNbkN5QUFnT2dfeU9ZZldvUGRMX1NYSm4tMjItUkpCYTM2eTg1RkM5NEVXMmVyc09tU2hOeElqVDR1WWV5UURBNzJ6OThneWlreGNQZHB6c3NXalJfUUI5LUtncVNVdjFTaTVIX1g2VDhobGRpSHR4M2tvdmYtaE1GdTJGemZDbHZ1MFFJZVhYcHFJLXR6aTNUSkFkWlViRGpGeFAwdnc?oc=5": {
       "at": "2026-12-21T23:29:10+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JdkdLeDVqYXp0MzF1amxJdDJjNm9JMk9RalVHSUc2TTAxUlc4ejlicDRLUEluTjFxOG0zVWxaWXlsYXJueUxTNG5FQmRWRjg?oc=5": {
+      "at": "2026-12-23T19:29:24+00:00",
+      "status": "duplicate"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiTkFVX3lxTE03cjZzMXp0RXJCejN2cnFRU21ZRVVZZERZME4xY1pXamkyem1RZ2hjWGVXZGNnUTE4aFZoQVRfOFpYZ1JORFF0M096RGJNQdIBU0FVX3lxTE9fMFBiU1RfNTdfUFB0b2twRTBuRDhEWjJLeXBEUEJBdzhTTXl6cWZvb2pfR2F1QXJ4WGlma2Iwa2VoNEx2M1ptYldNMnUtUWVQVThn?oc=5": {
       "at": "2026-12-23T18:29:03+00:00",
