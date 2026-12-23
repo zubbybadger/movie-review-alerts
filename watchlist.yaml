@@ -460,3 +460,4 @@ sites:
   - https://weliveentertainment.com/category/welivefilm/film-reviews/
   # The page above answers the bot with 502 errors, so also read it through Google News.
   - https://news.google.com/rss/search?q=site:weliveentertainment.com&hl=en-US&gl=US&ceid=US:en
+  - https://reeltalkwithchuckandpam.com/category/review/
