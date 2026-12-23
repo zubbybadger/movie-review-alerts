@@ -8998,6 +8998,16 @@
         "summary": "Only the headline is available; it suggests the film delivers familiar but enjoyable family-friendly entertainment, a mildly positive lean.",
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1FNFRoMjhaUGhlSFdNSkstd3FQUjdPemZMRlZiV2ZOejlaTHM2MEp4S3FSSUM4SVNGS2NuX0lRZHVOQ01hbnJDSTlYU3FDT2dJeXdUQ3FWVU5vNlpFT3JQbmMzaWFHLXhDOF9kcklVT0I?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T19:36:34+00:00",
+        "confidence": "medium",
+        "critic": "Aaron Neuwirth",
+        "outlet": "We Live Entertainment",
+        "rating": "5/10",
+        "summary": "Enjoyed the wacky accents and some action, but the set pieces lack creativity and energy.",
+        "url": "https://weliveentertainment.com/welivefilm/house-reviews-187-jumanji-open-world-mr-irrelevant-ink-minotaur/",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -9429,6 +9439,16 @@
         "rating": "",
         "summary": "Only the headline was available, so the critic's opinion of the film cannot be determined from the page text.",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9JeENlYXBuWjRGSkt0bnk1Rlk5cENBWXpNOV9UenFGa3ozVEZ5NzF4N2Y1RXFCY2Y0dmdpcy1NSGJJdlJWUGFZS0d3WVJwaUFiZVh6Zk9NbVpEcGh0ckZfblNyZHpiSF9keHc?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T19:36:34+00:00",
+        "confidence": "high",
+        "critic": "Aaron Neuwirth",
+        "outlet": "We Live Entertainment",
+        "rating": "7/10",
+        "summary": "Formulaic but well-played sports drama whose emotional payoff lands.",
+        "url": "https://weliveentertainment.com/welivefilm/house-reviews-187-jumanji-open-world-mr-irrelevant-ink-minotaur/",
         "verdict": "fresh"
       }
     ],
@@ -30813,6 +30833,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://weliveentertainment.com/welivefilm/house-reviews-187-jumanji-open-world-mr-irrelevant-ink-minotaur/": {
+      "at": "2026-12-23T19:36:34+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://www.avclub.com/jumanji-open-world-end-franchise-kevin-hart-dwayne-johnson?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-open-world-end-franchise-kevin-hart-dwayne-johnson": {
       "at": "2026-12-21T22:29:19+00:00",
       "status": "not_review"
@@ -31242,6 +31267,11 @@
     },
     "mr irrelevant|2026|https://variety.com/2026/film/reviews/mr-irrelevant-review-david-corenswet-1236980734/": {
       "at": "2026-12-21T14:20:37+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://weliveentertainment.com/welivefilm/house-reviews-187-jumanji-open-world-mr-irrelevant-ink-minotaur/": {
+      "at": "2026-12-23T19:36:34+00:00",
       "status": "review",
       "verdict": "fresh"
     },
