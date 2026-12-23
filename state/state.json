@@ -9602,6 +9602,16 @@
         "summary": "The critic feels this sequel phones it in far more than the first two films did.",
         "url": "https://www.rogerebert.com/reviews/the-angry-birds-movie-3-jason-sudeikis-animated-movie-review-2026",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T15:29:43+00:00",
+        "confidence": "high",
+        "critic": "Mark Dujsik",
+        "outlet": "Mark Reviews Movies",
+        "rating": "",
+        "summary": "An empty, dull sitcom-style story abandons the game's premise, with characterless bumbling heroes and toilet humor; the franchise has run its creative course.",
+        "url": "http://www.markreviewsmovies.com/reviews/A/angrybirdsmovie3.htm",
+        "verdict": "rotten"
       }
     ],
     "the cat in the hat|2026": [
@@ -13236,6 +13246,66 @@
         "summary": "Calls it an unholy triumph: a gruesomely beautiful, terrifying werewolf nightmare with ferocious performances and masterful, grimy atmosphere.",
         "url": "https://www.thedailybeast.com/obsessed/werwulf-horror-master-robert-eggers-latest-is-an-unholy-triumph",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T15:29:46+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Vulture",
+        "rating": "",
+        "summary": "Masterfully controlled and often powerful, but a sadistic, manipulative coda cheapens the film into a sick, cruel joke.",
+        "url": "https://www.vulture.com/article/werwulf-movie-review-robert-eggers.html",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T15:29:47+00:00",
+        "confidence": "high",
+        "critic": "Anna Stafford",
+        "outlet": "Little White Lies",
+        "rating": "",
+        "summary": "Praises the astonishing performances, immersive visuals and Middle English dialogue, calling it a feral, transfixing, deeply unsettling allegory of generational trauma.",
+        "url": "https://www.lwlies.com/reviews/werwulf",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T15:29:50+00:00",
+        "confidence": "high",
+        "critic": "Jim Vejvoda",
+        "outlet": "IGN",
+        "rating": "9/10",
+        "summary": "Praises Aaron Taylor-Johnson's career-best performance and the expert blend of medieval realism and dark fantasy, though it's bleak and divisive.",
+        "url": "https://www.ign.com/articles/werwulf-review-robert-eggers",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T15:29:51+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "AwardsWatch",
+        "rating": "B-",
+        "summary": "Technically impressive, with strong creature scenes, cinematography and Dafoe, but its plodding, relentless misery smothers its emotional exploration of trauma.",
+        "url": "https://awardswatch.com/werwulf-review-robert-eggers-grim-and-dreary-creature-feature-finds-power-in-misery-even-as-it-smothers-its-emotion-b/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T15:29:53+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Film Maven",
+        "rating": "C+",
+        "summary": "Despite a brilliant Taylor-Johnson performance, the film is a relentlessly unpleasant, messy retread of Eggers' familiar themes to be endured, not enjoyed.",
+        "url": "https://thefilmmaven.com/werwulf-review-robert-eggers-aaron-taylor-johnson/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T15:29:55+00:00",
+        "confidence": "low",
+        "critic": "Peter Bradshaw",
+        "outlet": "The Guardian",
+        "rating": "",
+        "summary": "Bradshaw sees a possible allegory of religious and state tyranny but finds it a brutal wasteland where motivation gets lost.",
+        "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -30866,6 +30936,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "the angry birds movie 3||http://www.markreviewsmovies.com/reviews/A/angrybirdsmovie3.htm": {
+      "at": "2026-12-23T15:29:43+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "the angry birds movie 3||https://attractionsmagazine.com/angry-birds-movie-3-popcorn-buckets/": {
       "at": "2026-12-21T14:29:00+00:00",
       "status": "not_review"
@@ -34716,6 +34791,11 @@
       "at": "2026-12-21T22:29:39+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://awardswatch.com/werwulf-review-robert-eggers-grim-and-dreary-creature-feature-finds-power-in-misery-even-as-it-smothers-its-emotion-b/": {
+      "at": "2026-12-23T15:29:51+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://bloody-disgusting.com/reviews/3979440/werwulf-review-robert-eggers-devours-all-hope-in-his-most-devastating-horror-film-yet/": {
       "at": "2026-12-23T15:05:15+00:00",
       "status": "review",
@@ -34892,6 +34972,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://thefilmmaven.com/werwulf-review-robert-eggers-aaron-taylor-johnson/": {
+      "at": "2026-12-23T15:29:53+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "werwulf|2026|https://theholofiles.com/2026/12/23/werwulf-review/": {
       "at": "2026-12-23T15:05:17+00:00",
       "status": "review",
@@ -34993,6 +35078,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "werwulf|2026|https://www.ign.com/articles/werwulf-review-robert-eggers": {
+      "at": "2026-12-23T15:29:50+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://www.indiewire.com/criticism/movies/werwulf-review-robert-eggers-1235238320/": {
       "at": "2026-12-23T15:04:19+00:00",
       "status": "review",
@@ -35001,6 +35091,11 @@
     "werwulf|2026|https://www.latimes.com/entertainment-arts/awards/story/2026-12-22/willem-dafoe-werwulf-tenzing-late-fame-digital-cover": {
       "at": "2026-12-22T11:46:36+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://www.lwlies.com/reviews/werwulf": {
+      "at": "2026-12-23T15:29:47+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://www.macabredaily.com/articles/robert-eggers-werwulf-2026-brings-bleakness-and-brutality-home-for-the-holidays-review": {
       "at": "2026-12-23T15:04:33+00:00",
@@ -35082,6 +35177,16 @@
       "at": "2026-12-23T15:19:09+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "werwulf|2026|https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe": {
+      "at": "2026-12-23T15:29:55+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "werwulf|2026|https://www.vulture.com/article/werwulf-movie-review-robert-eggers.html": {
+      "at": "2026-12-23T15:29:46+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "wicker||http://www.markreviewsmovies.com/reviews/W/wicker.htm": {
       "at": "2026-10-24T13:55:40+00:00",
