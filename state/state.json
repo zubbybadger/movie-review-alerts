@@ -780,6 +780,16 @@
         "summary": "Only the headline was available; calling the film 'Humanity's Last Laugh' suggests a positive take on its humor and themes.",
         "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM2lrbDhiNWU2azk3bl81blBMWUo2WnNRXzQ3V0JlUGIyMEduWkV1NFprMlVCVlZFYmxqVDdLb05DRU93MW9WdFk0MFoyb2Fad0RLMzVFZHYwWnZ3MFBaeW1YeC1zQU5lS2hPME50ckEwa0d3R2FoYk1QUDF0YVR1QzZWMkx0RTlxbXJRWkVtbV8?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T14:29:44+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Collider",
+        "rating": "",
+        "summary": "Exemplary performances, especially Garfield's, and stylish craft outweigh an unfocused, overstuffed script; it educates, entertains, and terrifies.",
+        "url": "https://collider.com/artificial-review-andrew-garfield-luca-guadagnino/",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -9572,6 +9582,16 @@
         "summary": "Only a listing blurb is available; the headline idiom 'For the Birds' suggests the critic found the sequel trivial or worthless.",
         "url": "https://www.nytimes.com/2026/12/23/movies/the-angry-birds-movie-3-review.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T14:29:43+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "RogerEbert.com",
+        "rating": "",
+        "summary": "The critic feels this sequel phones it in far more than the first two films did.",
+        "url": "https://www.rogerebert.com/reviews/the-angry-birds-movie-3-jason-sudeikis-animated-movie-review-2026",
+        "verdict": "rotten"
       }
     ],
     "the cat in the hat|2026": [
@@ -14351,6 +14371,15 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://collider.com/artificial-review-andrew-garfield-luca-guadagnino/": {
+      "at": "2026-12-23T14:29:44+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://collider.com/tag/movie/artificial/": {
+      "at": "2026-12-23T14:29:49+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://consequence.net/2026/12/damon-albarn-artifical-soundtrack-new-songs-the-saddest-song-panphallic-stream/": {
       "at": "2026-12-04T16:29:05+00:00",
       "status": "not_review"
@@ -15847,6 +15876,10 @@
     "artificial|2026|https://www.reelreviews.com/intheaters/artificial-movie-review": {
       "at": "2026-12-11T21:28:34+00:00",
       "status": "duplicate"
+    },
+    "artificial|2026|https://www.rogerebert.com/interviews/artificial-luca-guadagnino-yura-borisov-interview": {
+      "at": "2026-12-23T14:29:41+00:00",
+      "status": "not_review"
     },
     "artificial|2026|https://www.rollingstone.com/music/music-news/damon-albarn-artificial-soundtrack-hear-two-new-songs-1235670128/": {
       "at": "2026-12-04T19:28:57+00:00",
@@ -29932,6 +29965,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "jumanji open world|2026|https://www.denofgeek.com/movies/jumanji-open-world-director-on-the-joys-of-the-franchise/": {
+      "at": "2026-12-23T14:29:50+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://www.denofgeek.com/movies/jumanji-open-world-review-dwayne-johnson/": {
       "at": "2026-12-22T16:29:10+00:00",
       "status": "review",
@@ -30583,6 +30620,11 @@
     },
     "the angry birds movie 3||https://www.nytimes.com/2026/12/23/movies/the-angry-birds-movie-3-review.html": {
       "at": "2026-12-23T10:29:27+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "the angry birds movie 3||https://www.rogerebert.com/reviews/the-angry-birds-movie-3-jason-sudeikis-animated-movie-review-2026": {
+      "at": "2026-12-23T14:29:43+00:00",
       "status": "review",
       "verdict": "rotten"
     },
@@ -34256,6 +34298,10 @@
       "at": "2026-12-21T22:29:20+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "werwulf|2026|https://collider.com/anything-but-ghosts-trailer/": {
+      "at": "2026-12-23T14:29:47+00:00",
+      "status": "not_review"
     },
     "werwulf|2026|https://es.rollingstone.com/critica-el-hombre-lobo-werwulf/": {
       "at": "2026-12-21T22:29:15+00:00",
