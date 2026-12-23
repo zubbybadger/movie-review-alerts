@@ -16,6 +16,20 @@ movies:
     review_pages:
       - https://www.rottentomatoes.com/m/werwulf/reviews
       - https://www.metacritic.com/movie/werwulf/critic-reviews/
+    review_urls:
+      - https://www.yahoo.com/entertainment/movies/article/werwulf-review-robert-eggerss-follow-up-to-nosferatu-is-a-total-bore-that-does-not-deliver-what-it-promises-150000976.html
+      - https://filmhounds.co.uk/2026/12/23/werwulf-film-review/
+      - https://www.theringer.com/2026/12/23/movies/werwulf-review-robert-eggers-aaron-taylor-johnson-horror
+      - https://www.phantasmag.com/articles-7/werwulf-review-robert-eggers-aaron-taylor-johnson-horror
+      - https://nerdist.com/article/werwulf-movie-review-robert-eggers/
+      - https://www.moviefone.com/news/movie-review-werwulf/
+      - https://www.dailyuw.com/article/review-werwulf-20261223
+      - https://mamasgeeky.com/2026/12/werwulf-movie-review.html
+      - https://www.dreadcentral.com/reviews/601809/werwulf-review-the-most-evil-werewolf-movie-ive-ever-seen-and-ive-seen-them-all/
+      - https://gizmodo.com/werwulf-review-robert-eggers-movie-film-aaron-taylor-johnson-2000851419
+      - https://cinemascholars.com/werwulf-review-the-humanity-of-the-beast/
+      - https://www.upi.com/Entertainment_News/Movies/2026/12/23/werwulf-movie-review-robert-eggers/8921797960588
+      - https://www.heyuguys.com/werwulf-review/
   - title: "The Angry Birds Movie 3"
     # no year: release moved from Jan 2027 to Dec 2026
     also_known_as: ["Angry Birds Movie 3", "Angry Birds 3", "Angry Birds 3: La película", "Angry Birds 3: La Pelicula"]
@@ -433,3 +447,10 @@ sites:
   - https://news.google.com/rss/search?q=site:popternative.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:cinemascholars.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:thecitylife.org&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-23 after the Werwulf embargo (reviews from unwatched outlets).
+  - https://news.google.com/rss/search?q=site:filmhounds.co.uk&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:theringer.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:phantasmag.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:nerdist.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:moviefone.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:dailyuw.com&hl=en-US&gl=US&ceid=US:en

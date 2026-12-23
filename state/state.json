@@ -13258,26 +13258,6 @@
         "verdict": "fresh"
       },
       {
-        "at": "2026-12-23T15:19:19+00:00",
-        "confidence": "low",
-        "critic": "",
-        "outlet": "UPI",
-        "rating": "",
-        "summary": "Headline praises the film as a savage, barbaric take on the classic werewolf monster, suggesting a positive view.",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVmdzaUxndFZ0Szc5LVh1LVBPVzVTZG9HaWVtdEVjN0YydnozYzlqYkQ3Q19xa0U0VVhzRTlycmxyeEZVbW5lSWlURE8ycEJBUmJXZHk5RjdUVGw5ekxhUmp2Q0Y2ejJpV3p5eFg1MERhWjdmNUFJOGoxbmxoc3l6WW9Xd1F5bWZTeDNWa0FaT1paOFE4Y3BrcFVOaVUwNjBpYzhaOWgxbndJUdIBrwFBVV95cUxQclZ2RTE1cU1aM1NWNnNRaWRSVzlvOFYtOFYtSS1EOTlfN01GRGlTckg4TGQ0NmZhbXZydldkNVljTnI3RXJucG1oSEFPaEhKR21HeTBUY1JhLUFuR0pJNjJFOXdsalFyOFN6c1RzMHkwdWZlTEV1eDZqNmFPUDdCV0RXSENsQk5JbGFaQnZBWkItZjhSa3lSVm1vWXJNNEpSaWZ0RHpFcmFjaEtaRkxZ?oc=5",
-        "verdict": "fresh"
-      },
-      {
-        "at": "2026-12-23T15:19:21+00:00",
-        "confidence": "low",
-        "critic": "",
-        "outlet": "HeyUGuys",
-        "rating": "",
-        "summary": "Only the headline was available, so the critic's opinion of the film cannot be determined from the page.",
-        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02UnJZN0JVbFpfaTZEOXdLNml0R3YtLVpjVEVFdHdkUmpSbDUwNTB6RWY2eGlZOW5BdFF5dFNRSGdtSkdqek5nV190R0szT1dlNEE?oc=5",
-        "verdict": "fresh"
-      },
-      {
         "at": "2026-12-23T15:19:22+00:00",
         "confidence": "high",
         "critic": "",
@@ -35054,7 +35034,7 @@
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiUkFVX3lxTE02UnJZN0JVbFpfaTZEOXdLNml0R3YtLVpjVEVFdHdkUmpSbDUwNTB6RWY2eGlZOW5BdFF5dFNRSGdtSkdqek5nV190R0szT1dlNEE?oc=5": {
       "at": "2026-12-23T15:19:21+00:00",
-      "status": "review",
+      "status": "duplicate",
       "verdict": "fresh"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZngwaVZGZjNPNlBfQzZXWEVITnl1N19RMmRUdlFoTG02NF82Q1ctUFpOaHAzb2JyenFjWVBjVlJmdTZnS0h3NnJfeVBmb2xYbV9lRkdn?oc=5": {
@@ -35105,7 +35085,7 @@
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVmdzaUxndFZ0Szc5LVh1LVBPVzVTZG9HaWVtdEVjN0YydnozYzlqYkQ3Q19xa0U0VVhzRTlycmxyeEZVbW5lSWlURE8ycEJBUmJXZHk5RjdUVGw5ekxhUmp2Q0Y2ejJpV3p5eFg1MERhWjdmNUFJOGoxbmxoc3l6WW9Xd1F5bWZTeDNWa0FaT1paOFE4Y3BrcFVOaVUwNjBpYzhaOWgxbndJUdIBrwFBVV95cUxQclZ2RTE1cU1aM1NWNnNRaWRSVzlvOFYtOFYtSS1EOTlfN01GRGlTckg4TGQ0NmZhbXZydldkNVljTnI3RXJucG1oSEFPaEhKR21HeTBUY1JhLUFuR0pJNjJFOXdsalFyOFN6c1RzMHkwdWZlTEV1eDZqNmFPUDdCV0RXSENsQk5JbGFaQnZBWkItZjhSa3lSVm1vWXJNNEpSaWZ0RHpFcmFjaEtaRkxZ?oc=5": {
       "at": "2026-12-23T15:19:19+00:00",
-      "status": "review",
+      "status": "duplicate",
       "verdict": "fresh"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYVRmM0VheENWelBOcXZhUzhnVE4xc2JPa1hTM2J5cS1yVWNwVTVJaHpHRTdubG1CdDhVLVpMd3M4RXEyb21LRWZTM3pjWXk3cS1yeEhfLUhfUXBOTFhOeUN1UEwwZlA2dkd6a2dtWWlTdTBjcXJvV1R2RGNhbWFxTmlwaUhZeW9xUmVWa2V4MXQ5aUFmUXc0ZFFMUkJGRjQ4UFFQYUYtTzJ3S2c?oc=5": {
@@ -35329,10 +35309,6 @@
       "at": "2026-12-23T15:04:24+00:00",
       "status": "review",
       "verdict": "fresh"
-    },
-    "werwulf|2026|https://www.reelingreviews.com/reviews/werwulf/": {
-      "at": "2026-12-22T01:29:10+00:00",
-      "status": "not_review"
     },
     "werwulf|2026|https://www.rogerebert.com/reviews/werwulf-aaron-taylor-johnson-robert-eggers-willem-dafoe-film-review-2026": {
       "at": "2026-12-23T15:18:57+00:00",
