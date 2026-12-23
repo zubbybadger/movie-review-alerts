@@ -13306,6 +13306,16 @@
         "summary": "Bradshaw sees a possible allegory of religious and state tyranny but finds it a brutal wasteland where motivation gets lost.",
         "url": "https://www.theguardian.com/film/2026/dec/23/werwulf-movie-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-willem-dafoe",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T15:44:04+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "MovieCrypt",
+        "rating": "4/4",
+        "summary": "Bleak, immersive, meticulously researched horror with Taylor-Johnson's powerful near-silent performance and absolute atmosphere; Eggers elevates ugliness to art.",
+        "url": "https://moviecrypt.com/2026/12/23/review-werwulf-aske-ye-and-ye-schulen-take/",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -34859,6 +34869,11 @@
     "werwulf|2026|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-12-21T23:00:49+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://moviecrypt.com/2026/12/23/review-werwulf-aske-ye-and-ye-schulen-take/": {
+      "at": "2026-12-23T15:44:04+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://movieweb.com/tag/movie/werwulf/": {
       "at": "2026-12-23T15:05:21+00:00",
