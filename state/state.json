@@ -800,6 +800,26 @@
         "summary": "Brisk, light-touch docudrama about AI's origins, powered by Borisov and Garfield playing beautifully against each other.",
         "url": "https://thereveal.film/in-review-artificial-mr-irrelevant/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T18:28:50+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "RogerEbert.com",
+        "rating": "",
+        "summary": "Praised as a thought-provoking play of ideas, like classic stage dramas and problem pictures, that leaves much to think and argue about.",
+        "url": "https://www.rogerebert.com/reviews/artificial-andrew-garfield-luca-guadagnino-sam-altman-open-ai-film-review-2026",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T18:28:52+00:00",
+        "confidence": "high",
+        "critic": "Carla Hay",
+        "outlet": "Culture Mix",
+        "rating": "",
+        "summary": "An effective, fascinating warning about unchecked power in AI, with riveting performances, despite an overly saintly protagonist and glossed-over sexism.",
+        "url": "https://culturemixonline.com/review-artificial-2026-starring-andrew-garfield-yura-borisov-monica-barbaro-cooper-hoffman-jason-schwartzman-chris-odowd-ike-barinholtz-and-mark-rylance/",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -13566,6 +13586,56 @@
         "summary": "Impressive craft, but relentless bleakness turns repetitive and strands the themes and characters.",
         "url": "https://www.heyuguys.com/werwulf-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T18:28:58+00:00",
+        "confidence": "medium",
+        "critic": "Laura Clifford",
+        "outlet": "Reeling Reviews",
+        "rating": "B",
+        "summary": "Praises Taylor-Johnson's physical performance and Eggers' superb craft, though the relentlessly bleak, hopeless story will be a tough sell.",
+        "url": "https://www.reelingreviews.com/reviews/werwulf/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T18:29:00+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Los Angeles Times",
+        "rating": "",
+        "summary": "A viscerally told, filthy, agonizing medieval fable with a staggering Taylor-Johnson performance and sharp societal themes worth revisiting.",
+        "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-23/werwulf-review-aaron-taylor-johnson-lily-rose-depp-willem-dafoe-robert-eggers",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T18:29:03+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "JoBlo",
+        "rating": "",
+        "summary": "The critic calls Robert Eggers' Werwulf a stark masterpiece, even more uncompromising than Nosferatu.",
+        "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE03cjZzMXp0RXJCejN2cnFRU21ZRVVZZERZME4xY1pXamkyem1RZ2hjWGVXZGNnUTE4aFZoQVRfOFpYZ1JORFF0M096RGJNQdIBU0FVX3lxTE9fMFBiU1RfNTdfUFB0b2twRTBuRDhEWjJLeXBEUEJBdzhTTXl6cWZvb2pfR2F1QXJ4WGlma2Iwa2VoNEx2M1ptYldNMnUtUWVQVThn?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T18:29:04+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "San Francisco Chronicle",
+        "rating": "",
+        "summary": "Only the headline is available; it calls Eggers' medieval approach 'punishing,' suggesting a negative take.",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWU4QWJLcG5MZmdCODVaZ3VGdVVtMF8tS1d4aDI4ZklXVWhtYlJIdVY4d1ZDSTJYbFBVZldtVGdPOGR2LWlYXzUtWEk2Zk1Ybnhsbi1rNFI3bm8yemJHS3A1ODY3UEpoSEJaTGxiUjF5Q1JpYU41N0lScktQS0lLdmM1Yl9yWjVNLUFjZ3Z4dDZ1QlN0bGw5dndsN2h2TE9BeHhB?oc=5",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T18:29:07+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Gizmodo",
+        "rating": "",
+        "summary": "Headline dubs Eggers' film a 'bleak-buster,' suggesting admiration for its grim, large-scale ambition, though only the headline was available.",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEExN1FlenNIMjI2ZlNaSlV3NXc3ZkpBLVB2UGVPQk1EZkVLTE5HV3pPZlB0THF4dGxabUlSTzBDeTFfcWFQTEZsQlZNZWk4dUpPRTJaNEo5WFZicF9VeVdrLUJuQkd3bXdacldKSWdpcWd2QzhvTGhHUjhjRmh6MVhqYXB0MWttbEVoSVhRS1dvbHVTWkE?oc=5",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -15142,6 +15212,11 @@
       "at": "2026-12-05T21:29:09+00:00",
       "status": "duplicate"
     },
+    "artificial|2026|https://culturemixonline.com/review-artificial-2026-starring-andrew-garfield-yura-borisov-monica-barbaro-cooper-hoffman-jason-schwartzman-chris-odowd-ike-barinholtz-and-mark-rylance/": {
+      "at": "2026-12-23T18:28:52+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://darnthatdave.substack.com/p/movie-review-artificial": {
       "at": "2026-12-12T21:29:58+00:00",
       "status": "review",
@@ -16647,6 +16722,11 @@
     "artificial|2026|https://www.rogerebert.com/interviews/artificial-luca-guadagnino-yura-borisov-interview": {
       "at": "2026-12-23T14:29:41+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.rogerebert.com/reviews/artificial-andrew-garfield-luca-guadagnino-sam-altman-open-ai-film-review-2026": {
+      "at": "2026-12-23T18:28:50+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www.rollingstone.com/music/music-news/damon-albarn-artificial-soundtrack-hear-two-new-songs-1235670128/": {
       "at": "2026-12-04T19:28:57+00:00",
@@ -31075,6 +31155,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMizgFBVV95cUxPU1k1bl9QWU5jYnVaMVBwejVWMV91UFhRaUMxY19iVVlwZm1rcC1MVkI2Qm44dS1SZlNYXzRUd3ZCM2p1UlFCZ0NZNDV6a1RMbmFBUjNYeEZoaUszYTVLLXBDZTN6cHA0Vk5zYTkxZDRXR0d1a2VBMFBodTVNNVNHVlVpLXlrYUpWZ3hoU3hNaVN2dUptSEl1SVp1bjJkWGJwZDYwVWc0aWpmUlBLWTlYU0gxU3h0OUN1VEc5WFUwXzQzcjd4ZEJEUC00NEQ5dw?oc=5": {
+      "at": "2026-12-23T18:29:06+00:00",
+      "status": "not_review"
+    },
     "mr irrelevant|2026|https://nextbestpicture.com/mr-irrelevant/": {
       "at": "2026-12-21T14:28:56+00:00",
       "status": "review",
@@ -35146,6 +35230,10 @@
       "at": "2026-12-23T14:29:47+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://collider.com/robert-eggers-werwulf-darkest-horror-movie/": {
+      "at": "2026-12-23T18:29:01+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://collider.com/tag/movie/werwulf/": {
       "at": "2026-12-23T15:04:55+00:00",
       "status": "not_review"
@@ -35238,6 +35326,11 @@
       "at": "2026-12-21T23:29:10+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiTkFVX3lxTE03cjZzMXp0RXJCejN2cnFRU21ZRVVZZERZME4xY1pXamkyem1RZ2hjWGVXZGNnUTE4aFZoQVRfOFpYZ1JORFF0M096RGJNQdIBU0FVX3lxTE9fMFBiU1RfNTdfUFB0b2twRTBuRDhEWjJLeXBEUEJBdzhTTXl6cWZvb2pfR2F1QXJ4WGlma2Iwa2VoNEx2M1ptYldNMnUtUWVQVThn?oc=5": {
+      "at": "2026-12-23T18:29:03+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiUkFVX3lxTE02UnJZN0JVbFpfaTZEOXdLNml0R3YtLVpjVEVFdHdkUmpSbDUwNTB6RWY2eGlZOW5BdFF5dFNRSGdtSkdqek5nV190R0szT1dlNEE?oc=5": {
       "at": "2026-12-23T15:19:21+00:00",
       "status": "duplicate",
@@ -35321,6 +35414,11 @@
       "at": "2026-12-22T14:04:30+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEExN1FlenNIMjI2ZlNaSlV3NXc3ZkpBLVB2UGVPQk1EZkVLTE5HV3pPZlB0THF4dGxabUlSTzBDeTFfcWFQTEZsQlZNZWk4dUpPRTJaNEo5WFZicF9VeVdrLUJuQkd3bXdacldKSWdpcWd2QzhvTGhHUjhjRmh6MVhqYXB0MWttbEVoSVhRS1dvbHVTWkE?oc=5": {
+      "at": "2026-12-23T18:29:07+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMingFBVV95cUxOeXE3LWVsVEhUcy12VHRtWjhtakpXLWFSdW90N1JPVEluUGtsNDNZemVSZzRhUE42bE1sVWxHcVhtNzFyUFZNX3pXNmFFY0xGb2lyLUE5MFEwSzFQS3VmMkxISHdJeWo1THhUaU94MVJGMFg2cUdUb1VrTFRhdlBRTXBZLTFuSU5MVlJUbDJFQk1RZUQtTUdFNFM1bXpZZw?oc=5": {
       "at": "2026-12-23T17:50:39+00:00",
       "status": "not_review"
@@ -35333,6 +35431,11 @@
     "werwulf|2026|https://news.google.com/rss/articles/CBMiowFBVV95cUxNWDlNb3RreEpHV2NHMElIeC11d3VVWEdSMTFBYWJsd0pTVnhUX2h2MkotcnMyOUdXejRPS1RrTDNMdm9jMU45dWFEdFI0NURsdnZlV2N0c1V6Nkx4S2JfUkdlYUZoUFhFQ3loNFhWcUFLRG9RaDB5RWt6dmJ4UGd5dmxHaXVScUV6Si0wdWlEMm01a0J2RkxzdEliQVB2ek82aG1j?oc=5": {
       "at": "2026-12-21T22:29:57+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWU4QWJLcG5MZmdCODVaZ3VGdVVtMF8tS1d4aDI4ZklXVWhtYlJIdVY4d1ZDSTJYbFBVZldtVGdPOGR2LWlYXzUtWEk2Zk1Ybnhsbi1rNFI3bm8yemJHS3A1ODY3UEpoSEJaTGxiUjF5Q1JpYU41N0lScktQS0lLdmM1Yl9yWjVNLUFjZ3Z4dDZ1QlN0bGw5dndsN2h2TE9BeHhB?oc=5": {
+      "at": "2026-12-23T18:29:04+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiowFBVV95cUxPUDJPVGNZREI0bXFfaFpRSUVzb3J0b3lJZ2hyWHU2QmVZUVdMWm8yR1NFMjdKQXdRZ2QtNjR4b3FfaDhSVl8zaDZHZ2U5MGZhYkNyX055UjBjc2ZlVXRnWnQ3ZURubkxiTjJDaTFNMXRqWTB3YXJRUmg1eFhaTnZkMGo1YTJqQklMOVdPVTkwblZEMHRHNWFuWUVnaUI0SG9rLTdr?oc=5": {
       "at": "2026-12-23T17:50:26+00:00",
@@ -35550,6 +35653,11 @@
       "at": "2026-12-22T11:46:36+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://www.latimes.com/entertainment-arts/movies/story/2026-12-23/werwulf-review-aaron-taylor-johnson-lily-rose-depp-willem-dafoe-robert-eggers": {
+      "at": "2026-12-23T18:29:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://www.lwlies.com/reviews/werwulf": {
       "at": "2026-12-23T15:29:47+00:00",
       "status": "review",
@@ -35586,6 +35694,11 @@
     },
     "werwulf|2026|https://www.polygon.com/werwulf-review-robert-eggers/": {
       "at": "2026-12-23T15:04:24+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "werwulf|2026|https://www.reelingreviews.com/reviews/werwulf/": {
+      "at": "2026-12-23T18:28:58+00:00",
       "status": "review",
       "verdict": "fresh"
     },
