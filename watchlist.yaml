@@ -466,3 +466,5 @@ sites:
   - https://news.google.com/rss/search?q=site:reelviews.net&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:mxdwn.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:thepeoplesmovies.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-23 at Jonathan's request.
+  - https://www.dallasobserver.com/author/preston-barta/
