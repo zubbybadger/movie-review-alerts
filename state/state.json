@@ -790,6 +790,16 @@
         "summary": "Exemplary performances, especially Garfield's, and stylish craft outweigh an unfocused, overstuffed script; it educates, entertains, and terrifies.",
         "url": "https://collider.com/artificial-review-andrew-garfield-luca-guadagnino/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T17:47:51+00:00",
+        "confidence": "high",
+        "critic": "Keith Phipps",
+        "outlet": "The Reveal",
+        "rating": "",
+        "summary": "Brisk, light-touch docudrama about AI's origins, powered by Borisov and Garfield playing beautifully against each other.",
+        "url": "https://thereveal.film/in-review-artificial-mr-irrelevant/",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -9360,6 +9370,16 @@
         "summary": "A rousing, heart-tugging underdog drama with a charismatic Corenswet, fun Shannon turn, and impressive football sequences.",
         "url": "https://neilsentertainmentpicks.com/2026/12/23/movie-review-mr-irrelevant/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T17:47:48+00:00",
+        "confidence": "medium",
+        "critic": "Scott Tobias",
+        "outlet": "The Reveal",
+        "rating": "",
+        "summary": "A familiar, beat-for-beat tearjerker, but Levine's direction, strong character actors and Corenswet's earnestness make it touching and satisfying.",
+        "url": "https://thereveal.film/in-review-artificial-mr-irrelevant/",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -15666,6 +15686,11 @@
     "artificial|2026|https://theplaylist.net/zoma-leonie-benesch-berlin-film-festival-opening-night-20261202/": {
       "at": "2026-12-02T16:29:19+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://thereveal.film/in-review-artificial-mr-irrelevant/": {
+      "at": "2026-12-23T17:47:51+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://time.com/article/2026/10/06/artificial-review-andrew-garfield-sam-altman/": {
       "at": "2026-11-30T16:41:24+00:00",
@@ -30947,6 +30972,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "mr irrelevant|2026|https://thereveal.film/in-review-artificial-mr-irrelevant/": {
+      "at": "2026-12-23T17:47:48+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "mr irrelevant|2026|https://variety.com/2026/film/features/david-corenswet-mr-irrelevant-superman-man-of-tomorrow-dc-drama-1236975787/": {
       "at": "2026-12-21T14:20:39+00:00",
       "status": "not_review"
@@ -35213,6 +35243,10 @@
     },
     "werwulf|2026|https://www.comingsoon.net/movies/news/2251435-robert-eggers-werwulf-disturbing-horror-critics-reactions": {
       "at": "2026-12-23T17:29:03+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.comingsoon.net/movies/news/2251462-aaron-taylor-johnson-lily-rose-depp-werwulf-rotten-tomatoes": {
+      "at": "2026-12-23T17:47:52+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://www.comingsoon.net/movies/reviews/2248297-werwulf-review-robert-eggerss-bleak-horror-movie-is-hard-to-enjoy": {
