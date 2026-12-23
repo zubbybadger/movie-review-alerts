@@ -454,3 +454,5 @@ sites:
   - https://news.google.com/rss/search?q=site:nerdist.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:moviefone.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:dailyuw.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-23 at Jonathan's request.
+  - https://exclaim.ca/film/reviews
