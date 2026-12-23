@@ -15674,6 +15674,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://www.latimes.com/entertainment-arts/movies/story/2026-12-23/luca-guadagnino-artificial-ai-simon-rich-interview": {
+      "at": "2026-12-23T11:29:08+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.latimes.com/environment/story/2026-12-01/house-approves-largest-overhaul-of-permitting-rules-since-clean-energy-era-began": {
       "at": "2026-12-01T23:29:49+00:00",
       "status": "not_review"
@@ -29789,6 +29793,10 @@
     },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMidkFVX3lxTE9CMHZZWGNuQ0lmT2hfUDByQi15SENvQXBXWFpEejlMTlA5RU4zZ0RIeXVnNWE3OGFDWFRQZXdFQWxBS05ZalNDYm1STmkwbVdRdHJBcFhnM2c1ZDk2UVV5alVvRnU3WkdCTXVkdG02RjctNkllQnc?oc=5": {
       "at": "2026-12-21T22:29:59+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMie0FVX3lxTE44elpPWnROQnZMYjJYb2dOOUtMZ3FEbUEtR1JjMTdvTU1kWVRKTzJsbmxMMmlxd2R3T1VxMTVTRm5xTU5fUGNzVzVJOEx2MmZCVnBGUTRqZGpObXlFWEEzX2ZFNEFVSXhlS0F2R3pCam5ManV0aHc4aC1GZw?oc=5": {
+      "at": "2026-12-23T11:29:10+00:00",
       "status": "not_review"
     },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMie0FVX3lxTE5ySVZjX0VhaEdrR2Z0Wnl6RHpqb19LSmJwUzBCY2hkRHlMcU9HWkE2bEFlajVqQ2x5dGdEeG9Dam1sS2U3S3lvcXF1Y18yazNHcjJDaGZPdEhCdGhjdXBjR2JVS0M4Qy0yTGVyTnpyaWYwMEdoazhybFJyYw?oc=5": {
