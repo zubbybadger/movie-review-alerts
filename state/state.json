@@ -770,6 +770,16 @@
         "summary": "A singular, grounded apocalyptic drama with inventive style and strong ensemble, a worthy spiritual sequel to The Social Network.",
         "url": "https://film-forward.com/star-reviews/artificial",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T06:29:18+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Inverse",
+        "rating": "",
+        "summary": "Only the headline was available; calling the film 'Humanity's Last Laugh' suggests a positive take on its humor and themes.",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM2lrbDhiNWU2azk3bl81blBMWUo2WnNRXzQ3V0JlUGIyMEduWkV1NFprMlVCVlZFYmxqVDdLb05DRU93MW9WdFk0MFoyb2Fad0RLMzVFZHYwWnZ3MFBaeW1YeC1zQU5lS2hPME50ckEwa0d3R2FoYk1QUDF0YVR1QzZWMkx0RTlxbXJRWkVtbV8?oc=5",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -9532,6 +9542,16 @@
         "summary": "Dated sitcom plotting, groan-worthy bird puns, and wasted voice talent make this safe, dragging sequel lackluster and unappealing.",
         "url": "https://thirdcoastreview.com/film-tv/2026/12/22/review-angry-birds-3",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T06:29:17+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Attractions Magazine",
+        "rating": "",
+        "summary": "Her 8-year-old loved the chaos, but the critic wanted more heart beneath the frantic action.",
+        "url": "https://attractionsmagazine.com/the-angry-birds-movie-3-review/",
+        "verdict": "rotten"
       }
     ],
     "the cat in the hat|2026": [
@@ -14747,6 +14767,11 @@
       "at": "2026-11-30T15:59:20+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMikAFBVV95cUxPM2lrbDhiNWU2azk3bl81blBMWUo2WnNRXzQ3V0JlUGIyMEduWkV1NFprMlVCVlZFYmxqVDdLb05DRU93MW9WdFk0MFoyb2Fad0RLMzVFZHYwWnZ3MFBaeW1YeC1zQU5lS2hPME50ckEwa0d3R2FoYk1QUDF0YVR1QzZWMkx0RTlxbXJRWkVtbV8?oc=5": {
+      "at": "2026-12-23T06:29:18+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMikwFBVV95cUxOZlNyUEk4Ulc1NDhYMmc4YTBCWExkUnpyTjlDWVo3VlZOMjY2TkRZT0U3SEo4bDl0ZDc4ZjZJQ3hZU25jZkhwWFlqM3dTTlFEcktwc2ZlSWdXSmJ6TVBteV84QTBXLUJIc3R5bktnU25fQXl3WjRzSDlxazVIN2hxOEV2Ykl4cEZtVUw0VEEzZU5weHc?oc=5": {
       "at": "2026-12-16T13:29:03+00:00",
       "status": "duplicate"
@@ -15474,6 +15499,10 @@
     },
     "artificial|2026|https://www.independent.co.uk/news/uk/politics/artificial-intelligence-parliamentary-commission-burnham-mcfall-b3100620.html": {
       "at": "2026-12-12T17:31:07+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.independent.co.uk/news/wall-street-nvidia-asian-donald-trump-japan-b3107406.html": {
+      "at": "2026-12-23T06:29:15+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.independent.co.uk/news/world/americas/artificial-intelligence-video-startup-perfect-b3100588.html": {
@@ -30311,6 +30340,11 @@
     "the angry birds movie 3||https://attractionsmagazine.com/angry-birds-movie-3-popcorn-buckets/": {
       "at": "2026-12-21T14:29:00+00:00",
       "status": "not_review"
+    },
+    "the angry birds movie 3||https://attractionsmagazine.com/the-angry-birds-movie-3-review/": {
+      "at": "2026-12-23T06:29:17+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "the angry birds movie 3||https://boundingintocomics.com/movies/movie-news/review-the-angry-birds-movie-3-wont-ruffle-feathers-but-it-will-make-you-laugh": {
       "at": "2026-12-22T23:29:06+00:00",
