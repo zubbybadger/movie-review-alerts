@@ -13656,6 +13656,16 @@
         "summary": "Self-indulgent; a film to be endured and suffered through.",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdWU4QWJLcG5MZmdCODVaZ3VGdVVtMF8tS1d4aDI4ZklXVWhtYlJIdVY4d1ZDSTJYbFBVZldtVGdPOGR2LWlYXzUtWEk2Zk1Ybnhsbi1rNFI3bm8yemJHS3A1ODY3UEpoSEJaTGxiUjF5Q1JpYU41N0lScktQS0lLdmM1Yl9yWjVNLUFjZ3Z4dDZ1QlN0bGw5dndsN2h2TE9BeHhB?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T20:29:10+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The AU Review",
+        "rating": "",
+        "summary": "The headline praises Werwulf as ferociously performed and beautifully repulsive, a compelling descent into human depravity.",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rd19FbmxldF9KZWxzWENvbnJKOUVfMEZReTBZUC1uYnFqcGFmSC1ac2NOeEFHcTFHWGpTQ2x1bVptdUk0djU2eDcxOEtXV1MzVFFlMGMwaWR4OTBheXU1QmlSVmE?oc=5",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -15900,6 +15910,10 @@
     },
     "artificial|2026|https://theplaylist.net/david-fincher-cliff-booth-ai-hurting-cinema-controversy-20261128/": {
       "at": "2026-11-30T15:59:05+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://theplaylist.net/david-fincher-netflix-exit-ai-culture-war-cliff-booth-20261223/": {
+      "at": "2026-12-23T20:29:06+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://theplaylist.net/december-movies-dune-part-three-avengers-doomsday-werwulf-behemoth-20261201/": {
@@ -35398,6 +35412,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rd19FbmxldF9KZWxzWENvbnJKOUVfMEZReTBZUC1uYnFqcGFmSC1ac2NOeEFHcTFHWGpTQ2x1bVptdUk0djU2eDcxOEtXV1MzVFFlMGMwaWR4OTBheXU1QmlSVmE?oc=5": {
+      "at": "2026-12-23T20:29:10+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTE55VVdRTHVHNkRvbS1PODlBVmd4YUQ0dXQxY3VJM0ZBOFE5TjNwNUhsc3MwZkJRby1hbkV1SThhcjd1UkQwMDJMY2oySXBPXzZMV0VwSjE4aHdWNjlVV21WZ2x1MGbSAWpBVV95cUxNaTIzTnFJVXZMQlBMeVVJa3JOVEh5cHNPejJQM2xVR2F4RlZ0clVMOHprSXlYSVhqRHk1NDBXd1lyY0c4V3ZIOGRVSkQwUzNmMlJZd182MHdxbE51QUtiSlhCQ1NiQUwwSE1R?oc=5": {
       "at": "2026-12-23T01:29:07+00:00",
       "status": "not_review"
@@ -35536,6 +35555,10 @@
       "at": "2026-12-22T16:29:09+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://screenrant.com/aaron-taylor-johnson-werwulf-movie-rotten-tomatoes-score-robert-eggers-record/": {
+      "at": "2026-12-23T20:29:08+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://screenrant.com/robert-eggers-movies-ranked-worst-best/": {
       "at": "2026-12-23T19:35:47+00:00",
       "status": "not_review"
@@ -35600,6 +35623,10 @@
       "at": "2026-12-23T15:04:43+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "werwulf|2026|https://variety.com/2026/artisans/features/werwulf-aaron-taylor-johnson-movement-coach-robert-eggers-1236975228/": {
+      "at": "2026-12-23T20:29:04+00:00",
+      "status": "not_review"
     },
     "werwulf|2026|https://variety.com/2026/film/reviews/werwulf-review-1236983535/": {
       "at": "2026-12-23T15:04:16+00:00",
