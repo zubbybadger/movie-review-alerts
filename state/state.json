@@ -8938,6 +8938,16 @@
         "summary": "A satisfying, very entertaining finale with fresh twists, hilarious avatar role-swaps, and deep love for gaming and its beloved characters.",
         "url": "https://moviemom.com/jumanji-open-world/?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-open-world",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T16:44:08+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Cinemascomics",
+        "rating": "3.5/5",
+        "summary": "Though unoriginal, the cast's chemistry, humor, action, visual effects and nostalgia make it an entertaining family adventure.",
+        "url": "https://www.cinemascomics.com/critica-jumanji-mundo-abierto/",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -13365,6 +13375,16 @@
         "rating": "",
         "summary": "Headline praises Aaron Taylor-Johnson's stunning monster performance and calls Eggers's folktale vicious but profound.",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZngwaVZGZjNPNlBfQzZXWEVITnl1N19RMmRUdlFoTG02NF82Q1ctUFpOaHAzb2JyenFjWVBjVlJmdTZnS0h3NnJfeVBmb2xYbV9lRkdn?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T16:44:11+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "CBR",
+        "rating": "",
+        "summary": "Despite incomprehensible Middle English and questionable creative choices, Taylor-Johnson's career-best performance and Eggers' masterful craft make it a lingering, audacious watch.",
+        "url": "https://www.cbr.com/werwulf-review/",
         "verdict": "fresh"
       }
     ],
@@ -30524,6 +30544,11 @@
       "at": "2026-12-22T22:30:12+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://www.cinemascomics.com/critica-jumanji-mundo-abierto/": {
+      "at": "2026-12-23T16:44:08+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "jumanji open world|2026|https://www.comingsoon.net/movies/news/2250691-jumanji-box-office-update-open-world-avengers-doomsday-2nd-week": {
       "at": "2026-12-22T22:30:09+00:00",
       "status": "not_review"
@@ -35137,6 +35162,11 @@
     "werwulf|2026|https://www.cambridgeday.com/2026/12/10/bergman-werwulf-watch-cult-cinema/": {
       "at": "2026-12-21T22:29:11+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://www.cbr.com/werwulf-review/": {
+      "at": "2026-12-23T16:44:11+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://www.cgmagonline.com/review/movie/werwulf/": {
       "at": "2026-12-23T15:05:08+00:00",
