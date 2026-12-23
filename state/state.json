@@ -9310,6 +9310,16 @@
         "summary": "An inspiring underdog football drama with strong performances by Corenswet, May, and Shannon that tugs heartstrings, despite some content concerns.",
         "url": "https://wng.org/articles/mr-irrelevant-1797972590",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T10:29:23+00:00",
+        "confidence": "high",
+        "critic": "Neil Pond",
+        "outlet": "Neil's Entertainment Picks",
+        "rating": "",
+        "summary": "A rousing, heart-tugging underdog drama with a charismatic Corenswet, fun Shannon turn, and impressive football sequences.",
+        "url": "https://neilsentertainmentpicks.com/2026/12/23/movie-review-mr-irrelevant/",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -9551,6 +9561,16 @@
         "rating": "",
         "summary": "Her 8-year-old loved the chaos, but the critic wanted more heart beneath the frantic action.",
         "url": "https://attractionsmagazine.com/the-angry-birds-movie-3-review/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T10:29:27+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The New York Times",
+        "rating": "",
+        "summary": "Only a listing blurb is available; the headline idiom 'For the Birds' suggests the critic found the sequel trivial or worthless.",
+        "url": "https://www.nytimes.com/2026/12/23/movies/the-angry-birds-movie-3-review.html",
         "verdict": "rotten"
       }
     ],
@@ -12766,6 +12786,16 @@
         "summary": "Eggers's atmosphere is effective, but the film borders on self-parody: plotless, emotionally void, and easier to admire than enjoy.",
         "url": "https://chicagoreader.com/film-tv/movie-review/review-werwulf/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T10:29:25+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The New York Times",
+        "rating": "",
+        "summary": "Only a blurb is available: it calls the film a fully committed, stomach-churning tale of evil, which suggests a positive lean.",
+        "url": "https://www.nytimes.com/2026/12/23/movies/werwulf-review.html",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -29766,6 +29796,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnNFcVdZem8zNnB4V01EWnl5dURyZExFbjZCMENncTczZDNoRWVIMVprWGpqOW9UdjdOejljVmpNVmFKYzdVcW8wUWpOTTVTeDQ4blZ5NzRDNnhmRl9TSzd4amV0QmZWZGlHdm85V0hGNWVIVlctQkVmb0NSbkZPTk1UYw?oc=5": {
+      "at": "2026-12-23T10:29:29+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHd2Unotd0VUeFUzdVUzVS04NG5vdVdCYWY1UnRHOFptc3dsWmxlS1lENGtyVEltbVVza0ktRUk4WFd4U1JDaGVrLUotaDhTYm5TY1lnNG1qNFJ2bGNzSDQ3ZXU2eDFUTDlQLVA1aGdHY2R2RXItSndGY0pHTXBsUDdDQk9UUFMw?oc=5": {
       "at": "2026-12-21T23:00:47+00:00",
       "status": "not_review"
@@ -30091,6 +30125,11 @@
     "mr irrelevant|2026|https://movieweb.com/tag/movie/mr-irrelevant-the-john-tuggle-story/": {
       "at": "2026-12-21T14:21:21+00:00",
       "status": "not_review"
+    },
+    "mr irrelevant|2026|https://neilsentertainmentpicks.com/2026/12/23/movie-review-mr-irrelevant/": {
+      "at": "2026-12-23T10:29:23+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWlBmd2NZQWdpT181cWZqTzR1T2xnQ1Z5WWV5TDJkcktSXzZFUVBYSDBEWFFZaDBvUlFITnk5Znk0SmVBODdJWmxLV0RJTFczdVIwaktVYU9EUklaRzlFbUZvQnF5b3h6TFE1dG01eTZGMlo3blZnSTczbmNmcDVfaXo4QUhQTV9kSjVqMUFzb0EteTVjX3pBUm5Ea2pGNGJKcFF2TDFFcUE0LXF2Wno1SEo3N3BnT0ZrWkxsa2lvdTZSWm1EbEtZNDlPRjBMMzhRSktMUQ?oc=5": {
       "at": "2026-12-22T21:29:02+00:00",
@@ -30523,6 +30562,11 @@
     },
     "the angry birds movie 3||https://www.irishtimes.com/culture/film/review/2026/12/21/the-angry-birds-movie-3-review-nothing-unpleasant-and-nothing-to-stay-in-the-brain-once-the-credits-roll/": {
       "at": "2026-12-21T17:17:21+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "the angry birds movie 3||https://www.nytimes.com/2026/12/23/movies/the-angry-birds-movie-3-review.html": {
+      "at": "2026-12-23T10:29:27+00:00",
       "status": "review",
       "verdict": "rotten"
     },
@@ -34305,6 +34349,11 @@
     "werwulf|2026|https://www.latimes.com/entertainment-arts/awards/story/2026-12-22/willem-dafoe-werwulf-tenzing-late-fame-digital-cover": {
       "at": "2026-12-22T11:46:36+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://www.nytimes.com/2026/12/23/movies/werwulf-review.html": {
+      "at": "2026-12-23T10:29:25+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://www.reelingreviews.com/reviews/werwulf/": {
       "at": "2026-12-22T01:29:10+00:00",
