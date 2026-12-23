@@ -8928,6 +8928,16 @@
         "summary": "A tired, unnecessary fourth installment that's only fitfully amusing; a passable family time-waster unworthy of Kasdan's talents.",
         "url": "https://thereveal.film/in-review-werwulf-jumanji-open-world/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T16:28:52+00:00",
+        "confidence": "high",
+        "critic": "Nell Minow",
+        "outlet": "Movie Mom",
+        "rating": "B+",
+        "summary": "A satisfying, very entertaining finale with fresh twists, hilarious avatar role-swaps, and deep love for gaming and its beloved characters.",
+        "url": "https://moviemom.com/jumanji-open-world/?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-open-world",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -13346,6 +13356,16 @@
         "summary": "Headline calls Eggers' werewolf film a shallow, cruel saga of abuse, signaling a negative take.",
         "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPREVLWVpDM0pMRldaTVl5QkRoVHFsS0lScW1JOWphODBjTEpidkJnSldwSGtFNXNNMEFqRkRQWUxmN25oaEJvaEtaMU5mY2RRZi1WcTctcng3RFJZdFFPNGg3c3Z4SXlXQWdMWGZPVUM2QmR3eGZua09yZnBPb0FVWFRpYkNtdW5rODJhSG9HMFk0U0dKU2NYSEFqVmNGdzdiZk93aUViYkpyYXlNcHNEVw?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T16:29:01+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Geek Vibes Nation",
+        "rating": "",
+        "summary": "Headline praises Aaron Taylor-Johnson's stunning monster performance and calls Eggers's folktale vicious but profound.",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZngwaVZGZjNPNlBfQzZXWEVITnl1N19RMmRUdlFoTG02NF82Q1ctUFpOaHAzb2JyenFjWVBjVlJmdTZnS0h3NnJfeVBmb2xYbV9lRkdn?oc=5",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -30277,6 +30297,10 @@
       "at": "2026-12-22T14:04:18+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://deadline.com/2026/12/box-office-doomsday-dune-3-jumanji-projection-1237257257/": {
+      "at": "2026-12-23T16:28:57+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://deadline.com/2026/12/jumanji-open-world-review-franchise-reboot-threequel-1237256603/": {
       "at": "2026-12-22T17:47:37+00:00",
       "status": "review",
@@ -30289,6 +30313,15 @@
     "jumanji open world|2026|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-12-21T23:00:48+00:00",
       "status": "not_review"
+    },
+    "jumanji open world|2026|https://moviemom.com/jumanji-open-world/": {
+      "at": "2026-12-23T16:28:55+00:00",
+      "status": "duplicate"
+    },
+    "jumanji open world|2026|https://moviemom.com/jumanji-open-world/?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-open-world": {
+      "at": "2026-12-23T16:28:52+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "jumanji open world|2026|https://movieweb.com/jumanji-open-world-box-office-competition/": {
       "at": "2026-12-22T12:29:04+00:00",
@@ -34923,6 +34956,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "werwulf|2026|https://movieweb.com/werwulf-rotten-tomatoes-score/": {
+      "at": "2026-12-23T16:28:59+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMU1fN3RCZG5ZRGJtR2tlWXp5YjRzalZiNEhzV1VsanZ1VkJCemhUVURnZkVGUG9kNUZEa0ZpVkVtZzB0amJ2NDViUnZsUjdIYzBrYlMzODlZSnEzaVJWTkNRUG9CM2lvaXh2bG1CdE1RMjhGaUlzdWRSQmpaMkVEc1ZidldfcHltWUhPSFF0Wlk2UkM4TkFlSjZCTFd4RTQ2Yk1nV0t1WHl2dm12M2oyMTZvcXRxRXFocTZpWEx4ZC1zMExpXzhSUC1taGFFR3B1ZW5mVg?oc=5": {
       "at": "2026-12-23T15:05:25+00:00",
       "status": "not_review"
@@ -34933,6 +34970,11 @@
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiUkFVX3lxTE02UnJZN0JVbFpfaTZEOXdLNml0R3YtLVpjVEVFdHdkUmpSbDUwNTB6RWY2eGlZOW5BdFF5dFNRSGdtSkdqek5nV190R0szT1dlNEE?oc=5": {
       "at": "2026-12-23T15:19:21+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZngwaVZGZjNPNlBfQzZXWEVITnl1N19RMmRUdlFoTG02NF82Q1ctUFpOaHAzb2JyenFjWVBjVlJmdTZnS0h3NnJfeVBmb2xYbV9lRkdn?oc=5": {
+      "at": "2026-12-23T16:29:01+00:00",
       "status": "review",
       "verdict": "fresh"
     },
