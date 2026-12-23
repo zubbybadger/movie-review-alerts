@@ -457,3 +457,4 @@ sites:
   # Added 2026-12-23 at Jonathan's request.
   # exclaim.ca/film/reviews blocks the bot (429), so read it through Google News.
   - https://news.google.com/rss/search?q=site:exclaim.ca/film&hl=en-US&gl=US&ceid=US:en
+  - https://weliveentertainment.com/category/welivefilm/film-reviews/
