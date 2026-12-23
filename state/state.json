@@ -13396,6 +13396,16 @@
         "summary": "Headline praises Robert Eggers' darkest horror film yet as surprisingly poignant, suggesting a positive take.",
         "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1zNkVMZjg1Y2VTX0lnb0xFUTc2OE40Umg3R1V3dWxNakNiU1JQY2p0SUNnYl9OdDBwOHZxbFBKaGpzRmhIYmJsaFItUjh1ZDZtUGE3NWlRQmt4V0NkTlVncUpGTGZnaFhXVnprbDR3a3g3TVg3U0dKT2NXNWJrSmM?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T17:14:36+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Film-Forward",
+        "rating": "",
+        "summary": "A delightfully gnarly, soul-sucking vision of hell with admirable craft and Aaron Taylor-Johnson's fierce, fully committed performance, despite some surface-level shock.",
+        "url": "https://film-forward.com/horror/werwulf",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -34959,6 +34969,11 @@
     },
     "werwulf|2026|https://es.rollingstone.com/critica-el-hombre-lobo-werwulf/": {
       "at": "2026-12-21T22:29:15+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "werwulf|2026|https://film-forward.com/horror/werwulf": {
+      "at": "2026-12-23T17:14:36+00:00",
       "status": "review",
       "verdict": "fresh"
     },
