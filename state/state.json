@@ -8878,6 +8878,26 @@
         "summary": "Only the headline was available, so the critic's opinion is unknown and this verdict is a guess.",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9YU2J5UWZfVHVaamw3ZzlRVDQ5bGFqVFhxa3VINzdYcWk5V3YwMndrckNiNGNGdEhUbDF5MlBwWVRFeXpDZDFBT0hhdXlOTDA5dGtnaTBzN2UyOGpVbFBzTXloQWJpTDFtUVE?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-23T03:29:03+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Rendy Reviews",
+        "rating": "",
+        "summary": "Headline suggests the critic found it a repetitive rehash after a long wait, offering nothing new.",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYTjVoN2VlaXhMS0NhUkptZzY2dWp1bGF0QVQ0c000cFdjeFlieUR3NTJyUE5qZklMUUVfaURBbHNKVlNEN1lkNWc0MWdsSU80LVNxX1RGU1pBUDJ2OTQwWXdrMFBfMFllWTNUOGUzTklrZFc0TzRV?oc=5",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-23T03:29:05+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Geek Vibes Nation",
+        "rating": "",
+        "summary": "Only the headline is available; 'One Last Adventure' hints at a mildly positive send-off, but the critic's actual verdict is unknown.",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wbmlGbXBuclplZk5TTU5DUzFkZnk0bFhUMTZManMyUGlKSE01ajZaSGd0Q0x6amFfdENxNjZPV2RvcmhDbXVjaW9oYWpDelMwSkRkdjE1NUZVS05jV0lPTzUtRFI?oc=5",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -29663,6 +29683,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTE9wbmlGbXBuclplZk5TTU5DUzFkZnk0bFhUMTZManMyUGlKSE01ajZaSGd0Q0x6amFfdENxNjZPV2RvcmhDbXVjaW9oYWpDelMwSkRkdjE1NUZVS05jV0lPTzUtRFI?oc=5": {
+      "at": "2026-12-23T03:29:05+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTFBVNWdUWTJrLTZLbXN5c0V6eFZGeGRjZXFCMHlTS3diYVNvRGU3WFprOTNGSVlZWVNGdDhSamkzY0NtVENXdjE2YjF6QV8wYVdiSEVhYkdCOFRGcVVaVW5KSGNRMUc?oc=5": {
       "at": "2026-12-23T00:29:18+00:00",
       "status": "not_review"
@@ -29689,6 +29714,11 @@
       "at": "2026-12-22T17:29:29+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMid0FVX3lxTFBYTjVoN2VlaXhMS0NhUkptZzY2dWp1bGF0QVQ0c000cFdjeFlieUR3NTJyUE5qZklMUUVfaURBbHNKVlNEN1lkNWc0MWdsSU80LVNxX1RGU1pBUDJ2OTQwWXdrMFBfMFllWTNUOGUzTklrZFc0TzRV?oc=5": {
+      "at": "2026-12-23T03:29:03+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMidkFVX3lxTE9CMHZZWGNuQ0lmT2hfUDByQi15SENvQXBXWFpEejlMTlA5RU4zZ0RIeXVnNWE3OGFDWFRQZXdFQWxBS05ZalNDYm1STmkwbVdRdHJBcFhnM2c1ZDk2UVV5alVvRnU3WkdCTXVkdG02RjctNkllQnc?oc=5": {
       "at": "2026-12-21T22:29:59+00:00",
