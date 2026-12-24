@@ -900,6 +900,26 @@
         "summary": "Despite tonal unevenness and caricatured satire, a dynamic script, strong Borisov and Garfield performances make it one of 2026's most relevant films.",
         "url": "https://cocalecas.net/2026/12/artificial-critica-luca-guadagnino/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T18:28:55+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The New York Times",
+        "rating": "",
+        "summary": "Praises a superb cast led by Andrew Garfield in Guadagnino's darkly funny cautionary tale about OpenAI.",
+        "url": "https://www.nytimes.com/2026/12/24/movies/artificial-review-andrew-garfield.html",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T18:29:00+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "JoBlo",
+        "rating": "",
+        "summary": "The OpenAI drama aspires to be the next Social Network but falls short of that ambition.",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44eGZQajJaV2oyNFE2NVlfYnc3SEJuY0hFQkp3OTZQTmhLNUowb3R1cWlrTTFLeDUwWTRtNElYNnNUTC1lTmVIOVRLT015T0h6T0dRMHFnR3lsV3dsUVF1VHk5SkxzX1hIdUJDbUR3Z1PSAXZBVV95cUxNODdERE1KcTkzc0NZQW5GVXBkUGpVWWdQNmY2U2stZ3VoeXREanpVQWZQZ2dDNkZnTnZyWUxuOFVqWThMRm0xTGpZT2szOWxrdk9MUUpkSzVuM3VQd01SbjlrcTZ4TDRCWEkyMUZjR2VLWmFxUTV3?oc=5",
+        "verdict": "rotten"
       }
     ],
     "avengers doomsday|2026": [
@@ -14246,6 +14266,16 @@
         "summary": "Praises Eggers' uncompromising, bleak vision, grimy aesthetic, and Taylor-Johnson's never-better, singularly committed performance, though it is relentlessly nihilistic.",
         "url": "https://screenanarchy.com/2026/12/werwulf-review-robert-eggers-unleashes-his-bleakest-take-on-humanity-yet-1.html",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T18:28:57+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Rolling Stone",
+        "rating": "",
+        "summary": "Immersive, brutal, purposeful horror, possibly Eggers' best since The Witch, with a revelatory feral performance from Aaron Taylor-Johnson.",
+        "url": "https://www.rollingstone.com/tv-movies/tv-movie-reviews/werwulf-review-robert-eggers-1235659062/",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16275,6 +16305,11 @@
       "at": "2026-12-01T18:29:11+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMicEFVX3lxTE44eGZQajJaV2oyNFE2NVlfYnc3SEJuY0hFQkp3OTZQTmhLNUowb3R1cWlrTTFLeDUwWTRtNElYNnNUTC1lTmVIOVRLT015T0h6T0dRMHFnR3lsV3dsUVF1VHk5SkxzX1hIdUJDbUR3Z1PSAXZBVV95cUxNODdERE1KcTkzc0NZQW5GVXBkUGpVWWdQNmY2U2stZ3VoeXREanpVQWZQZ2dDNkZnTnZyWUxuOFVqWThMRm0xTGpZT2szOWxrdk9MUUpkSzVuM3VQd01SbjlrcTZ4TDRCWEkyMUZjR2VLWmFxUTV3?oc=5": {
+      "at": "2026-12-24T18:29:00+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMickFVX3lxTFAydlpNSkpybVB6dGlnd04wTkZ2aTliVU1LWHNmUzJQcm5TMG9LTWhIay1NZ3ZEM2JURWd0N3JLODlaWWR4X3lYcUxYZjZOSHBzMjY1U3NiOFRZUGVUUlpTR21NQ0k4eW1WSEZHcVJ5LXBYZw?oc=5": {
       "at": "2026-12-05T21:29:06+00:00",
       "status": "review",
@@ -17376,6 +17411,11 @@
     },
     "artificial|2026|https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt": {
       "at": "2026-12-18T14:29:54+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.nytimes.com/2026/12/24/movies/artificial-review-andrew-garfield.html": {
+      "at": "2026-12-24T18:28:55+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -31298,6 +31338,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://collider.com/jumanji-open-world-jack-black-dwayne-johnson-kevin-hart-interview/": {
+      "at": "2026-12-24T18:28:59+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://collider.com/jumanji-open-world-review/": {
       "at": "2026-12-22T14:04:16+00:00",
       "status": "review",
@@ -36402,6 +36446,10 @@
       "at": "2026-12-23T17:50:31+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMikgFBVV95cUxPaHBBcFY1dXkwaFRfeHhsckdIWEJBR2ZtQ1hiamU4Wk8tY0ZoT2N1T1htUUkxTVVNLTRhXzJNNWoxZ3N6RHBpVGpFNThOVVBHU2pKbjBLbVhON1pPYkFvNFlqMHVpdjlRRzlJUjgwQThrQUdScE5kWXR1clJZY3RfWDdUOUdCV0c3VVFTZEhSbUZQdw?oc=5": {
+      "at": "2026-12-24T18:29:04+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMilAFBVV95cUxPWXZfQ0VFWjA0ZFp0WnE0OHY1QkMzY3lIakNSNkFNSDYwTFZOVk1nSFJyX0h4UGc3NVdwRHMyVThSSE9zelRQeHN3R2VfSWdzMXNPN1V5NXBMVVBUeWExTGJfbkVnYnpmWkFnQ0VieE0tRVUtVFlKOE1VNUxHdnZKb2lQV2NGdENkclhrbGYxYllFTW1U?oc=5": {
       "at": "2026-12-22T14:04:30+00:00",
       "status": "not_review"
@@ -36602,6 +36650,10 @@
     },
     "werwulf|2026|https://variety.com/2026/film/features/werwulf-aaron-taylor-johnson-movement-coach-robert-eggers-1236975228/": {
       "at": "2026-12-23T21:29:17+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/": {
+      "at": "2026-12-24T18:28:53+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://variety.com/2026/film/reviews/werwulf-review-1236983535/": {
@@ -36837,6 +36889,11 @@
     },
     "werwulf|2026|https://www.rogerebert.com/reviews/werwulf-aaron-taylor-johnson-robert-eggers-willem-dafoe-film-review-2026": {
       "at": "2026-12-23T15:18:57+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "werwulf|2026|https://www.rollingstone.com/tv-movies/tv-movie-reviews/werwulf-review-robert-eggers-1235659062/": {
+      "at": "2026-12-24T18:28:57+00:00",
       "status": "review",
       "verdict": "fresh"
     },
