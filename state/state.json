@@ -9088,6 +9088,16 @@
         "summary": "Silly and unmemorable but vaguely entertaining, with fun performances, especially Johnson and Gillan, and enough heart to resonate.",
         "url": "http://www.shadowsonthewall.co.uk/26/jumaopen.htm",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T03:29:01+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "FilmSpeak",
+        "rating": "",
+        "summary": "Headline calls it a \"diminishing bookend,\" suggesting the critic found the franchise's return weaker than its predecessors.",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByOG9XOEFUbkFtd0NqMGduMUNjY0tqZGxLQmUxMUV5dkhIZGY0VkJZMWtocEpyQVpKZFE2YjRTVmFEVWxqS2lpMElMVGhZZExPdW1RMjdpQUJnM190ZkxIUFQ5ZmJMQQ?oc=5",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -13855,6 +13865,16 @@
         "rating": "A-",
         "summary": "Creepy, visually stunning and emotionally deep, with meticulous period atmosphere and a strong silent performance from Taylor-Johnson.",
         "url": "https://www.original-cin.ca/posts/2026/12/23/werwulf-art-house-horrormeister-robert-eggers-builds-a-dark-lycanthropic-mood-piece",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T03:29:02+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Rue Morgue",
+        "rating": "",
+        "summary": "Headline frames Werwulf as a graphic, extreme, fully immersive mood piece, suggesting a favorable take on its atmosphere.",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1JzNVpOUy1FVk0zRlRBRTJRakNZSGdxaGxhSzJaSG5WMjJLSlNFbzZkelVMR3dVczRfUDNjcXo4VVhiMG5VLWt6NXBjQjFPNWp3R1ZXeGttdVhLdzNPZDZFWlpGc0k3aGJjNXhNcUhLTFU0T2VSQl9rSzRzdkhNS2QxSk9vNkQza1dRV3d3?oc=5",
         "verdict": "fresh"
       }
     ],
@@ -30935,6 +30955,11 @@
       "at": "2026-12-21T22:29:45+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMiZkFVX3lxTFByOG9XOEFUbkFtd0NqMGduMUNjY0tqZGxLQmUxMUV5dkhIZGY0VkJZMWtocEpyQVpKZFE2YjRTVmFEVWxqS2lpMElMVGhZZExPdW1RMjdpQUJnM190ZkxIUFQ5ZmJMQQ?oc=5": {
+      "at": "2026-12-24T03:29:01+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiaEFVX3lxTE1BZGR6emhIaFBmaEY5LWQ1V0VSVUZjeUttQVdURWhKODRSS1lvTjhRUGFpOU9PQUxyUjA1amQ4Rm04cEV3TmdrdmJXMnZzM2dnYXZQMkhlT0lUS3J5ZkU5TGxSZXJuYkh60gFuQVVfeXFMTW1qc01LUV9UdWdNdFlKZ3BPR1NkWTdvRUl6Y1l0R1pfWW9TcFYyNGllankxTEtqQ1IwNTB3cDB1MDU2bkNzbEFENEFFcENfY0szSEF1bWRQQmszQVBpYmMxOV80VXkzS1NOeVRnRkE?oc=5": {
       "at": "2026-12-21T22:29:47+00:00",
       "status": "not_review"
@@ -35785,6 +35810,11 @@
     "werwulf|2026|https://news.google.com/rss/articles/CBMijAFBVV95cUxOU0ZUTjR0STBRRHMwMnFrOThLVWtiY3d6eGJ3OFY5X2xoeDd2clZnOUZWZmRLbVFDTDBGR3B3SFBUbHBGanAwaW5kbU5Za1pkdExPUTRGdVRmOWw4MV8wNTUtWnRBbzY4bkJKY1ltbUpiVTZlWXExZFJ4RFZxOUE0MWNpZkdfXzlsOG9lWg?oc=5": {
       "at": "2026-12-23T17:50:27+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1JzNVpOUy1FVk0zRlRBRTJRakNZSGdxaGxhSzJaSG5WMjJLSlNFbzZkelVMR3dVczRfUDNjcXo4VVhiMG5VLWt6NXBjQjFPNWp3R1ZXeGttdVhLdzNPZDZFWlpGc0k3aGJjNXhNcUhLTFU0T2VSQl9rSzRzdkhNS2QxSk9vNkQza1dRV3d3?oc=5": {
+      "at": "2026-12-24T03:29:02+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMijwFBVV95cUxPS3RNMFFNME14MjM3S1FkWGF1c1NENzhwNHlYSHRxbUZxOGxWY3pvMU1FZVd6R3pJZTdjMW5fNGduVEZDOGtBbm81WUFjeWllaXRTM0N6aVpNMjIwdXRCcEp4Q1ZSVnlZZm5KaXdSUWxFWWEzNmR5QTEwMC1xRWhiN05lZ3JGWUo4VkU5WEprYw?oc=5": {
       "at": "2026-12-23T17:50:31+00:00",
