@@ -870,6 +870,16 @@
         "summary": "An unoriginal, obvious drama that never grips its material.",
         "url": "https://www.filmink.com.au/reviews/artificial/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T16:29:09+00:00",
+        "confidence": "medium",
+        "critic": "Mark Dujsik",
+        "outlet": "Mark Reviews Movies",
+        "rating": "",
+        "summary": "An authentic, pointed portrait of AI's human architects, with strong Garfield and Borisov performances, delivering an unsettling warning about the future.",
+        "url": "http://www.markreviewsmovies.com/reviews/A/artificial.htm",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -9178,6 +9188,16 @@
         "summary": "By far the weakest entry; the series has settled into autopilot with stale gags.",
         "url": "https://exclaim.ca/film/article/jumanji-open-world-film-review",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T16:29:05+00:00",
+        "confidence": "medium",
+        "critic": "Mark Dujsik",
+        "outlet": "Mark Reviews Movies",
+        "rating": "",
+        "summary": "Teases fresh ideas like avatars in the real world, but abandons each to recycle premises the franchise has already done.",
+        "url": "http://www.markreviewsmovies.com/reviews/J/jumanji-openworld.htm",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -9679,6 +9699,26 @@
         "rating": "",
         "summary": "Despite play-it-safe direction and script, Corenswet's winning, emotionally dynamic performance anchors an earnest, old-school football drama.",
         "url": "https://screenanarchy.com/2026/12/mr-irrelevant-review-david-corenswet-anchors-old-school-football-drama.html",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T16:29:11+00:00",
+        "confidence": "medium",
+        "critic": "Mark Dujsik",
+        "outlet": "Mark Reviews Movies",
+        "rating": "",
+        "summary": "An unsentimental, well-acted tragedy with a sweet romance and strong Corenswet performance, marred only by a false, uplifting epilogue.",
+        "url": "http://www.markreviewsmovies.com/reviews/M/mrirrelevant.htm",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T16:29:18+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Geek Vibes Nation",
+        "rating": "",
+        "summary": "The headline praises the film as an emotionally powerful, heartfelt hit, suggesting a positive take.",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtM0Q4dUtVREpXV0Uwa3lxTVp4VWRvN3lmMDBndTFaYjZDdU9sWHZCbHd4OTJBcTczZGllWWRZSUdyTmkzRHZVNWFLOUFUVGtnRVdqWGUxenhkVGptZ2c?oc=5",
         "verdict": "fresh"
       }
     ],
@@ -14126,6 +14166,36 @@
         "summary": "Eggers achieves his darkest horror and the cast is solid, but it's a gruelling watch with punishing visuals and hard-to-follow Middle English dialogue.",
         "url": "https://www.nightviz.ca/single-post/werwulf-will-haunt-your-nightmares-for-all-eternity",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T16:29:08+00:00",
+        "confidence": "medium",
+        "critic": "Mark Dujsik",
+        "outlet": "Mark Reviews Movies",
+        "rating": "",
+        "summary": "Despite haunting atmosphere and admirable craft, the storytelling feels like an excuse for stylistic excess, leaving a showy but shallow examination.",
+        "url": "http://www.markreviewsmovies.com/reviews/W/werwulf.htm",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T16:29:12+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Cocalecas",
+        "rating": "",
+        "summary": "Despite an exhausting accumulation of atrocities, Eggers' uncompromising vision, striking craft and compassionate take on the werewolf earn admiration.",
+        "url": "https://cocalecas.net/2026/12/werwulf-critica-robert-eggers/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T16:29:21+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Variety Australia",
+        "rating": "",
+        "summary": "Only the headline is available; calling the film a 'lump of Christmas coal' suggests disappointment, though it may be playful.",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80SklZcWhiWTRzRU5wM3JrY3JjYXYyblEteWN5Ujh5X2NEYTN0dFdCU0dnaW14dTJIX0lsRWdCUTIwWlBGdWxRYUhRNjIwdGpQQTJ2c3VLamZoZGNBMUxQZmdScmJ6RHFFVm9qcnBn?oc=5",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -15596,6 +15666,11 @@
     ]
   },
   "seen": {
+    "artificial|2026|http://www.markreviewsmovies.com/reviews/A/artificial.htm": {
+      "at": "2026-12-24T16:29:09+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|http://www.shadowsonthewall.co.uk/26/artifici.htm": {
       "at": "2026-11-30T15:58:22+00:00",
       "status": "review",
@@ -15689,6 +15764,10 @@
       "at": "2026-12-23T14:29:44+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "artificial|2026|https://collider.com/monica-barbaro-oceans-eleven-prequel-artificial-top-gun-maverick-interview/": {
+      "at": "2026-12-24T16:29:16+00:00",
+      "status": "not_review"
     },
     "artificial|2026|https://collider.com/tag/movie/artificial/": {
       "at": "2026-12-23T14:29:49+00:00",
@@ -31135,6 +31214,11 @@
       "at": "2026-11-21T23:29:02+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|http://www.markreviewsmovies.com/reviews/J/jumanji-openworld.htm": {
+      "at": "2026-12-24T16:29:05+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|http://www.shadowsonthewall.co.uk/26/jumaopen.htm": {
       "at": "2026-12-23T21:29:23+00:00",
       "status": "review",
@@ -31603,6 +31687,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "mr irrelevant|2026|http://www.markreviewsmovies.com/reviews/M/mrirrelevant.htm": {
+      "at": "2026-12-24T16:29:11+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "mr irrelevant|2026|https://apnews.com/article/mr-irrelevant-movie-review-4fc6d8c638ba7c47a72879b2df1d34c8": {
       "at": "2026-12-24T05:29:14+00:00",
       "status": "review",
@@ -31743,6 +31832,11 @@
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kMWMyY1pzWTRkM19ZSy1jM1NQaGpsQWRYNDBVbzJvWnVOYXYwYzc4NWVtMmZXMVVtUFRsTXRZMzRSdGVEZmxGaFlwU0lqNzB6bklXZ3pqaUIzRWhIS2c?oc=5": {
       "at": "2026-12-22T21:29:04+00:00",
       "status": "duplicate",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtM0Q4dUtVREpXV0Uwa3lxTVp4VWRvN3lmMDBndTFaYjZDdU9sWHZCbHd4OTJBcTczZGllWWRZSUdyTmkzRHZVNWFLOUFUVGtnRVdqWGUxenhkVGptZ2c?oc=5": {
+      "at": "2026-12-24T16:29:18+00:00",
+      "status": "review",
       "verdict": "fresh"
     },
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiY0FVX3lxTE1pS1NIMUZaZEFmdmVSRk56eUVqOU16UGN3Ui1EcUUtU3MydTZXS2lPN013Y3BlbXBVaEJRR2xoX08wM1cxdTdNUEF3aTZpZzA5ZTduTnlmeXc0cEtZN3hSZDZNQQ?oc=5": {
@@ -35915,6 +36009,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "werwulf|2026|http://www.markreviewsmovies.com/reviews/W/werwulf.htm": {
+      "at": "2026-12-24T16:29:08+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "werwulf|2026|http://www.shadowsonthewall.co.uk/26/werwulf.htm": {
       "at": "2026-12-23T21:29:25+00:00",
       "status": "review",
@@ -35964,6 +36063,11 @@
     },
     "werwulf|2026|https://cinemascholars.com/werwulf-review-the-humanity-of-the-beast/": {
       "at": "2026-12-23T17:51:04+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "werwulf|2026|https://cocalecas.net/2026/12/werwulf-critica-robert-eggers/": {
+      "at": "2026-12-24T16:29:12+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -36149,6 +36253,11 @@
       "at": "2026-12-24T07:28:55+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMibkFVX3lxTE80SklZcWhiWTRzRU5wM3JrY3JjYXYyblEteWN5Ujh5X2NEYTN0dFdCU0dnaW14dTJIX0lsRWdCUTIwWlBGdWxRYUhRNjIwdGpQQTJ2c3VLamZoZGNBMUxQZmdScmJ6RHFFVm9qcnBn?oc=5": {
+      "at": "2026-12-24T16:29:21+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMicEFVX3lxTFAweXozWTI0T2NGTUlvLTg1bUZTOGRMR0NzbzQ0d2JzelNEUTFFZmtaVlhGRkprc0RVVGY4TEctNkRNUnZKVnZUOGN0aE14aHNnTEpsV1ZXNElnMkVhY0M2OU5OV3NubzB0b0VldURQdmE?oc=5": {
       "at": "2026-12-23T17:50:32+00:00",
