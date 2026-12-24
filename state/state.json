@@ -15865,6 +15865,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xVUdHa2VMeWRPTUczVzdJN2dLS0I1VGh1YWdObXA5dTk1UG42U1pFTWFJNW4tSnFVSUNORDlOdmdFdkl0MEE3MVVpaEZPSmt5dUtwdXBpNUZ1QQ?oc=5": {
+      "at": "2026-12-24T04:28:52+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzRzVUSkprVmRiYkI5UVhDUXJ6Yld5QUU3NFhZS1Znc0lRXzEzeHI2OUZFcmFNMkIzT25HYW9fNUVnSFFWMjhyU3l2cC1xbVh2ZkU4bHQ0Vmp4dw?oc=5": {
       "at": "2026-12-23T21:29:30+00:00",
       "status": "duplicate"
@@ -35787,6 +35791,10 @@
       "at": "2026-12-23T17:50:32+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMidkFVX3lxTE13N185c012aDVfVVNNeXVUZWRWQUdudjFEQW84Q0N1SkZvUzgwZ2FrdU51WDM5NExkZzgtREhhWW9aTDIzRThCaVZNNW9SaGtuandEVHRPcThIS2xRNDZfWFA3LVhxckFLTHJKMXBmcHlydGc2MkE?oc=5": {
+      "at": "2026-12-24T04:28:49+00:00",
+      "status": "not_review"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiekFVX3lxTE5DaEpvSHpQcjFJWGUzM3BDLWxVa3JkdHVocVhZcmx4NFg5Nkt6QzdRVndRcHZ5dWhCZVZISDM0TGlJTzNBYlNhVFBTN3BpZVc3dU13dmtJVl9ON3ptMExrR3pGM0ZCdTMwdlVUZ0dRWUlvZlFfQWtFYkR3?oc=5": {
       "at": "2026-12-23T17:50:34+00:00",
