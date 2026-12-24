@@ -9138,6 +9138,16 @@
         "summary": "Repetitive and forgettable, recycling old ideas, but energetic, funny and entertaining enough as light family adventure.",
         "url": "https://hipertextual.com/cine-television/jumanji-mundo-abierto-critica/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T11:29:11+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Los Angeles Times",
+        "rating": "",
+        "summary": "A middling, convoluted retread whose body-swap gags fall flat and generic plot wastes characters, despite some lively set pieces.",
+        "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-24/jumanji-open-world-review-kevin-hart-karen-gillan-dwayne-johnson-jack-black",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -9620,6 +9630,16 @@
         "summary": "Only the headline is available, so the critic's opinion cannot be determined; the verdict is a low-confidence guess.",
         "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoLWEwYW5QclBJdWYwTmw0eTZybGVucjl2SkNhank0ZzZ3bHZEVEY5dTRYUmFqejVlUnJKWFAwM1BHUHdiZkpkanJ1U2hkV29LZWNUanZQc00zcmlKaGpR?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T11:29:09+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Los Angeles Times",
+        "rating": "",
+        "summary": "Corenswet charms, but the film is too frictionless, mawkish and manipulative, overselling its everyman in an undistinguished feel-good drama.",
+        "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-24/mr-irrelevant-review-david-corenswet-isabel-may-michael-shannon-jonathan-levine-john-tuggle-giants",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -31391,6 +31411,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://www.latimes.com/entertainment-arts/movies/story/2026-12-24/jumanji-open-world-review-kevin-hart-karen-gillan-dwayne-johnson-jack-black": {
+      "at": "2026-12-24T11:29:11+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://www.nytimes.com/2026/12/22/movies/jumanji-open-world-review.html": {
       "at": "2026-12-22T14:20:32+00:00",
       "status": "review",
@@ -31829,6 +31854,11 @@
       "at": "2026-12-21T21:29:35+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://www.latimes.com/entertainment-arts/movies/story/2026-12-24/mr-irrelevant-review-david-corenswet-isabel-may-michael-shannon-jonathan-levine-john-tuggle-giants": {
+      "at": "2026-12-24T11:29:09+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "mr irrelevant|2026|https://www.nytimes.com/2026/12/24/movies/mr-irrelevant-review.html": {
       "at": "2026-12-24T10:29:01+00:00",
