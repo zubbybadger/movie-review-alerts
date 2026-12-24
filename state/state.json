@@ -913,12 +913,12 @@
       },
       {
         "at": "2026-12-24T18:29:00+00:00",
-        "confidence": "medium",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Chris Bumbray",
         "outlet": "JoBlo",
-        "rating": "",
-        "summary": "The OpenAI drama aspires to be the next Social Network but falls short of that ambition.",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44eGZQajJaV2oyNFE2NVlfYnc3SEJuY0hFQkp3OTZQTmhLNUowb3R1cWlrTTFLeDUwWTRtNElYNnNUTC1lTmVIOVRLT015T0h6T0dRMHFnR3lsV3dsUVF1VHk5SkxzX1hIdUJDbUR3Z1PSAXZBVV95cUxNODdERE1KcTkzc0NZQW5GVXBkUGpVWWdQNmY2U2stZ3VoeXREanpVQWZQZ2dDNkZnTnZyWUxuOFVqWThMRm0xTGpZT2szOWxrdk9MUUpkSzVuM3VQd01SbjlrcTZ4TDRCWEkyMUZjR2VLWmFxUTV3?oc=5",
+        "rating": "5/10",
+        "summary": "Uneven tone and a campy Garfield; wants to be the next Social Network but falls short.",
+        "url": "https://www.joblo.com/artificial-review-andrew-garfield-openai/",
         "verdict": "rotten"
       }
     ],
