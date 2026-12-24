@@ -9118,6 +9118,26 @@
         "summary": "The critic dismisses it as pre-chewed adventures driven by nostalgia and industry economics, aimed at infantilized thirtysomethings.",
         "url": "https://elpais.com/cultura/cine/2026-12-24/jumanji-mundo-abierto-aventuras-mascadas-para-treintaneros-de-12-anos.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T09:29:41+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Film Threat",
+        "rating": "",
+        "summary": "The critic felt nothing for this third outing, citing low stakes, uninvesting characters, and diminishing returns; can't even mildly recommend it.",
+        "url": "https://filmthreat.com/reviews/jumanji-open-world/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T09:29:43+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Hipertextual",
+        "rating": "2.5/5",
+        "summary": "Repetitive and forgettable, recycling old ideas, but energetic, funny and entertaining enough as light family adventure.",
+        "url": "https://hipertextual.com/cine-television/jumanji-mundo-abierto-critica/",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -31013,6 +31033,16 @@
       "at": "2026-12-24T05:29:03+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "jumanji open world|2026|https://filmthreat.com/reviews/jumanji-open-world/": {
+      "at": "2026-12-24T09:29:41+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "jumanji open world|2026|https://hipertextual.com/cine-television/jumanji-mundo-abierto-critica/": {
+      "at": "2026-12-24T09:29:43+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "jumanji open world|2026|https://loudandclearreviews.com/jumanji-open-world/": {
       "at": "2026-12-23T20:43:02+00:00",
