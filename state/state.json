@@ -9108,6 +9108,16 @@
         "summary": "Undoes the last film and replays the earlier ones in a more cynical, less fun way.",
         "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/22/Jumanji-Open-World-movie-review/9041797913749",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T05:29:03+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "El Pa\u00eds",
+        "rating": "",
+        "summary": "The critic dismisses it as pre-chewed adventures driven by nostalgia and industry economics, aimed at infantilized thirtysomethings.",
+        "url": "https://elpais.com/cultura/cine/2026-12-24/jumanji-mundo-abierto-aventuras-mascadas-para-treintaneros-de-12-anos.html",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -9560,6 +9570,16 @@
         "summary": "A funny, sad, uplifting crowd-pleaser with a great romance and a potentially Oscar-worthy performance from Corenswet.",
         "url": "https://www.theepochtimes.com/bright/mr-irrelevant-a-football-underdog-biopic-with-a-great-romance-6139365",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T05:29:14+00:00",
+        "confidence": "medium",
+        "critic": "Jocelyn Noveck",
+        "outlet": "The Associated Press",
+        "rating": "",
+        "summary": "Corenswet's charm and his chemistry with May carry a script lacking nuance; perfect casting is nearly enough.",
+        "url": "https://apnews.com/article/mr-irrelevant-movie-review-4fc6d8c638ba7c47a72879b2df1d34c8",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -9851,6 +9871,16 @@
         "rating": "",
         "summary": "Headline calls it clucking terrible.",
         "url": "https://www.joblo.com/the-angry-birds-movie-3-review/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T05:29:07+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Times",
+        "rating": "",
+        "summary": "The critic calls it a garish assault on the senses, \"not just malign, it's evil,\" and is tired of tired stay-at-home-dad comedy.",
+        "url": "https://www.thetimes.com/culture/film/article/angry-birds-movie-3-review-6wtc7p7w7",
         "verdict": "rotten"
       }
     ],
@@ -13885,6 +13915,16 @@
         "rating": "",
         "summary": "Headline frames Werwulf as a graphic, extreme, fully immersive mood piece, suggesting a favorable take on its atmosphere.",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQS1JzNVpOUy1FVk0zRlRBRTJRakNZSGdxaGxhSzJaSG5WMjJLSlNFbzZkelVMR3dVczRfUDNjcXo4VVhiMG5VLWt6NXBjQjFPNWp3R1ZXeGttdVhLdzNPZDZFWlpGc0k3aGJjNXhNcUhLTFU0T2VSQl9rSzRzdkhNS2QxSk9vNkQza1dRV3d3?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T05:29:05+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Austin Chronicle",
+        "rating": "",
+        "summary": "A bone-chilling, meticulously researched tragedy with a powerful Taylor-Johnson performance and Expressionist cinematography; possibly the most disturbing werewolf film ever.",
+        "url": "https://www.austinchronicle.com/screens/film-review/werwulf-review-blood-and-fur-and-death-by-claw/",
         "verdict": "fresh"
       }
     ],
@@ -30911,6 +30951,11 @@
       "at": "2026-12-22T17:47:40+00:00",
       "status": "duplicate"
     },
+    "jumanji open world|2026|https://elpais.com/cultura/cine/2026-12-24/jumanji-mundo-abierto-aventuras-mascadas-para-treintaneros-de-12-anos.html": {
+      "at": "2026-12-24T05:29:03+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://loudandclearreviews.com/jumanji-open-world/": {
       "at": "2026-12-23T20:43:02+00:00",
       "status": "review",
@@ -31299,6 +31344,11 @@
       "at": "2026-12-22T18:29:34+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "mr irrelevant|2026|https://apnews.com/article/mr-irrelevant-movie-review-4fc6d8c638ba7c47a72879b2df1d34c8": {
+      "at": "2026-12-24T05:29:14+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "mr irrelevant|2026|https://beyondthecineramadome.com/movie-reviews/mr-irrelevant-film-review": {
       "at": "2026-12-21T14:20:48+00:00",
@@ -31915,6 +31965,11 @@
     },
     "the angry birds movie 3||https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation": {
       "at": "2026-12-21T18:29:45+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "the angry birds movie 3||https://www.thetimes.com/culture/film/article/angry-birds-movie-3-review-6wtc7p7w7": {
+      "at": "2026-12-24T05:29:07+00:00",
       "status": "review",
       "verdict": "rotten"
     },
@@ -36013,6 +36068,11 @@
       "at": "2026-12-23T15:04:16+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "werwulf|2026|https://www.austinchronicle.com/screens/film-review/werwulf-review-blood-and-fur-and-death-by-claw/": {
+      "at": "2026-12-24T05:29:05+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://www.avclub.com/robert-eggers-ghost-horror-movie-romeo-and-juliet-werwulf": {
       "at": "2026-12-23T18:53:10+00:00",
