@@ -9098,6 +9098,16 @@
         "summary": "Headline calls it a \"diminishing bookend,\" suggesting the critic found the franchise's return weaker than its predecessors.",
         "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFByOG9XOEFUbkFtd0NqMGduMUNjY0tqZGxLQmUxMUV5dkhIZGY0VkJZMWtocEpyQVpKZFE2YjRTVmFEVWxqS2lpMElMVGhZZExPdW1RMjdpQUJnM190ZkxIUFQ5ZmJMQQ?oc=5",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T03:29:03+00:00",
+        "confidence": "high",
+        "critic": "Fred Topel",
+        "outlet": "UPI",
+        "rating": "",
+        "summary": "Undoes the last film and replays the earlier ones in a more cynical, less fun way.",
+        "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/22/Jumanji-Open-World-movie-review/9041797913749",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -13719,11 +13729,11 @@
       },
       {
         "at": "2026-12-23T17:51:07+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "medium",
+        "critic": "Fred Topel",
         "outlet": "UPI",
         "rating": "",
-        "summary": "Only the listing text was available, so the critic's opinion could not be determined; the verdict is a low-confidence guess.",
+        "summary": "Unpredictable, fresh folklore horror, though too brutal for many.",
         "url": "https://www.upi.com/Entertainment_News/Movies/2026/12/23/werwulf-movie-review-robert-eggers/8921797960588",
         "verdict": "fresh"
       },
@@ -31270,6 +31280,11 @@
     "jumanji open world|2026|https://www.thewrap.com/creative-content/movies/jumanji-open-world-review-dwayne-johnson-jack-black/": {
       "at": "2026-12-22T23:29:31+00:00",
       "status": "duplicate"
+    },
+    "jumanji open world|2026|https://www.upi.com/Entertainment_News/Movies/2026/12/22/Jumanji-Open-World-movie-review/9041797913749": {
+      "at": "2026-12-24T03:29:03+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "jumanji open world|2026|https://www.vulture.com/article/jumanji-open-world-movie-review-not-good.html": {
       "at": "2026-12-22T16:29:01+00:00",
