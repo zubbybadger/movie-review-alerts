@@ -873,10 +873,10 @@
       },
       {
         "at": "2026-12-24T16:29:09+00:00",
-        "confidence": "medium",
+        "confidence": "high",
         "critic": "Mark Dujsik",
         "outlet": "Mark Reviews Movies",
-        "rating": "",
+        "rating": "3.5/4",
         "summary": "An authentic, pointed portrait of AI's human architects, with strong Garfield and Borisov performances, delivering an unsettling warning about the future.",
         "url": "http://www.markreviewsmovies.com/reviews/A/artificial.htm",
         "verdict": "fresh"
@@ -9191,10 +9191,10 @@
       },
       {
         "at": "2026-12-24T16:29:05+00:00",
-        "confidence": "medium",
+        "confidence": "high",
         "critic": "Mark Dujsik",
         "outlet": "Mark Reviews Movies",
-        "rating": "",
+        "rating": "2/4",
         "summary": "Teases fresh ideas like avatars in the real world, but abandons each to recycle premises the franchise has already done.",
         "url": "http://www.markreviewsmovies.com/reviews/J/jumanji-openworld.htm",
         "verdict": "rotten"
@@ -9703,10 +9703,10 @@
       },
       {
         "at": "2026-12-24T16:29:11+00:00",
-        "confidence": "medium",
+        "confidence": "high",
         "critic": "Mark Dujsik",
         "outlet": "Mark Reviews Movies",
-        "rating": "",
+        "rating": "3/4",
         "summary": "An unsentimental, well-acted tragedy with a sweet romance and strong Corenswet performance, marred only by a false, uplifting epilogue.",
         "url": "http://www.markreviewsmovies.com/reviews/M/mrirrelevant.htm",
         "verdict": "fresh"
@@ -14172,7 +14172,7 @@
         "confidence": "medium",
         "critic": "Mark Dujsik",
         "outlet": "Mark Reviews Movies",
-        "rating": "",
+        "rating": "2.5/4",
         "summary": "Despite haunting atmosphere and admirable craft, the storytelling feels like an excuse for stylistic excess, leaving a showy but shallow examination.",
         "url": "http://www.markreviewsmovies.com/reviews/W/werwulf.htm",
         "verdict": "rotten"
@@ -14186,16 +14186,6 @@
         "summary": "Despite an exhausting accumulation of atrocities, Eggers' uncompromising vision, striking craft and compassionate take on the werewolf earn admiration.",
         "url": "https://cocalecas.net/2026/12/werwulf-critica-robert-eggers/",
         "verdict": "fresh"
-      },
-      {
-        "at": "2026-12-24T16:29:21+00:00",
-        "confidence": "low",
-        "critic": "",
-        "outlet": "Variety Australia",
-        "rating": "",
-        "summary": "Only the headline is available; calling the film a 'lump of Christmas coal' suggests disappointment, though it may be playful.",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80SklZcWhiWTRzRU5wM3JrY3JjYXYyblEteWN5Ujh5X2NEYTN0dFdCU0dnaW14dTJIX0lsRWdCUTIwWlBGdWxRYUhRNjIwdGpQQTJ2c3VLamZoZGNBMUxQZmdScmJ6RHFFVm9qcnBn?oc=5",
-        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -36256,7 +36246,7 @@
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMibkFVX3lxTE80SklZcWhiWTRzRU5wM3JrY3JjYXYyblEteWN5Ujh5X2NEYTN0dFdCU0dnaW14dTJIX0lsRWdCUTIwWlBGdWxRYUhRNjIwdGpQQTJ2c3VLamZoZGNBMUxQZmdScmJ6RHFFVm9qcnBn?oc=5": {
       "at": "2026-12-24T16:29:21+00:00",
-      "status": "review",
+      "status": "duplicate",
       "verdict": "rotten"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMicEFVX3lxTFAweXozWTI0T2NGTUlvLTg1bUZTOGRMR0NzbzQ0d2JzelNEUTFFZmtaVlhGRkprc0RVVGY4TEctNkRNUnZKVnZUOGN0aE14aHNnTEpsV1ZXNElnMkVhY0M2OU5OV3NubzB0b0VldURQdmE?oc=5": {
