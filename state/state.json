@@ -36722,6 +36722,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "werwulf|2026|https://www.cbr.com/nosferatu-director-werwulf-movie-sets-unwanted-rotten-tomatoes-record/": {
+      "at": "2026-12-24T20:28:48+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://www.cbr.com/werwulf-review/": {
       "at": "2026-12-23T16:44:11+00:00",
       "status": "review",
@@ -36999,6 +37003,10 @@
     },
     "werwulf|2026|https://www.vulture.com/article/werewulf-review-roundup-robert-eggers-too-far.html": {
       "at": "2026-12-24T00:29:20+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.vulture.com/article/werwulf-movie-ending-analysis-the-witch-robert-eggers.html": {
+      "at": "2026-12-24T20:28:46+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://www.vulture.com/article/werwulf-movie-review-robert-eggers.html": {
