@@ -16101,6 +16101,10 @@
       "at": "2026-11-30T15:59:20+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMikAFBVV95cUxNbk5qMGo3aTFSY2NscTFKS3NtVEROWWlsWTZYdFNuTlZsSTJsLXBlR3FTZ0JRaDBnRmczVjVXblloSmNOOGZpaGlBQmV6NldLc2laM1lOM2FUZmp5N2pSYWtYSHowT2ZPaFpPNm5zTDYtd2FjZ1B1UGFhenBIeUxmZWtSRnB2M1lOQWVzRDRkaE4?oc=5": {
+      "at": "2026-12-24T13:51:28+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMikAFBVV95cUxPM2lrbDhiNWU2azk3bl81blBMWUo2WnNRXzQ3V0JlUGIyMEduWkV1NFprMlVCVlZFYmxqVDdLb05DRU93MW9WdFk0MFoyb2Fad0RLMzVFZHYwWnZ3MFBaeW1YeC1zQU5lS2hPME50ckEwa0d3R2FoYk1QUDF0YVR1QzZWMkx0RTlxbXJRWkVtbV8?oc=5": {
       "at": "2026-12-23T06:29:18+00:00",
       "status": "review",
@@ -36566,6 +36570,10 @@
       "at": "2026-12-23T15:04:49+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "werwulf|2026|https://www.the-independent.com/arts-entertainment/films/robert-eggers-werwulf-film-plot-aaron-taylor-johnson-b3108045.html": {
+      "at": "2026-12-24T13:51:26+00:00",
+      "status": "not_review"
     },
     "werwulf|2026|https://www.thedailybeast.com/obsessed/werwulf-horror-master-robert-eggers-latest-is-an-unholy-triumph": {
       "at": "2026-12-23T15:19:22+00:00",
