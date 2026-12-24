@@ -14426,6 +14426,16 @@
         "summary": "Brutal, occasionally repulsive, but immensely engrossing.",
         "url": "https://www.flickfeast.co.uk/reviews/film-reviews/werwulf/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T23:29:03+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "InSession Film",
+        "rating": "",
+        "summary": "The critic finds the film deeply traumatizing yet strangely captivating, suggesting an overall positive take.",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CUFVrWE01MFUxR3ZZMmJNcmE5T0d3em0yR3NYak9CeVFOT1BrN0czdXZLeWI4LVFNV3d1T3hMWWZydkd6NzJzQlpseGVuUG1ZUkRIdzBPbTJ2VWc?oc=5",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16049,6 +16059,10 @@
     },
     "artificial|2026|https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995/": {
       "at": "2026-12-08T13:28:39+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/": {
+      "at": "2026-12-24T23:29:00+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://elpais.com/chile/2026-11-23/patricia-rivadeneira-el-arte-se-hace-con-el-cuerpo-eso-es-algo-que-la-inteligencia-artificial-no-puede-hacer.html": {
@@ -36421,6 +36435,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/": {
+      "at": "2026-12-24T23:28:59+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://deadline.com/2026/12/werwulf-review-aaron-taylor-johnson-raw-naked-robert-eggers-1237256742/": {
       "at": "2026-12-23T15:04:38+00:00",
       "status": "review",
@@ -36545,6 +36563,11 @@
     "werwulf|2026|https://news.google.com/rss/articles/CBMiVkFVX3lxTE90bzhYZUw2WHBNQndQY2V0TWVQcXplOUJNM3NpVkduSjQzNEhtNjViRzNVZlh5Z1NSZzVlTURPQTR0YTl4dDZFSzNkWFNQVWZBRGotRUdB?oc=5": {
       "at": "2026-12-23T21:34:02+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CUFVrWE01MFUxR3ZZMmJNcmE5T0d3em0yR3NYak9CeVFOT1BrN0czdXZLeWI4LVFNV3d1T3hMWWZydkd6NzJzQlpseGVuUG1ZUkRIdzBPbTJ2VWc?oc=5": {
+      "at": "2026-12-24T23:29:03+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiYkFVX3lxTE01WEZGNnhfMTdqbVpTSnRoYjR3TDFVQWpjZlg2RWFNRHRCMUxVNEt4SWxmVnNZdkpQQ0V4SlFrbWRMZERmelNGZEU5dFZQeUo3S25MMzZad3pIakc5eU83M0lR?oc=5": {
       "at": "2026-12-23T17:50:37+00:00",
