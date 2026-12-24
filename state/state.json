@@ -13926,6 +13926,26 @@
         "summary": "A bone-chilling, meticulously researched tragedy with a powerful Taylor-Johnson performance and Expressionist cinematography; possibly the most disturbing werewolf film ever.",
         "url": "https://www.austinchronicle.com/screens/film-review/werwulf-review-blood-and-fur-and-death-by-claw/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T07:28:51+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Inverse",
+        "rating": "",
+        "summary": "Only the headline is available; calling Eggers' grim fairy tale 'bleak as hell' suggests admiration for its dark tone, but this is uncertain.",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYdkpMWTZ5am0tZzhwOTJkd29sanNqUEZqb3N6NkxUeEdnWFlvV1NkQ0lMSHdIVExHRGx2ZWN0Y2x6SjhuWGxkWWlVV253SVJRbGhyTjcwdmxCWERFVm1yRVV2dGR4V3lxbzk0Q0pENnlBZUFEQTYzZ3RveEU1Zw?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T07:28:55+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Man of Many",
+        "rating": "",
+        "summary": "Headline suggests the film is impassioned but laboured, leaning negative overall.",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VNXNzeWc0cWdNU0Z0U0VxVHhVNGJTaFUyU3pILVp5TmlWaG5Vb3psZXBIWDZRNjVLRmdCZmlHekdxZTJ0eU9iV1g5OV9nODlnY19kdWIzS3ZFX0tWZXZhZVRFNmlDUW02Z1Uzdg?oc=5",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -35846,6 +35866,11 @@
       "status": "duplicate",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMibEFVX3lxTE9VNXNzeWc0cWdNU0Z0U0VxVHhVNGJTaFUyU3pILVp5TmlWaG5Vb3psZXBIWDZRNjVLRmdCZmlHekdxZTJ0eU9iV1g5OV9nODlnY19kdWIzS3ZFX0tWZXZhZVRFNmlDUW02Z1Uzdg?oc=5": {
+      "at": "2026-12-24T07:28:55+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMicEFVX3lxTFAweXozWTI0T2NGTUlvLTg1bUZTOGRMR0NzbzQ0d2JzelNEUTFFZmtaVlhGRkprc0RVVGY4TEctNkRNUnZKVnZUOGN0aE14aHNnTEpsV1ZXNElnMkVhY0M2OU5OV3NubzB0b0VldURQdmE?oc=5": {
       "at": "2026-12-23T17:50:32+00:00",
       "status": "review",
@@ -35864,6 +35889,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMifkFVX3lxTFBYdkpMWTZ5am0tZzhwOTJkd29sanNqUEZqb3N6NkxUeEdnWFlvV1NkQ0lMSHdIVExHRGx2ZWN0Y2x6SjhuWGxkWWlVV253SVJRbGhyTjcwdmxCWERFVm1yRVV2dGR4V3lxbzk0Q0pENnlBZUFEQTYzZ3RveEU1Zw?oc=5": {
+      "at": "2026-12-24T07:28:51+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMigAFBVV95cUxOcDYxUWhtVXFlTTRuYWR4RG9fRWMyTWgtd1NNNlExclpLUENLSnQtZEg5Ym93YVd6YUI0LWloMG1WSFgySDBfRmFCY3kwaTRhSmhTZ0EyNndWTGNrZFZKR2FjNUNkczg2d3FIY2NMQ2NFMXhwamZFVE0zTzZKMWh3Mw?oc=5": {
       "at": "2026-12-23T17:50:25+00:00",
       "status": "not_review"
@@ -35874,6 +35904,10 @@
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMihgJBVV95cUxPTDNQY29feTdMd0lDWGhpdDUyVFRpYWY0U0Q4MkpPSWlDMFFXV0w0QjhJLVNpem52Yl96NUkyUUZvSmFoaDJ2alFwMy1TOURfcnpJaWdxTlhsSURXRW4xdXFfWXFBVG5fX2MtTVdWUTFtWkJkaU14QW42WVQxVFBRdzd6LUtRaTBwYXg2RGJNZnlxYi1kOG9EcEd0T3FyN29NaXp1UE1MaHJuaTM1NHYtcWFQME4tWERuMXRmV3diSVRHRHJWLWxFUTJ3SE43blJLUUh6OV9HZ3F4XzljSS1qdnVqdzh5ZkVQbUNDNXdDd2hpM3FkWk1QY0h3N3NRQXgxdmJCMVZ3?oc=5": {
       "at": "2026-12-23T19:44:30+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiiAFBVV95cUxPbHNzTGdPbDNITHE4bnNacTlTb1hELWlDeFNXT2dQTFBUVnE2TXRuMmxzaEZIXzVtNmp1TWJmU056Z3U4OWZmcVdvNGVma3pQZTNfMWpIUkNoMWlyWWFOZWgydkQ5bzFTT2lzZUNaWjZqWmxXYjFnbjNzWElRaW9wVldzcUx3U3dG?oc=5": {
+      "at": "2026-12-24T07:28:54+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiigFBVV95cUxORUZFVDZ5WXVKWm1iSEd1V2w0NzJ0emxqeFIzSThWbER0ZWFMNldDWGg4LXJYU3dLeWE0MWxTZlRjWmQ5eHgxUlRPbXJ5cGI3dVo1MU1mVGNXUmJoN1Q5MzZxNDFJX0g1ZlhEaEQtZ3RDOUZQLWRuTjZIYXdia09qNEpWMUMzX051Tnc?oc=5": {
