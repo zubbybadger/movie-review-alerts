@@ -13846,6 +13846,16 @@
         "summary": "Impeccable craft, but almost impossible to recommend; shock for its own sake.",
         "url": "https://moviesfilmsandflix.com/2026/12/23/werwulf-2026-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T02:29:10+00:00",
+        "confidence": "high",
+        "critic": "Karen Gordon",
+        "outlet": "Original Cin",
+        "rating": "A-",
+        "summary": "Creepy, visually stunning and emotionally deep, with meticulous period atmosphere and a strong silent performance from Taylor-Johnson.",
+        "url": "https://www.original-cin.ca/posts/2026/12/23/werwulf-art-house-horrormeister-robert-eggers-builds-a-dark-lycanthropic-mood-piece",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -30953,6 +30963,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMicEFVX3lxTFBWRGszSHBkRFAwLU5pM05NUnpLSVlfZUljQmxKUEVEcGVZcVBZakQ5aml5R2QwNDR3NFFVaXdSd1UxenIwWkF0bGt6Mk9XWGF3SFVwZFBXbV9XQWZWWjBrQnA3a2p5OWc4Nmw5X0tWaWQ?oc=5": {
+      "at": "2026-12-24T02:29:08+00:00",
+      "status": "duplicate"
+    },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMid0FVX3lxTFBYTjVoN2VlaXhMS0NhUkptZzY2dWp1bGF0QVQ0c000cFdjeFlieUR3NTJyUE5qZklMUUVfaURBbHNKVlNEN1lkNWc0MWdsSU80LVNxX1RGU1pBUDJ2OTQwWXdrMFBfMFllWTNUOGUzTklrZFc0TzRV?oc=5": {
       "at": "2026-12-23T03:29:03+00:00",
       "status": "review",
@@ -36109,6 +36123,11 @@
     },
     "werwulf|2026|https://www.nytimes.com/2026/12/23/movies/werwulf-review.html": {
       "at": "2026-12-23T10:29:25+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "werwulf|2026|https://www.original-cin.ca/posts/2026/12/23/werwulf-art-house-horrormeister-robert-eggers-builds-a-dark-lycanthropic-mood-piece": {
+      "at": "2026-12-24T02:29:10+00:00",
       "status": "review",
       "verdict": "fresh"
     },
