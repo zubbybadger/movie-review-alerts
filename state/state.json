@@ -14056,6 +14056,16 @@
         "summary": "Glorious production values and a committed Taylor-Johnson, but themes hang lazily and the narrative feels incidental and unnecessary.",
         "url": "https://www.cambridgeday.com/2026/12/24/reviews-werwulf-the-debut/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T13:28:48+00:00",
+        "confidence": "high",
+        "critic": "Justin Fennelly",
+        "outlet": "MovieJawn",
+        "rating": "",
+        "summary": "Grim and gory, but Eggers's fully committed, brisker, theatrical vision with wit makes it his most enjoyable film for the critic.",
+        "url": "https://www.moviejawn.com/home/2026/12/24/werwulf-review",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16601,6 +16611,10 @@
     },
     "artificial|2026|https://www.comingsoon.net/movies/news/2249732-ben-affleck-animals-ai-controversy-587-million-netflix-deal": {
       "at": "2026-12-22T00:28:53+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.deccanherald.com/science/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life-2-4266531": {
+      "at": "2026-12-24T13:28:55+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.deccanherald.com/technology/artificial-intelligence/43000-ai-agents-5300-employees-bots-outnumber-humans-at-anthropic-4256854": {
@@ -31996,6 +32010,10 @@
       "at": "2026-12-21T21:29:24+00:00",
       "status": "duplicate"
     },
+    "the angry birds movie 3||https://news.google.com/rss/articles/CBMiY0FVX3lxTFBpWUc5SVpsTGZ0M0FFWUxHNnMyNkc2SVhKbERYWE92cHo4OU53TGQ3QnZmdW9WdGpqb1hyNklwYy1la2NjLXlsUDNkVWZVajhQSXVlVUVxT2R2LVdYQkIzX3h6RdIBaEFVX3lxTE5QdVc1VmI5UVRHOWpjQXdkQjdmaVdZa2E5SEd6M1ZCOGs3Vm93V0NnMGtUWDVISEZwcDBXWUpEZGd2aGNnQk5NNEhsS1RNZ2hEa2FoS05ZX2FmWjRwZ0pKVEl5LTdqRFFI?oc=5": {
+      "at": "2026-12-24T13:29:00+00:00",
+      "status": "duplicate"
+    },
     "the angry birds movie 3||https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05Sk83NGRRWXZaS3A2OTZjbVpRaVZLSElZSDZxbjZHcTlqVU1TSG5TYVV3SmczSUdUeVdHX0pvc0VuS1pVWXdTRzNCZDh3VUJYNHVyTzFNMlp1RlIwdXpxd3huRmlFTWs?oc=5": {
       "at": "2026-12-21T21:29:16+00:00",
       "status": "review",
@@ -36299,6 +36317,10 @@
       "at": "2026-12-23T18:53:10+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://www.avclub.com/robert-eggers-werwulf-cut-pooping-scene": {
+      "at": "2026-12-24T13:28:50+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://www.avclub.com/werwulf-review-robert-eggers-aaron-taylor-johnson-werewolf-horror": {
       "at": "2026-12-23T15:19:03+00:00",
       "status": "review",
@@ -36418,6 +36440,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://www.independent.co.uk/arts-entertainment/films/robert-eggers-werwulf-film-plot-aaron-taylor-johnson-b3108045.html": {
+      "at": "2026-12-24T13:28:52+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://www.independent.co.uk/arts-entertainment/films/werwulf-robert-eggers-horror-movie-b3107805.html": {
       "at": "2026-12-23T19:44:28+00:00",
       "status": "not_review"
@@ -36450,10 +36476,19 @@
       "at": "2026-12-23T17:50:55+00:00",
       "status": "duplicate"
     },
+    "werwulf|2026|https://www.moviejawn.com/home/2026/12/24/werwulf-review": {
+      "at": "2026-12-24T13:28:48+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://www.newyorker.com/culture/the-front-row/robert-eggers-werwulf-and-the-allure-of-violence": {
       "at": "2026-12-23T15:19:04+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "werwulf|2026|https://www.nme.com/news/music/foals-drummer-jack-bevan-cameo-soundtrack-appearance-robert-eggers-werwulf-3979881": {
+      "at": "2026-12-24T13:28:53+00:00",
+      "status": "not_review"
     },
     "werwulf|2026|https://www.nme.com/reviews/film-reviews/werwulf-review-robert-eggers-aaron-taylor-johnson-lily-rose-depp-3979789": {
       "at": "2026-12-23T15:05:01+00:00",
