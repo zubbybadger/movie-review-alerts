@@ -9258,6 +9258,16 @@
         "summary": "Headline says the star-studded action comedy barely tweaks its tired formula.",
         "url": "https://www.scmp.com/lifestyle/entertainment/article/3378916/jumanji-open-world-review-star-studded-action-comedy-barely-tweaks-its-tired-formula",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T20:47:49+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Film Verdict",
+        "rating": "",
+        "summary": "A stale, too-late sequel with no fresh ideas, flat characters, ugly VFX, and a director phoning it in; never springs to life.",
+        "url": "https://thefilmverdict.com/jumanji-open-world-film-review/",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -16500,6 +16510,10 @@
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV3NxeDZzbFA4SDRGbEkwT0Itb0FvVGJmRUlFY2I3UVpGZDVZZGptNEVTcHJ3UV93VWtHZmszckF1bWQ0dmtSQXNoa2pYRF9sUkNOMmx5WHFVWWFsNzBFMDltcm9OSVB4Sl8xS3R0cG5ReXYyYWh4d3gzMFdBVzhJRTFTT2d2LXZsbkxlSURndkY1a3pBSmFHdUxTNmV4TzUwdXNPVkZ6ZkhLd2xuQkNZclhpWmxjSUJuQk1GMjNhcnRkc0k?oc=5": {
       "at": "2026-12-18T07:29:31+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://news.google.com/rss/articles/CBMixgFBVV95cUxOUzVULW9SOHpMQnRtQ2pzdm8yWG1obkxJR3Vqbmx4SDdmaElDdHpfZ2daOUtaZGhLQlcxU20zR3ZGMWJ5V2xlZk40c0JKNFVBMVJ3aTlybzhLUm1QcTBMLUh0d3dRX1J4a0pnaGFXLWJYT2tUZHRxUUNJM2xmUFpZUEtDYldtZ3F1SkdPNWNwUS0xRGh4TGVxakpMT3NFNnN2d3c2eVd3VmNSRmV4N2s0NzlJUXJ1c05KaHVSSGRBdl9yYnpXWnfSAcYBQVVfeXFMTlM1VC1vUjh6TEJ0bUNqc3ZvMlhtaG5MSUd1am5seEg3ZmhJQ3R6X2dnWjlLWmRoS0JXMVNtM0d2RjFieVdsZWZONHNCSjRVQTFSd2k5cm84S1JtUHEwTC1IdHd3UV9SeGtKZ2hhVy1iWE9rVGR0cVFDSTNsZlBaWVBLQ2JXbWdxdUpHTzVjcFEtMURoeExlcWpKTE9zRTZzdnd3NnlXd1ZjUkZleDdrNDc5SVFydXNOSmh1UkhkQXZfcmJ6V1p3?oc=5": {
+      "at": "2026-12-24T20:47:47+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMixgFBVV95cUxPcWxlRF9Nc0lPN0dVOTMxNVJ4MlZuR2pkX1JJMFQwS1h0dGJqbEdlSkNfejdIU2F3M0RucUw4WHRxeGp4VjBENjZYN3h5U044eUxvLVp2VjNfcFEwcXgtTFlzYWprSktVdGFITWxrdU5UdXhNNDkxcnVrWk1lZnl2N1NENTZvMG1TazIwam5CZG43ZklSWXA1RC1RQlladE1lS3FkV0sxenQ2YTVqbWJFWlNvN0s3X011M0xUdm01T1duYmVmb3c?oc=5": {
@@ -31687,6 +31701,11 @@
       "at": "2026-12-23T16:14:28+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://thefilmverdict.com/jumanji-open-world-film-review/": {
+      "at": "2026-12-24T20:47:49+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://thefutureoftheforce.com/2026/12/23/whats-opening-in-cinemas-this-week-jumanji-takes-on-the-angry-birds-and-we-have-a-sneak-peek-at-new-years-days-releases/": {
       "at": "2026-12-23T07:29:19+00:00",
       "status": "not_review"
@@ -36483,6 +36502,10 @@
       "at": "2026-12-22T17:29:24+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiakFVX3lxTE5xOHc4M1R2cmJCdFZlNUpGejQ2MmoxZGlfX1luUjcwYnVDM0t6bUtkS0xseFh6ekhQaUIwMHA4ZWt2NHBnVjZlMHQ2dG1lLTdtV05acHNsbFhRVVZycFdXVEo4NWZKVlRLUkE?oc=5": {
+      "at": "2026-12-24T20:47:42+00:00",
+      "status": "duplicate"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiakFVX3lxTFBOSVF4VUhhNzQ5UE5zcUwzQnpWbmM5UU81SVRRMk1KOFlxZk9Ic2pudkRmbjNOZXdwN3ZObmFYczRpMks4Y29sVDdRNzNaUHhtYWVOcFJIVTZCSmV2Wm9CdEZpS3JPX0FBbmc?oc=5": {
       "at": "2026-12-21T22:30:01+00:00",
       "status": "not_review"
@@ -36506,6 +36529,10 @@
       "at": "2026-12-23T17:50:32+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMickFVX3lxTFBvQWE1REcwVktGdkg5a0lzNDZxQV91M0N1U0xGRmFnNTJOV2dHMmZuc3lPWUl1dW5wLVU0RVpHRE1lR3RLb21TQ3R5TllLZGF5SEFQTnc1VUs0NmhMOXNxVlplZGdzV2EtVVV1SXg3V1dYQQ?oc=5": {
+      "at": "2026-12-24T20:47:40+00:00",
+      "status": "duplicate"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMidkFVX3lxTE13N185c012aDVfVVNNeXVUZWRWQUdudjFEQW84Q0N1SkZvUzgwZ2FrdU51WDM5NExkZzgtREhhWW9aTDIzRThCaVZNNW9SaGtuandEVHRPcThIS2xRNDZfWFA3LVhxckFLTHJKMXBmcHlydGc2MkE?oc=5": {
       "at": "2026-12-24T04:28:49+00:00",
@@ -36640,6 +36667,10 @@
     "werwulf|2026|https://news.google.com/rss/articles/CBMitAFBVV95cUxPRnA2QTZDUmxTS19HWEtDbnpLQ0daWHRMWm5sOEZSYjNjRUhqdjF4WFlfWk5zZVFsQmdJZEY0MTVEQXp3cDV3Yk9qdlZ0ZUtITkZjYWdiSUk0bUVxamJsOHlyWUtGeDQwY2xkNHdpdmRiUkJPTU9WbEFPQWt4VFVUYnJBdnRIcmRnLXROQ0xRZE1EQWZLbHhSTkgtOGd5ZWFmTlRKaGRSMU9sdnc2S3BMZ1dSVnU?oc=5": {
       "at": "2026-12-21T22:29:58+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWEgzNkJrYTlLMnQ4b0NDX0xYN243eFljWDd4MnZER0tjMVgtenJ0YURob1BFUk1qUDBwSTdNd181LTJ1R1R2bzlCdmdBR3FObXVsWVhja28xamdPYjVVLVZZU0FNRFlUc0lzdkRmMjktN0tIS2t3U0FiQU4tc29YVmE5bktqUVJoamRDU3kyQ0tVT091N0I2c0lybjdqbnRITWVxNWp4MUktbXB2VjJLdGkwY2k3MVBB?oc=5": {
+      "at": "2026-12-24T20:47:38+00:00",
+      "status": "duplicate"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMivwFBVV95cUxPT0VIU1R2dWtwZWRUbjR6eHo3ZkN2ZnNzT2VndU5hWEE3eVhfRjBqSm5LQ01VY0FGaDlzdXBsNjZ2eFJQSVFCbDRna3pNWDlrd05jdUdjT3dOel9BbXNRZnUyMXhnMEhmM3RmWkhPWFJPWkFsNUctbDNiN1RvZTlCM1BwbFpGVTVqZXRBZlRNRFJOX2VmUkRoa0l3czFZcWRyM25pOTFMdTlnT1JHTUhyRlc1MjhtY05IZUM1S1oyMA?oc=5": {
       "at": "2026-12-22T17:29:28+00:00",
