@@ -9171,12 +9171,12 @@
       },
       {
         "at": "2026-12-24T15:29:25+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Victor Stiff",
         "outlet": "Exclaim!",
-        "rating": "",
-        "summary": "Headline suggests the sequel feels repetitive, retreading the franchise's familiar formula without much new.",
-        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LckJxRHJFcXpFQzNHTEU5UmV1OWRBNjBSQnBkS2lIMkd3c243S3NGdDhqYUV2cUlFVGlHaDZQbjR4VEpyRkRDaXBJZjJmaU9vczRvazRGM1djalprYWJkSDkyMkJtLUp5eGcxMDZKQQ?oc=5",
+        "rating": "5",
+        "summary": "By far the weakest entry; the series has settled into autopilot with stale gags.",
+        "url": "https://exclaim.ca/film/article/jumanji-open-world-film-review",
         "verdict": "rotten"
       }
     ],
