@@ -9530,6 +9530,16 @@
         "summary": "Formulaic but well-played sports drama whose emotional payoff lands.",
         "url": "https://weliveentertainment.com/welivefilm/house-reviews-187-jumanji-open-world-mr-irrelevant-ink-minotaur/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T00:29:16+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Epoch Times",
+        "rating": "",
+        "summary": "A funny, sad, uplifting crowd-pleaser with a great romance and a potentially Oscar-worthy performance from Corenswet.",
+        "url": "https://www.theepochtimes.com/bright/mr-irrelevant-a-football-underdog-biopic-with-a-great-romance-6139365",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -13805,6 +13815,26 @@
         "rating": "3.5/4",
         "summary": "Calls it a disturbing masterpiece with extraordinary authenticity, strong performances, and a probing look at masculinity, despite abhorrent content.",
         "url": "https://amovieguy.com/2026/12/werwulf/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T00:29:17+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Cinefilia",
+        "rating": "7/10",
+        "summary": "Despite minor narrative shortcuts, Eggers delivers a relentless, visually absorbing folk-horror werewolf tale anchored by Taylor-Johnson's committed performance.",
+        "url": "https://www.cinefilia.blog/2026/12/werwulf-2026-critica.html",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T00:29:21+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Flickering Myth",
+        "rating": "",
+        "summary": "Only the headline was available, so the critic's opinion of Werwulf cannot be determined; the fresh verdict is a guess.",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XUUp1dGNJNk16azNlSG02WGpheVdBSVd0M1lOTXNJbE9IQlM1dXdZUUNtbXBiU0ZucndoVUplY2NQZ0pEWjZlY2RaQ1N6Z2FHX1VGZGZ6YV8xZDBjMTR3N2tydXlPSkNC?oc=5",
         "verdict": "fresh"
       }
     ],
@@ -31567,6 +31597,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "mr irrelevant|2026|https://www.theepochtimes.com/bright/mr-irrelevant-a-football-underdog-biopic-with-a-great-romance-6139365": {
+      "at": "2026-12-24T00:29:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "mr irrelevant|2026|https://www.theglobeandmail.com/culture/film-and-tv/film/article-mr-irrelevant-review-football-drama-david-corenswet-isabel-may/": {
       "at": "2026-12-22T17:29:18+00:00",
       "status": "review",
@@ -35649,6 +35684,11 @@
       "at": "2026-12-23T01:29:07+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XUUp1dGNJNk16azNlSG02WGpheVdBSVd0M1lOTXNJbE9IQlM1dXdZUUNtbXBiU0ZucndoVUplY2NQZ0pEWjZlY2RaQ1N6Z2FHX1VGZGZ6YV8xZDBjMTR3N2tydXlPSkNC?oc=5": {
+      "at": "2026-12-24T00:29:21+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiakFVX3lxTE16SUQtUTgwMDVKX1M1d24xeEFla1Z4Y1FYRHIwU0llSmZNN0VrTEEzZlBpeTVIRXNqcGlaNzAxNE9VWThPZm9nejRRYzhNWjJ4OU13ZmIycjZuYkEwOXcyVzNtcXZSQmN1UUE?oc=5": {
       "at": "2026-12-21T22:29:44+00:00",
       "status": "not_review"
@@ -35907,6 +35947,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://www.cinefilia.blog/2026/12/werwulf-2026-critica.html": {
+      "at": "2026-12-24T00:29:17+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://www.comingsoon.net/movies/news/2249684-werwulf-horror-movie-hour-long-spin-off-full-jump-scares": {
       "at": "2026-12-21T22:29:36+00:00",
       "status": "not_review"
@@ -36111,6 +36156,10 @@
       "at": "2026-12-23T17:51:07+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "werwulf|2026|https://www.vulture.com/article/werewulf-review-roundup-robert-eggers-too-far.html": {
+      "at": "2026-12-24T00:29:20+00:00",
+      "status": "not_review"
     },
     "werwulf|2026|https://www.vulture.com/article/werwulf-movie-review-robert-eggers.html": {
       "at": "2026-12-23T15:29:46+00:00",
