@@ -475,3 +475,5 @@ sites:
   - https://news.google.com/rss/search?q=site:freshfiction.tv&hl=en-US&gl=US&ceid=US:en
   # Added 2026-12-24 at Jonathan's request.
   - https://www.filmink.com.au/filmink-reviews/
+  - https://www.filmink.com.au/category/filmink_reviews/
+  - https://www.filmink.com.au/

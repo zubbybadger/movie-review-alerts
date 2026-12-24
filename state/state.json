@@ -860,6 +860,16 @@
         "summary": "Understatedly personal, with strong performances.",
         "url": "https://www.newsbreak.com/mxdwn-com-335519640/5084201578631-movie-review-luca-guadagnino-s-artificial-is-understatedly-human",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T13:51:30+00:00",
+        "confidence": "high",
+        "critic": "Flynn Shan Benson",
+        "outlet": "FilmInk",
+        "rating": "4/10",
+        "summary": "An unoriginal, obvious drama that never grips its material.",
+        "url": "https://www.filmink.com.au/reviews/artificial/",
+        "verdict": "rotten"
       }
     ],
     "avengers doomsday|2026": [
@@ -9148,6 +9158,16 @@
         "summary": "A middling, convoluted retread whose body-swap gags fall flat and generic plot wastes characters, despite some lively set pieces.",
         "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-24/jumanji-open-world-review-kevin-hart-karen-gillan-dwayne-johnson-jack-black",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T13:51:30+00:00",
+        "confidence": "medium",
+        "critic": "Cain Noble-Davies",
+        "outlet": "FilmInk",
+        "rating": "7.2/10",
+        "summary": "Fleetingly fun, with a strong opening third but a weak middle and muddled finale.",
+        "url": "https://www.filmink.com.au/reviews/jumanji-open-world/",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -14066,6 +14086,16 @@
         "summary": "Grim and gory, but Eggers's fully committed, brisker, theatrical vision with wit makes it his most enjoyable film for the critic.",
         "url": "https://www.moviejawn.com/home/2026/12/24/werwulf-review",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T13:51:30+00:00",
+        "confidence": "high",
+        "critic": "Anthony O'Connor",
+        "outlet": "FilmInk",
+        "rating": "6.8/10",
+        "summary": "Undeniably effective, with strong performances and visuals, though its relentless bleakness is numbing.",
+        "url": "https://www.filmink.com.au/reviews/werwulf/",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16732,6 +16762,11 @@
     "artificial|2026|https://www.eyeforfilm.co.uk/feature/2026-12-07-films-to-stream-or-watch-on-tv-this-week-feature-story-by-amber-wilkinson": {
       "at": "2026-12-07T10:28:52+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.filmink.com.au/reviews/artificial/": {
+      "at": "2026-12-24T13:51:30+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "artificial|2026|https://www.highonfilms.com/artificial-2026-movie-review/": {
       "at": "2026-11-30T16:54:29+00:00",
@@ -31415,6 +31450,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "jumanji open world|2026|https://www.filmink.com.au/reviews/jumanji-open-world/": {
+      "at": "2026-12-24T13:51:30+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "jumanji open world|2026|https://www.hollywoodintoto.com/jumanji-trilogy-goes-out-on-a-high-note-mostly/?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-trilogy-goes-out-on-a-high-note-mostly": {
       "at": "2026-12-22T16:29:12+00:00",
       "status": "review",
@@ -36413,6 +36453,11 @@
     },
     "werwulf|2026|https://www.empireonline.com/movies/reviews/werwulf/": {
       "at": "2026-12-23T15:04:45+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "werwulf|2026|https://www.filmink.com.au/reviews/werwulf/": {
+      "at": "2026-12-24T13:51:30+00:00",
       "status": "review",
       "verdict": "fresh"
     },
