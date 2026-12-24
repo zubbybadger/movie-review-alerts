@@ -930,6 +930,26 @@
         "summary": "A stark AI warning, but painfully dull and too little, too late.",
         "url": "https://punchdrunkcritics.com/2026/12/artificial-69411/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T22:29:07+00:00",
+        "confidence": "high",
+        "critic": "Peter Travers",
+        "outlet": "The Travers Take",
+        "rating": "3.5/4",
+        "summary": "A wickedly smart, full-tilt AI satire with a sensational Andrew Garfield and devastating Yura Borisov; one of the year's best.",
+        "url": "https://www.thetraverstake.com/featured/artificial/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T22:29:17+00:00",
+        "confidence": "medium",
+        "critic": "George & Josh Bate",
+        "outlet": "The Hollywood Files",
+        "rating": "5/10",
+        "summary": "Despite strong performances and visual craft, the film's exposition-heavy first half and failure to convey AI's gravity leave it falling short.",
+        "url": "https://theholofiles.com/2026/12/24/artificial-review/",
+        "verdict": "rotten"
       }
     ],
     "avengers doomsday|2026": [
@@ -9268,6 +9288,16 @@
         "summary": "A stale, too-late sequel with no fresh ideas, flat characters, ugly VFX, and a director phoning it in; never springs to life.",
         "url": "https://thefilmverdict.com/jumanji-open-world-film-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T22:29:09+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "The Travers Take",
+        "rating": "2/4",
+        "summary": "The franchise is showing its age, with a forced cast, flat comic timing, shoddy effects and a stale premise.",
+        "url": "https://www.thetraverstake.com/featured/jumanji-open-world/",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -9789,6 +9819,16 @@
         "rating": "",
         "summary": "The headline praises the film as an emotionally powerful, heartfelt hit, suggesting a positive take.",
         "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtM0Q4dUtVREpXV0Uwa3lxTVp4VWRvN3lmMDBndTFaYjZDdU9sWHZCbHd4OTJBcTczZGllWWRZSUdyTmkzRHZVNWFLOUFUVGtnRVdqWGUxenhkVGptZ2c?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T22:29:05+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Film Threat",
+        "rating": "",
+        "summary": "A good football movie with a moving Corenswet performance; the second half is tough but emotionally affecting and choked the critic up.",
+        "url": "https://filmthreat.com/reviews/mr-irrelevant/",
         "verdict": "fresh"
       }
     ],
@@ -16624,6 +16664,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://theholofiles.com/2026/12/24/artificial-review/": {
+      "at": "2026-12-24T22:29:17+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "artificial|2026|https://thejamreport.com/2026/12/08/review-artificial-is-provocative-compelling-and-deeply-alarming/": {
       "at": "2026-12-11T21:29:13+00:00",
       "status": "duplicate"
@@ -17654,6 +17699,11 @@
     },
     "artificial|2026|https://www.thetimes.com/culture/film/article/artificial-review-andrew-garfield-lrb2fts75": {
       "at": "2026-11-30T16:41:26+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.thetraverstake.com/featured/artificial/": {
+      "at": "2026-12-24T22:29:07+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -31645,6 +31695,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMipgFBVV95cUxQbWI2TUZ3aEJXTEVtczMtTmZ3X0U4cEJyRUdySU4tODcxY3UyWEszNmkxS1VQU3dNUDgwUUM3c0RCRWE2aXo0TVp2VThNQ095Q2NJWjZyWWdoQnZCN3p3VFByVk8tSUx1RUFaTjBfOE52ZG5xQjVaWUFLcENoMU8zUXc5MFY3VXV1ZWZHUUpHTnItNHREektRVHppZlhFMVdJcTNScWZ30gGrAUFVX3lxTFAtZE9sU0x1Qi00RVRobXQ2VEJMeWhyYldWbXV5SmFpN1lBMzdjem1yaENPT3l5dXp0VGZDbVNDRGVVcWFCLUpEaHdlc0wwcXZoaERhRjlaLTRtdUpSbEZHR09rT2JIWlQ3djVIMTFJM2pkUmJFRndKcGh5ek1YWDZYU0Z1dzd0T1U5eFN2TWVSMEVzVm5tOWdMZVdtY2pLLUJhOVRta011QUVKTQ?oc=5": {
+      "at": "2026-12-24T22:29:19+00:00",
+      "status": "duplicate"
+    },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnZaOTNRS2lZSW1wc0lmRFIyS0w2ek1EM2lQSmJ0ZHVmdW95b0ltT0ZIT2JDQklwbDRJbTlDbmpzSkJYTnFYSnFrOVhEY1RHYmFZbHloU0JGVHpFTW1rTU1iaXpmMHFZNjJsR19kYjhXVFlPMDl1eFY0bWg1Ymh3QUxocmRMMWVDMmlFMm95WnJLdGpHSkdhZTRtNEMxQnRvXzBDZzNmV0dvLUpESldBWFc2SThIUnNI?oc=5": {
       "at": "2026-12-21T22:30:04+00:00",
       "status": "not_review"
@@ -31909,6 +31963,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://www.thetraverstake.com/featured/jumanji-open-world/": {
+      "at": "2026-12-24T22:29:09+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://www.thewrap.com/creative-content/movies/jumanji-open-world-review-dwayne-johnson-jack-black/": {
       "at": "2026-12-22T23:29:31+00:00",
       "status": "duplicate"
@@ -31986,6 +32045,11 @@
     "mr irrelevant|2026|https://everymoviehasalesson.com/blog/tag/Mr.+Irrelevant": {
       "at": "2026-12-21T14:20:44+00:00",
       "status": "duplicate"
+    },
+    "mr irrelevant|2026|https://filmthreat.com/reviews/mr-irrelevant/": {
+      "at": "2026-12-24T22:29:05+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "mr irrelevant|2026|https://flixchatter.net/2026/12/22/flixchatter-review-mr-irrelevant-2026-corenswets-soulful-charm-lifts-a-familiar-football-story-into-a-moving-underdog-triumph/": {
       "at": "2026-12-22T23:29:11+00:00",
@@ -36550,6 +36614,10 @@
       "at": "2026-12-24T04:28:49+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMie0FVX3lxTE9DOVpNMjdraDAyTk1kTVZ1cDUxNEJYUG1Wbzd4WE1UclBCQkNHLUZHTTVHQkVvclRMOWN3RjZwRVJWZ2U4dVlwSlc3R0hZUlBBNUczZDlrLU15RENpcnVuZUpXNmlaVnUwT2lyOHpRa0ZzdFV3TFE3OEdJbw?oc=5": {
+      "at": "2026-12-24T22:29:22+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiekFVX3lxTE5DaEpvSHpQcjFJWGUzM3BDLWxVa3JkdHVocVhZcmx4NFg5Nkt6QzdRVndRcHZ5dWhCZVZISDM0TGlJTzNBYlNhVFBTN3BpZVc3dU13dmtJVl9ON3ptMExrR3pGM0ZCdTMwdlVUZ0dRWUlvZlFfQWtFYkR3?oc=5": {
       "at": "2026-12-23T17:50:34+00:00",
       "status": "not_review"
@@ -36785,6 +36853,10 @@
       "at": "2026-12-23T15:05:17+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "werwulf|2026|https://theholofiles.com/2026/12/24/werwulf-ending-explained-and-full-story-details/": {
+      "at": "2026-12-24T22:29:14+00:00",
+      "status": "not_review"
     },
     "werwulf|2026|https://theplaylist.net/robert-eggers-sci-fi-film-hologram-praises-focus-werwulf-20261223/": {
       "at": "2026-12-23T18:53:12+00:00",
