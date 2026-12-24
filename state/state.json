@@ -880,6 +880,26 @@
         "summary": "An authentic, pointed portrait of AI's human architects, with strong Garfield and Borisov performances, delivering an unsettling warning about the future.",
         "url": "http://www.markreviewsmovies.com/reviews/A/artificial.htm",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T17:29:19+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Movies Thru the Spectrum",
+        "rating": "A-",
+        "summary": "Frightening, hugely entertaining dark satire with clever writing and an Oscar-worthy Andrew Garfield as Sam Altman.",
+        "url": "https://moviesthruthespectrum.com/2026/12/23/artificial-2026/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T17:29:23+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Cocalecas",
+        "rating": "",
+        "summary": "Despite tonal unevenness and caricatured satire, a dynamic script, strong Borisov and Garfield performances make it one of 2026's most relevant films.",
+        "url": "https://cocalecas.net/2026/12/artificial-critica-luca-guadagnino/",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -10022,6 +10042,16 @@
         "summary": "The critic calls it a garish assault on the senses, \"not just malign, it's evil,\" and is tired of tired stay-at-home-dad comedy.",
         "url": "https://www.thetimes.com/culture/film/article/angry-birds-movie-3-review-6wtc7p7w7",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T17:29:28+00:00",
+        "confidence": "high",
+        "critic": "Rick Bentley",
+        "outlet": "KGET",
+        "rating": "",
+        "summary": "The critic questions why the sequel exists at all, calling it a massive goose egg years after the game's popularity faded.",
+        "url": "https://www.kget.com/community/ricks-reviews/angry-birds-movie-3-lays-a-massive-goose-egg/",
+        "verdict": "rotten"
       }
     ],
     "the cat in the hat|2026": [
@@ -14186,6 +14216,36 @@
         "summary": "Despite an exhausting accumulation of atrocities, Eggers' uncompromising vision, striking craft and compassionate take on the werewolf earn admiration.",
         "url": "https://cocalecas.net/2026/12/werwulf-critica-robert-eggers/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T17:29:15+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Riot US",
+        "rating": "B+",
+        "summary": "A masterfully made, devastatingly bleak werewolf tragedy with superb performances and cinematography; one of 2026's best, though too harrowing to rewatch.",
+        "url": "https://riot-us.com/2026/12/24/werwulf-review-one-of-the-years-best-and-once-was-enough/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T17:29:17+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Boston Hassle",
+        "rating": "",
+        "summary": "Grotesque, bleak and darkly funny, with a ferocious Aaron Taylor-Johnson performance; not for everyone, but the critic loved it.",
+        "url": "https://bostonhassle.com/review-werwulf-2026-dir-robert-eggers/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T17:29:21+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "ScreenAnarchy",
+        "rating": "",
+        "summary": "Praises Eggers' uncompromising, bleak vision, grimy aesthetic, and Taylor-Johnson's never-better, singularly committed performance, though it is relentlessly nihilistic.",
+        "url": "https://screenanarchy.com/2026/12/werwulf-review-robert-eggers-unleashes-his-bleakest-take-on-humanity-yet-1.html",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -15750,6 +15810,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://cocalecas.net/2026/12/artificial-critica-luca-guadagnino/": {
+      "at": "2026-12-24T17:29:23+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://collider.com/artificial-review-andrew-garfield-luca-guadagnino/": {
       "at": "2026-12-23T14:29:44+00:00",
       "status": "review",
@@ -16123,6 +16188,11 @@
     "artificial|2026|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-11-30T16:41:30+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://moviesthruthespectrum.com/2026/12/23/artificial-2026/": {
+      "at": "2026-12-24T17:29:19+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://movieweb.com/artificial-review/": {
       "at": "2026-12-17T16:29:36+00:00",
@@ -16902,6 +16972,10 @@
     },
     "artificial|2026|https://www.hollywoodreporter.com/movies/movie-features/simon-rich-interview-artificial-1236777324/": {
       "at": "2026-12-17T15:23:24+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.hollywoodreporter.com/movies/movie-news/amazon-dropped-artificial-movie-after-ceo-andy-jassy-watched-1236783662/": {
+      "at": "2026-12-24T17:29:26+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.hollywoodreporter.com/movies/movie-news/ike-barinholtz-elon-musk-portrayal-artificial-response-1236774927/": {
@@ -32330,6 +32404,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "the angry birds movie 3||https://www.kget.com/community/ricks-reviews/angry-birds-movie-3-lays-a-massive-goose-egg/": {
+      "at": "2026-12-24T17:29:28+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "the angry birds movie 3||https://www.nytimes.com/2026/12/23/movies/the-angry-birds-movie-3-review.html": {
       "at": "2026-12-23T10:29:27+00:00",
       "status": "review",
@@ -36038,6 +36117,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://bostonhassle.com/review-werwulf-2026-dir-robert-eggers/": {
+      "at": "2026-12-24T17:29:17+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://boundingintocomics.com/movies/movie-news/aaron-taylor-johnson-reveals-the-extreme-lengths-he-went-to-for-robert-eggers-werwulf": {
       "at": "2026-12-22T13:29:11+00:00",
       "status": "not_review"
@@ -36411,9 +36495,19 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "werwulf|2026|https://riot-us.com/2026/12/24/werwulf-review-one-of-the-years-best-and-once-was-enough/": {
+      "at": "2026-12-24T17:29:15+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://screenanarchy.com/2026/12/opening-this-week-werwulf-horror-artificial-intelligence-coward-tenderness.html": {
       "at": "2026-12-21T22:29:09+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://screenanarchy.com/2026/12/werwulf-review-robert-eggers-unleashes-his-bleakest-take-on-humanity-yet-1.html": {
+      "at": "2026-12-24T17:29:21+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://screencrush.com/werwulf-movie-review/": {
       "at": "2026-12-23T15:19:15+00:00",
