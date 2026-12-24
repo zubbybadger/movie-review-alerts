@@ -11,6 +11,8 @@ movies:
     review_pages:
       - https://www.rottentomatoes.com/m/jumanji_open_world/reviews
       - https://www.metacritic.com/movie/jumanji-open-world/critic-reviews/
+    review_urls:
+      - https://thefilmverdict.com/jumanji-open-world-film-review/
   - title: "Werwulf"
     year: 2026
     review_pages:
@@ -477,3 +479,9 @@ sites:
   - https://www.filmink.com.au/filmink-reviews/
   - https://www.filmink.com.au/category/filmink_reviews/
   - https://www.filmink.com.au/
+  # Added 2026-12-24 by the daily sweep.
+  - https://news.google.com/rss/search?q=site:seattletimes.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:faroutmagazine.co.uk&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:flickfeast.co.uk&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thereviewgeek.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:punchdrunkcritics.com&hl=en-US&gl=US&ceid=US:en

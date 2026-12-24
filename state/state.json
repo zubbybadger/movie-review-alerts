@@ -920,6 +920,16 @@
         "summary": "Uneven tone and a campy Garfield; wants to be the next Social Network but falls short.",
         "url": "https://www.joblo.com/artificial-review-andrew-garfield-openai/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T20:45:00+00:00",
+        "confidence": "high",
+        "critic": "Travis Hopson",
+        "outlet": "Punch Drunk Critics",
+        "rating": "2.5/5",
+        "summary": "A stark AI warning, but painfully dull and too little, too late.",
+        "url": "https://punchdrunkcritics.com/2026/12/artificial-69411/",
+        "verdict": "rotten"
       }
     ],
     "avengers doomsday|2026": [
@@ -9238,6 +9248,16 @@
         "summary": "Teases fresh ideas like avatars in the real world, but abandons each to recycle premises the franchise has already done.",
         "url": "http://www.markreviewsmovies.com/reviews/J/jumanji-openworld.htm",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T20:45:00+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "South China Morning Post",
+        "rating": "",
+        "summary": "Headline says the star-studded action comedy barely tweaks its tired formula.",
+        "url": "https://www.scmp.com/lifestyle/entertainment/article/3378916/jumanji-open-world-review-star-studded-action-comedy-barely-tweaks-its-tired-formula",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -10071,6 +10091,26 @@
         "rating": "",
         "summary": "The critic questions why the sequel exists at all, calling it a massive goose egg years after the game's popularity faded.",
         "url": "https://www.kget.com/community/ricks-reviews/angry-birds-movie-3-lays-a-massive-goose-egg/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T20:45:00+00:00",
+        "confidence": "high",
+        "critic": "Greg Wheeler",
+        "outlet": "The Review Geek",
+        "rating": "2/10",
+        "summary": "A creatively bankrupt cash grab with weak jokes and a thin plot.",
+        "url": "https://www.thereviewgeek.com/theangrybirdsmovie3-review/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T20:45:00+00:00",
+        "confidence": "low",
+        "critic": "James Mottram",
+        "outlet": "South China Morning Post",
+        "rating": "2.5/5",
+        "summary": "Slapstick silliness aimed at children and their exhausted parents.",
+        "url": "https://www.scmp.com/lifestyle/entertainment/article/3378926/angry-birds-movie-3-review-slapstick-silliness-and-avian-anarchy-colourful-sequel",
         "verdict": "rotten"
       }
     ],
@@ -14296,6 +14336,46 @@
         "summary": "Despite masterful performances, the film is slow, tedious, and forgettable: style over substance, a rare Eggers misfire.",
         "url": "https://thefutureoftheforce.com/2026/12/24/review-werwulf-2026/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T20:45:00+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Seattle Times",
+        "rating": "",
+        "summary": "Headline says Eggers delivers immersive, unremitting horror.",
+        "url": "https://www.seattletimes.com/entertainment/movies/werwulf-review-robert-eggers-delivers-immersive-unremitting-horror/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T20:45:00+00:00",
+        "confidence": "high",
+        "critic": "Liam Gaughan",
+        "outlet": "Far Out Magazine",
+        "rating": "3.5/5",
+        "summary": "Harrowing, gruesome poetic terror, though its concept is weaker than Eggers' earlier films.",
+        "url": "https://faroutmagazine.co.uk/robert-eggers-werwulf-movie-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T20:45:00+00:00",
+        "confidence": "high",
+        "critic": "Aaron Neuwirth",
+        "outlet": "We Live Entertainment",
+        "rating": "",
+        "summary": "Could become an all-timer for folk horror and werewolf movies.",
+        "url": "https://weliveentertainment.com/welivefilm/werwulf-review-folk-nightmare-christmas/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T20:45:00+00:00",
+        "confidence": "high",
+        "critic": "Katie Smith-Wong",
+        "outlet": "Flickfeast",
+        "rating": "4/5",
+        "summary": "Brutal, occasionally repulsive, but immensely engrossing.",
+        "url": "https://www.flickfeast.co.uk/reviews/film-reviews/werwulf/",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16449,6 +16529,11 @@
       "at": "2026-11-30T16:54:13+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "artificial|2026|https://punchdrunkcritics.com/2026/12/artificial-69411/": {
+      "at": "2026-12-24T20:45:00+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "artificial|2026|https://screenanarchy.com/2026/12/artificial-review-based-on-its-own-version-of-reality.html": {
       "at": "2026-12-22T18:29:37+00:00",
@@ -31758,6 +31843,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "jumanji open world|2026|https://www.scmp.com/lifestyle/entertainment/article/3378916/jumanji-open-world-review-star-studded-action-comedy-barely-tweaks-its-tired-formula": {
+      "at": "2026-12-24T20:45:00+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://www.screendaily.com/reviews/jumanji-open-world-review-flat-fantasy-adventure-fails-to-level-up-the-video-game-franchise/5223596.article": {
       "at": "2026-12-22T14:28:57+00:00",
       "status": "review",
@@ -32483,6 +32573,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "the angry birds movie 3||https://www.scmp.com/lifestyle/entertainment/article/3378926/angry-birds-movie-3-review-slapstick-silliness-and-avian-anarchy-colourful-sequel": {
+      "at": "2026-12-24T20:45:00+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "the angry birds movie 3||https://www.theglobeandmail.com/culture/film-and-tv/film/article-the-angry-birds-movie-3-review-jason-sudeikis/": {
       "at": "2026-12-21T22:29:24+00:00",
       "status": "review",
@@ -32490,6 +32585,11 @@
     },
     "the angry birds movie 3||https://www.theguardian.com/film/2026/dec/21/angry-birds-movie-3-review-jason-sudeikis-animation": {
       "at": "2026-12-21T18:29:45+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "the angry birds movie 3||https://www.thereviewgeek.com/theangrybirdsmovie3-review/": {
+      "at": "2026-12-24T20:45:00+00:00",
       "status": "review",
       "verdict": "rotten"
     },
@@ -36240,6 +36340,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://faroutmagazine.co.uk/robert-eggers-werwulf-movie-review/": {
+      "at": "2026-12-24T20:45:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://film-forward.com/horror/werwulf": {
       "at": "2026-12-23T17:14:36+00:00",
       "status": "review",
@@ -36686,6 +36791,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "werwulf|2026|https://weliveentertainment.com/welivefilm/werwulf-review-folk-nightmare-christmas/": {
+      "at": "2026-12-24T20:45:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://www.austinchronicle.com/screens/film-review/werwulf-review-blood-and-fur-and-death-by-claw/": {
       "at": "2026-12-24T05:29:05+00:00",
       "status": "review",
@@ -36796,6 +36906,11 @@
     },
     "werwulf|2026|https://www.filmink.com.au/reviews/werwulf/": {
       "at": "2026-12-24T13:51:30+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "werwulf|2026|https://www.flickfeast.co.uk/reviews/film-reviews/werwulf/": {
+      "at": "2026-12-24T20:45:00+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -36941,6 +37056,11 @@
     },
     "werwulf|2026|https://www.screendaily.com/reviews/werwulf-review-aaron-taylor-johnson-finds-the-heart-of-the-beast-in-robert-eggers-dark-distinctive-genre-fable/5223658.article": {
       "at": "2026-12-23T15:04:47+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "werwulf|2026|https://www.seattletimes.com/entertainment/movies/werwulf-review-robert-eggers-delivers-immersive-unremitting-horror/": {
+      "at": "2026-12-24T20:45:00+00:00",
       "status": "review",
       "verdict": "fresh"
     },
