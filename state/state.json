@@ -14276,6 +14276,26 @@
         "summary": "Immersive, brutal, purposeful horror, possibly Eggers' best since The Witch, with a revelatory feral performance from Aaron Taylor-Johnson.",
         "url": "https://www.rollingstone.com/tv-movies/tv-movie-reviews/werwulf-review-robert-eggers-1235659062/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T19:28:47+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "The Times-Herald",
+        "rating": "",
+        "summary": "Though grimy and often gross, the critic finds it an uncompromising, strangely affecting tragedy with bracing cinematography and profound themes.",
+        "url": "https://www.times-herald.com/arts_and_community/reviews/werwulf/article_93147c5b-3267-41b1-ade3-b33ad0a7aa09.html",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T19:28:49+00:00",
+        "confidence": "high",
+        "critic": "Carl",
+        "outlet": "The Future of the Force",
+        "rating": "",
+        "summary": "Despite masterful performances, the film is slow, tedious, and forgettable: style over substance, a rare Eggers misfire.",
+        "url": "https://thefutureoftheforce.com/2026/12/24/review-werwulf-2026/",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -36603,6 +36623,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://thefutureoftheforce.com/2026/12/24/review-werwulf-2026/": {
+      "at": "2026-12-24T19:28:49+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "werwulf|2026|https://thehollywoodnews.com/2026/12/23/werwulf-review-dir-robert-eggers-2026/": {
       "at": "2026-12-24T07:28:56+00:00",
       "status": "review",
@@ -36961,6 +36986,11 @@
     "werwulf|2026|https://www.theringer.com/2026/12/23/movies/werwulf-review-robert-eggers-aaron-taylor-johnson-horror": {
       "at": "2026-12-23T17:50:49+00:00",
       "status": "duplicate"
+    },
+    "werwulf|2026|https://www.times-herald.com/arts_and_community/reviews/werwulf/article_93147c5b-3267-41b1-ade3-b33ad0a7aa09.html": {
+      "at": "2026-12-24T19:28:47+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://www.upi.com/Entertainment_News/Movies/2026/12/23/werwulf-movie-review-robert-eggers/8921797960588": {
       "at": "2026-12-23T17:51:07+00:00",
