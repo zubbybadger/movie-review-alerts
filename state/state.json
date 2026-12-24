@@ -9600,6 +9600,26 @@
         "summary": "Corenswet's charm and his chemistry with May carry a script lacking nuance; perfect casting is nearly enough.",
         "url": "https://apnews.com/article/mr-irrelevant-movie-review-4fc6d8c638ba7c47a72879b2df1d34c8",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T10:29:01+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The New York Times",
+        "rating": "",
+        "summary": "Only the listing text was available, describing the John Tuggle biopic premise; the critic's opinion cannot be determined.",
+        "url": "https://www.nytimes.com/2026/12/24/movies/mr-irrelevant-review.html",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T10:29:09+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Cinefied",
+        "rating": "",
+        "summary": "Only the headline is available, so the critic's opinion cannot be determined; the verdict is a low-confidence guess.",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoLWEwYW5QclBJdWYwTmw0eTZybGVucjl2SkNhank0ZzZ3bHZEVEY5dTRYUmFqejVlUnJKWFAwM1BHUHdiZkpkanJ1U2hkV29LZWNUanZQc00zcmlKaGpR?oc=5",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -13995,6 +14015,16 @@
         "rating": "5/5",
         "summary": "Fearless, expertly crafted filmmaking, not for the squeamish.",
         "url": "https://freshfiction.tv/werwulf-review-robert-eggers-bleak-masterpiece-delves-deep-into-fear-dread-and-trauma/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T10:29:04+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Awards Radar",
+        "rating": "",
+        "summary": "Headline praises Robert Eggers for exploring trauma in a way only he can, suggesting a positive take.",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUlY2Nl9MQ1dZTTFWVUprQnI2amFmbFlMRlFtbHJyU2EtNGlILVRpVllOX1FicWxWdGRJSjhxb21NQ0RSVzNjbTZNN2xDN3RacDNCWmFZU3lOVG5US3lMbFdGMGVyWW13Y0xpTkM0X3A1blhiWTlEMFJ6SU0ySVdyOEJodDZCQm1YQnQ2Umt1QS1wN1FRUVkwYWRiT0tjS0k1UUhLTUhRbXVHcUE?oc=5",
         "verdict": "fresh"
       }
     ],
@@ -31287,6 +31317,10 @@
       "at": "2026-12-23T08:29:07+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://www.bollywoodhungama.com/news/features/jumanji-open-world-hindi-trailer-out-samay-raina-brings-his-comic-timing-to-franklin-mouse-finbar/": {
+      "at": "2026-12-24T10:29:05+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://www.bostonglobe.com/2026/12/22/arts/jumanji-open-world/": {
       "at": "2026-12-22T15:29:22+00:00",
       "status": "review",
@@ -31560,6 +31594,11 @@
       "at": "2026-12-21T22:29:48+00:00",
       "status": "duplicate"
     },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoLWEwYW5QclBJdWYwTmw0eTZybGVucjl2SkNhank0ZzZ3bHZEVEY5dTRYUmFqejVlUnJKWFAwM1BHUHdiZkpkanJ1U2hkV29LZWNUanZQc00zcmlKaGpR?oc=5": {
+      "at": "2026-12-24T10:29:09+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FTjg1ZkM3NzRfNmVMOThDVGo2RVg4RGV4X21TcTZteHBzd0gxcXpzYjNfYjNXSHdCOVktMFVBcUM4WlE4TFZ6OWY1U1Z2U2VUb0Q3ZFlQMDJlYWJu?oc=5": {
       "at": "2026-12-22T23:29:28+00:00",
       "status": "review",
@@ -31791,6 +31830,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "mr irrelevant|2026|https://www.nytimes.com/2026/12/24/movies/mr-irrelevant-review.html": {
+      "at": "2026-12-24T10:29:01+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "mr irrelevant|2026|https://www.rogerebert.com/interviews/mr-irrelevant-michael-shannon-interview": {
       "at": "2026-12-22T14:28:54+00:00",
       "status": "not_review"
@@ -31951,6 +31995,10 @@
     },
     "the angry birds movie 3||https://news.google.com/rss/articles/CBMilgFBVV95cUxPbVVFanJmdXFkSUZNa0pfaFo0SGJJREJDZUdRZ0pjUGNNUFQ3N3dJTzFNc194UnpKSVhtVHdCSHV0V1JXcl9BcjdfZElLWU5DQnZyTFR1Q3BrUVpqU3hoTTU3YkhuUkhpME9BVjM3bW1zNVJ2Qm5OaUZIUWFsWnVZVlNUS1o5RHU5QjRHd1NhbDFsRVJWeFE?oc=5": {
       "at": "2026-12-21T21:29:19+00:00",
+      "status": "not_review"
+    },
+    "the angry birds movie 3||https://news.google.com/rss/articles/CBMilwFBVV95cUxQMmdzcTMzakhHNE53RHdGWWhmZ3ZIVjgzaldtVDc0bndFQWNmUUZGaDdUNmEyaEczNDhuNXVtQkkxWTZXaFBCQnc2Y242czE4dVZORTg3SHM3RFpIb0N3ZnVXUEgtZXp4VGxTbkhVSmF2UFM4VExsdWVTQU56d3JqeUVMUTE0TUszc2xyR3VFYkxYNjBKTUFF?oc=5": {
+      "at": "2026-12-24T10:29:14+00:00",
       "status": "not_review"
     },
     "the angry birds movie 3||https://news.google.com/rss/articles/CBMinwFBVV95cUxOczNRRVJUSTAtalJHTzlwYUpaeHZscWkxV2dyYTY2cGtOQVhOdGFReVVHYXNNejVHcFhrcjlLb3dKN2l5M3hrLXFXQzR4VDdhdEtfUWxEaG8yd2xPdVVjbjd0enhTam84WWt6UnF4RTVpN1ozNGU1dUpzczk3YVBEeVI0QTkzUHZ0d3lscVhjNEhNaGh0RHhQYjAwaFdCRlU?oc=5": {
@@ -36052,6 +36100,11 @@
     "werwulf|2026|https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYVRmM0VheENWelBOcXZhUzhnVE4xc2JPa1hTM2J5cS1yVWNwVTVJaHpHRTdubG1CdDhVLVpMd3M4RXEyb21LRWZTM3pjWXk3cS1yeEhfLUhfUXBOTFhOeUN1UEwwZlA2dkd6a2dtWWlTdTBjcXJvV1R2RGNhbWFxTmlwaUhZeW9xUmVWa2V4MXQ5aUFmUXc0ZFFMUkJGRjQ4UFFQYUYtTzJ3S2c?oc=5": {
       "at": "2026-12-21T22:29:40+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUlY2Nl9MQ1dZTTFWVUprQnI2amFmbFlMRlFtbHJyU2EtNGlILVRpVllOX1FicWxWdGRJSjhxb21NQ0RSVzNjbTZNN2xDN3RacDNCWmFZU3lOVG5US3lMbFdGMGVyWW13Y0xpTkM0X3A1blhiWTlEMFJ6SU0ySVdyOEJodDZCQm1YQnQ2Umt1QS1wN1FRUVkwYWRiT0tjS0k1UUhLTUhRbXVHcUE?oc=5": {
+      "at": "2026-12-24T10:29:04+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMirwFBVV95cUxOSUpQY29SaGdnSWdwWTRKTVd6NmNCRk5Fcko4QzY0aUpKOHFGdTRZZEVsZ1BhTXhHNGQ0cHI2NG4yWDFCalVTTDNUdlZjdWJSV0gzeUJ1c0xyV3RIWkx3dkdIRGpUaDFRanFkWUZ5VEVxU19OSWJxc2RvYmRBVG9WQTliNjhsbEtMYTd1QUtVMHczOHltUFdaNF9MZFJsRTRMT1ZaVWJfbzFOcVFIUm1r?oc=5": {
       "at": "2026-12-21T22:29:50+00:00",
