@@ -13846,6 +13846,16 @@
         "summary": "Impeccable craft, but almost impossible to recommend; shock for its own sake.",
         "url": "https://moviesfilmsandflix.com/2026/12/23/werwulf-2026-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T01:29:19+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "moviesfilmsandflix.com",
+        "rating": "",
+        "summary": "Only the headline loaded, so the critic's opinion cannot be determined; the fresh verdict is a guess.",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBfU0xvZlVuZWdvR0NDVEo5VUxKUVJGR0xyQnI4OXoxZmI1ZlpFbVh0aThsdWZBdEJDMHB2OGF2WkFfMFRld1otLW5vZ1EwWDdycGU3VjRxSWhVX2RJMzh4OWdqbHRNN2EyLXBINWVZYw?oc=5",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16853,6 +16863,10 @@
     },
     "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/who-is-neel-nanda-google-deepmind-research-scientist-resigns-publicly-warns-of-ai-chernobyl-here-s-why-he-quit-11797655076264.html": {
       "at": "2026-12-19T05:29:21+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.livemint.com/ai/india-ai-mission-c-dac-gpu-shortage-gpu-procurement-sovereign-ai-artificial-intelligence-bharatgen-sarvam-meity-11798008871069.html": {
+      "at": "2026-12-24T01:29:17+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.livemint.com/companies/news/worth-480-million-what-will-jio-and-accenture-s-artificial-intelligence-venture-spend-its-money-on-11796279000262.html": {
@@ -31274,6 +31288,10 @@
       "at": "2026-12-21T14:20:54+00:00",
       "status": "duplicate"
     },
+    "mr irrelevant|2026|https://everymoviehasalesson.com/blog/2026/12/media-appearance-quoted-on-coverage-for-mr-irrelevant": {
+      "at": "2026-12-24T01:29:13+00:00",
+      "status": "not_review"
+    },
     "mr irrelevant|2026|https://everymoviehasalesson.com/blog/2026/12/movie-review-mr-irrelevant": {
       "at": "2026-12-21T14:20:42+00:00",
       "status": "review",
@@ -35716,6 +35734,11 @@
       "at": "2026-12-21T22:30:01+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMib0FVX3lxTFBfU0xvZlVuZWdvR0NDVEo5VUxKUVJGR0xyQnI4OXoxZmI1ZlpFbVh0aThsdWZBdEJDMHB2OGF2WkFfMFRld1otLW5vZ1EwWDdycGU3VjRxSWhVX2RJMzh4OWdqbHRNN2EyLXBINWVZYw?oc=5": {
+      "at": "2026-12-24T01:29:19+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMicEFVX3lxTFAweXozWTI0T2NGTUlvLTg1bUZTOGRMR0NzbzQ0d2JzelNEUTFFZmtaVlhGRkprc0RVVGY4TEctNkRNUnZKVnZUOGN0aE14aHNnTEpsV1ZXNElnMkVhY0M2OU5OV3NubzB0b0VldURQdmE?oc=5": {
       "at": "2026-12-23T17:50:32+00:00",
       "status": "review",
@@ -36032,6 +36055,10 @@
     },
     "werwulf|2026|https://www.hollywoodreporter.com/movies/movie-features/werwulf-robert-eggers-deleted-scene-1236782528/": {
       "at": "2026-12-22T22:30:05+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.hollywoodreporter.com/movies/movie-news/werwulf-reviews-roundup-critics-aaron-taylor-johnson-horror-1236782996/": {
+      "at": "2026-12-24T01:29:15+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://www.hollywoodreporter.com/movies/movie-reviews/werwulf-review-aaron-taylor-johnson-robert-eggers-1236781021/": {
