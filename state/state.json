@@ -9660,6 +9660,16 @@
         "summary": "Corenswet charms, but the film is too frictionless, mawkish and manipulative, overselling its everyman in an undistinguished feel-good drama.",
         "url": "https://www.latimes.com/entertainment-arts/movies/story/2026-12-24/mr-irrelevant-review-david-corenswet-isabel-may-michael-shannon-jonathan-levine-john-tuggle-giants",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T14:29:34+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "ScreenAnarchy",
+        "rating": "",
+        "summary": "Despite play-it-safe direction and script, Corenswet's winning, emotionally dynamic performance anchors an earnest, old-school football drama.",
+        "url": "https://screenanarchy.com/2026/12/mr-irrelevant-review-david-corenswet-anchors-old-school-football-drama.html",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -31455,6 +31465,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "jumanji open world|2026|https://www.filmink.com.au/win-a-family-pass-to-jumanji-open-world/": {
+      "at": "2026-12-24T14:29:39+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://www.hollywoodintoto.com/jumanji-trilogy-goes-out-on-a-high-note-mostly/?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-trilogy-goes-out-on-a-high-note-mostly": {
       "at": "2026-12-22T16:29:12+00:00",
       "status": "review",
@@ -31488,6 +31502,10 @@
       "at": "2026-12-22T14:20:32+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "jumanji open world|2026|https://www.polygon.com/i-challenged-jumanjis-alex-wolff-to-chess/": {
+      "at": "2026-12-24T14:29:30+00:00",
+      "status": "not_review"
     },
     "jumanji open world|2026|https://www.radiotimes.com/movies/jumanji-open-world-review/": {
       "at": "2026-12-22T14:29:09+00:00",
@@ -31806,6 +31824,11 @@
       "at": "2026-12-22T15:29:20+00:00",
       "status": "duplicate"
     },
+    "mr irrelevant|2026|https://screenanarchy.com/2026/12/mr-irrelevant-review-david-corenswet-anchors-old-school-football-drama.html": {
+      "at": "2026-12-24T14:29:34+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "mr irrelevant|2026|https://screenrant.com/mr-irrelevant-biopic-david-corenswet-isabel-may-jonathan-levin-interview/": {
       "at": "2026-12-21T14:21:10+00:00",
       "status": "not_review"
@@ -31818,6 +31841,10 @@
       "at": "2026-12-22T13:29:13+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://silverscreenriot.com/movies-in-theaters-christmas-2026/": {
+      "at": "2026-12-24T14:29:24+00:00",
+      "status": "not_review"
     },
     "mr irrelevant|2026|https://silverscreenriot.com/mr-irrelevant-review/": {
       "at": "2026-12-21T14:20:40+00:00",
@@ -36278,6 +36305,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://silverscreenriot.com/movies-in-theaters-christmas-2026/": {
+      "at": "2026-12-24T14:29:22+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://silverscreenriot.com/werwulf-review/": {
       "at": "2026-12-23T15:04:23+00:00",
       "status": "review",
@@ -36501,6 +36532,10 @@
       "at": "2026-12-23T15:04:19+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "werwulf|2026|https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/": {
+      "at": "2026-12-24T14:29:20+00:00",
+      "status": "not_review"
     },
     "werwulf|2026|https://www.latimes.com/entertainment-arts/awards/story/2026-12-22/willem-dafoe-werwulf-tenzing-late-fame-digital-cover": {
       "at": "2026-12-22T11:46:36+00:00",
