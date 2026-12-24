@@ -469,3 +469,7 @@ sites:
   # Added 2026-12-23 at Jonathan's request.
   - https://www.dallasobserver.com/author/preston-barta/
   - https://news.google.com/rss/search?q=site:moviesfilmsandflix.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-24 (Werwulf reviews from unwatched outlets).
+  - https://news.google.com/rss/search?q=site:spokesman.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thehollywoodnews.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:freshfiction.tv&hl=en-US&gl=US&ceid=US:en

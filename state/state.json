@@ -13929,11 +13929,11 @@
       },
       {
         "at": "2026-12-24T07:28:51+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Katie Rife",
         "outlet": "Inverse",
         "rating": "",
-        "summary": "Only the headline is available; calling Eggers' grim fairy tale 'bleak as hell' suggests admiration for its dark tone, but this is uncertain.",
+        "summary": "Grim and hard to sit through, but Eggers at his most fully realized.",
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBYdkpMWTZ5am0tZzhwOTJkd29sanNqUEZqb3N6NkxUeEdnWFlvV1NkQ0lMSHdIVExHRGx2ZWN0Y2x6SjhuWGxkWWlVV253SVJRbGhyTjcwdmxCWERFVm1yRVV2dGR4V3lxbzk0Q0pENnlBZUFEQTYzZ3RveEU1Zw?oc=5",
         "verdict": "fresh"
       },
@@ -13945,7 +13945,37 @@
         "rating": "",
         "summary": "Headline suggests the film is impassioned but laboured, leaning negative overall.",
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9VNXNzeWc0cWdNU0Z0U0VxVHhVNGJTaFUyU3pILVp5TmlWaG5Vb3psZXBIWDZRNjVLRmdCZmlHekdxZTJ0eU9iV1g5OV9nODlnY19kdWIzS3ZFX0tWZXZhZVRFNmlDUW02Z1Uzdg?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T07:28:56+00:00",
+        "confidence": "high",
+        "critic": "Katie Walsh",
+        "outlet": "Tribune News Service",
+        "rating": "0.5/4",
+        "summary": "A tedious, repetitive onslaught with no coherent purpose.",
+        "url": "https://www.spokesman.com/stories/2026/dec/23/movie-review-robert-eggers-werwulf-is-a-tedious-on/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-24T07:28:56+00:00",
+        "confidence": "high",
+        "critic": "Kat Hughes",
+        "outlet": "The Hollywood News",
+        "rating": "5/5",
+        "summary": "More primal, barbaric and bleak than The Witch.",
+        "url": "https://thehollywoodnews.com/2026/12/23/werwulf-review-dir-robert-eggers-2026/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-24T07:28:56+00:00",
+        "confidence": "high",
+        "critic": "Courtney Howard",
+        "outlet": "Fresh Fiction",
+        "rating": "5/5",
+        "summary": "Fearless, expertly crafted filmmaking, not for the squeamish.",
+        "url": "https://freshfiction.tv/werwulf-review-robert-eggers-bleak-masterpiece-delves-deep-into-fear-dread-and-trauma/",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -35734,6 +35764,11 @@
       "status": "duplicate",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://freshfiction.tv/werwulf-review-robert-eggers-bleak-masterpiece-delves-deep-into-fear-dread-and-trauma/": {
+      "at": "2026-12-24T07:28:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://gizmodo.com/werwulf-review-robert-eggers-movie-film-aaron-taylor-johnson-2000851419": {
       "at": "2026-12-23T17:51:03+00:00",
       "status": "review",
@@ -35869,7 +35904,7 @@
     "werwulf|2026|https://news.google.com/rss/articles/CBMibEFVX3lxTE9VNXNzeWc0cWdNU0Z0U0VxVHhVNGJTaFUyU3pILVp5TmlWaG5Vb3psZXBIWDZRNjVLRmdCZmlHekdxZTJ0eU9iV1g5OV9nODlnY19kdWIzS3ZFX0tWZXZhZVRFNmlDUW02Z1Uzdg?oc=5": {
       "at": "2026-12-24T07:28:55+00:00",
       "status": "review",
-      "verdict": "rotten"
+      "verdict": "fresh"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMicEFVX3lxTFAweXozWTI0T2NGTUlvLTg1bUZTOGRMR0NzbzQ0d2JzelNEUTFFZmtaVlhGRkprc0RVVGY4TEctNkRNUnZKVnZUOGN0aE14aHNnTEpsV1ZXNElnMkVhY0M2OU5OV3NubzB0b0VldURQdmE?oc=5": {
       "at": "2026-12-23T17:50:32+00:00",
@@ -36055,6 +36090,11 @@
     },
     "werwulf|2026|https://thefilmstage.com/werwulf-review-the-feel-bad-triumph-of-the-decade/": {
       "at": "2026-12-23T15:59:22+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "werwulf|2026|https://thehollywoodnews.com/2026/12/23/werwulf-review-dir-robert-eggers-2026/": {
+      "at": "2026-12-24T07:28:56+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -36333,6 +36373,11 @@
     "werwulf|2026|https://www.smh.com.au/culture/movies/official-trailer-for-werwulf-20261217-p61nep.html": {
       "at": "2026-12-21T22:29:13+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://www.spokesman.com/stories/2026/dec/23/movie-review-robert-eggers-werwulf-is-a-tedious-on/": {
+      "at": "2026-12-24T07:28:56+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "werwulf|2026|https://www.telegraph.co.uk/films/2026/12/23/robert-eggerss-werwulf-review/": {
       "at": "2026-12-23T15:04:49+00:00",
