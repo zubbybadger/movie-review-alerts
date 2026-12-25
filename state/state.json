@@ -9840,6 +9840,16 @@
         "summary": "A good football movie with a moving Corenswet performance; the second half is tough but emotionally affecting and choked the critic up.",
         "url": "https://filmthreat.com/reviews/mr-irrelevant/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T01:29:20+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Assignment X",
+        "rating": "",
+        "summary": "Standard sports-story material given considerable heart and energy, with charming leads Corenswet and May and an engaging, inspiring true story.",
+        "url": "https://www.assignmentx.com/2026/movie-review-mr-irrelevant/?utm_source=rss&utm_medium=rss&utm_campaign=movie-review-mr-irrelevant",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -14456,6 +14466,16 @@
         "summary": "The headline calls the film a 'feel-bad triumph,' signaling strong praise despite its bleak tone.",
         "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fS0w5TGtRVUJJZkt6aGp3UVpFWDB6dDR2dUQ3Qi1jbUE3ajNHN25ycGxVeVBJNDJvREVjS3cxd0J2X0VKQnY4MTI3ZW9ESmw2VHF3?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T01:29:18+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Killer Movie Reviews",
+        "rating": "4",
+        "summary": "A punishingly grim but stylistically masterful film, anchored by Aaron Taylor-Johnson's nuanced performance, flawless as an intellectual and cinematic experience.",
+        "url": "https://www.killermoviereviews.com/movie/werwulf/",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16067,6 +16087,10 @@
     },
     "artificial|2026|https://deadline.com/2026/12/artificial-damon-albarn-interview-1237247495/": {
       "at": "2026-12-11T00:28:56+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://deadline.com/2026/12/artificial-ike-barinholtz-elon-musk-portrayal-not-impression-1237258457/": {
+      "at": "2026-12-25T01:29:33+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://deadline.com/2026/12/artificial-oscars-luca-guadagnino-yura-borisov-andrew-garfield-1237233518/": {
@@ -32364,6 +32388,35 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "mr irrelevant|2026|https://www.assignmentx.com/2026/movie-review-mr-irrelevant/": {
+      "at": "2026-12-25T01:29:23+00:00",
+      "status": "duplicate"
+    },
+    "mr irrelevant|2026|https://www.assignmentx.com/2026/movie-review-mr-irrelevant/?share=custom-1305413300": {
+      "at": "2026-12-25T01:29:31+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://www.assignmentx.com/2026/movie-review-mr-irrelevant/?share=facebook": {
+      "at": "2026-12-25T01:29:24+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://www.assignmentx.com/2026/movie-review-mr-irrelevant/?share=pinterest": {
+      "at": "2026-12-25T01:29:28+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://www.assignmentx.com/2026/movie-review-mr-irrelevant/?share=reddit": {
+      "at": "2026-12-25T01:29:30+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://www.assignmentx.com/2026/movie-review-mr-irrelevant/?share=twitter": {
+      "at": "2026-12-25T01:29:27+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://www.assignmentx.com/2026/movie-review-mr-irrelevant/?utm_source=rss&utm_medium=rss&utm_campaign=movie-review-mr-irrelevant": {
+      "at": "2026-12-25T01:29:20+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "mr irrelevant|2026|https://www.avclub.com/mr-irrelevant-review-john-tuggle-nfl-david-corenswet-football-biopic": {
       "at": "2026-12-21T14:20:58+00:00",
       "status": "review",
@@ -37146,6 +37199,11 @@
     "werwulf|2026|https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/": {
       "at": "2026-12-24T14:29:20+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://www.killermoviereviews.com/movie/werwulf/": {
+      "at": "2026-12-25T01:29:18+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://www.latimes.com/entertainment-arts/awards/story/2026-12-22/willem-dafoe-werwulf-tenzing-late-fame-digital-cover": {
       "at": "2026-12-22T11:46:36+00:00",
