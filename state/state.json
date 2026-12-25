@@ -16642,6 +16642,10 @@
       "at": "2026-12-22T17:29:20+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://mashable.com/tech/pope-leo-xiv-ai-warning-christmas-message-2026": {
+      "at": "2026-12-25T20:24:00+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-11-30T16:41:30+00:00",
       "status": "not_review"
@@ -16891,6 +16895,10 @@
       "at": "2026-12-21T17:04:14+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "artificial|2026|https://screenrant.com/artifical-ending-explained/": {
+      "at": "2026-12-25T20:23:59+00:00",
+      "status": "not_review"
     },
     "artificial|2026|https://screenrant.com/artificial-2026-horror-humor-yura-borisov-ike-barinholtz-cooper-hoffman-interview/": {
       "at": "2026-12-18T20:28:55+00:00",
@@ -32597,6 +32605,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMingFBVV95cUxPbzFjTFE4MXFzRmlESnZPamJCX054aFdGdEJIOW5MVXRHM1d0SWMwaERNR2RwaktrVkdBQUlrRzY5WTE0SFZ1dkxLd1dqR0J1TV9odnoyNUxuT18ta2pjTE5UNmE2YWc0dU9lTnE1NWxuVmUyRjZSU1Vyd0VoZlEweFNtYnk4ZmR0cHdETlBBQkI5UXRGanB0NkV5dE9xZw?oc=5": {
+      "at": "2026-12-25T20:24:03+00:00",
+      "status": "not_review"
+    },
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMiowFBVV95cUxQc2pTbHRpZ2RIZzQ2M0J1ckRjZmxGaUxxaHR1eUQ4ZGtWTGhuRTFDdGdIbVNCZUFxcGxMT1hzaENXdzNKa1J1dWtPbnVXOGJkbHlzZ0xjUVpELW1xZ2Q4c0wxU0xlTVhMdkdhQUItdmNmZUkzSGJYTVhKN1lYdU83LVJmQ3c1WmxybDFGUlozcC01WDhDNjJMNUxLZkF2dDdyNHNJ?oc=5": {
       "at": "2026-12-21T22:29:56+00:00",
       "status": "review",
@@ -32793,6 +32805,10 @@
     },
     "mr irrelevant|2026|https://www.hollywoodreporter.com/movies/movie-features/isabel-may-interview-mr-irrelevant-1236777755/": {
       "at": "2026-12-21T18:29:38+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/": {
+      "at": "2026-12-25T20:23:57+00:00",
       "status": "not_review"
     },
     "mr irrelevant|2026|https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/": {
@@ -36984,6 +37000,10 @@
       "at": "2026-12-23T15:05:21+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://movieweb.com/werwulf-biggest-questions-explained/": {
+      "at": "2026-12-25T20:24:01+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://movieweb.com/werwulf-review/": {
       "at": "2026-12-23T15:05:19+00:00",
       "status": "review",
@@ -37509,6 +37529,10 @@
       "at": "2026-12-24T13:28:50+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://www.avclub.com/robert-eggers-werwulf-cut-pooping-scene?utm_source=rss&utm_medium=rss&utm_campaign=robert-eggers-werwulf-cut-pooping-scene": {
+      "at": "2026-12-25T20:23:58+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://www.avclub.com/werwulf-review-robert-eggers-aaron-taylor-johnson-werewolf-horror": {
       "at": "2026-12-23T15:19:03+00:00",
       "status": "review",
@@ -37630,6 +37654,10 @@
     },
     "werwulf|2026|https://www.hollywoodreporter.com/movies/movie-features/werwulf-robert-eggers-deleted-scene-1236782528/": {
       "at": "2026-12-22T22:30:05+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.hollywoodreporter.com/movies/movie-news/avengers-doomsday-box-office-christmas-jumanji-werwulf-1236783945/": {
+      "at": "2026-12-25T20:23:55+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/": {
