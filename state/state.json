@@ -950,6 +950,16 @@
         "summary": "Despite strong performances and visual craft, the film's exposition-heavy first half and failure to convey AI's gravity leave it falling short.",
         "url": "https://theholofiles.com/2026/12/24/artificial-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-25T10:28:50+00:00",
+        "confidence": "low",
+        "critic": "Kristy Puchko",
+        "outlet": "Mashable",
+        "rating": "",
+        "summary": "Shallow script and finger-wagging parable, but Garfield's skin-crawling villain turn and Guadagnino's horror-tinged visuals largely carry it.",
+        "url": "https://mashable.com/entertainment/artificial-review-andrew-garfield-sam-altman",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -16535,6 +16545,11 @@
       "at": "2026-11-30T20:29:34+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://mashable.com/entertainment/artificial-review-andrew-garfield-sam-altman": {
+      "at": "2026-12-25T10:28:50+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://mashable.com/life/best-cyber-monday-artificail-christmas-tree-deals-2026": {
       "at": "2026-11-30T22:29:03+00:00",
       "status": "not_review"
@@ -17776,6 +17791,10 @@
       "at": "2026-12-24T18:28:55+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "artificial|2026|https://www.nytimes.com/2026/12/25/movies/artificial-movie-cast-character-guide.html": {
+      "at": "2026-12-25T10:28:48+00:00",
+      "status": "not_review"
     },
     "artificial|2026|https://www.pajiba.com/film_reviews/review-artificial-spills-the-guts-of-techcreep-sam-altmans-openai.php": {
       "at": "2026-11-30T16:54:26+00:00",
@@ -36759,6 +36778,10 @@
       "at": "2026-12-23T15:19:17+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "werwulf|2026|https://mashable.com/entertainment/werwulf-rob-eggers-willem-dafoe": {
+      "at": "2026-12-25T10:28:49+00:00",
+      "status": "not_review"
     },
     "werwulf|2026|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-12-21T23:00:49+00:00",
