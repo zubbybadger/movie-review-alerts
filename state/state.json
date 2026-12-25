@@ -9358,6 +9358,16 @@
         "summary": "Falters as fun for the whole family because of crude content.",
         "url": "https://www.pluggedin.com/movie-reviews/jumanji-open-world-2026/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-25T15:28:49+00:00",
+        "confidence": "high",
+        "critic": "Edward Douglas",
+        "outlet": "The Weekend Warrior",
+        "rating": "8/10",
+        "summary": "Does not reinvent the franchise, but offers a ton of fun.",
+        "url": "https://edwarddouglas.substack.com/p/jumanji-open-world-doesnt-exactly",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -14649,12 +14659,32 @@
       },
       {
         "at": "2026-12-25T15:28:49+00:00",
-        "confidence": "low",
-        "critic": "",
-        "outlet": "Substack",
-        "rating": "",
-        "summary": "Only the headline is available; 'dares you to turn away' suggests an intense, gripping film, leaning positive.",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsOHpsRFVxbHQzV2tTWmppS25MbXZTS1p0TWFWMkNuVEZUZEoxOEJENXBRR3QzTXpGbzlHbFhBWjFlTVo1SEdWNmw4bnRjYkFhZTlZb3h3cjlJcDFQYzU0WXRRR2lPNkE?oc=5",
+        "confidence": "high",
+        "critic": "Dave Giannini",
+        "outlet": "Darn That Dave (Substack)",
+        "rating": "A",
+        "summary": "Beautiful, terrifying and bleak; not for general audiences.",
+        "url": "https://darnthatdave.substack.com/p/movie-review-werwulf",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T15:28:49+00:00",
+        "confidence": "high",
+        "critic": "Jeremy Konrad",
+        "outlet": "Bleeding Cool",
+        "rating": "8/10",
+        "summary": "Grim, but one of the most unique theatrical experiences of the year.",
+        "url": "https://bleedingcool.com/movies/werwulf-is-a-disgusting-holiday-gift-straight-from-hell-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T15:28:49+00:00",
+        "confidence": "medium",
+        "critic": "Edward Douglas",
+        "outlet": "The Weekend Warrior",
+        "rating": "7/10",
+        "summary": "Hard to fully recommend because it is so grim, but rewards repeat viewing.",
+        "url": "https://edwarddouglas.substack.com/p/robert-eggers-werwulf-is-so-dark",
         "verdict": "fresh"
       }
     ],
@@ -31821,6 +31851,11 @@
       "at": "2026-12-22T17:47:40+00:00",
       "status": "duplicate"
     },
+    "jumanji open world|2026|https://edwarddouglas.substack.com/p/jumanji-open-world-doesnt-exactly": {
+      "at": "2026-12-25T15:28:49+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "jumanji open world|2026|https://elpais.com/cultura/cine/2026-12-24/jumanji-mundo-abierto-aventuras-mascadas-para-treintaneros-de-12-anos.html": {
       "at": "2026-12-24T05:29:03+00:00",
       "status": "review",
@@ -36767,6 +36802,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://bleedingcool.com/movies/werwulf-is-a-disgusting-holiday-gift-straight-from-hell-review/": {
+      "at": "2026-12-25T15:28:49+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://bloody-disgusting.com/reviews/3979440/werwulf-review-robert-eggers-devours-all-hope-in-his-most-devastating-horror-film-yet/": {
       "at": "2026-12-23T15:05:15+00:00",
       "status": "review",
@@ -36833,6 +36873,11 @@
     "werwulf|2026|https://deadline.com/print-article/1237256742?KeepThis=1&TB_iframe=1&height=500&width=750": {
       "at": "2026-12-23T15:04:40+00:00",
       "status": "duplicate"
+    },
+    "werwulf|2026|https://edwarddouglas.substack.com/p/robert-eggers-werwulf-is-so-dark": {
+      "at": "2026-12-25T15:28:49+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://es.rollingstone.com/critica-el-hombre-lobo-werwulf/": {
       "at": "2026-12-21T22:29:15+00:00",
