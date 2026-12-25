@@ -9348,6 +9348,16 @@
         "summary": "Strong opening, then low stakes; stuck on easy mode.",
         "url": "https://411mania.com/movies/jumanji-open-world-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-25T14:29:19+00:00",
+        "confidence": "medium",
+        "critic": "Bret Eckelberry",
+        "outlet": "Plugged In",
+        "rating": "",
+        "summary": "Falters as fun for the whole family because of crude content.",
+        "url": "https://www.pluggedin.com/movie-reviews/jumanji-open-world-2026/",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -9923,12 +9933,12 @@
       },
       {
         "at": "2026-12-25T14:29:19+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "medium",
+        "critic": "Paul Asay",
         "outlet": "Plugged In",
         "rating": "",
-        "summary": "Only the headline loaded, so the critic's opinion is unknown; the fresh verdict is a guess.",
-        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1XY1JwY0M5WWh1TGZDVHpLM2xXTjJSMFI5Qm9aWTBoMUkwNmxrR1J0a3NzemdOTUd3V2ItcWE3Q2hkcWhEc2FhQUk5cUNoaTMtbkswakZSaHkyUGtyR01SYnQyaDZmdnRldldB?oc=5",
+        "summary": "A smile-worthy, tear-triggering inspirational treat, with content warnings for families.",
+        "url": "https://www.pluggedin.com/movie-reviews/mr-irrelevant-2026/",
         "verdict": "fresh"
       }
     ],
@@ -10271,6 +10281,16 @@
         "rating": "",
         "summary": "The franchise struggles to find anything original, plays as if made up on the fly; wait for home video.",
         "url": "https://kkfi.org/program-episodes/freeze-frame-the-debut-r-jumanji-open-world-pg-13-the-angry-birds-movie-3-pg/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-25T14:29:19+00:00",
+        "confidence": "high",
+        "critic": "Bob Hoose",
+        "outlet": "Plugged In",
+        "rating": "",
+        "summary": "Nonstop potty humor and a derivative story; not a high-flying good time.",
+        "url": "https://www.pluggedin.com/movie-reviews/angry-birds-movie-3-2026/",
         "verdict": "rotten"
       }
     ],
@@ -32179,6 +32199,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://www.pluggedin.com/movie-reviews/jumanji-open-world-2026/": {
+      "at": "2026-12-25T14:29:19+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://www.polygon.com/i-challenged-jumanjis-alex-wolff-to-chess/": {
       "at": "2026-12-24T14:29:30+00:00",
       "status": "not_review"
@@ -33003,6 +33028,11 @@
     },
     "the angry birds movie 3||https://www.nytimes.com/2026/12/23/movies/the-angry-birds-movie-3-review.html": {
       "at": "2026-12-23T10:29:27+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "the angry birds movie 3||https://www.pluggedin.com/movie-reviews/angry-birds-movie-3-2026/": {
+      "at": "2026-12-25T14:29:19+00:00",
       "status": "review",
       "verdict": "rotten"
     },
