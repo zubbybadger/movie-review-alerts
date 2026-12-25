@@ -9418,6 +9418,16 @@
         "summary": "An easy, fun group watch with Hart as the highlight, though not the franchise high point.",
         "url": "https://www.absolutegeeks.com/reviews/jumanji-open-world-review-come-for-the-jungle-stay-for-kevin-harts-tantrums/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T23:29:03+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Film-Book.com",
+        "rating": "",
+        "summary": "The headline suggests a mild pass: the adventure 'squeezes by' largely thanks to its talented cast.",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUkk2T0sySVlJc3NNNnFXXzZtaWVmMnhLOU5TakcwNGJOM05lRllMTzNJYl9ZQmN4eWVpSlN6NnMweG5jOHExZks2bmxzUzFtVW1fbEhtSTAwWlgzbjEweW5OMHdNemZGbUdyOUdHbE1lUzE5bVJ0emRqbDZwZjF5MEE5REpOLXJBd01wcWNwejdkaHVLS1ozRmFfc0NGOGRCbzhYbVF0WG5xdmkybnppbzlqajdadlpGNkE3V3hnSEUyeEhYWWIw0gHMAUFVX3lxTFBudXVBa3lFX1E2Q1FDeEtXWFpMc2hVQ29YUkN4bTBvd0lZUkxjSHI5YnZYU3ZyNTNEOXhqaC1KVEpJWl9hVEJoTHBCTDBIS1FoSDB2a19ZYkNRZjlLSDhRcTdYbFJQc1g3bjRRSUJHaUx6Vjc3bHZTcEV4akJlV0Y3T1FWdmFpTHJPQjl1cnQ4bWtHa3MwbUdSSUg5MEVHdGZkS2xNbHQtQWx4MHF6TW03eFpxM1ZtS01yN1BRTnhoRnRZMW5qX21Cc29BMg?oc=5",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -14766,6 +14776,16 @@
         "summary": "Hard to fully recommend because it is so grim, but rewards repeat viewing.",
         "url": "https://edwarddouglas.substack.com/p/robert-eggers-werwulf-is-so-dark",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T23:29:01+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The SunBreak",
+        "rating": "",
+        "summary": "Despite striking visuals and a strong Taylor-Johnson performance, excessive filth, cluttered symbolism, and emotional remoteness leave an unsatisfying whole.",
+        "url": "https://thesunbreak.com/2026/12/25/werwulf-review/",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -17995,6 +18015,10 @@
       "at": "2026-12-18T14:29:54+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "artificial|2026|https://www.npr.org/2026/12/25/nx-s1-6066484/artificial-makes-the-openai-origin-story-into-a-thriller": {
+      "at": "2026-12-25T23:28:58+00:00",
+      "status": "not_review"
     },
     "artificial|2026|https://www.nytimes.com/2026/12/24/movies/artificial-review-andrew-garfield.html": {
       "at": "2026-12-24T18:28:55+00:00",
@@ -32173,6 +32197,11 @@
       "at": "2026-12-22T03:43:45+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMixwFBVV95cUxOUkk2T0sySVlJc3NNNnFXXzZtaWVmMnhLOU5TakcwNGJOM05lRllMTzNJYl9ZQmN4eWVpSlN6NnMweG5jOHExZks2bmxzUzFtVW1fbEhtSTAwWlgzbjEweW5OMHdNemZGbUdyOUdHbE1lUzE5bVJ0emRqbDZwZjF5MEE5REpOLXJBd01wcWNwejdkaHVLS1ozRmFfc0NGOGRCbzhYbVF0WG5xdmkybnppbzlqajdadlpGNkE3V3hnSEUyeEhYWWIw0gHMAUFVX3lxTFBudXVBa3lFX1E2Q1FDeEtXWFpMc2hVQ29YUkN4bTBvd0lZUkxjSHI5YnZYU3ZyNTNEOXhqaC1KVEpJWl9hVEJoTHBCTDBIS1FoSDB2a19ZYkNRZjlLSDhRcTdYbFJQc1g3bjRRSUJHaUx6Vjc3bHZTcEV4akJlV0Y3T1FWdmFpTHJPQjl1cnQ4bWtHa3MwbUdSSUg5MEVHdGZkS2xNbHQtQWx4MHF6TW03eFpxM1ZtS01yN1BRTnhoRnRZMW5qX21Cc29BMg?oc=5": {
+      "at": "2026-12-25T23:29:03+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiygFBVV95cUxNaFhCTmVsU0hwRjdnRUhNUW10TkxEaWJjN0J1QTZRbXdJcFpRT1lrYUZYcUlILXJfOUxBMjZ6eUlEWkRaZ09TOTA0eks3YnhiSWFMTDYyaWhDdnBtNUtwVE5PTTNmZjdsaGQ4eEF0QnJlV2h0Mld2RVdic21kZXFicE95cG9JSEJZckFIS0lvMnByR0lmZWlrQTZINU5lUFBOV2NXWjA2N1UzU2VmamdjOXBYZ1RoUUQ0a0dYdFBTXzIzY21BNlhzbXZR?oc=5": {
       "at": "2026-12-23T12:29:05+00:00",
       "status": "not_review"
@@ -37627,6 +37656,11 @@
     },
     "werwulf|2026|https://thereveal.film/in-review-werwulf-jumanji-open-world/": {
       "at": "2026-12-23T15:04:29+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "werwulf|2026|https://thesunbreak.com/2026/12/25/werwulf-review/": {
+      "at": "2026-12-25T23:29:01+00:00",
       "status": "review",
       "verdict": "rotten"
     },
