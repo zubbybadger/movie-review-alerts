@@ -9298,6 +9298,16 @@
         "summary": "The franchise is showing its age, with a forced cast, flat comic timing, shoddy effects and a stale premise.",
         "url": "https://www.thetraverstake.com/featured/jumanji-open-world/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-25T00:58:09+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Killer Movie Reviews",
+        "rating": "3",
+        "summary": "An adorable, good-hearted, silly romp with sprightly writing and a flawless Dwayne Johnson performance, despite occasionally slow pacing.",
+        "url": "https://www.killermoviereviews.com/movie/jumanji-3-open-world/",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -31920,6 +31930,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://www.killermoviereviews.com/movie/jumanji-3-open-world/": {
+      "at": "2026-12-25T00:58:09+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "jumanji open world|2026|https://www.latimes.com/entertainment-arts/movies/story/2026-12-24/jumanji-open-world-review-kevin-hart-karen-gillan-dwayne-johnson-jack-black": {
       "at": "2026-12-24T11:29:11+00:00",
       "status": "review",
@@ -36805,6 +36820,10 @@
     "werwulf|2026|https://news.google.com/rss/articles/CBMivwFBVV95cUxPT0VIU1R2dWtwZWRUbjR6eHo3ZkN2ZnNzT2VndU5hWEE3eVhfRjBqSm5LQ01VY0FGaDlzdXBsNjZ2eFJQSVFCbDRna3pNWDlrd05jdUdjT3dOel9BbXNRZnUyMXhnMEhmM3RmWkhPWFJPWkFsNUctbDNiN1RvZTlCM1BwbFpGVTVqZXRBZlRNRFJOX2VmUkRoa0l3czFZcWRyM25pOTFMdTlnT1JHTUhyRlc1MjhtY05IZUM1S1oyMA?oc=5": {
       "at": "2026-12-22T17:29:28+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiwgFBVV95cUxNWktFSUY2d2V3MXdTZ0RNRDVqbG9WSllRYnVJWGRjSVctMmpTMEZ2aHJBaWY3V1B1V1pTb01QX0d2empGMThVUldoMGlDZC1rV29qb0Q2UkRmYXhlODJibFBZWU5zeG1GZjFCUmxmSVRaQVRLNHZmQ1EyaVVDOVdRdTVxOHVkNnp6YVpNZGZBYWVwNjFmTmtZOHJvbHE1ZlhSMDF5SGVQTndGdE9xYlNaeVZJYVVzeWQzZjB6dElSUzBEQQ?oc=5": {
+      "at": "2026-12-25T00:58:11+00:00",
+      "status": "duplicate"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMizwFBVV95cUxQZWhWWjBaOHhVNU01aEJaejhDOHhDbUU0VXpXSThMbDZPb3U2ZGZHdXAwQ29jcTd0dE90TE5KZmZpUVJxZi15V05kN3RrWDVUaDQtSWt2Y3BGNkV6Vnc0eUJNeV9La3JiSzhuTHhQZUtnZHVRT1BpRHBVOENXajBnNnBFME1NSE84NHJGdDBnM0ptb2EtRHowTXBoMGJ3anJfTGVTNnV4ZzVjZ1JZVllUVVBET3AtbjA4V0VnN2dpLW9vd3k3Y3FhOWlSa1JMa1U?oc=5": {
       "at": "2026-12-23T21:29:28+00:00",
