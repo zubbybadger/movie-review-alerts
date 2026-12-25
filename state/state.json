@@ -9421,12 +9421,12 @@
       },
       {
         "at": "2026-12-25T23:29:03+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "medium",
+        "critic": "Thomas Duffy",
         "outlet": "Film-Book.com",
-        "rating": "",
-        "summary": "The headline suggests a mild pass: the adventure 'squeezes by' largely thanks to its talented cast.",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOUkk2T0sySVlJc3NNNnFXXzZtaWVmMnhLOU5TakcwNGJOM05lRllMTzNJYl9ZQmN4eWVpSlN6NnMweG5jOHExZks2bmxzUzFtVW1fbEhtSTAwWlgzbjEweW5OMHdNemZGbUdyOUdHbE1lUzE5bVJ0emRqbDZwZjF5MEE5REpOLXJBd01wcWNwejdkaHVLS1ozRmFfc0NGOGRCbzhYbVF0WG5xdmkybnppbzlqajdadlpGNkE3V3hnSEUyeEhYWWIw0gHMAUFVX3lxTFBudXVBa3lFX1E2Q1FDeEtXWFpMc2hVQ29YUkN4bTBvd0lZUkxjSHI5YnZYU3ZyNTNEOXhqaC1KVEpJWl9hVEJoTHBCTDBIS1FoSDB2a19ZYkNRZjlLSDhRcTdYbFJQc1g3bjRRSUJHaUx6Vjc3bHZTcEV4akJlV0Y3T1FWdmFpTHJPQjl1cnQ4bWtHa3MwbUdSSUg5MEVHdGZkS2xNbHQtQWx4MHF6TW03eFpxM1ZtS01yN1BRTnhoRnRZMW5qX21Cc29BMg?oc=5",
+        "rating": "7/10",
+        "summary": "A close call that gets a pass thanks to the cast and the holiday timing.",
+        "url": "https://film-book.com/film-review-jumanji-open-world-2026-an-adventure-that-squeezes-by-with-a-lot-of-help-from-a-talented-cast/",
         "verdict": "fresh"
       }
     ],
@@ -14779,10 +14779,10 @@
       },
       {
         "at": "2026-12-25T23:29:01+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "medium",
+        "critic": "Tony Kay",
         "outlet": "The SunBreak",
-        "rating": "",
+        "rating": "2.5/5",
         "summary": "Despite striking visuals and a strong Taylor-Johnson performance, excessive filth, cluttered symbolism, and emotional remoteness leave an unsatisfying whole.",
         "url": "https://thesunbreak.com/2026/12/25/werwulf-review/",
         "verdict": "rotten"
