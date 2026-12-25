@@ -14476,6 +14476,26 @@
         "summary": "A punishingly grim but stylistically masterful film, anchored by Aaron Taylor-Johnson's nuanced performance, flawless as an intellectual and cinematic experience.",
         "url": "https://www.killermoviereviews.com/movie/werwulf/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T02:29:07+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "GateCrashers",
+        "rating": "",
+        "summary": "Only the headline is available; it praises Werwulf as a blood-curdling, bone-chilling horror film.",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOX091NTVDLVVJQUxVYXIyZjNZbUYwZXpGN195Vkg5MjkxLVNtLXlzcHpkSGc3YUdmaWh6MWNwUFdYeVVZdV9DclpHNWtkWjQwVjZVNl9Lb0ZqS29FX1dKWHRyQ3cyWjBzOE56cW1fMnFFal85bFFPc0NVTDVBWHM1bjBrUTRWeUJ6ZzNuTHFlR3RvWk1mbWZMdQ?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T02:29:10+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Punch Drunk Critics",
+        "rating": "",
+        "summary": "Only the headline is available, so the critic's opinion cannot be determined; the verdict is a low-confidence guess.",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQTFlLbFM1VmJmX2I1OTNsYVo2UzB1a1M4TnFJc2hRa1ZXNXhuUFpzbTVXNTVGeGFQREluRG9EVHREQ3prbTdzQXlQUWl0bFZNU0NaUHJYVExCcXVVSXFaSFd5dw?oc=5",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -36664,6 +36684,15 @@
       "at": "2026-12-25T00:28:44+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiXEFVX3lxTE83bnlHZkZYQmNsMTlLRUpjWUhPd2VGM0szdHlrTzB0T1hDdG9KakIxWUxtM3I5RWRLMlk0X2xZYTZBTkZMZTFjYUctRkZTVXF0MVdIY1VYcm9lTGZs?oc=5": {
+      "at": "2026-12-25T02:29:09+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQTFlLbFM1VmJmX2I1OTNsYVo2UzB1a1M4TnFJc2hRa1ZXNXhuUFpzbTVXNTVGeGFQREluRG9EVHREQ3prbTdzQXlQUWl0bFZNU0NaUHJYVExCcXVVSXFaSFd5dw?oc=5": {
+      "at": "2026-12-25T02:29:10+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiYkFVX3lxTE01WEZGNnhfMTdqbVpTSnRoYjR3TDFVQWpjZlg2RWFNRHRCMUxVNEt4SWxmVnNZdkpQQ0V4SlFrbWRMZERmelNGZEU5dFZQeUo3S25MMzZad3pIakc5eU83M0lR?oc=5": {
       "at": "2026-12-23T17:50:37+00:00",
       "status": "review",
@@ -36807,6 +36836,11 @@
     "werwulf|2026|https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEExN1FlenNIMjI2ZlNaSlV3NXc3ZkpBLVB2UGVPQk1EZkVLTE5HV3pPZlB0THF4dGxabUlSTzBDeTFfcWFQTEZsQlZNZWk4dUpPRTJaNEo5WFZicF9VeVdrLUJuQkd3bXdacldKSWdpcWd2QzhvTGhHUjhjRmh6MVhqYXB0MWttbEVoSVhRS1dvbHVTWkE?oc=5": {
       "at": "2026-12-23T18:29:07+00:00",
       "status": "duplicate",
+      "verdict": "fresh"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMimAFBVV95cUxOX091NTVDLVVJQUxVYXIyZjNZbUYwZXpGN195Vkg5MjkxLVNtLXlzcHpkSGc3YUdmaWh6MWNwUFdYeVVZdV9DclpHNWtkWjQwVjZVNl9Lb0ZqS29FX1dKWHRyQ3cyWjBzOE56cW1fMnFFal85bFFPc0NVTDVBWHM1bjBrUTRWeUJ6ZzNuTHFlR3RvWk1mbWZMdQ?oc=5": {
+      "at": "2026-12-25T02:29:07+00:00",
+      "status": "review",
       "verdict": "fresh"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMingFBVV95cUxOeXE3LWVsVEhUcy12VHRtWjhtakpXLWFSdW90N1JPVEluUGtsNDNZemVSZzRhUE42bE1sVWxHcVhtNzFyUFZNX3pXNmFFY0xGb2lyLUE5MFEwSzFQS3VmMkxISHdJeWo1THhUaU94MVJGMFg2cUdUb1VrTFRhdlBRTXBZLTFuSU5MVlJUbDJFQk1RZUQtTUdFNFM1bXpZZw?oc=5": {
