@@ -9318,6 +9318,16 @@
         "summary": "Entertaining, safe and warm-hearted, though the opening drags and the plot is thin.",
         "url": "https://punchdrunkcritics.com/2026/12/review-jumanji-open-world/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T05:28:58+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "KKFI Freeze Frame",
+        "rating": "",
+        "summary": "Goofy and manic like its predecessors, but the game cast provides enough good vibes to make it a tolerable family outing.",
+        "url": "https://kkfi.org/program-episodes/freeze-frame-the-debut-r-jumanji-open-world-pg-13-the-angry-birds-movie-3-pg/",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -10201,6 +10211,16 @@
         "rating": "2.5/5",
         "summary": "Slapstick silliness aimed at children and their exhausted parents.",
         "url": "https://www.scmp.com/lifestyle/entertainment/article/3378926/angry-birds-movie-3-review-slapstick-silliness-and-avian-anarchy-colourful-sequel",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-25T05:29:00+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "KKFI Freeze Frame",
+        "rating": "",
+        "summary": "The franchise struggles to find anything original, plays as if made up on the fly; wait for home video.",
+        "url": "https://kkfi.org/program-episodes/freeze-frame-the-debut-r-jumanji-open-world-pg-13-the-angry-birds-movie-3-pg/",
         "verdict": "rotten"
       }
     ],
@@ -31668,6 +31688,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "jumanji open world|2026|https://kkfi.org/program-episodes/freeze-frame-the-debut-r-jumanji-open-world-pg-13-the-angry-birds-movie-3-pg/": {
+      "at": "2026-12-25T05:28:58+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "jumanji open world|2026|https://loudandclearreviews.com/jumanji-open-world/": {
       "at": "2026-12-23T20:43:02+00:00",
       "status": "review",
@@ -32661,6 +32686,11 @@
     },
     "the angry birds movie 3||https://filmfeeder.co.uk/film-reviews/the-angry-birds-movie-3-dir-john-rice?utm_source=rss&utm_medium=rss&utm_campaign=the-angry-birds-movie-3-dir-john-rice": {
       "at": "2026-12-22T14:20:16+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "the angry birds movie 3||https://kkfi.org/program-episodes/freeze-frame-the-debut-r-jumanji-open-world-pg-13-the-angry-birds-movie-3-pg/": {
+      "at": "2026-12-25T05:29:00+00:00",
       "status": "review",
       "verdict": "rotten"
     },
