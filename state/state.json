@@ -14436,6 +14436,16 @@
         "summary": "The critic finds the film deeply traumatizing yet strangely captivating, suggesting an overall positive take.",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CUFVrWE01MFUxR3ZZMmJNcmE5T0d3em0yR3NYak9CeVFOT1BrN0czdXZLeWI4LVFNV3d1T3hMWWZydkd6NzJzQlpseGVuUG1ZUkRIdzBPbTJ2VWc?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T00:28:47+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Exclaim!",
+        "rating": "",
+        "summary": "The headline calls the film a 'feel-bad triumph,' signaling strong praise despite its bleak tone.",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fS0w5TGtRVUJJZkt6aGp3UVpFWDB6dDR2dUQ3Qi1jbUE3ajNHN25ycGxVeVBJNDJvREVjS3cxd0J2X0VKQnY4MTI3ZW9ESmw2VHF3?oc=5",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -17275,6 +17285,10 @@
     },
     "artificial|2026|https://www.independent.co.uk/news/uk/home-news/ai-pandemic-biological-warfare-artificial-intelligence-b3106509.html": {
       "at": "2026-12-21T18:29:39+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.independent.co.uk/news/uk/home-news/archbishop-stephen-cottrell-york-christmas-message-ai-b3108108.html": {
+      "at": "2026-12-25T00:28:41+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.independent.co.uk/news/uk/home-news/judges-courts-ai-artificial-intelligence-self-representation-b3102517.html": {
@@ -32177,6 +32191,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMibkFVX3lxTFBsY2NVXzNDbEtCRElkR2p5WXZqeWViaG84RFdwSFU4SUNFVDlnNDNoS1JGZGxDeGdMZWNZUXVibG1rUEdyTGFDM0JYcS1mT2pQNHlCLXJpNngtWjluSE5hY1U5RUIxZXdveUVDeEp3?oc=5": {
+      "at": "2026-12-25T00:28:43+00:00",
+      "status": "not_review"
+    },
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMidEFVX3lxTFAxSmhLU1dKQnVwb1RSUVp0Uzd6NndueE5hVGgtMWpYVWpZVzByWXBENkVzcEpHSlVENVhmckVGeHdwR2NfRTRjTTUzLW43NkFuX2pPV3prV1pHd0JGYUctb1lYSHVmUnk1UHV2UF9sb05GbWFf?oc=5": {
       "at": "2026-12-21T14:21:23+00:00",
       "status": "review",
@@ -36546,6 +36564,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fS0w5TGtRVUJJZkt6aGp3UVpFWDB6dDR2dUQ3Qi1jbUE3ajNHN25ycGxVeVBJNDJvREVjS3cxd0J2X0VKQnY4MTI3ZW9ESmw2VHF3?oc=5": {
+      "at": "2026-12-25T00:28:47+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiUkFVX3lxTE02UnJZN0JVbFpfaTZEOXdLNml0R3YtLVpjVEVFdHdkUmpSbDUwNTB6RWY2eGlZOW5BdFF5dFNRSGdtSkdqek5nV190R0szT1dlNEE?oc=5": {
       "at": "2026-12-23T15:19:21+00:00",
       "status": "duplicate",
@@ -36568,6 +36591,10 @@
       "at": "2026-12-24T23:29:03+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiX0FVX3lxTE02ZkJMQi12Z25PSmZPcmppNVdqM09VWHlhX1VSNWRhN1lPSGFvdGFKQW9RbzEzTWFxYm5sajRGbVhua1drLW8ycWlVWTBkeFRja3hmYUxkYUdhSmQ0Zno0?oc=5": {
+      "at": "2026-12-25T00:28:44+00:00",
+      "status": "not_review"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiYkFVX3lxTE01WEZGNnhfMTdqbVpTSnRoYjR3TDFVQWpjZlg2RWFNRHRCMUxVNEt4SWxmVnNZdkpQQ0V4SlFrbWRMZERmelNGZEU5dFZQeUo3S25MMzZad3pIakc5eU83M0lR?oc=5": {
       "at": "2026-12-23T17:50:37+00:00",
