@@ -16155,6 +16155,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://boundingintocomics.com/movies/movie-news/avengers-doomsday-post-credits-scene-recreated-with-paper-puppets-by-ny-theater-worker": {
+      "at": "2026-12-25T14:58:47+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://boundingintocomics.com/movies/movie-news/ben-affleck-says-netflix-told-him-to-put-ai-back-in-animals-two-weeks-before-release": {
       "at": "2026-12-23T16:47:35+00:00",
       "status": "not_review"
@@ -32032,6 +32036,10 @@
     },
     "jumanji open world|2026|https://screenrant.com/jumanji-open-world-movie-ending-explained/": {
       "at": "2026-12-25T14:29:17+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://screenrant.com/jumanji-open-world-movie-no-post-credits-scene/": {
+      "at": "2026-12-25T14:58:49+00:00",
       "status": "not_review"
     },
     "jumanji open world|2026|https://screenrant.com/jumanji-open-world-movie-review/": {
