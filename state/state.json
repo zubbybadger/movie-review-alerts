@@ -14516,6 +14516,16 @@
         "summary": "Overwhelmingly grim, with a shallow story and nothing new to say about werewolves.",
         "url": "https://punchdrunkcritics.com/2026/12/review-werwulf/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-25T03:29:11+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "But Why Tho?",
+        "rating": "",
+        "summary": "The headline calls the film a rare, unholy achievement, signaling strong praise.",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51a3RyQzZET2pRMzEyMmo3UkQyVXREa2JFbHRETTJvWmUzYkZ5UEtoZmI5X2pIV003U3Q5NTVKVHkxUWthVzBLUWpiMHllRThfY0dpcVl1SXlEZHBTRnFmVGhrbXRDLWI0bHhF?oc=5",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -17590,6 +17600,10 @@
     },
     "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/uploading-homework-pics-to-chatgpt-openai-shares-5-privacy-checks-every-teen-should-make-before-uploading-screenshots-11796824661819.html": {
       "at": "2026-12-09T16:28:52+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/urgent-moment-for-ai-openais-sam-altman-says-models-are-now-smarter-than-people-urges-stronger-federal-oversight-11798166930072.html": {
+      "at": "2026-12-25T03:29:09+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/what-is-artex-ai-powered-cybersecurity-tool-by-china-allegedly-being-used-to-carry-out-cyberattacks-in-us-japan-korea-11797742149690.html": {
@@ -36741,6 +36755,11 @@
     "werwulf|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTE55VVdRTHVHNkRvbS1PODlBVmd4YUQ0dXQxY3VJM0ZBOFE5TjNwNUhsc3MwZkJRby1hbkV1SThhcjd1UkQwMDJMY2oySXBPXzZMV0VwSjE4aHdWNjlVV21WZ2x1MGbSAWpBVV95cUxNaTIzTnFJVXZMQlBMeVVJa3JOVEh5cHNPejJQM2xVR2F4RlZ0clVMOHprSXlYSVhqRHk1NDBXd1lyY0c4V3ZIOGRVSkQwUzNmMlJZd182MHdxbE51QUtiSlhCQ1NiQUwwSE1R?oc=5": {
       "at": "2026-12-23T01:29:07+00:00",
       "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMia0FVX3lxTE51a3RyQzZET2pRMzEyMmo3UkQyVXREa2JFbHRETTJvWmUzYkZ5UEtoZmI5X2pIV003U3Q5NTVKVHkxUWthVzBLUWpiMHllRThfY0dpcVl1SXlEZHBTRnFmVGhrbXRDLWI0bHhF?oc=5": {
+      "at": "2026-12-25T03:29:11+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiaEFVX3lxTE9XUUp1dGNJNk16azNlSG02WGpheVdBSVd0M1lOTXNJbE9IQlM1dXdZUUNtbXBiU0ZucndoVUplY2NQZ0pEWjZlY2RaQ1N6Z2FHX1VGZGZ6YV8xZDBjMTR3N2tydXlPSkNC?oc=5": {
       "at": "2026-12-24T00:29:21+00:00",
