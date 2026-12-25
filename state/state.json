@@ -9411,12 +9411,12 @@
       },
       {
         "at": "2026-12-25T22:28:42+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Nadine J.",
         "outlet": "Absolute Geeks",
-        "rating": "",
-        "summary": "Headline suggests enjoyment of the jungle setting and Kevin Hart's comedic tantrums; full text unavailable.",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT21oOWExNmtaNXVlVGREalJGaVl5UTJMdUlvTWMyRThRZkhhb0gxOEdFU3hyNUJqX2RkOHExa0xHNmFyTjJlTDkycTBjSHFLOS0za0lLMmZuRDhMMlhtc2NvQ0ZuM0dfRjlaLUN1cXp2bnAxVEc4WWIyOTBTYXJ6YkZhb0RBRmRWTmV6cmdpVnBCbkpQS1ZmTEFpYl9HbnVBNWZtTWlWbXRQajZ0S3NBbkxmWW8?oc=5",
+        "rating": "3.7/5",
+        "summary": "An easy, fun group watch with Hart as the highlight, though not the franchise high point.",
+        "url": "https://www.absolutegeeks.com/reviews/jumanji-open-world-review-come-for-the-jungle-stay-for-kevin-harts-tantrums/",
         "verdict": "fresh"
       }
     ],
@@ -10375,13 +10375,13 @@
       },
       {
         "at": "2026-12-25T22:28:40+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "medium",
+        "critic": "Nadine J.",
         "outlet": "Absolute Geeks",
-        "rating": "",
-        "summary": "Headline suggests the birds make it worthwhile despite crude pee jokes that must be endured.",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ2tEMlltV1R5QXRpUHY2dHhnVzNua2FsWl80OVd1eFVsa1BQYk5qT3paZUU1a3BHSTVvdFBqRi1GU2NVNkZuenRvMmp2a2hXZjI2V1Vyc0d4Wmg2cmI3UWZhSnFjM0lmZzdUb2oyVnZRTFlOdnhTV0RobzlyMkVDR1pvQ0JDQWFsc0Z4V3JPYlNrV0ZTWHlxR2tWYUNLalJhUF9uano5Zk9LaUE?oc=5",
-        "verdict": "fresh"
+        "rating": "2.7/5",
+        "summary": "An acceptable holiday outing for young kids, but overstuffed and fine to wait for on streaming.",
+        "url": "https://www.absolutegeeks.com/tv-2/the-angry-birds-movie-3-review-come-for-the-birds-survive-the-pee-jokes/",
+        "verdict": "rotten"
       }
     ],
     "the cat in the hat|2026": [
@@ -33162,7 +33162,7 @@
     "the angry birds movie 3||https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ2tEMlltV1R5QXRpUHY2dHhnVzNua2FsWl80OVd1eFVsa1BQYk5qT3paZUU1a3BHSTVvdFBqRi1GU2NVNkZuenRvMmp2a2hXZjI2V1Vyc0d4Wmg2cmI3UWZhSnFjM0lmZzdUb2oyVnZRTFlOdnhTV0RobzlyMkVDR1pvQ0JDQWFsc0Z4V3JPYlNrV0ZTWHlxR2tWYUNLalJhUF9uano5Zk9LaUE?oc=5": {
       "at": "2026-12-25T22:28:40+00:00",
       "status": "review",
-      "verdict": "fresh"
+      "verdict": "rotten"
     },
     "the angry birds movie 3||https://nextbestpicture.com/the-angry-birds-movie-3/": {
       "at": "2026-12-21T17:04:16+00:00",
