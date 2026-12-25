@@ -17312,6 +17312,10 @@
       "at": "2026-12-22T00:28:53+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.comingsoon.net/movies/news/2252045-andrew-garfield-luca-guadagnino-artificial-theaters-today": {
+      "at": "2026-12-25T17:29:03+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.deccanherald.com/science/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life-2-4266531": {
       "at": "2026-12-24T13:28:55+00:00",
       "status": "not_review"
@@ -17679,6 +17683,10 @@
     },
     "artificial|2026|https://www.indiewire.com/news/analysis/netflix-marvel-david-ellison-ted-sarandos-kevin-feige-ai-1235234783/": {
       "at": "2026-12-09T20:28:44+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/": {
+      "at": "2026-12-25T17:29:02+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.indiewire.com/news/events/artificial-cast-indiewire-honors-ike-barinholtz-1235233138/": {
@@ -32237,6 +32245,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/": {
+      "at": "2026-12-25T17:28:58+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://www.killermoviereviews.com/movie/jumanji-3-open-world/": {
       "at": "2026-12-25T00:58:09+00:00",
       "status": "review",
@@ -32788,6 +32800,10 @@
       "at": "2026-12-22T16:28:56+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/": {
+      "at": "2026-12-25T17:29:01+00:00",
+      "status": "not_review"
     },
     "mr irrelevant|2026|https://www.joblo.com/mr-irrelevant-review/": {
       "at": "2026-12-21T21:29:35+00:00",
@@ -37621,6 +37637,10 @@
     },
     "werwulf|2026|https://www.indiewire.com/features/interviews/robert-eggers-werwulf-romeo-and-juliet-cast-nudity-1235239047/": {
       "at": "2026-12-24T14:29:20+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/": {
+      "at": "2026-12-25T17:29:00+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://www.killermoviereviews.com/movie/werwulf/": {
