@@ -960,6 +960,16 @@
         "summary": "Shallow script and finger-wagging parable, but Garfield's skin-crawling villain turn and Guadagnino's horror-tinged visuals largely carry it.",
         "url": "https://mashable.com/entertainment/artificial-review-andrew-garfield-sam-altman",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T20:45:00+00:00",
+        "confidence": "low",
+        "critic": "Liz Shannon Miller",
+        "outlet": "Consequence",
+        "rating": "",
+        "summary": "Borisov is the true star, but it does not transcend other Silicon Valley tales.",
+        "url": "https://consequence.net/2026/10/artificial-review-luca-guadagnino-andrew-garfield/",
+        "verdict": "rotten"
       }
     ],
     "avengers doomsday|2026": [
@@ -9368,6 +9378,36 @@
         "summary": "Does not reinvent the franchise, but offers a ton of fun.",
         "url": "https://edwarddouglas.substack.com/p/jumanji-open-world-doesnt-exactly",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T20:45:00+00:00",
+        "confidence": "medium",
+        "critic": "Richard Crouse",
+        "outlet": "CTV News",
+        "rating": "",
+        "summary": "Safe and silly, but short on new ideas and sloppily told.",
+        "url": "https://www.ctvnews.ca/entertainment/article/richard-crouse-jumanji-open-world-uses-up-its-remaining-lives/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-25T20:45:00+00:00",
+        "confidence": "high",
+        "critic": "Jake Coyle",
+        "outlet": "The Associated Press",
+        "rating": "",
+        "summary": "More plainly disappointing than its predecessors; any reason to continue feels long gone.",
+        "url": "https://www.taipeitimes.com/News/feat/archives/2026/12/25/2003870058",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-25T20:45:00+00:00",
+        "confidence": "low",
+        "critic": "Mohan Nasre",
+        "outlet": "FlickOnClick",
+        "rating": "3/5",
+        "summary": "Overstuffed, with jokes that wear thin, but not a disaster for families.",
+        "url": "https://www.flickonclick.com/jumanji-open-world-review/",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -9950,6 +9990,16 @@
         "summary": "A smile-worthy, tear-triggering inspirational treat, with content warnings for families.",
         "url": "https://www.pluggedin.com/movie-reviews/mr-irrelevant-2026/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T20:45:00+00:00",
+        "confidence": "high",
+        "critic": "Thomas Duffy",
+        "outlet": "Film-Book",
+        "rating": "7.5/10",
+        "summary": "A winning, tear-jerking drama, if a bit uneven.",
+        "url": "https://film-book.com/film-review-mr-irrelevant-2026-an-emotionally-involving-sports-drama-with-solid-performances-all-around/",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -10301,6 +10351,16 @@
         "rating": "",
         "summary": "Nonstop potty humor and a derivative story; not a high-flying good time.",
         "url": "https://www.pluggedin.com/movie-reviews/angry-birds-movie-3-2026/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-25T20:45:00+00:00",
+        "confidence": "high",
+        "critic": "Joshua Mbonu",
+        "outlet": "InSession Film",
+        "rating": "D",
+        "summary": "Dull, predictable family fare with lazy jokes.",
+        "url": "https://insessionfilm.com/movie-review-the-angry-birds-movie-3/",
         "verdict": "rotten"
       }
     ],
@@ -14579,12 +14639,12 @@
       },
       {
         "at": "2026-12-25T00:28:47+00:00",
-        "confidence": "medium",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Wesley McLean",
         "outlet": "Exclaim!",
-        "rating": "",
+        "rating": "9/10",
         "summary": "The headline calls the film a 'feel-bad triumph,' signaling strong praise despite its bleak tone.",
-        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fS0w5TGtRVUJJZkt6aGp3UVpFWDB6dDR2dUQ3Qi1jbUE3ajNHN25ycGxVeVBJNDJvREVjS3cxd0J2X0VKQnY4MTI3ZW9ESmw2VHF3?oc=5",
+        "url": "https://exclaim.ca/film/article/werwulf-film-review",
         "verdict": "fresh"
       },
       {
@@ -16271,6 +16331,11 @@
     "artificial|2026|https://collider.com/tag/movie/artificial/": {
       "at": "2026-12-23T14:29:49+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://consequence.net/2026/10/artificial-review-luca-guadagnino-andrew-garfield/": {
+      "at": "2026-12-25T20:45:00+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "artificial|2026|https://consequence.net/2026/12/damon-albarn-artifical-soundtrack-new-songs-the-saddest-song-panphallic-stream/": {
       "at": "2026-12-04T16:29:05+00:00",
@@ -32205,6 +32270,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "jumanji open world|2026|https://www.ctvnews.ca/entertainment/article/richard-crouse-jumanji-open-world-uses-up-its-remaining-lives/": {
+      "at": "2026-12-25T20:45:00+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://www.denofgeek.com/movies/jumanji-open-world-director-on-the-joys-of-the-franchise/": {
       "at": "2026-12-23T14:29:50+00:00",
       "status": "not_review"
@@ -32232,6 +32302,11 @@
     "jumanji open world|2026|https://www.filmink.com.au/win-a-family-pass-to-jumanji-open-world/": {
       "at": "2026-12-24T14:29:39+00:00",
       "status": "not_review"
+    },
+    "jumanji open world|2026|https://www.flickonclick.com/jumanji-open-world-review/": {
+      "at": "2026-12-25T20:45:00+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "jumanji open world|2026|https://www.hollywoodintoto.com/jumanji-trilogy-goes-out-on-a-high-note-mostly/?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-trilogy-goes-out-on-a-high-note-mostly": {
       "at": "2026-12-22T16:29:12+00:00",
@@ -32325,6 +32400,11 @@
       "at": "2026-12-22T14:29:01+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://www.taipeitimes.com/News/feat/archives/2026/12/25/2003870058": {
+      "at": "2026-12-25T20:45:00+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "jumanji open world|2026|https://www.telegraph.co.uk/films/2026/12/22/jumanji-open-world-review/": {
       "at": "2026-12-22T14:04:14+00:00",
@@ -32437,6 +32517,11 @@
     "mr irrelevant|2026|https://everymoviehasalesson.com/blog/tag/Mr.+Irrelevant": {
       "at": "2026-12-21T14:20:44+00:00",
       "status": "duplicate"
+    },
+    "mr irrelevant|2026|https://film-book.com/film-review-mr-irrelevant-2026-an-emotionally-involving-sports-drama-with-solid-performances-all-around/": {
+      "at": "2026-12-25T20:45:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "mr irrelevant|2026|https://filmthreat.com/reviews/mr-irrelevant/": {
       "at": "2026-12-24T22:29:05+00:00",
@@ -32949,6 +33034,11 @@
     },
     "the angry birds movie 3||https://filmfeeder.co.uk/film-reviews/the-angry-birds-movie-3-dir-john-rice?utm_source=rss&utm_medium=rss&utm_campaign=the-angry-birds-movie-3-dir-john-rice": {
       "at": "2026-12-22T14:20:16+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "the angry birds movie 3||https://insessionfilm.com/movie-review-the-angry-birds-movie-3/": {
+      "at": "2026-12-25T20:45:00+00:00",
       "status": "review",
       "verdict": "rotten"
     },
