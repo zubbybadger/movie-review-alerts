@@ -9328,6 +9328,16 @@
         "summary": "Goofy and manic like its predecessors, but the game cast provides enough good vibes to make it a tolerable family outing.",
         "url": "https://kkfi.org/program-episodes/freeze-frame-the-debut-r-jumanji-open-world-pg-13-the-angry-birds-movie-3-pg/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T08:28:56+00:00",
+        "confidence": "high",
+        "critic": "Jeffrey Harris",
+        "outlet": "411Mania",
+        "rating": "5/10",
+        "summary": "Strong opening, then low stakes; stuck on easy mode.",
+        "url": "https://411mania.com/movies/jumanji-open-world-review/",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -9879,6 +9889,16 @@
         "rating": "4/5",
         "summary": "An uplifting, funny and heartbreaking crowd-pleaser, if formulaic.",
         "url": "https://punchdrunkcritics.com/2026/12/review-mr-irrelevant/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T08:28:56+00:00",
+        "confidence": "high",
+        "critic": "Jeffrey Harris",
+        "outlet": "411Mania",
+        "rating": "7.5/10",
+        "summary": "A solid sports biopic carried by Corenswet.",
+        "url": "https://411mania.com/movies/mr-irrelevant-review/",
         "verdict": "fresh"
       }
     ],
@@ -14559,12 +14579,12 @@
       },
       {
         "at": "2026-12-25T08:28:56+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Jeffrey Harris",
         "outlet": "411Mania",
-        "rating": "",
-        "summary": "Only the headline loaded, so the critic's opinion is unknown; the verdict is a low-confidence guess.",
-        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00aTJHaHR0U1lzNng1bTRQUXlna0JrcE1wRlozTTB0MnhOVmpENHFna1pGcno3ZUN6RjNLWi1KcFgzMVZtcjFPNGx2b2t2WG9LdjdwdXVB?oc=5",
+        "rating": "8.5/10",
+        "summary": "Bleak and disturbing, but masterfully crafted and well acted.",
+        "url": "https://411mania.com/movies/werwulf-review/",
         "verdict": "fresh"
       }
     ],
@@ -31661,6 +31681,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "jumanji open world|2026|https://411mania.com/movies/jumanji-open-world-review/": {
+      "at": "2026-12-25T08:28:56+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://amovieguy.com/2026/12/jumanji-open-world/": {
       "at": "2026-12-23T21:29:21+00:00",
       "status": "review",
@@ -32168,6 +32193,11 @@
     },
     "mr irrelevant|2026|http://www.markreviewsmovies.com/reviews/M/mrirrelevant.htm": {
       "at": "2026-12-24T16:29:11+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://411mania.com/movies/mr-irrelevant-review/": {
+      "at": "2026-12-25T08:28:56+00:00",
       "status": "review",
       "verdict": "fresh"
     },
