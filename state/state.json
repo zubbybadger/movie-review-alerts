@@ -9900,6 +9900,16 @@
         "summary": "A solid sports biopic carried by Corenswet.",
         "url": "https://411mania.com/movies/mr-irrelevant-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T09:28:48+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Flickering Myth",
+        "rating": "",
+        "summary": "Only the headline is available, so the critic's opinion cannot be determined; the verdict is a low-confidence guess.",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrQ2NzSURzV19feTNUQXY4TnpjcVJQMzd2d21xYzFVMDZHOURuQXV6eHNuUGhJSmJmbWFzekdDbWFfVWlEaXRhd1dscnZ1NTY2YUVfWF9QeTR2eTV2RzFrWU14N1NyQTZrclpZXzVsdlc?oc=5",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -31732,6 +31742,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://hipertextual.com/cine-television/dwayne-johnson-confirma-el-final-de-jumanji-pedi-que-que-cortaran-a-kevin-hart-de-la-peli/": {
+      "at": "2026-12-25T09:28:46+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://hipertextual.com/cine-television/jumanji-mundo-abierto-critica/": {
       "at": "2026-12-24T09:29:43+00:00",
       "status": "review",
@@ -32375,6 +32389,11 @@
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMibkFVX3lxTFBsY2NVXzNDbEtCRElkR2p5WXZqeWViaG84RFdwSFU4SUNFVDlnNDNoS1JGZGxDeGdMZWNZUXVibG1rUEdyTGFDM0JYcS1mT2pQNHlCLXJpNngtWjluSE5hY1U5RUIxZXdveUVDeEp3?oc=5": {
       "at": "2026-12-25T00:28:43+00:00",
       "status": "not_review"
+    },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMicEFVX3lxTFBrQ2NzSURzV19feTNUQXY4TnpjcVJQMzd2d21xYzFVMDZHOURuQXV6eHNuUGhJSmJmbWFzekdDbWFfVWlEaXRhd1dscnZ1NTY2YUVfWF9QeTR2eTV2RzFrWU14N1NyQTZrclpZXzVsdlc?oc=5": {
+      "at": "2026-12-25T09:28:48+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMidEFVX3lxTFAxSmhLU1dKQnVwb1RSUVp0Uzd6NndueE5hVGgtMWpYVWpZVzByWXBENkVzcEpHSlVENVhmckVGeHdwR2NfRTRjTTUzLW43NkFuX2pPV3prV1pHd0JGYUctb1lYSHVmUnk1UHV2UF9sb05GbWFf?oc=5": {
       "at": "2026-12-21T14:21:23+00:00",
