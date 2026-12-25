@@ -9903,12 +9903,12 @@
       },
       {
         "at": "2026-12-25T09:28:48+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "medium",
+        "critic": "Robert Kojder",
         "outlet": "Flickering Myth",
-        "rating": "",
-        "summary": "Only the headline is available, so the critic's opinion cannot be determined; the verdict is a low-confidence guess.",
-        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBrQ2NzSURzV19feTNUQXY4TnpjcVJQMzd2d21xYzFVMDZHOURuQXV6eHNuUGhJSmJmbWFzekdDbWFfVWlEaXRhd1dscnZ1NTY2YUVfWF9QeTR2eTV2RzFrWU14N1NyQTZrclpZXzVsdlc?oc=5",
+        "rating": "3/5",
+        "summary": "Familiar and sentimental, but the emotion is mostly earned.",
+        "url": "https://www.flickeringmyth.com/movie-review-mr-irrelevant-2026/",
         "verdict": "fresh"
       }
     ],
