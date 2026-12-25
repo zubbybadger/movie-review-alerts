@@ -14646,6 +14646,16 @@
         "summary": "Praises Eggers' meticulous, unflinching gothic horror, striking desaturated visuals, frightening final act and Taylor-Johnson's committed physical performance.",
         "url": "https://matsentertainment.com/the-dark-ages-get-even-darker-in-werwulf/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T15:28:49+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Substack",
+        "rating": "",
+        "summary": "Only the headline is available; 'dares you to turn away' suggests an intense, gripping film, leaning positive.",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsOHpsRFVxbHQzV2tTWmppS25MbXZTS1p0TWFWMkNuVEZUZEoxOEJENXBRR3QzTXpGbzlHbFhBWjFlTVo1SEdWNmw4bnRjYkFhZTlZb3h3cjlJcDFQYzU0WXRRR2lPNkE?oc=5",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -36991,6 +37001,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBsOHpsRFVxbHQzV2tTWmppS25MbXZTS1p0TWFWMkNuVEZUZEoxOEJENXBRR3QzTXpGbzlHbFhBWjFlTVo1SEdWNmw4bnRjYkFhZTlZb3h3cjlJcDFQYzU0WXRRR2lPNkE?oc=5": {
+      "at": "2026-12-25T15:28:49+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiZEFVX3lxTE1rd19FbmxldF9KZWxzWENvbnJKOUVfMEZReTBZUC1uYnFqcGFmSC1ac2NOeEFHcTFHWGpTQ2x1bVptdUk0djU2eDcxOEtXV1MzVFFlMGMwaWR4OTBheXU1QmlSVmE?oc=5": {
       "at": "2026-12-23T20:29:10+00:00",
       "status": "review",
@@ -37265,6 +37280,10 @@
     },
     "werwulf|2026|https://screenrant.com/robert-eggers-movies-ranked-worst-best/": {
       "at": "2026-12-23T19:35:47+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://screenrant.com/werwulf-ending-explained/": {
+      "at": "2026-12-25T15:28:47+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://screenrant.com/werwulf-movie-review/": {
