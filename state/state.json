@@ -14546,6 +14546,26 @@
         "summary": "The headline calls the film a rare, unholy achievement, signaling strong praise.",
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE51a3RyQzZET2pRMzEyMmo3UkQyVXREa2JFbHRETTJvWmUzYkZ5UEtoZmI5X2pIV003U3Q5NTVKVHkxUWthVzBLUWpiMHllRThfY0dpcVl1SXlEZHBTRnFmVGhrbXRDLWI0bHhF?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T08:28:53+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "MovieFreak",
+        "rating": "3/4",
+        "summary": "Relentlessly bleak and disgusting, yet captivating thanks to raw performances and Eggers' meticulously detailed, oppressive world.",
+        "url": "http://moviefreak.com/werwulf-2026-movie-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-25T08:28:56+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "411Mania",
+        "rating": "",
+        "summary": "Only the headline loaded, so the critic's opinion is unknown; the verdict is a low-confidence guess.",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE00aTJHaHR0U1lzNng1bTRQUXlna0JrcE1wRlozTTB0MnhOVmpENHFna1pGcno3ZUN6RjNLWi1KcFgzMVZtcjFPNGx2b2t2WG9LdjdwdXVB?oc=5",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -36539,6 +36559,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "werwulf|2026|http://moviefreak.com/werwulf-2026-movie-review/": {
+      "at": "2026-12-25T08:28:53+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|http://www.markreviewsmovies.com/reviews/W/werwulf.htm": {
       "at": "2026-12-24T16:29:08+00:00",
       "status": "review",
@@ -36747,6 +36772,11 @@
     "werwulf|2026|https://news.google.com/rss/articles/CBMiUkFVX3lxTE02UnJZN0JVbFpfaTZEOXdLNml0R3YtLVpjVEVFdHdkUmpSbDUwNTB6RWY2eGlZOW5BdFF5dFNRSGdtSkdqek5nV190R0szT1dlNEHSAVdBVV95cUxNc0Y4YUl4Q25VWTNTQWZjZ3Z0UlBxQ3l2dE1RV0NuRl9OcXlMNkdHSGJVWnEzaHQxSXFHenZfeTFDRFhBdWRzY2RYVnlaR19IaHZvR09lQ3M?oc=5": {
       "at": "2026-12-23T23:29:14+00:00",
       "status": "duplicate"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiVkFVX3lxTE00aTJHaHR0U1lzNng1bTRQUXlna0JrcE1wRlozTTB0MnhOVmpENHFna1pGcno3ZUN6RjNLWi1KcFgzMVZtcjFPNGx2b2t2WG9LdjdwdXVB?oc=5": {
+      "at": "2026-12-25T08:28:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiVkFVX3lxTE1HZngwaVZGZjNPNlBfQzZXWEVITnl1N19RMmRUdlFoTG02NF82Q1ctUFpOaHAzb2JyenFjWVBjVlJmdTZnS0h3NnJfeVBmb2xYbV9lRkdn?oc=5": {
       "at": "2026-12-23T16:29:01+00:00",
