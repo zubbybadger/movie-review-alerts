@@ -14796,6 +14796,16 @@
         "summary": "The critic calls Eggers' gross, brutal Nosferatu follow-up one of their favorite movies of 2026.",
         "url": "https://www.tomsguide.com/entertainment/movies/werwulf-review-robert-eggers-gross-brutal-follow-up-to-nosferatu-is-one-of-my-favorite-movies-of-2026",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-26T02:29:20+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Film Threat",
+        "rating": "",
+        "summary": "Breathtaking craft, Taylor-Johnson's physical performance, and shocking, accurate medieval lore make it the critic's favorite Eggers film.",
+        "url": "https://filmthreat.com/reviews/werwulf/",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -32123,6 +32133,10 @@
       "at": "2026-12-24T02:29:08+00:00",
       "status": "duplicate"
     },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMickFVX3lxTFB2THpLMERycVRXYTQzeTdvWl9LR19WMmR0OGpQakotcFRiTzU3Rjg3Mm8zNzhTTHoxTmFKSkNzVnpUYzNGUEkyXzJ6Vms1U3UtODQxZUV2Q3hySnFLRnY3YkF5M2xBVFJublZ4Q2VTS0Y4UQ?oc=5": {
+      "at": "2026-12-26T02:29:21+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMid0FVX3lxTFBYTjVoN2VlaXhMS0NhUkptZzY2dWp1bGF0QVQ0c000cFdjeFlieUR3NTJyUE5qZklMUUVfaURBbHNKVlNEN1lkNWc0MWdsSU80LVNxX1RGU1pBUDJ2OTQwWXdrMFBfMFllWTNUOGUzTklrZFc0TzRV?oc=5": {
       "at": "2026-12-23T03:29:03+00:00",
       "status": "review",
@@ -37129,6 +37143,11 @@
     "werwulf|2026|https://filmhounds.co.uk/2026/12/23/werwulf-film-review/": {
       "at": "2026-12-23T17:50:48+00:00",
       "status": "duplicate",
+      "verdict": "fresh"
+    },
+    "werwulf|2026|https://filmthreat.com/reviews/werwulf/": {
+      "at": "2026-12-26T02:29:20+00:00",
+      "status": "review",
       "verdict": "fresh"
     },
     "werwulf|2026|https://freshfiction.tv/werwulf-review-robert-eggers-bleak-masterpiece-delves-deep-into-fear-dread-and-trauma/": {
