@@ -10432,6 +10432,16 @@
         "summary": "An acceptable holiday outing for young kids, but overstuffed and fine to wait for on streaming.",
         "url": "https://www.absolutegeeks.com/tv-2/the-angry-birds-movie-3-review-come-for-the-birds-survive-the-pee-jokes/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-26T18:22:38+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Hollywood in Toto",
+        "rating": "2/4",
+        "summary": "A mild, villainless retread with recycled jokes that struggles to justify its existence, though Josh Gad and the animation offer some charm.",
+        "url": "https://www.hollywoodintoto.com/featherweight-angry-birds-movie-3-should-end-franchise/?utm_source=rss&utm_medium=rss&utm_campaign=featherweight-angry-birds-movie-3-should-end-franchise",
+        "verdict": "rotten"
       }
     ],
     "the cat in the hat|2026": [
@@ -17700,6 +17710,10 @@
     },
     "artificial|2026|https://www.hollywoodreporter.com/movies/movie-news/ike-barinholtz-elon-musk-portrayal-artificial-response-1236774927/": {
       "at": "2026-12-11T20:28:48+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/": {
+      "at": "2026-12-26T18:22:33+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.hollywoodreporter.com/movies/movie-reviews/artificial-review-andrew-garfield-luca-guadagnino-open-ai-1236723005/": {
@@ -32545,6 +32559,10 @@
       "at": "2026-12-24T21:28:57+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/": {
+      "at": "2026-12-26T18:22:26+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://www.hollywoodreporter.com/movies/movie-reviews/jumanji-open-road-review-dwayne-johnson-jack-black-1236781325/": {
       "at": "2026-12-22T16:28:58+00:00",
       "status": "review",
@@ -33161,6 +33179,10 @@
       "at": "2026-12-24T21:29:02+00:00",
       "status": "not_review"
     },
+    "mr irrelevant|2026|https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/": {
+      "at": "2026-12-26T18:22:31+00:00",
+      "status": "not_review"
+    },
     "mr irrelevant|2026|https://www.hollywoodreporter.com/movies/movie-reviews/mr-irrelevant-review-david-corenswet-1236780252/": {
       "at": "2026-12-21T14:20:49+00:00",
       "status": "review",
@@ -33449,6 +33471,15 @@
     "the angry birds movie 3||https://www.fwweekly.com/2026/12/22/422429/": {
       "at": "2026-12-22T22:29:42+00:00",
       "status": "not_review"
+    },
+    "the angry birds movie 3||https://www.hollywoodintoto.com/featherweight-angry-birds-movie-3-should-end-franchise/": {
+      "at": "2026-12-26T18:22:43+00:00",
+      "status": "duplicate"
+    },
+    "the angry birds movie 3||https://www.hollywoodintoto.com/featherweight-angry-birds-movie-3-should-end-franchise/?utm_source=rss&utm_medium=rss&utm_campaign=featherweight-angry-birds-movie-3-should-end-franchise": {
+      "at": "2026-12-26T18:22:38+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "the angry birds movie 3||https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/": {
       "at": "2026-12-24T21:29:01+00:00",
@@ -37931,6 +37962,10 @@
       "at": "2026-12-24T18:28:53+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://variety.com/2026/film/news/aaron-taylor-johnson-werwulf-prosthetic-makeup-team-1236978828/": {
+      "at": "2026-12-26T18:22:24+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://variety.com/2026/film/reviews/werwulf-review-1236983535/": {
       "at": "2026-12-23T15:04:16+00:00",
       "status": "review",
@@ -38091,6 +38126,10 @@
     },
     "werwulf|2026|https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-1236783705/": {
       "at": "2026-12-24T21:28:59+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.hollywoodreporter.com/movies/movie-news/jumanji-open-world-box-office-christmas-doomsday-werwulf-2-1236784018/": {
+      "at": "2026-12-26T18:22:27+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://www.hollywoodreporter.com/movies/movie-news/werwulf-reviews-roundup-critics-aaron-taylor-johnson-horror-1236782996/": {
