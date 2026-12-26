@@ -14786,6 +14786,16 @@
         "summary": "Despite striking visuals and a strong Taylor-Johnson performance, excessive filth, cluttered symbolism, and emotional remoteness leave an unsatisfying whole.",
         "url": "https://thesunbreak.com/2026/12/25/werwulf-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-26T00:21:13+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Tom's Guide",
+        "rating": "",
+        "summary": "The critic calls Eggers' gross, brutal Nosferatu follow-up one of their favorite movies of 2026.",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbHFzVmE2SThZalNWeUZBSWRsTFRXN1RydWpwR3lVbUp5NFB0QXFiU3A2aXBsZ09Fa1dmV2pRSVpPM2UxQXNFTFF5RURFN2k1eDB4dEtjaWk0RnpxbjJNQ3JsdTNsbnRRYThnRmFNZ3lROFM1LTQtX0VPbEdYSXpEWjhKZzJNZXFPWnphVTBBT1RYYllfVGZKa2R2S1l6bmp0MUR4Z3VvVHpNX2gtbXVpOExXSFk2bUxjcmt3R3lpWVYwcFRVOTBLS29wYjVPblU2VE13dXFDQWZUcm0tSzJieVlR?oc=5",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -32226,6 +32236,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "jumanji open world|2026|https://screenrant.com/jumanji-open-world-awkwafina-ming-fleetfoot-absence-jake-kasdan-explained/": {
+      "at": "2026-12-26T00:21:04+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://screenrant.com/jumanji-open-world-movie-ending-explained/": {
       "at": "2026-12-25T14:29:17+00:00",
       "status": "not_review"
@@ -32724,6 +32738,10 @@
       "at": "2026-12-21T14:21:23+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://news.google.com/rss/articles/CBMidkFVX3lxTE9zRkdsQV9OSDI0Mnl6ek52Uk43bmZzS1R2Unktc3ZWNHQ1RmRXX2dEVVd4Z1FoeklEYWRnUmpEVDFvai1fRFZUNlNMRmJfbFFQckFoVEp3ZngxeUFmQXpSdE84V2dTbk8yRURyWTVFQ1owd3I5U1E?oc=5": {
+      "at": "2026-12-26T00:21:08+00:00",
+      "status": "not_review"
     },
     "mr irrelevant|2026|https://news.google.com/rss/articles/CBMie0FVX3lxTE85dmJISXVxRVBidld6akFKcGdLckEwQWE4ZEptLXNtZnlzU2gxQUZib0lYN3MxcmtyaEJYV01BQXhVYVYtMS1haTBNNEd6WFRPc3J2cTMtWkRNWWhlMFVBR21WVERPeGVhMzl3N1ZEaTBLaGlrVHBLb0s1WQ?oc=5": {
       "at": "2026-12-21T21:29:20+00:00",
@@ -37187,6 +37205,11 @@
       "at": "2026-12-23T15:05:25+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbHFzVmE2SThZalNWeUZBSWRsTFRXN1RydWpwR3lVbUp5NFB0QXFiU3A2aXBsZ09Fa1dmV2pRSVpPM2UxQXNFTFF5RURFN2k1eDB4dEtjaWk0RnpxbjJNQ3JsdTNsbnRRYThnRmFNZ3lROFM1LTQtX0VPbEdYSXpEWjhKZzJNZXFPWnphVTBBT1RYYllfVGZKa2R2S1l6bmp0MUR4Z3VvVHpNX2gtbXVpOExXSFk2bUxjcmt3R3lpWVYwcFRVOTBLS29wYjVPblU2VE13dXFDQWZUcm0tSzJieVlR?oc=5": {
+      "at": "2026-12-26T00:21:13+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcTlFX2FsQmdpNVVLeUNleVhRMXVob2tuRlFWZkpTNFgzUmxyUDRqM0RDS1V5U3BxRUZrd1Z6WVljU0tNeW01SzJNbkN5QUFnT2dfeU9ZZldvUGRMX1NYSm4tMjItUkpCYTM2eTg1RkM5NEVXMmVyc09tU2hOeElqVDR1WWV5UURBNzJ6OThneWlreGNQZHB6c3NXalJfUUI5LUtncVNVdjFTaTVIX1g2VDhobGRpSHR4M2tvdmYtaE1GdTJGemZDbHZ1MFFJZVhYcHFJLXR6aTNUSkFkWlViRGpGeFAwdnc?oc=5": {
       "at": "2026-12-21T23:29:10+00:00",
       "status": "not_review"
@@ -37334,6 +37357,10 @@
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMidkFVX3lxTE13N185c012aDVfVVNNeXVUZWRWQUdudjFEQW84Q0N1SkZvUzgwZ2FrdU51WDM5NExkZzgtREhhWW9aTDIzRThCaVZNNW9SaGtuandEVHRPcThIS2xRNDZfWFA3LVhxckFLTHJKMXBmcHlydGc2MkE?oc=5": {
       "at": "2026-12-24T04:28:49+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMidkFVX3lxTE9zRkdsQV9OSDI0Mnl6ek52Uk43bmZzS1R2Unktc3ZWNHQ1RmRXX2dEVVd4Z1FoeklEYWRnUmpEVDFvai1fRFZUNlNMRmJfbFFQckFoVEp3ZngxeUFmQXpSdE84V2dTbk8yRURyWTVFQ1owd3I5U1E?oc=5": {
+      "at": "2026-12-26T00:21:06+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMie0FVX3lxTE9DOVpNMjdraDAyTk1kTVZ1cDUxNEJYUG1Wbzd4WE1UclBCQkNHLUZHTTVHQkVvclRMOWN3RjZwRVJWZ2U4dVlwSlc3R0hZUlBBNUczZDlrLU15RENpcnVuZUpXNmlaVnUwT2lyOHpRa0ZzdFV3TFE3OEdJbw?oc=5": {
