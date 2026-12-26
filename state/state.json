@@ -17443,6 +17443,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "artificial|2026|https://www.cinefilia.blog/2026/12/ciros-club-nocturno-hollywood-clasico.html": {
+      "at": "2026-12-26T05:28:55+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.comingsoon.net/movies/news/2233511-david-fincher-defends-brad-pitt-cliff-booth-movie-ai-usage": {
       "at": "2026-11-30T17:29:32+00:00",
       "status": "not_review"
@@ -17980,6 +17984,10 @@
     },
     "artificial|2026|https://www.livemint.com/companies/news/worth-480-million-what-will-jio-and-accenture-s-artificial-intelligence-venture-spend-its-money-on-11796279000262.html": {
       "at": "2026-12-03T06:29:20+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.livemint.com/money/ai-girlfriends-vs-sophie-rain-after-earning-121m-onlyfans-creator-blames-artificial-intelligence-for-losing-revenue-11798260000144.html": {
+      "at": "2026-12-26T05:28:59+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.metacritic.com/movie/artificial/": {
@@ -32891,6 +32899,10 @@
       "at": "2026-12-22T13:29:13+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://screenrant.com/mr-irrelevant-movie-rotten-tomatoes-audience-score/": {
+      "at": "2026-12-26T05:28:57+00:00",
+      "status": "not_review"
     },
     "mr irrelevant|2026|https://silverscreenriot.com/movies-in-theaters-christmas-2026/": {
       "at": "2026-12-24T14:29:24+00:00",
