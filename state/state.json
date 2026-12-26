@@ -10060,6 +10060,16 @@
         "summary": "A winning, tear-jerking drama, if a bit uneven.",
         "url": "https://film-book.com/film-review-mr-irrelevant-2026-an-emotionally-involving-sports-drama-with-solid-performances-all-around/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-26T20:28:49+00:00",
+        "confidence": "high",
+        "critic": "Susan Granger",
+        "outlet": "SusanGranger.com",
+        "rating": "9/10",
+        "summary": "A powerful, inspirational, heartfelt sports tearjerker with warm humor and deft direction, likened to classic crowd-pleasers.",
+        "url": "https://www.susangranger.com/?p=19598",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -16954,6 +16964,10 @@
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMifkFVX3lxTE9aczRkQjY1Q2hqWENwcll6amJwQ2UtTERfQjROWFhsbDJBQm9HS2dMUGE1NVI1VFVOOFd2ZG9XUFZQZ0dVQ1V5N1JlVkhsUm9JWWhJeEJTaWwxdXh6S055LVR4V0hTeDFyQmdIY2ZxYXZaVy1hZU9zV2s5eHBzUQ?oc=5": {
       "at": "2026-12-22T16:29:21+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://news.google.com/rss/articles/CBMigwFBVV95cUxPRFFBS1laeXFub2NZR21VazQtX3QxVzR2Ti1sY1JGdVlralhPcURoa3ZlRy1fT0hFMGM1eTUxQ2x2OW1QVVlfTlJoOHlMLU5WWExQR21uenRvWEtPRjZ2MlFHXzJVbERlVnNZNXdDbEoyWjlqN1RuaDVDRDFHR3VubnBtWQ?oc=5": {
+      "at": "2026-12-26T20:29:03+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnotNzVXVG5OeWw1LWtRVm84QmNiQUZWbEx2VXhrRkIwVXNDOXZqemlaYUdiTUNUWWJESmhvcXVydlpsYjRmQWpuZGRNS2RnSjlfOEdfY0lFTGhhSW5CMjN4RTJPTzhRbmQ3cUtDYlAtWDBXMjRLZ2NHaERZN0xXalVpdmM?oc=5": {
@@ -32190,10 +32204,18 @@
       "at": "2026-12-22T12:29:04+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://movieweb.com/jumanji-open-world-christmas-box-office-record/": {
+      "at": "2026-12-26T20:28:56+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://movieweb.com/jumanji-open-world-review/": {
       "at": "2026-12-22T14:04:25+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://movieweb.com/jumanji-open-world-robin-williams-dwayne-johnson/": {
+      "at": "2026-12-26T20:28:58+00:00",
+      "status": "not_review"
     },
     "jumanji open world|2026|https://movieweb.com/jumanji-open-world-rotten-tomatoes-score/": {
       "at": "2026-12-22T16:29:13+00:00",
@@ -33244,6 +33266,11 @@
     },
     "mr irrelevant|2026|https://www.slantmagazine.com/film/mr-irrelevant-review-jonathan-levine/": {
       "at": "2026-12-21T14:20:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://www.susangranger.com/?p=19598": {
+      "at": "2026-12-26T20:28:49+00:00",
       "status": "review",
       "verdict": "fresh"
     },
