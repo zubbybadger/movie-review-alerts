@@ -9428,6 +9428,16 @@
         "summary": "A close call that gets a pass thanks to the cast and the holiday timing.",
         "url": "https://film-book.com/film-review-jumanji-open-world-2026-an-adventure-that-squeezes-by-with-a-lot-of-help-from-a-talented-cast/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-26T03:28:47+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "The Latino Slant",
+        "rating": "",
+        "summary": "Headline calls the film safe but charming, suggesting a mildly positive take despite its lack of risk-taking.",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNmJGSkMxdV83MV9pYTlFM1gyN0doLV8yYURYa1FIY09tc0h4OVpTaGNnYlRybEktMkhLNTNaQVkwbzhqdXJyeVpBUThMaXJkT0Y2UXFqZUNwbUxDUjdyWEFzdVlZM3A2cWdnSW50WVZLclNTVkt1c1ZvOTRsZWM4SGQxNkdPX3lBU2dsNTZmWW03TXBDaDBCZzNPS1ZTRnc?oc=5",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -17934,6 +17944,10 @@
     },
     "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/prepare-for-catastrophic-risks-mi6-chief-warns-ai-could-threaten-banking-crack-encryption-11796519220918.html": {
       "at": "2026-12-06T02:28:53+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/tennis-legend-serena-williams-forays-into-ai-industry-announces-plan-to-build-agent-to-support-her-work-at-starfire-11798252173568.html": {
+      "at": "2026-12-26T03:28:45+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.livemint.com/ai/artificial-intelligence/trump-amodei-india-world-divided-ai-regulation-governments-treaty-us-eu-china-binding-rules-11797853021958.html": {
@@ -32174,6 +32188,11 @@
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMimwFBVV95cUxNTk12RE0waUxYQkRtakU4T2oxcUE3MFVwVS1Wd3FWZ1d6QmZidXA2U2hBUFV5dVVCemFZVFk4LXMtQU5rV2tjekliai1tUHdzUFNldWNZanY3OG1BbHpxOUlxN0s2VERnTzRiT0pGc0ZrSk5LOXJyUURnWTJXZ2RLNGo3Nzg4Yjl4RVpac2VpQ2cxeXA5dWJ4Y0JaVQ?oc=5": {
       "at": "2026-12-21T22:29:49+00:00",
       "status": "not_review"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMinwFBVV95cUxPNmJGSkMxdV83MV9pYTlFM1gyN0doLV8yYURYa1FIY09tc0h4OVpTaGNnYlRybEktMkhLNTNaQVkwbzhqdXJyeVpBUThMaXJkT0Y2UXFqZUNwbUxDUjdyWEFzdVlZM3A2cWdnSW50WVZLclNTVkt1c1ZvOTRsZWM4SGQxNkdPX3lBU2dsNTZmWW03TXBDaDBCZzNPS1ZTRnc?oc=5": {
+      "at": "2026-12-26T03:28:47+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMinwFBVV95cUxQcThpSXRYbk1Uejk2UlRrZWYyQTc3SURJNzREZWtKTzFjb1l0NlRPVWJpTTlSczc1akt1N1liNVFvZ1BqbVdhRGR4RHdGaHZ0V3ZrWEN5d1hiLUVPeUpyTWk0MC1LQk9uS25lYjNhaWRFOFNnYzNzcU5lRTRiSzlvUFhvQnRrM0k4TFNHX1Mzd3RMWjNyLUxjVGlnS1U3ckk?oc=5": {
       "at": "2026-12-22T22:37:58+00:00",
