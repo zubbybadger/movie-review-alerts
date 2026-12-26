@@ -980,6 +980,16 @@
         "summary": "The headline praises it as a timely, accurate drama about how AI slipped out of control.",
         "url": "https://fandomwire.com/artificial-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-26T21:28:47+00:00",
+        "confidence": "medium",
+        "critic": "Susan Granger",
+        "outlet": "SusanGranger.com",
+        "rating": "7/10",
+        "summary": "Calls it a timely, bleakly insightful and scathing look at AI's evolution, though she notes it ignores AI's real benefits.",
+        "url": "https://www.susangranger.com/?p=19602",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -18267,6 +18277,11 @@
       "at": "2026-12-22T13:29:15+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "artificial|2026|https://www.susangranger.com/?p=19602": {
+      "at": "2026-12-26T21:28:47+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www.telegraph.co.uk/films/2026/10/11/artificial-review-andrew-garfield/": {
       "at": "2026-11-30T16:41:02+00:00",
@@ -37731,6 +37746,10 @@
       "at": "2026-12-22T14:04:30+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMilgFBVV95cUxOcjVEQ3pNTjlnT1NObFNteGFLSlpROUNjeC0tZDBOU0dCbmJXZlR1bjl3b3ZoWWVtUWd6QWoyQmx5V1JHSk1BSThZRF81d1V0Wlk3cE5tTUF0aGdKVmxUUVFzUXVnTG40dEpKekgwVWxLWTBPNkRzUXpFeWROR0M2aWdFY3RnaFBJWnFTbVhQQS1rd3o3U2c?oc=5": {
+      "at": "2026-12-26T21:28:51+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMilgFBVV95cUxQdEExN1FlenNIMjI2ZlNaSlV3NXc3ZkpBLVB2UGVPQk1EZkVLTE5HV3pPZlB0THF4dGxabUlSTzBDeTFfcWFQTEZsQlZNZWk4dUpPRTJaNEo5WFZicF9VeVdrLUJuQkd3bXdacldKSWdpcWd2QzhvTGhHUjhjRmh6MVhqYXB0MWttbEVoSVhRS1dvbHVTWkE?oc=5": {
       "at": "2026-12-23T18:29:07+00:00",
       "status": "duplicate",
@@ -38007,6 +38026,10 @@
     },
     "werwulf|2026|https://variety.com/2026/film/features/werwulf-aaron-taylor-johnson-movement-coach-robert-eggers-1236975228/": {
       "at": "2026-12-23T21:29:17+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://variety.com/2026/film/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/": {
+      "at": "2026-12-26T21:28:45+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://variety.com/2026/film/features/werwulf-robert-eggers-transformation-christmas-release-date-1236976810/": {
