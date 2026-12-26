@@ -9438,6 +9438,16 @@
         "summary": "A safe but charming popcorn flick and a good enough end to the trilogy.",
         "url": "https://thelatinoslant.com/movie-tv-reviews/jumanji-open-world-is-a-safe-but-charming-final-level/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-26T09:28:59+00:00",
+        "confidence": "low",
+        "critic": "Anthony Morris",
+        "outlet": "It's Better in the Dark",
+        "rating": "",
+        "summary": "Solid family entertainment with decent action and committed cast, but the franchise feels worn and it's time to put it back in the box.",
+        "url": "https://itsbetterinthedark.blogspot.com/2026/12/review-jumanji-open-world.html",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -16984,6 +16994,10 @@
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMitwFBVV95cUxQX1BDX0lZOGJYTmU3aTg4X0RyX0s1S01SWnZEN2FvdjBzWS1obFBkZEw3MEJxbi1uYW85TGdXakFhRUNHYzVDd1lkMzcyZ0R5RnIxeS0za2lZMEh6MTFYSUFlVERjRWhuQkE1ajhpR1lTUFFoN1lSd0xVa3llWGxrM0hfQXZEV0xDN3NRbVpRQlBnckZib0tFRDNrYVl3MkhpaVViY0pfUWZ4OFplMUh2bUJnMW12WTTSAbwBQVVfeXFMUDdCTmpDTnRKR0VDdEk3dXdIaXBzUkFISnl4eTlESU40MXZYb20waVAtR1UtWEJrdHlWSHlvVkFoSlV2N1JNdk5NMjY1VGRCVGlrNTI1WnpJbU1PTUZNeWNNWjVDTUxmQkUtWTNLYllJVnlpN3YyaW5ud2x2QV9lRXdqTUJURlVPQzJHbU5sTEdpZldON2NWVmVFOXQ5NS1mNno2M3VyT2JCMmdtWktadzl3bkdzdERHcDB6aVY?oc=5": {
       "at": "2026-12-25T21:28:53+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVzdKNjBBYy1mVVNaRVNTOVBlcWVsTzlUcDhYZTc5dzhTRllVOW1zQmcwRGZYZkNMNUFoZ3d2V2JLNU1FOGtNdHpWMXA0NGhmQ240RnczQndIbk05TFFvY3RWaTdwZVdQUHdVd3F6WjBVNThGa1pGb29jSUhaU2dROG5rRXVlZ2RzMTBKV1RlSEJxbFVScnViTU9RR20zbHZLN3JSSzJ0akpTcW5jQnpTT2dEUVZxN3JM?oc=5": {
+      "at": "2026-12-26T09:29:01+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSzhWRHZqdmZHa0xYYzVibFlKcE9lVGV3S0RhRWhWZUpMU0c4ZjJaQVFRb3V2ZFcyN1dTVG9LcExJZGxNRWhZQkx5M183dUtNamNuNW91MWJmM0xMUnlFVUkwb0hKRTdSM1kwZ1dMbENpR3ZWMURlb29RTmlSZnlLRDhMS1hXcTg3RDRvRFhaZ3JWN1N4M3E0djYwWUllWVlpMUEtUHZvQ29JMGJKVEhmTjRnVTZjU3hDM21OcmRjYWQ?oc=5": {
@@ -32067,6 +32081,11 @@
       "at": "2026-12-24T09:29:43+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://itsbetterinthedark.blogspot.com/2026/12/review-jumanji-open-world.html": {
+      "at": "2026-12-26T09:28:59+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "jumanji open world|2026|https://kkfi.org/program-episodes/freeze-frame-the-debut-r-jumanji-open-world-pg-13-the-angry-birds-movie-3-pg/": {
       "at": "2026-12-25T05:28:58+00:00",
