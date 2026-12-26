@@ -970,6 +970,16 @@
         "summary": "Borisov is the true star, but it does not transcend other Silicon Valley tales.",
         "url": "https://consequence.net/2026/10/artificial-review-luca-guadagnino-andrew-garfield/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-26T11:29:05+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "FandomWire",
+        "rating": "",
+        "summary": "The headline praises it as a timely, accurate drama about how AI slipped out of control.",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzaFFMUWZmRkdsal9qX25UdHJHQU9XWDNVMUlDeFM1eEFuSWdoQTl4Tk9XbXJtY3lUZ1pDY2drQ1Q4eTlNdDlZU1M0cURHeUYwX1I0?oc=5",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -16847,6 +16857,11 @@
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wdDZKYXJPRlBZMXQ3UWxsLUJVVHhyZjlxT1hWbGlJVTdYcHlPYTZZYWhFV0RUSEZmRFRRV3k3cS1RaXA5VkE2b0ZkWFBoQzQ?oc=5": {
       "at": "2026-12-15T07:40:22+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://news.google.com/rss/articles/CBMiU0FVX3lxTFAzaFFMUWZmRkdsal9qX25UdHJHQU9XWDNVMUlDeFM1eEFuSWdoQTl4Tk9XbXJtY3lUZ1pDY2drQ1Q4eTlNdDlZU1M0cURHeUYwX1I0?oc=5": {
+      "at": "2026-12-26T11:29:05+00:00",
       "status": "review",
       "verdict": "fresh"
     },
