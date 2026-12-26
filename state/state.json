@@ -17099,6 +17099,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://screenrant.com/artificial-movie-true-story/": {
+      "at": "2026-12-26T15:29:11+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://screenrant.com/best-independent-movies-2026-ranked/": {
       "at": "2026-12-15T17:28:59+00:00",
       "status": "not_review"
@@ -18118,6 +18122,10 @@
       "at": "2026-11-30T16:54:26+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "artificial|2026|https://www.polygon.com/artificial-intelligence-ai-content-rejection-increase-study/": {
+      "at": "2026-12-26T15:29:08+00:00",
+      "status": "not_review"
     },
     "artificial|2026|https://www.popmatters.com/artificial-luca-guadagnino-bfi-lff": {
       "at": "2026-11-30T16:54:31+00:00",
@@ -37749,6 +37757,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://screenrant.com/werwulf-movie-werewolf-lore-legends-change-history/": {
+      "at": "2026-12-26T15:29:12+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://silverscreenriot.com/movies-in-theaters-christmas-2026/": {
       "at": "2026-12-24T14:29:22+00:00",
       "status": "not_review"
@@ -37953,6 +37965,10 @@
     },
     "werwulf|2026|https://www.denofgeek.com/culture/real-werewolves-trials-killers-legends-behind-werwulf/": {
       "at": "2026-12-21T22:29:32+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.denofgeek.com/movies/werwulf-ending-explained/": {
+      "at": "2026-12-26T15:29:15+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://www.denofgeek.com/movies/werwulf-exclusive-look-robert-eggers-career/": {
