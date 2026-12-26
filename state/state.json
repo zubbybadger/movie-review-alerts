@@ -38075,6 +38075,14 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://www.nytimes.com/2026/12/26/movies/robert-eggers-werwulf-clip.html": {
+      "at": "2026-12-26T10:29:07+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://www.nytimes.com/video/movies/100000011324212/werwulf-scene.html": {
+      "at": "2026-12-26T10:29:09+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://www.original-cin.ca/posts/2026/12/23/werwulf-art-house-horrormeister-robert-eggers-builds-a-dark-lycanthropic-mood-piece": {
       "at": "2026-12-24T02:29:10+00:00",
       "status": "review",
