@@ -14816,6 +14816,16 @@
         "summary": "Breathtaking craft, Taylor-Johnson's physical performance, and shocking, accurate medieval lore make it the critic's favorite Eggers film.",
         "url": "https://filmthreat.com/reviews/werwulf/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-26T07:29:00+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "FandomWire",
+        "rating": "",
+        "summary": "Headline praises it as a gut-wrenching, brutal tragedy of epic proportions, suggesting a strongly positive take.",
+        "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE40ckRzeWU2ODRiMFFDUTZUQTVWSkpFMkVtLXhvdkJOYlhjTHlRaXJBQnNDTV9JRkt5d3RJWTUzRDdENUpFZmlkVVlUdHh5TnM?oc=5",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -18261,6 +18271,10 @@
     },
     "artificial|2026|https://www.winnipegfreepress.com/opinion/analysis/2026/12/22/pros-and-cons-of-personal-ai-use-tricky-to-balance": {
       "at": "2026-12-22T07:29:13+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.winnipegfreepress.com/opinion/analysis/2026/12/26/canada-is-under-attack-by-ai": {
+      "at": "2026-12-26T07:28:58+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www2.thedailybeast.com/obsessed/artificial-sam-altman-is-going-to-absolutely-hate-this-movie-about-him": {
@@ -37279,6 +37293,11 @@
     "werwulf|2026|https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JdkdLeDVqYXp0MzF1amxJdDJjNm9JMk9RalVHSUc2TTAxUlc4ejlicDRLUEluTjFxOG0zVWxaWXlsYXJueUxTNG5FQmRWRjg?oc=5": {
       "at": "2026-12-23T19:29:24+00:00",
       "status": "duplicate"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiT0FVX3lxTE40ckRzeWU2ODRiMFFDUTZUQTVWSkpFMkVtLXhvdkJOYlhjTHlRaXJBQnNDTV9JRkt5d3RJWTUzRDdENUpFZmlkVVlUdHh5TnM?oc=5": {
+      "at": "2026-12-26T07:29:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiTkFVX3lxTE03cjZzMXp0RXJCejN2cnFRU21ZRVVZZERZME4xY1pXamkyem1RZ2hjWGVXZGNnUTE4aFZoQVRfOFpYZ1JORFF0M096RGJNQdIBU0FVX3lxTE9fMFBiU1RfNTdfUFB0b2twRTBuRDhEWjJLeXBEUEJBdzhTTXl6cWZvb2pfR2F1QXJ4WGlma2Iwa2VoNEx2M1ptYldNMnUtUWVQVThn?oc=5": {
       "at": "2026-12-23T18:29:03+00:00",
