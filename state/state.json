@@ -9458,6 +9458,16 @@
         "summary": "Solid family entertainment with decent action and committed cast, but the franchise feels worn and it's time to put it back in the box.",
         "url": "https://itsbetterinthedark.blogspot.com/2026/12/review-jumanji-open-world.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-26T16:29:12+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "FilmFeeder",
+        "rating": "",
+        "summary": "Committed cast and some lively set-pieces, but comedic possibilities underexplored and the climax is bland and underwhelming.",
+        "url": "https://filmfeeder.co.uk/film-reviews/jumanji-open-world-dir-jake-kasdan?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-open-world-dir-jake-kasdan",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -32095,6 +32105,15 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://filmfeeder.co.uk/film-reviews/jumanji-open-world-dir-jake-kasdan": {
+      "at": "2026-12-26T16:29:17+00:00",
+      "status": "duplicate"
+    },
+    "jumanji open world|2026|https://filmfeeder.co.uk/film-reviews/jumanji-open-world-dir-jake-kasdan?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-open-world-dir-jake-kasdan": {
+      "at": "2026-12-26T16:29:12+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "jumanji open world|2026|https://filmthreat.com/reviews/jumanji-open-world/": {
       "at": "2026-12-24T09:29:41+00:00",
       "status": "review",
@@ -32340,6 +32359,10 @@
       "at": "2026-12-23T20:43:02+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://screenrant.com/dwayne-johnson-jumanji-open-world-box-office-opening-weekend-domestic-result/": {
+      "at": "2026-12-26T16:29:22+00:00",
+      "status": "not_review"
     },
     "jumanji open world|2026|https://screenrant.com/jumanji-open-world-awkwafina-ming-fleetfoot-absence-jake-kasdan-explained/": {
       "at": "2026-12-26T00:21:04+00:00",
@@ -37214,6 +37237,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://deadline.com/2026/12/box-office-christmas-doomsday-jumanji-werwulf-1237258800/": {
+      "at": "2026-12-26T16:29:21+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/": {
       "at": "2026-12-24T23:28:59+00:00",
       "status": "not_review"
@@ -37521,6 +37548,10 @@
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMifEFVX3lxTFAtdmxGeThZV1JCQVE1ODFqTXNQYTNFVkhKdmI4bmVDU0VFSTBYWXc1dEoyZXlMRHNULTBHNHVrcTJTd2VoVzJKb3VJWm9XRHFXNlVpVk56RHpCUXNEVldWNW5DblFOV0RRQ2NVMkVJRXVUejhCLXZmazQyN1PSAYIBQVVfeXFMUEdNNEhnWVE2aTJkbFRxX2VGcy15Z1NLM2c0QnNWcVNIcWZOMFJGNURWdERzNWlLZk5PckdTYXlEMTVYTGJzcDZhd2JabXM3Q3Q0Ul8zNFdudVl4VDNTWDVpT1ZrN2tMZ2FwWDRGeV9Xc0VEdEpCN2tKZUMtOE55RGhrUQ?oc=5": {
       "at": "2026-12-25T21:28:50+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMifEFVX3lxTFBSSm9YeC1GcWdmem9CWjIwVUhEdVlPcHV0T3JVU0lTdTlZRGZVUzV4TGpwaTNYSENWaUpKTDNnTEFfOUkxdF9BUlZ0SVRSeklmRm1wd2txd3lwWVhCMnV3Ukw1bm9LZGh4dG1LWnBFVGtOOElUaG1iRFhDRG0?oc=5": {
+      "at": "2026-12-26T16:29:25+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMifkFVX3lxTFBYdkpMWTZ5am0tZzhwOTJkd29sanNqUEZqb3N6NkxUeEdnWFlvV1NkQ0lMSHdIVExHRGx2ZWN0Y2x6SjhuWGxkWWlVV253SVJRbGhyTjcwdmxCWERFVm1yRVV2dGR4V3lxbzk0Q0pENnlBZUFEQTYzZ3RveEU1Zw?oc=5": {
