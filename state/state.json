@@ -17228,6 +17228,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://screenrant.com/andrew-garfield-artificial-box-office-opening-weekend-domestic-result/": {
+      "at": "2026-12-27T16:29:33+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://screenrant.com/artifical-ending-explained/": {
       "at": "2026-12-25T20:23:59+00:00",
       "status": "not_review"
@@ -32239,6 +32243,10 @@
       "at": "2026-12-26T14:29:08+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://collider.com/robert-eggers-werwulf-box-office-20-million/": {
+      "at": "2026-12-27T16:29:28+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://collider.com/tag/movie/jumanji-4/": {
       "at": "2026-12-22T14:04:18+00:00",
       "status": "not_review"
@@ -32617,6 +32625,10 @@
       "at": "2026-12-25T19:29:18+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/": {
+      "at": "2026-12-27T16:29:19+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/": {
       "at": "2026-12-26T17:29:01+00:00",
       "status": "not_review"
@@ -32660,6 +32672,10 @@
       "at": "2026-12-22T15:29:22+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://www.cbr.com/jumanji-open-world-rotten-tomatoes-audience-score/": {
+      "at": "2026-12-27T16:29:35+00:00",
+      "status": "not_review"
     },
     "jumanji open world|2026|https://www.cbr.com/jumanji-open-world-rotten-tomatoes-score/": {
       "at": "2026-12-22T22:30:12+00:00",
@@ -33268,6 +33284,10 @@
     },
     "mr irrelevant|2026|https://time.com/article/2026/12/25/mr-irrelevant-john-tuggle-true-story/": {
       "at": "2026-12-25T12:29:02+00:00",
+      "status": "not_review"
+    },
+    "mr irrelevant|2026|https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/": {
+      "at": "2026-12-27T16:29:23+00:00",
       "status": "not_review"
     },
     "mr irrelevant|2026|https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/": {
@@ -37486,6 +37506,10 @@
       "at": "2026-12-23T14:29:47+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://collider.com/robert-eggers-werwulf-box-office-20-million/": {
+      "at": "2026-12-27T16:29:30+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://collider.com/robert-eggers-werwulf-darkest-horror-movie/": {
       "at": "2026-12-23T18:29:01+00:00",
       "status": "not_review"
@@ -38246,6 +38270,10 @@
     },
     "werwulf|2026|https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/": {
       "at": "2026-12-26T19:29:22+00:00",
+      "status": "not_review"
+    },
+    "werwulf|2026|https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-dominates-jumanji-3-starts-strong-1236984730/": {
+      "at": "2026-12-27T16:29:21+00:00",
       "status": "not_review"
     },
     "werwulf|2026|https://variety.com/2026/film/box-office/christmas-box-office-avengers-doomsday-jumanji-3-1236984538/": {
