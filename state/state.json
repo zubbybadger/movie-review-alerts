@@ -990,6 +990,16 @@
         "summary": "Calls it a timely, bleakly insightful and scathing look at AI's evolution, though she notes it ignores AI's real benefits.",
         "url": "https://www.susangranger.com/?p=19602",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-27T18:29:38+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Far Out Magazine",
+        "rating": "",
+        "summary": "The headline praises the film as a humanist, darkly hilarious deep-dive into the impending AI collapse.",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1IS1VmVjltRGNKWDIwcXJwQ2hNLU13S0tRMzRFVV9vSUJYTWVEaEhtZzBIUl9mbVpCMkdDcjhmWEQ2TTBBMlhxOFdVTVVZbVd1Yy1RZkVNMGYyYmgtRHFadDdFdDBtSG80cV92LUtmM0lGZlotUHNqNA?oc=5",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -9478,6 +9488,16 @@
         "summary": "Committed cast and some lively set-pieces, but comedic possibilities underexplored and the climax is bland and underwhelming.",
         "url": "https://filmfeeder.co.uk/film-reviews/jumanji-open-world-dir-jake-kasdan?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-open-world-dir-jake-kasdan",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-27T18:29:28+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Imagery at the Movies",
+        "rating": "",
+        "summary": "Entertaining with laugh-out-loud moments and fun avatar performances, though each sequel loses some magic and the princess subplot falls flat.",
+        "url": "https://imageryatthemovies.com/on-screen/jumanji-open-world-review/?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-open-world-review",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -14976,6 +14996,16 @@
         "summary": "Despite top-notch craft and acting, the critic found the gruesome, Satanic-laden film and sparse Olde English dialogue no fun at all.",
         "url": "https://jmuvies.blogspot.com/2026/12/debut-sings-mr-irrelevant-runs-as.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-27T18:29:25+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "outlet": "Imagery at the Movies",
+        "rating": "",
+        "summary": "Praises the chilling visuals, tragic tone and Taylor-Johnson's performance, though the barely intelligible Old English dialogue will alienate many viewers.",
+        "url": "https://imageryatthemovies.com/on-screen/werwulf-review/?utm_source=rss&utm_medium=rss&utm_campaign=werwulf-review",
+        "verdict": "fresh"
       }
     ],
     "wicker|": [
@@ -16610,8 +16640,16 @@
       "at": "2026-12-02T10:29:38+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://deadline.com/2026/12/billie-lourd-remembers-carrie-fisher-10-years-after-death-1237259025/": {
+      "at": "2026-12-27T18:29:22+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://deadline.com/2026/12/harry-potter-mark-mylod-no-ai-hbo-1237233995/": {
       "at": "2026-12-08T13:28:39+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://deadline.com/2026/12/indie-film-box-office-strong-with-artificial-the-debut-1237258979/": {
+      "at": "2026-12-27T18:29:17+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/": {
@@ -17059,6 +17097,11 @@
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMickFVX3lxTFAydlpNSkpybVB6dGlnd04wTkZ2aTliVU1LWHNmUzJQcm5TMG9LTWhIay1NZ3ZEM2JURWd0N3JLODlaWWR4X3lYcUxYZjZOSHBzMjY1U3NiOFRZUGVUUlpTR21NQ0k4eW1WSEZHcVJ5LXBYZw?oc=5": {
       "at": "2026-12-05T21:29:06+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://news.google.com/rss/articles/CBMieEFVX3lxTE1IS1VmVjltRGNKWDIwcXJwQ2hNLU13S0tRMzRFVV9vSUJYTWVEaEhtZzBIUl9mbVpCMkdDcjhmWEQ2TTBBMlhxOFdVTVVZbVd1Yy1RZkVNMGYyYmgtRHFadDdFdDBtSG80cV92LUtmM0lGZlotUHNqNA?oc=5": {
+      "at": "2026-12-27T18:29:38+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -18043,6 +18086,10 @@
     },
     "artificial|2026|https://www.indiewire.com/news/analysis/netflix-marvel-david-ellison-ted-sarandos-kevin-feige-ai-1235234783/": {
       "at": "2026-12-09T20:28:44+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.indiewire.com/news/box-office/box-office-artificial-scores-per-screen-average-2026-1235239489/": {
+      "at": "2026-12-27T18:29:08+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.indiewire.com/news/box-office/box-office-jumanji-open-world-previews-robert-eggers-werwulf-1235239430/": {
@@ -32226,6 +32273,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "jumanji open world|2026|https://boundingintocomics.com/movies/movie-news/jumanji-open-world-sets-christmas-day-record-with-25-85m-but-inflation-tempers-the-win": {
+      "at": "2026-12-27T18:29:12+00:00",
+      "status": "not_review"
+    },
     "jumanji open world|2026|https://collider.com/dwayne-johnson-jumanji-open-world-box-office-25-million/": {
       "at": "2026-12-26T17:29:13+00:00",
       "status": "not_review"
@@ -32294,6 +32345,15 @@
     },
     "jumanji open world|2026|https://hipertextual.com/cine-television/jumanji-mundo-abierto-critica/": {
       "at": "2026-12-24T09:29:43+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "jumanji open world|2026|https://imageryatthemovies.com/on-screen/jumanji-open-world-review/": {
+      "at": "2026-12-27T18:29:32+00:00",
+      "status": "duplicate"
+    },
+    "jumanji open world|2026|https://imageryatthemovies.com/on-screen/jumanji-open-world-review/?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-open-world-review": {
+      "at": "2026-12-27T18:29:28+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -32451,6 +32511,10 @@
     },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMigwFBVV95cUxQVnNFcVdZem8zNnB4V01EWnl5dURyZExFbjZCMENncTczZDNoRWVIMVprWGpqOW9UdjdOejljVmpNVmFKYzdVcW8wUWpOTTVTeDQ4blZ5NzRDNnhmRl9TSzd4amV0QmZWZGlHdm85V0hGNWVIVlctQkVmb0NSbkZPTk1UYw?oc=5": {
       "at": "2026-12-23T10:29:29+00:00",
+      "status": "not_review"
+    },
+    "jumanji open world|2026|https://news.google.com/rss/articles/CBMihwFBVV95cUxPeEp0MTV3eUw0bXlZUVZhQWs2M1NJcUhqSHd5bFF6TVZWaUNMMVhWV2FnSUJVMEZGM2MzX0I4QlBvYUdGd25VU2hSTWV2M0FxYnNZUDB5LXpEOUtMVGRYemo0cW1hcmNrZWU0Y2djNVdQWEU3R3pjcXFMYXF6SXM3dG1YazVoRXc?oc=5": {
+      "at": "2026-12-27T18:29:36+00:00",
       "status": "not_review"
     },
     "jumanji open world|2026|https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbHd2Unotd0VUeFUzdVUzVS04NG5vdVdCYWY1UnRHOFptc3dsWmxlS1lENGtyVEltbVVza0ktRUk4WFd4U1JDaGVrLUotaDhTYm5TY1lnNG1qNFJ2bGNzSDQ3ZXU2eDFUTDlQLVA1aGdHY2R2RXItSndGY0pHTXBsUDdDQk9UUFMw?oc=5": {
@@ -32790,6 +32854,10 @@
       "at": "2026-12-24T11:29:11+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "jumanji open world|2026|https://www.livemint.com/entertainment/dwayne-johnsons-jumanji-open-world-breaks-guy-ritchies-17-year-old-christmas-box-office-record-with-25-8-million-11798394979696.html": {
+      "at": "2026-12-27T18:29:34+00:00",
+      "status": "not_review"
     },
     "jumanji open world|2026|https://www.nytimes.com/2026/12/22/movies/jumanji-open-world-review.html": {
       "at": "2026-12-22T14:20:32+00:00",
@@ -33516,6 +33584,10 @@
     },
     "the angry birds movie 3||https://chicago.suntimes.com/movies-and-tv/2026/11/26/holiday-movies-2026-richard-roepers-12-most-anticipated": {
       "at": "2026-12-21T14:28:53+00:00",
+      "status": "not_review"
+    },
+    "the angry birds movie 3||https://collider.com/walton-goggins-hexed-removed-from-2000-theaters-box-office/": {
+      "at": "2026-12-27T18:29:24+00:00",
       "status": "not_review"
     },
     "the angry birds movie 3||https://culturemixonline.com/review-the-angry-birds-movie-3-starring-the-voices-of-jason-sudeikis-josh-gad-emma-myers-rachel-bloom-walker-scobell-danny-mcbride-and-tim-robinson/": {
@@ -37605,6 +37677,15 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://imageryatthemovies.com/on-screen/werwulf-review/": {
+      "at": "2026-12-27T18:29:29+00:00",
+      "status": "duplicate"
+    },
+    "werwulf|2026|https://imageryatthemovies.com/on-screen/werwulf-review/?utm_source=rss&utm_medium=rss&utm_campaign=werwulf-review": {
+      "at": "2026-12-27T18:29:25+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://inreviewonline.com/2026/12/23/werwulf-review/": {
       "at": "2026-12-23T15:18:59+00:00",
       "status": "review",
@@ -38537,6 +38618,10 @@
       "at": "2026-12-25T17:29:00+00:00",
       "status": "not_review"
     },
+    "werwulf|2026|https://www.indiewire.com/news/box-office/werwulf-box-office-werwulf-robert-eggers-earns-20-million-1235239486/": {
+      "at": "2026-12-27T18:29:10+00:00",
+      "status": "not_review"
+    },
     "werwulf|2026|https://www.killermoviereviews.com/movie/werwulf/": {
       "at": "2026-12-25T01:29:18+00:00",
       "status": "review",
@@ -38724,6 +38809,10 @@
       "at": "2026-12-23T15:29:46+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "werwulf|2026|https://www.winnipegfreepress.com/arts-and-life/entertainment/2026/12/27/avengers-doomsday-fights-off-newcomers-jumanji-and-werwulf-at-the-box-office": {
+      "at": "2026-12-27T18:29:15+00:00",
+      "status": "not_review"
     },
     "werwulf|2026|https://www.yahoo.com/entertainment/movies/article/werwulf-review-robert-eggerss-follow-up-to-nosferatu-is-a-total-bore-that-does-not-deliver-what-it-promises-150000976.html": {
       "at": "2026-12-23T17:50:46+00:00",
