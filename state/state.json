@@ -14926,6 +14926,26 @@
         "summary": "Deeply unsettling, but thrilling in its craft and in complete command of the medium.",
         "url": "https://www.commonsensemedia.org/movie-reviews/werwulf",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-27T00:29:03+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Winter is Coming",
+        "rating": "",
+        "summary": "Only the headline is available; it calls the film dark and unforgiving, which likely reads as praise for its grim tone.",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Cb0tIVU1uMzVSTHotczg0TGhlYVdhTGlBZ19DQ1lfU29iTktUdjRUZDY0Qk03VG5IdlFmN04tQ2hmSm9hQTRjN1Zmd1RpMG8wbTJr?oc=5",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-27T00:29:05+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Film-Book.com",
+        "rating": "",
+        "summary": "The headline praises the technical craft but calls the story hollow, suggesting a mixed-to-negative take; only the headline was available.",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMDhUeHRJZnM3cUVjaHJ0MmIwbVFVT0ViaS1kcUZpc0FvazEweUNyS25zb2FyYzlhS1ZabTFCTWl5Z0tqeXo3STV3QlFzQmJrUGhTNndlRTZwSHZGdUVnSFg2YlhXUlkwRXlfYjRmZ3oxTkt4RTloYmF2TXhlLU9ZYXlucVBWUE1LZVlkUmxnTC1wdFBDdWNPdko5UlVqaXFQSVdGZGszcUZRRE9kTlNIQW1WYjFFczh60gG-AUFVX3lxTE03cll4M2R4SDNGdGduNnBVRVdQX2RNaTZLS1VvaUxmaEFNTkJBaW9fSEwyY0l6alVqWS1mUEM0ZE5kejRCbmdhN3picnFQeGplMDdfR1U0VHhhOHVXaDI4MlB5bFllTzFtMHlHQWhZb2ZGRmwwTVVrMFF4WGN1clBGVWl1dURKMElfNFlvVWtnTGJHeDFoVzk0Q1lWMnRwTENxQkJ5T0NvbW5jQk9RMmU5LU5nZ2lFYmZCc2dGMXc?oc=5",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -37564,6 +37584,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiU0FVX3lxTE5Cb0tIVU1uMzVSTHotczg0TGhlYVdhTGlBZ19DQ1lfU29iTktUdjRUZDY0Qk03VG5IdlFmN04tQ2hmSm9hQTRjN1Zmd1RpMG8wbTJr?oc=5": {
+      "at": "2026-12-27T00:29:03+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://news.google.com/rss/articles/CBMiUkFVX3lxTE02UnJZN0JVbFpfaTZEOXdLNml0R3YtLVpjVEVFdHdkUmpSbDUwNTB6RWY2eGlZOW5BdFF5dFNRSGdtSkdqek5nV190R0szT1dlNEE?oc=5": {
       "at": "2026-12-23T15:19:21+00:00",
       "status": "duplicate",
@@ -37900,6 +37925,11 @@
     "werwulf|2026|https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWEgzNkJrYTlLMnQ4b0NDX0xYN243eFljWDd4MnZER0tjMVgtenJ0YURob1BFUk1qUDBwSTdNd181LTJ1R1R2bzlCdmdBR3FObXVsWVhja28xamdPYjVVLVZZU0FNRFlUc0lzdkRmMjktN0tIS2t3U0FiQU4tc29YVmE5bktqUVJoamRDU3kyQ0tVT091N0I2c0lybjdqbnRITWVxNWp4MUktbXB2VjJLdGkwY2k3MVBB?oc=5": {
       "at": "2026-12-24T20:47:38+00:00",
       "status": "duplicate"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMDhUeHRJZnM3cUVjaHJ0MmIwbVFVT0ViaS1kcUZpc0FvazEweUNyS25zb2FyYzlhS1ZabTFCTWl5Z0tqeXo3STV3QlFzQmJrUGhTNndlRTZwSHZGdUVnSFg2YlhXUlkwRXlfYjRmZ3oxTkt4RTloYmF2TXhlLU9ZYXlucVBWUE1LZVlkUmxnTC1wdFBDdWNPdko5UlVqaXFQSVdGZGszcUZRRE9kTlNIQW1WYjFFczh60gG-AUFVX3lxTE03cll4M2R4SDNGdGduNnBVRVdQX2RNaTZLS1VvaUxmaEFNTkJBaW9fSEwyY0l6alVqWS1mUEM0ZE5kejRCbmdhN3picnFQeGplMDdfR1U0VHhhOHVXaDI4MlB5bFllTzFtMHlHQWhZb2ZGRmwwTVVrMFF4WGN1clBGVWl1dURKMElfNFlvVWtnTGJHeDFoVzk0Q1lWMnRwTENxQkJ5T0NvbW5jQk9RMmU5LU5nZ2lFYmZCc2dGMXc?oc=5": {
+      "at": "2026-12-27T00:29:05+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMivwFBVV95cUxPT0VIU1R2dWtwZWRUbjR6eHo3ZkN2ZnNzT2VndU5hWEE3eVhfRjBqSm5LQ01VY0FGaDlzdXBsNjZ2eFJQSVFCbDRna3pNWDlrd05jdUdjT3dOel9BbXNRZnUyMXhnMEhmM3RmWkhPWFJPWkFsNUctbDNiN1RvZTlCM1BwbFpGVTVqZXRBZlRNRFJOX2VmUkRoa0l3czFZcWRyM25pOTFMdTlnT1JHTUhyRlc1MjhtY05IZUM1S1oyMA?oc=5": {
       "at": "2026-12-22T17:29:28+00:00",
