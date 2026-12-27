@@ -492,3 +492,10 @@ sites:
   - https://news.google.com/rss/search?q=site:apnews.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:flickonclick.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:film-book.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-27 by the daily sweep.
+  - https://news.google.com/rss/search?q=site:positivelynaperville.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thecuratedculture.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thelastthingisee.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:forbes.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:redcarpetcrash.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:thatparkplace.com&hl=en-US&gl=US&ceid=US:en

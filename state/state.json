@@ -9498,6 +9498,26 @@
         "summary": "Entertaining with laugh-out-loud moments and fun avatar performances, though each sequel loses some magic and the princess subplot falls flat.",
         "url": "https://imageryatthemovies.com/on-screen/jumanji-open-world-review/?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-open-world-review",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-27T20:45:00+00:00",
+        "confidence": "high",
+        "critic": "Tarek Fayoumi",
+        "outlet": "Positively Naperville",
+        "rating": "2/4",
+        "summary": "Redundant, with a fun cast let down by flat writing.",
+        "url": "https://www.positivelynaperville.com/2026/12/27/movies-with-tarek-jumanji-open-world/164126",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-27T20:45:00+00:00",
+        "confidence": "low",
+        "critic": "Rob Boggan",
+        "outlet": "The Curated Culture",
+        "rating": "C+",
+        "summary": "A solid way to wrap up this version of Jumanji if you temper expectations.",
+        "url": "https://thecuratedculture.com/jumanji-open-world-review/",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -10120,6 +10140,16 @@
         "summary": "Charming Corenswet and terrific Isabel May carry a sadly moving story, though it plays like a made-for-TV film; still worth a holiday outing.",
         "url": "https://jmuvies.blogspot.com/2026/12/debut-sings-mr-irrelevant-runs-as.html",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-27T20:45:00+00:00",
+        "confidence": "high",
+        "critic": "Adam Courtliff",
+        "outlet": "RedCarpetCrash",
+        "rating": "B+",
+        "summary": "One of the best sports biopics in recent memory.",
+        "url": "https://redcarpetcrash.com/movie-review-mr-irrelevant-2/",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -10512,6 +10542,16 @@
         "summary": "A quick cash-grab stretched past its welcome, though its heart is in the right place.",
         "url": "https://film-book.com/film-review-the-angry-birds-movie-3-2026-this-animated-sequel-features-fun-ideas-stretched-out-way-too-much/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-27T20:45:00+00:00",
+        "confidence": "medium",
+        "critic": "Morgan Stradling",
+        "outlet": "That Park Place",
+        "rating": "6/10",
+        "summary": "A fun little romp for the whole family.",
+        "url": "https://www.yahoo.com/entertainment/movies/articles/review-angry-birds-movie-3-224532738.html",
+        "verdict": "fresh"
       }
     ],
     "the cat in the hat|2026": [
@@ -15005,6 +15045,26 @@
         "rating": "",
         "summary": "Praises the chilling visuals, tragic tone and Taylor-Johnson's performance, though the barely intelligible Old English dialogue will alienate many viewers.",
         "url": "https://imageryatthemovies.com/on-screen/werwulf-review/?utm_source=rss&utm_medium=rss&utm_campaign=werwulf-review",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-27T20:45:00+00:00",
+        "confidence": "high",
+        "critic": "Brent McKnight",
+        "outlet": "The Last Thing I See",
+        "rating": "B",
+        "summary": "Enjoyable enough, though Eggers could branch out more next time.",
+        "url": "https://www.thelastthingisee.com/2026/12/werwulf-2026-movie-review.html",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-27T20:45:00+00:00",
+        "confidence": "low",
+        "critic": "Erik Kain",
+        "outlet": "Forbes",
+        "rating": "",
+        "summary": "A great, well-crafted movie that the critic found deeply unpleasant.",
+        "url": "https://www.forbes.com/sites/erikkain/2026/12/26/werwulf-review-suffocatingly-bleak-and-brutal/",
         "verdict": "fresh"
       }
     ],
@@ -32666,6 +32726,11 @@
       "at": "2026-12-23T16:14:28+00:00",
       "status": "not_review"
     },
+    "jumanji open world|2026|https://thecuratedculture.com/jumanji-open-world-review/": {
+      "at": "2026-12-27T20:45:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "jumanji open world|2026|https://thefilmverdict.com/jumanji-open-world-film-review/": {
       "at": "2026-12-24T20:47:49+00:00",
       "status": "review",
@@ -32884,6 +32949,11 @@
     "jumanji open world|2026|https://www.polygon.com/jumanji-open-world-movie-streaming-release-date-vod-netflix/": {
       "at": "2026-12-26T14:29:06+00:00",
       "status": "not_review"
+    },
+    "jumanji open world|2026|https://www.positivelynaperville.com/2026/12/27/movies-with-tarek-jumanji-open-world/164126": {
+      "at": "2026-12-27T20:45:00+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "jumanji open world|2026|https://www.radiotimes.com/movies/jumanji-open-world-review/": {
       "at": "2026-12-22T14:29:09+00:00",
@@ -33287,6 +33357,11 @@
     },
     "mr irrelevant|2026|https://punchdrunkcritics.com/2026/12/review-mr-irrelevant/": {
       "at": "2026-12-25T02:29:10+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "mr irrelevant|2026|https://redcarpetcrash.com/movie-review-mr-irrelevant-2/": {
+      "at": "2026-12-27T20:45:00+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -33867,6 +33942,11 @@
     },
     "the angry birds movie 3||https://www.thewrap.com/creative-content/movies/angry-birds-3-review/": {
       "at": "2026-12-21T17:28:43+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "the angry birds movie 3||https://www.yahoo.com/entertainment/movies/articles/review-angry-birds-movie-3-224532738.html": {
+      "at": "2026-12-27T20:45:00+00:00",
       "status": "review",
       "verdict": "fresh"
     },
@@ -38557,6 +38637,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "werwulf|2026|https://www.forbes.com/sites/erikkain/2026/12/26/werwulf-review-suffocatingly-bleak-and-brutal/": {
+      "at": "2026-12-27T20:45:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "werwulf|2026|https://www.heyuguys.com/werwulf-review/": {
       "at": "2026-12-23T17:51:09+00:00",
       "status": "review",
@@ -38798,6 +38883,11 @@
       "at": "2026-12-23T15:29:55+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "werwulf|2026|https://www.thelastthingisee.com/2026/12/werwulf-2026-movie-review.html": {
+      "at": "2026-12-27T20:45:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "werwulf|2026|https://www.theringer.com/2026/12/23/movies/werwulf-review-robert-eggers-aaron-taylor-johnson-horror": {
       "at": "2026-12-23T17:50:49+00:00",
