@@ -14966,6 +14966,16 @@
         "summary": "Despite top-notch craft and acting, the critic found the gruesome, Satanic-laden film and sparse Olde English dialogue no fun at all.",
         "url": "https://jmuvies.blogspot.com/2026/12/debut-sings-mr-irrelevant-runs-as.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-27T08:29:13+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Variety Australia",
+        "rating": "",
+        "summary": "Only the headline is available; calling it a 'lump of Christmas coal' suggests disappointment, though it may be playful about the bleak tone.",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByWDkya2NxcVhKY3U5Y082XzU4MVVHMTRKZHkxVEJpQWxUY3FjOUxYcnd3QlpOMTA1TnI4d2RNa1hVTTdjeHhnM2NXMkhDdF9RR0lqQnp5ZkxueWhNeXNfZHp0cUpuUUtUbnI0WFF1dw?oc=5",
+        "verdict": "rotten"
       }
     ],
     "wicker|": [
@@ -16800,6 +16810,10 @@
     },
     "artificial|2026|https://indianexpress.com/article/technology/artificial-intelligence/adobe-launches-new-tools-to-help-businesses-adapt-to-ai-powered-online-shopping-11011832/": {
       "at": "2026-12-18T14:30:13+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://indianexpress.com/article/technology/artificial-intelligence/ai-chatbots-medical-advice-new-research-study-11022704/": {
+      "at": "2026-12-27T08:29:11+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://indianexpress.com/article/technology/artificial-intelligence/ai-is-going-too-fast-google-researcher-quits-warns-safety-research-is-falling-behind-11012574/": {
@@ -37748,6 +37762,11 @@
       "at": "2026-12-24T01:29:19+00:00",
       "status": "duplicate",
       "verdict": "fresh"
+    },
+    "werwulf|2026|https://news.google.com/rss/articles/CBMib0FVX3lxTFByWDkya2NxcVhKY3U5Y082XzU4MVVHMTRKZHkxVEJpQWxUY3FjOUxYcnd3QlpOMTA1TnI4d2RNa1hVTTdjeHhnM2NXMkhDdF9RR0lqQnp5ZkxueWhNeXNfZHp0cUpuUUtUbnI0WFF1dw?oc=5": {
+      "at": "2026-12-27T08:29:13+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "werwulf|2026|https://news.google.com/rss/articles/CBMibEFVX3lxTE9VNXNzeWc0cWdNU0Z0U0VxVHhVNGJTaFUyU3pILVp5TmlWaG5Vb3psZXBIWDZRNjVLRmdCZmlHekdxZTJ0eU9iV1g5OV9nODlnY19kdWIzS3ZFX0tWZXZhZVRFNmlDUW02Z1Uzdg?oc=5": {
       "at": "2026-12-24T07:28:55+00:00",
