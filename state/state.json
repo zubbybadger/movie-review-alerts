@@ -9528,6 +9528,16 @@
         "summary": "Running on fumes and at least 20 minutes too long; comfort food for fans.",
         "url": "https://www.reelviews.net/reelviews/jumanji-open-world",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-27T22:30:11+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Third Coast Review",
+        "rating": "",
+        "summary": "A phoned-in, desperate conclusion with seemingly improvised plotting and chaotic direction; only Karen Gillan stands out.",
+        "url": "https://thirdcoastreview.com/film-tv/2026/12/27/review-jumanji-open-world",
+        "verdict": "rotten"
       }
     ],
     "mr irrelevant|2026": [
@@ -32792,6 +32802,11 @@
     },
     "jumanji open world|2026|https://thereveal.film/in-review-werwulf-jumanji-open-world/": {
       "at": "2026-12-23T15:04:27+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "jumanji open world|2026|https://thirdcoastreview.com/film-tv/2026/12/27/review-jumanji-open-world": {
+      "at": "2026-12-27T22:30:11+00:00",
       "status": "review",
       "verdict": "rotten"
     },
