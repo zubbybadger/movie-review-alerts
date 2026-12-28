@@ -1030,6 +1030,16 @@
         "summary": "Terrifically written and acted, with Garfield as a superb movie villain and a strong Borisov.",
         "url": "https://www.sfchronicle.com/entertainment/movies-tv/article/artificial-openai-movie-review-22566192.php",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-28T21:08:44+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "CBR",
+        "rating": "",
+        "summary": "A timely, terrifying masterpiece with a stellar ensemble, led by Garfield and Borisov, offering vital commentary on AI and corporate greed.",
+        "url": "https://www.cbr.com/artificial-review/",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -17854,6 +17864,11 @@
     "artificial|2026|https://www.cbr.com/10-anime-with-overpowered-tech-that-makes-superpowers-obsolete/": {
       "at": "2026-12-12T21:28:50+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.cbr.com/artificial-review/": {
+      "at": "2026-12-28T21:08:44+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www.cbr.com/crunchyroll-manga-mitchel-berger-ai-response/": {
       "at": "2026-12-02T19:29:28+00:00",
