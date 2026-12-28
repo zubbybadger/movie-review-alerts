@@ -10192,6 +10192,18 @@
         "verdict": "fresh"
       }
     ],
+    "pendulum|2027": [
+      {
+        "at": "2026-12-28T12:50:45+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Horror-Fix",
+        "rating": "",
+        "summary": "The headline mocks the film's sluggish pacing, suggesting the critic found it tediously slow.",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SY3NLVjFyZDFNRE5aNGctNmFRWnNKcUdpb2NTRGJ6c2NCSUR1Ykh0WDhIVTI0UDFGeFVxeXpqMnFzY1UzZXM1cWZNdFI4VVdBZXBDMXFYaXE?oc=5",
+        "verdict": "rotten"
+      }
+    ],
     "the angry birds movie 3|": [
       {
         "at": "2026-12-21T14:28:47+00:00",
@@ -33824,6 +33836,39 @@
       "at": "2026-12-22T22:29:39+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "pendulum|2027|https://horror-fix.com/pendulum-movie-review/": {
+      "at": "2026-12-28T12:50:57+00:00",
+      "status": "duplicate"
+    },
+    "pendulum|2027|https://horrorobsessive.com/2026/12/27/pendulum-healing-scariest-word-new-year/": {
+      "at": "2026-12-28T12:51:00+00:00",
+      "status": "not_review"
+    },
+    "pendulum|2027|https://metacritichelp.zendesk.com/hc/en-us": {
+      "at": "2026-12-28T12:50:52+00:00",
+      "status": "not_review"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SY3NLVjFyZDFNRE5aNGctNmFRWnNKcUdpb2NTRGJ6c2NCSUR1Ykh0WDhIVTI0UDFGeFVxeXpqMnFzY1UzZXM1cWZNdFI4VVdBZXBDMXFYaXE?oc=5": {
+      "at": "2026-12-28T12:50:45+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMia0FVX3lxTE14Z09GZ1FOVzlIZE0tOVFLQ0ZpSnAydHFVNE5neE82cTNhNHRzRktYemZUZGMtUmMxSGlmc21lVHhkUE9scXl0bDVKMl9CUTlFYXdKRXR5NjJkeHlENnA0azFJTk5WWkV2V3Fr?oc=5": {
+      "at": "2026-12-28T12:50:50+00:00",
+      "status": "not_review"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiekFVX3lxTE9ISWYyQWtLd0JfN3dzX2o0VzNqV0ZENnB1X1NQQXR2eWFsd3ZMRkJpZkVLcWY2Vmdab1pKMld3WFdVb1U5ZURObVlsdXBfd0xfSHNrLVFjc29IdnQ1a1AyVXdfbDZadnNRRXprNUNrak1zNTlkYmJUblNB?oc=5": {
+      "at": "2026-12-28T12:50:47+00:00",
+      "status": "not_review"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMilAFBVV95cUxNWFNHUjNFMXJQU0wzazJXRTZKR1RXR20xSVFhYktfajA4ZGFBTExfSnNJNkMzR0lEMkhBTWd0VGNOZ0NrdjdFNmhndm5OLTRfdjVfUk5Wbld0OTF3M3Rxc2JNNUkwVVppNmZhZlJBTjhheTNlZW5xcHNUOTBlRWU2UmRuWlV0V0VZbVphajRtTHJxclFs?oc=5": {
+      "at": "2026-12-28T12:50:49+00:00",
+      "status": "not_review"
+    },
+    "pendulum|2027|https://theholofiles.com/2026/12/21/exclusive-interview-pendulum-mark-heyman/": {
+      "at": "2026-12-28T12:50:41+00:00",
+      "status": "not_review"
     },
     "the angry birds movie 3||http://www.markreviewsmovies.com/reviews/A/angrybirdsmovie3.htm": {
       "at": "2026-12-23T15:29:43+00:00",
