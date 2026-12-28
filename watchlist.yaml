@@ -5,53 +5,15 @@
 # movies that share a title.
 movies:
   # also_known_as lists other titles a movie goes by (e.g. on Spanish-language sites).
-  - title: "Jumanji: Open World"
-    year: 2026
-    also_known_as: ["Jumanji Open World", "Jumanji 3", "Jumanji: Mundo Abierto", "Jumanji: Mundo Aberto"]
+  - title: "Pendulum"
+    year: 2027
+    # Mark Heyman horror film (Joseph Gordon-Levitt, Phoebe Dynevor); opens Jan 1, 2027.
     review_pages:
-      - https://www.rottentomatoes.com/m/jumanji_open_world/reviews
-      - https://www.metacritic.com/movie/jumanji-open-world/critic-reviews/
+      - https://www.rottentomatoes.com/m/pendulum_2027/reviews
+      - https://www.metacritic.com/movie/pendulum/critic-reviews/
     review_urls:
-      - https://thefilmverdict.com/jumanji-open-world-film-review/
-  - title: "Werwulf"
-    year: 2026
-    review_pages:
-      - https://www.rottentomatoes.com/m/werwulf/reviews
-      - https://www.metacritic.com/movie/werwulf/critic-reviews/
-    review_urls:
-      - https://www.yahoo.com/entertainment/movies/article/werwulf-review-robert-eggerss-follow-up-to-nosferatu-is-a-total-bore-that-does-not-deliver-what-it-promises-150000976.html
-      - https://filmhounds.co.uk/2026/12/23/werwulf-film-review/
-      - https://www.theringer.com/2026/12/23/movies/werwulf-review-robert-eggers-aaron-taylor-johnson-horror
-      - https://www.phantasmag.com/articles-7/werwulf-review-robert-eggers-aaron-taylor-johnson-horror
-      - https://nerdist.com/article/werwulf-movie-review-robert-eggers/
-      - https://www.moviefone.com/news/movie-review-werwulf/
-      - https://www.dailyuw.com/article/review-werwulf-20261223
-      - https://mamasgeeky.com/2026/12/werwulf-movie-review.html
-      - https://www.dreadcentral.com/reviews/601809/werwulf-review-the-most-evil-werewolf-movie-ive-ever-seen-and-ive-seen-them-all/
-      - https://gizmodo.com/werwulf-review-robert-eggers-movie-film-aaron-taylor-johnson-2000851419
-      - https://cinemascholars.com/werwulf-review-the-humanity-of-the-beast/
-      - https://www.upi.com/Entertainment_News/Movies/2026/12/23/werwulf-movie-review-robert-eggers/8921797960588
-      - https://www.heyuguys.com/werwulf-review/
-  - title: "The Angry Birds Movie 3"
-    # no year: release moved from Jan 2027 to Dec 2026
-    also_known_as: ["Angry Birds Movie 3", "Angry Birds 3", "Angry Birds 3: La película", "Angry Birds 3: La Pelicula"]
-    review_pages:
-      - https://www.rottentomatoes.com/m/the_angry_birds_movie_3/reviews
-      - https://www.metacritic.com/movie/the-angry-birds-movie-3/critic-reviews/
-    review_urls:
-      - https://nerdtropolis.com/the-angry-birds-movie-3-review/
-      - https://loudandclearreviews.com/angry-birds-movie-3/
-  - title: "Mr. Irrelevant"
-    year: 2026
-    also_known_as: ["Mr Irrelevant", "Mr. Irrelevant: The John Tuggle Story", "Mr Irrelevant The John Tuggle Story"]
-    review_pages:
-      - https://www.rottentomatoes.com/m/mr_irrelevant_2026/reviews
-      - https://www.metacritic.com/movie/mr-irrelevant/critic-reviews/
-    review_urls:
-      - https://poppednews.com/2026/12/21/mr-irrelevant-review-david-corenswet/
-      - https://popternative.com/entertainment/mr-irrelevant-review-david-corenswet-impresses-in-one-of-the-best-sports-autobios-of-the-decade/
-      - https://clutchpoints.com/entertainment/mr-irrelevant-review-david-corenswet-2026-football-movie
-      - https://www.joblo.com/mr-irrelevant-review/
+      - https://horror-fix.com/pendulum-movie-review/
+      - https://horrorobsessive.com/2026/12/27/pendulum-healing-scariest-word-new-year/
   - title: "Artificial"
     year: 2026
     # review_pages: pages listing this movie's reviews; every outside link on them is checked.
@@ -499,3 +461,14 @@ sites:
   - https://news.google.com/rss/search?q=site:forbes.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:redcarpetcrash.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:thatparkplace.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-28: horror outlets for Pendulum.
+  - https://news.google.com/rss/search?q=site:horror-fix.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:horrorobsessive.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:fangoria.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:horrornews.net&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:ihorror.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:killerhorrorcritic.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:dailydead.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:wickedhorror.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:horrorbuzz.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:horrorfuel.com&hl=en-US&gl=US&ceid=US:en
