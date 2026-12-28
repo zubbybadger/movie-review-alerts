@@ -1013,12 +1013,12 @@
       },
       {
         "at": "2026-12-28T16:29:00+00:00",
-        "confidence": "medium",
-        "critic": "Drew Gillis",
+        "confidence": "high",
+        "critic": "Monica Castillo",
         "outlet": "The A.V. Club",
         "rating": "",
-        "summary": "Guadagnino reframes the Altman-Sutskever story as a seductive, desire-driven allegory for humanity's manipulative relationship with AI, which the critic finds compelling.",
-        "url": "https://www.avclub.com/artificial-sam-altman-luca-guadagnino-least-erotic-film-still-seductive",
+        "summary": "Scathingly comic cautionary tale that casts Altman as a manipulative villain, with an entertaining Garfield-Borisov pairing.",
+        "url": "https://www.avclub.com/artificial-review-openai-sam-altman-luca-guadagnino-andrew-garfield-elon-musk",
         "verdict": "fresh"
       }
     ],
@@ -10212,16 +10212,6 @@
         "summary": "Beautifully shot but painfully predictable; mistakes a lack of momentum for a slow burn.",
         "url": "https://horror-fix.com/pendulum-movie-review/",
         "verdict": "rotten"
-      },
-      {
-        "at": "2026-12-28T16:29:03+00:00",
-        "confidence": "low",
-        "critic": "",
-        "outlet": "Horror Obsessive",
-        "rating": "",
-        "summary": "The headline suggests the critic found Pendulum's horror take on healing effectively scary, though only the listing text was available.",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNWp0Ung3Um81ek44bDBvNTZJWXJMMGg1clZRMEJyX2s3S2RFQ293TGVHazlSWFBsWGxRSTZqN0RaTlRKM3RhTzR2YkRwbG1iSXFmQ2tRM0VkY0RJamNwQUE1WjRnaW1vQ193RXg0VldDeG1mS19KWkg2RnY4Q2VpellybC1Fdw?oc=5",
-        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -33905,7 +33895,7 @@
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMihgFBVV95cUxNNWp0Ung3Um81ek44bDBvNTZJWXJMMGg1clZRMEJyX2s3S2RFQ293TGVHazlSWFBsWGxRSTZqN0RaTlRKM3RhTzR2YkRwbG1iSXFmQ2tRM0VkY0RJamNwQUE1WjRnaW1vQ193RXg0VldDeG1mS19KWkg2RnY4Q2VpellybC1Fdw?oc=5": {
       "at": "2026-12-28T16:29:03+00:00",
-      "status": "review",
+      "status": "duplicate",
       "verdict": "fresh"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMilAFBVV95cUxNWFNHUjNFMXJQU0wzazJXRTZKR1RXR20xSVFhYktfajA4ZGFBTExfSnNJNkMzR0lEMkhBTWd0VGNOZ0NrdjdFNmhndm5OLTRfdjVfUk5Wbld0OTF3M3Rxc2JNNUkwVVppNmZhZlJBTjhheTNlZW5xcHNUOTBlRWU2UmRuWlV0V0VZbVphajRtTHJxclFs?oc=5": {
