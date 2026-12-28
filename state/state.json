@@ -9548,6 +9548,16 @@
         "summary": "A phoned-in, desperate conclusion with seemingly improvised plotting and chaotic direction; only Karen Gillan stands out.",
         "url": "https://thirdcoastreview.com/film-tv/2026/12/27/review-jumanji-open-world",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-28T10:34:29+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Fotogramas",
+        "rating": "",
+        "summary": "Enjoyable family adventure with a charming, funny cast, though the formula is worn, surprises are few and the villain is weak.",
+        "url": "https://www.fotogramas.es/peliculas-criticas/a74801257/jumanji-mundo-abierto-pelicula-critica-opinion/",
+        "verdict": "fresh"
       }
     ],
     "mr irrelevant|2026": [
@@ -33000,6 +33010,11 @@
     "jumanji open world|2026|https://www.fotogramas.es/noticias-cine/a74771586/karen-gillan-actriz-entrevista-jumanji-pelicula-dwayne-johnson-jack-black/": {
       "at": "2026-12-26T08:29:04+00:00",
       "status": "not_review"
+    },
+    "jumanji open world|2026|https://www.fotogramas.es/peliculas-criticas/a74801257/jumanji-mundo-abierto-pelicula-critica-opinion/": {
+      "at": "2026-12-28T10:34:29+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "jumanji open world|2026|https://www.hollywoodintoto.com/jumanji-trilogy-goes-out-on-a-high-note-mostly/?utm_source=rss&utm_medium=rss&utm_campaign=jumanji-trilogy-goes-out-on-a-high-note-mostly": {
       "at": "2026-12-22T16:29:12+00:00",
