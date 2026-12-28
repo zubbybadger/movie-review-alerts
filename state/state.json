@@ -1010,6 +1010,16 @@
         "summary": "Calls it one of the year's best mainstream films: complex, cogent, with Borisov's great performance and a touching finale.",
         "url": "https://48hills.org/2026/12/screen-grabs-spot-on-artificial-dives-into-the-ick-of-ai/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-28T16:29:00+00:00",
+        "confidence": "medium",
+        "critic": "Drew Gillis",
+        "outlet": "The A.V. Club",
+        "rating": "",
+        "summary": "Guadagnino reframes the Altman-Sutskever story as a seductive, desire-driven allegory for humanity's manipulative relationship with AI, which the critic finds compelling.",
+        "url": "https://www.avclub.com/artificial-sam-altman-luca-guadagnino-least-erotic-film-still-seductive",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -10202,6 +10212,16 @@
         "summary": "Beautifully shot but painfully predictable; mistakes a lack of momentum for a slow burn.",
         "url": "https://horror-fix.com/pendulum-movie-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-28T16:29:03+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Horror Obsessive",
+        "rating": "",
+        "summary": "The headline suggests the critic found Pendulum's horror take on healing effectively scary, though only the listing text was available.",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNWp0Ung3Um81ek44bDBvNTZJWXJMMGg1clZRMEJyX2s3S2RFQ293TGVHazlSWFBsWGxRSTZqN0RaTlRKM3RhTzR2YkRwbG1iSXFmQ2tRM0VkY0RJamNwQUE1WjRnaW1vQ193RXg0VldDeG1mS19KWkg2RnY4Q2VpellybC1Fdw?oc=5",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -17660,6 +17680,11 @@
     "artificial|2026|https://www.aarp.org/personal-technology/artificial-intelligence/": {
       "at": "2026-11-30T15:58:24+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.avclub.com/artificial-sam-altman-luca-guadagnino-least-erotic-film-still-seductive": {
+      "at": "2026-12-28T16:29:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www.avclub.com/ike-barinholtz-interview-elon-musk-artificial": {
       "at": "2026-12-23T13:29:03+00:00",
@@ -33878,8 +33903,21 @@
       "at": "2026-12-28T12:50:47+00:00",
       "status": "not_review"
     },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMihgFBVV95cUxNNWp0Ung3Um81ek44bDBvNTZJWXJMMGg1clZRMEJyX2s3S2RFQ293TGVHazlSWFBsWGxRSTZqN0RaTlRKM3RhTzR2YkRwbG1iSXFmQ2tRM0VkY0RJamNwQUE1WjRnaW1vQ193RXg0VldDeG1mS19KWkg2RnY4Q2VpellybC1Fdw?oc=5": {
+      "at": "2026-12-28T16:29:03+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "pendulum|2027|https://news.google.com/rss/articles/CBMilAFBVV95cUxNWFNHUjNFMXJQU0wzazJXRTZKR1RXR20xSVFhYktfajA4ZGFBTExfSnNJNkMzR0lEMkhBTWd0VGNOZ0NrdjdFNmhndm5OLTRfdjVfUk5Wbld0OTF3M3Rxc2JNNUkwVVppNmZhZlJBTjhheTNlZW5xcHNUOTBlRWU2UmRuWlV0V0VZbVphajRtTHJxclFs?oc=5": {
       "at": "2026-12-28T12:50:49+00:00",
+      "status": "not_review"
+    },
+    "pendulum|2027|https://screenanarchy.com/2026/12/opening-this-week-look-back-pendulum-un-flic.html": {
+      "at": "2026-12-28T16:28:58+00:00",
+      "status": "not_review"
+    },
+    "pendulum|2027|https://screenrant.com/video/pendulum-norman-reedus-joseph-gordon-levitt-phoebe-dynevor-director-interview/": {
+      "at": "2026-12-28T16:29:02+00:00",
       "status": "not_review"
     },
     "pendulum|2027|https://theholofiles.com/2026/12/21/exclusive-interview-pendulum-mark-heyman/": {
