@@ -10195,12 +10195,12 @@
     "pendulum|2027": [
       {
         "at": "2026-12-28T12:50:45+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "medium",
+        "critic": "Ash Hamilton",
         "outlet": "Horror-Fix",
-        "rating": "",
-        "summary": "The headline mocks the film's sluggish pacing, suggesting the critic found it tediously slow.",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SY3NLVjFyZDFNRE5aNGctNmFRWnNKcUdpb2NTRGJ6c2NCSUR1Ykh0WDhIVTI0UDFGeFVxeXpqMnFzY1UzZXM1cWZNdFI4VVdBZXBDMXFYaXE?oc=5",
+        "rating": "2.5/5",
+        "summary": "Beautifully shot but painfully predictable; mistakes a lack of momentum for a slow burn.",
+        "url": "https://horror-fix.com/pendulum-movie-review/",
         "verdict": "rotten"
       }
     ],
