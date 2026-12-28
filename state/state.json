@@ -1023,12 +1023,12 @@
       },
       {
         "at": "2026-12-28T18:30:09+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Bob Strauss",
         "outlet": "San Francisco Chronicle",
-        "rating": "",
-        "summary": "Only the headline is available; it describes Garfield's Sam Altman as a 'walking red flag,' which suggests a compelling performance, though the verdict is unclear.",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcFQ2SDE2RWpqLTd0S3k2RlpOVXJLaGRaRXdvM0NZTVd6eU45Q2V4WEpPU3lQR29vMENSVXhhbjZhZE5KVWptZWlQZktqa282S0FPQXJ2ZmhGOEZ2T25DQnF1RXQ1TjAwSXAxQ2ZfQUMyLWhZZE9SVy1lSzctQ3lYLTQ0eXdyRVA0bEh5SXBfNHBDVU55QnNkekE1QVRIZ25OMXcwWWlB?oc=5",
+        "rating": "4 stars",
+        "summary": "Terrifically written and acted, with Garfield as a superb movie villain and a strong Borisov.",
+        "url": "https://www.sfchronicle.com/entertainment/movies-tv/article/artificial-openai-movie-review-22566192.php",
         "verdict": "fresh"
       }
     ],
