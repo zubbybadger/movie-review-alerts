@@ -476,3 +476,6 @@ sites:
   # moviesandshakers.com returns 403 to the bot, so watch it through Google News.
   # Spam posts crowd out its reviews there; {movies} limits the search to the watched titles.
   - https://news.google.com/rss/search?q=site:moviesandshakers.com+{movies}&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-29 by the daily sweep.
+  - https://news.google.com/rss/search?q=site:crypticrock.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:reelmatrix.com&hl=en-US&gl=US&ceid=US:en

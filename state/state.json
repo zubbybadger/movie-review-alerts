@@ -10242,6 +10242,26 @@
         "summary": "Beautifully shot but painfully predictable; mistakes a lack of momentum for a slow burn.",
         "url": "https://horror-fix.com/pendulum-movie-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-29T20:43:00+00:00",
+        "confidence": "low",
+        "critic": "Kaitlin Cushman",
+        "outlet": "Cryptic Rock",
+        "rating": "3/5",
+        "summary": "Well-acted, atmospheric and still entertaining, though the reveal is predictable and the ending rushed.",
+        "url": "https://crypticrock.com/pendulum-movie-review/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-29T20:43:01+00:00",
+        "confidence": "high",
+        "critic": "Jeffrey Wheeler",
+        "outlet": "ReelMatrix",
+        "rating": "9/10",
+        "summary": "A haunting, deeply human psychological thriller with an excellent Gordon-Levitt.",
+        "url": "https://www.reelmatrix.com/reviews/pendulum-review/",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -33981,6 +34001,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "pendulum|2027|https://crypticrock.com/pendulum-movie-review/": {
+      "at": "2026-12-29T20:43:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "pendulum|2027|https://horror-fix.com/pendulum-movie-review/": {
       "at": "2026-12-28T12:50:57+00:00",
       "status": "duplicate"
@@ -34026,6 +34051,11 @@
     "pendulum|2027|https://theholofiles.com/2026/12/21/exclusive-interview-pendulum-mark-heyman/": {
       "at": "2026-12-28T12:50:41+00:00",
       "status": "not_review"
+    },
+    "pendulum|2027|https://www.reelmatrix.com/reviews/pendulum-review/": {
+      "at": "2026-12-29T20:43:01+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "the angry birds movie 3||http://www.markreviewsmovies.com/reviews/A/angrybirdsmovie3.htm": {
       "at": "2026-12-23T15:29:43+00:00",
