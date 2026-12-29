@@ -175,8 +175,33 @@ def _entries_from_page(html: str, base: str) -> list[tuple[str, str, str]]:
     return out
 
 
+# Google News turns away every search at once when it blocks us. After this many
+# refusals and no success, stop asking for the rest of the run.
+GOOGLE_NEWS_MAX_REFUSALS = 10
+_google_news = {"ok": 0, "refused": 0}
+
+
+class GoogleNewsBlocked(httpx.HTTPError):
+    """Google News is refusing searches, so this feed was skipped."""
+
+
+def _fetch_google_news(client: httpx.Client, site: str) -> list[tuple[str, str, str]]:
+    """A Google News search feed. It has no fallback feeds worth trying."""
+    if not _google_news["ok"] and _google_news["refused"] >= GOOGLE_NEWS_MAX_REFUSALS:
+        raise GoogleNewsBlocked("skipped: Google News is refusing searches")
+    try:
+        resp = _get(client, site)
+    except httpx.HTTPStatusError:
+        _google_news["refused"] += 1
+        raise
+    _google_news["ok"] += 1
+    return _entries_from_feed(resp.text)
+
+
 def fetch_entries(client: httpx.Client, site: str) -> list[tuple[str, str, str]]:
     """Return (url, title, summary) for every item listed on a site."""
+    if site.startswith("https://news.google.com/rss/"):
+        return _fetch_google_news(client, site)
     try:
         resp = _get(client, site)
     except httpx.HTTPStatusError as exc:
