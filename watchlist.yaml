@@ -474,4 +474,5 @@ sites:
   - https://news.google.com/rss/search?q=site:horrorfuel.com&hl=en-US&gl=US&ceid=US:en
   # Added 2026-12-29 by Jonathan.
   # moviesandshakers.com returns 403 to the bot, so watch it through Google News.
-  - https://news.google.com/rss/search?q=site:moviesandshakers.com&hl=en-US&gl=US&ceid=US:en
+  # Spam posts crowd out its reviews there; {movies} limits the search to the watched titles.
+  - https://news.google.com/rss/search?q=site:moviesandshakers.com+{movies}&hl=en-US&gl=US&ceid=US:en

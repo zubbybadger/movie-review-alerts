@@ -13,6 +13,7 @@ from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
+from urllib.parse import quote_plus
 
 import anthropic
 import httpx
@@ -48,7 +49,11 @@ def load_watchlist(path: Path = WATCHLIST) -> tuple[list[Movie], list[str]]:
         for m in data.get("movies") or []
         if m.get("title")
     ]
-    sites = [str(s).strip() for s in data.get("sites") or [] if str(s).strip()]
+    # {movies} in a site's address becomes a search for any watched title, for outlets
+    # whose plain feed is too crowded to show their reviews.
+    names = " OR ".join(f'"{n}"' for m in movies for n in (m.title, *m.aliases))
+    sites = [str(s).strip().replace("{movies}", quote_plus(f"({names})"))
+             for s in data.get("sites") or [] if str(s).strip()]
     return movies, sites
 
 
