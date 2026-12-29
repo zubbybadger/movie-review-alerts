@@ -10262,16 +10262,6 @@
         "summary": "A haunting, deeply human psychological thriller with an excellent Gordon-Levitt.",
         "url": "https://www.reelmatrix.com/reviews/pendulum-review/",
         "verdict": "fresh"
-      },
-      {
-        "at": "2026-12-29T21:29:05+00:00",
-        "confidence": "low",
-        "critic": "",
-        "outlet": "reelmatrix.com",
-        "rating": "",
-        "summary": "Only the headline is available; it suggests a thoughtful take on healing themes, but the critic's verdict is unclear.",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE80b2xKenVWU1ZSWUNycFhkYkJ2cWwwZ19lQm0tbEtYbGlHdWJWd01PX2h3LU9hbnIwazdiZWN4czkweC1FekxTYlF0VlotcWo4WDZDRkhYRDVoMk9ZbjRTYw?oc=5",
-        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -34043,7 +34033,7 @@
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiYEFVX3lxTE80b2xKenVWU1ZSWUNycFhkYkJ2cWwwZ19lQm0tbEtYbGlHdWJWd01PX2h3LU9hbnIwazdiZWN4czkweC1FekxTYlF0VlotcWo4WDZDRkhYRDVoMk9ZbjRTYw?oc=5": {
       "at": "2026-12-29T21:29:05+00:00",
-      "status": "review",
+      "status": "duplicate",
       "verdict": "fresh"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMia0FVX3lxTE14Z09GZ1FOVzlIZE0tOVFLQ0ZpSnAydHFVNE5neE82cTNhNHRzRktYemZUZGMtUmMxSGlmc21lVHhkUE9scXl0bDVKMl9CUTlFYXdKRXR5NjJkeHlENnA0azFJTk5WWkV2V3Fr?oc=5": {
