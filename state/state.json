@@ -1040,6 +1040,16 @@
         "summary": "A timely, terrifying masterpiece with a stellar ensemble, led by Garfield and Borisov, offering vital commentary on AI and corporate greed.",
         "url": "https://www.cbr.com/artificial-review/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-29T16:12:00+00:00",
+        "confidence": "high",
+        "critic": "Linda and Al Lerner",
+        "outlet": "Movies and Shakers",
+        "rating": "",
+        "summary": "A compelling must-see with strong performances; timely and unsettling.",
+        "url": "https://moviesandshakers.com/artificial/",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -17151,6 +17161,11 @@
     "artificial|2026|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-11-30T16:41:30+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://moviesandshakers.com/artificial/": {
+      "at": "2026-12-29T16:12:00+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://moviesthruthespectrum.com/2026/12/23/artificial-2026/": {
       "at": "2026-12-24T17:29:19+00:00",
