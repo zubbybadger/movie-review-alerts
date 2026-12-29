@@ -472,3 +472,5 @@ sites:
   - https://news.google.com/rss/search?q=site:wickedhorror.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:horrorbuzz.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:horrorfuel.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-29 by Jonathan.
+  - https://moviesandshakers.com/
