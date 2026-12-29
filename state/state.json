@@ -17226,6 +17226,10 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMiUkFVX3lxTE42bjlmWVFqZC1lak9jMTIwVVFFUjJqaEtlRDlHd0NLb0FzYkdseU5YUXJPM0xxXy04dlFKdnNndVZLYnVCUkhEd2NkUHZnelJacmc?oc=5": {
+      "at": "2026-12-29T16:15:35+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obGNOb1c3c1FXUFcwRUE1MFpaLURtUUJoQVpqXzdlek9kUzNuNzVvTnY1MTktR3ZIOFRVYnBIanVYTDAtQ2VYYzZBdDRGUWpHVmJoTE90bWRmVVE?oc=5": {
       "at": "2026-11-30T16:29:33+00:00",
       "status": "review",
