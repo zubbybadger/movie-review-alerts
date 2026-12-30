@@ -1063,13 +1063,13 @@
       },
       {
         "at": "2026-12-30T16:29:31+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Kenny Kremer",
         "outlet": "Movieguide",
-        "rating": "",
-        "summary": "Only the headline was available, so the critic's opinion of the film cannot be determined from the page.",
-        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41ZnV6cjJYMTFUYXkxRXppQUVZVnNyMTZWRFlUSHI3c2VFMnB3MGRrczFReW9QZElRTmNJaC05VFphT3BGNXVjVVMxMTR0X3ptOXpXNmsxVEJQN01JZUl3?oc=5",
-        "verdict": "rotten"
+        "rating": "3/4",
+        "summary": "Well acted, thought-provoking and sometimes quite funny, with solid craftsmanship, sharp editing and striking color choices.",
+        "url": "https://www.movieguide.org/reviews/artificial.html",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -17330,7 +17330,7 @@
     "artificial|2026|https://news.google.com/rss/articles/CBMiX0FVX3lxTE41ZnV6cjJYMTFUYXkxRXppQUVZVnNyMTZWRFlUSHI3c2VFMnB3MGRrczFReW9QZElRTmNJaC05VFphT3BGNXVjVVMxMTR0X3ptOXpXNmsxVEJQN01JZUl3?oc=5": {
       "at": "2026-12-30T16:29:31+00:00",
       "status": "review",
-      "verdict": "rotten"
+      "verdict": "fresh"
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QR0x4LWpXdnFULWFPVW9BNEFkYjhIX2hvQlJEV0IzYkI4T0hkNXdTSzNvZ3VuVzE5STNlU1NzdGNSemxOOUstYUgtV3pxalRaXzhkdEg4djF6V1NjTnc?oc=5": {
       "at": "2026-12-29T21:29:07+00:00",
