@@ -30,6 +30,8 @@ ROOT = Path(__file__).resolve().parent.parent
 WATCHLIST = ROOT / "watchlist.yaml"
 STATE = ROOT / "state" / "state.json"
 
+GOOGLE_NEWS_SITE_SEARCH = "https://news.google.com/rss/search?q=site:"
+
 # Keeps one run (and its cost) bounded; anything left over is picked up next run.
 MAX_ANALYSES_PER_RUN = int(os.environ.get("MAX_ANALYSES_PER_RUN", "40"))
 # Pages that keep failing to analyze are given up on after this many tries.
@@ -49,11 +51,16 @@ def load_watchlist(path: Path = WATCHLIST) -> tuple[list[Movie], list[str]]:
         for m in data.get("movies") or []
         if m.get("title")
     ]
-    # {movies} in a site's address becomes a search for any watched title, for outlets
-    # whose plain feed is too crowded to show their reviews.
+    # A plain Google News site search returns 100 mostly old articles, so new reviews are
+    # often missing from it. Asking for the watched titles in the past week finds them.
     names = " OR ".join(f'"{n}"' for m in movies for n in (m.title, *m.aliases))
-    sites = [str(s).strip().replace("{movies}", quote_plus(f"({names})"))
-             for s in data.get("sites") or [] if str(s).strip()]
+    sites = [str(s).strip() for s in data.get("sites") or [] if str(s).strip()]
+    if names:
+        sites = [s.replace("&", "+{movies}+when:7d&", 1)
+                 if s.startswith(GOOGLE_NEWS_SITE_SEARCH) and "{movies}" not in s else s
+                 for s in sites]
+    # {movies} in a site's address becomes a search for any watched title.
+    sites = [s.replace("{movies}", quote_plus(f"({names})")) for s in sites]
     return movies, sites
 
 
@@ -271,17 +278,19 @@ def run_test() -> int:
 
 def run_probe() -> int:
     """Report which sites can be read and how many links each lists. Changes nothing."""
-    from urllib.parse import quote_plus as q
+    movies, sites = load_watchlist()
+    sites = [x for x in sites if "news.google" in x]
+    seen = load_state()["seen"]
+    urls = {}
     with make_client() as http:
-        for d in ("butwhytho.net","loudandclearreviews.com","filmobsessive.com","austinchronicle.com","cinema-crazed.com","dreadcentral.com","ihorror.com","thewrap.com","crypticrock.com","dailydead.com"):
-            for name, extra in (("plain",""),("when7d"," when:7d"),("title",' "Pendulum"'),("titles7d",' ("Pendulum" OR "Artificial") when:7d')):
-                try:
-                    e = fetch_entries(http, "https://news.google.com/rss/search?q="+q("site:"+d+extra)+"&hl=en-US&gl=US&ceid=US:en")
-                    log.info("CMP %s %s n=%d hits=%s", d, name, len(e), [x[1][:80] for x in e if "endulum" in " ".join(map(str,x))][:4])
-                except httpx.HTTPError as exc:
-                    log.info("CMP %s %s ERR %s", d, name, exc)
+        for site, found in scan_sites(http, sites, movies).items():
+            if isinstance(found, Exception):
+                log.info("CMP ERR %s %s", site, found); continue
+            for c in found:
+                if seen_key(c) not in seen: urls[seen_key(c)] = (site[44:75], c.movie.title, c.title)
+    log.info("CMP feeds=%d unseen=%d", len(sites), len(urls))
+    for u in urls.values(): log.info("CMP %s", u)
     return 0
-    _, sites = load_watchlist()
     rows = []
     with make_client() as http:
         def one(site: str) -> tuple[str, str, int]:
