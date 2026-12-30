@@ -10312,6 +10312,36 @@
         "summary": "A derivative, toothless Midsommar knockoff with flat characters; only Jena Malone's performance briefly brings it to life.",
         "url": "https://www.slantmagazine.com/film/pendulum-review-joseph-gordon-levitt/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-30T20:04:02+00:00",
+        "confidence": "medium",
+        "critic": "Owen Gleiberman",
+        "outlet": "Variety",
+        "rating": "",
+        "summary": "Not a gem, but a creepy, well-acted cult thriller that effectively unsettles despite murky ambivalence and modest ambitions.",
+        "url": "https://variety.com/2026/film/reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynover-1236985892/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-30T20:04:05+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Next Best Picture",
+        "rating": "",
+        "summary": "Despite strong performances from Dynevor, Weaver and Smith, the film is a predictable, unscary checklist of cult-horror clich\u00e9s.",
+        "url": "https://nextbestpicture.com/pendulum/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-30T20:04:07+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "High On Films",
+        "rating": "",
+        "summary": "Heyman's debut refuses to commit to satire or somber grief drama, leaving a jumbled, lifeless, forgettable horror film with wasted performances.",
+        "url": "https://www.highonfilms.com/pendulum-2027-movie-review/",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -34173,6 +34203,15 @@
       "at": "2026-12-28T12:50:49+00:00",
       "status": "not_review"
     },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDByQWdVM3lzQmZUZGxKLXNtNmhPM0dJUGI1Q1A2NmRBc3hHQmlPUDJha1VpSDAwekV1a0dOM1dWaVZ4SlFidjRIYkZpLVY3LUVRa05BaTFSOU5LZE1oNDJHcnZoZFBGdS16cG1RZkI4RlNGNk52Zldma2s4MGIzSm00eUdiaVBRcXU2Nm4yUjVyUG5na0VxWkk1Q0Iwa2tmNURGRDFrWUVLMWVHZ1VmWTMzV2xGY1ZDa1VfdWIxUGRsWkk?oc=5": {
+      "at": "2026-12-30T20:04:10+00:00",
+      "status": "not_review"
+    },
+    "pendulum|2027|https://nextbestpicture.com/pendulum/": {
+      "at": "2026-12-30T20:04:05+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "pendulum|2027|https://screenanarchy.com/2026/12/opening-this-week-look-back-pendulum-un-flic.html": {
       "at": "2026-12-28T16:28:58+00:00",
       "status": "not_review"
@@ -34190,8 +34229,18 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "pendulum|2027|https://variety.com/2026/film/reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynover-1236985892/": {
+      "at": "2026-12-30T20:04:02+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "pendulum|2027|https://www.avclub.com/pendulum-review-joesph-gordon-levitt-cult-horror-phoebe-dynevor-mark-heyman": {
       "at": "2026-12-30T16:29:26+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "pendulum|2027|https://www.highonfilms.com/pendulum-2027-movie-review/": {
+      "at": "2026-12-30T20:04:07+00:00",
       "status": "review",
       "verdict": "rotten"
     },
