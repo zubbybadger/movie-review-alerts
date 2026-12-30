@@ -479,3 +479,7 @@ sites:
   # Added 2026-12-29 by the daily sweep.
   - https://news.google.com/rss/search?q=site:crypticrock.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:reelmatrix.com&hl=en-US&gl=US&ceid=US:en
+  # Added 2026-12-30 by the daily sweep.
+  - https://news.google.com/rss/search?q=site:austinchronicle.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:filmobsessive.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:cinema-crazed.com&hl=en-US&gl=US&ceid=US:en

@@ -10342,6 +10342,76 @@
         "summary": "Heyman's debut refuses to commit to satire or somber grief drama, leaving a jumbled, lifeless, forgettable horror film with wasted performances.",
         "url": "https://www.highonfilms.com/pendulum-2027-movie-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-30T20:04:07+00:00",
+        "confidence": "high",
+        "critic": "William Bibbiani",
+        "outlet": "TheWrap",
+        "rating": "",
+        "summary": "A ho-hum horror movie about wandering around a cult compound; a swing and a miss.",
+        "url": "https://www.thewrap.com/creative-content/movies/pendulum-review-joseph-gordon-levitt-phoebe-dynevor/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-30T20:04:07+00:00",
+        "confidence": "high",
+        "critic": "Richard Whittaker",
+        "outlet": "The Austin Chronicle",
+        "rating": "2/5",
+        "summary": "Gordon-Levitt tries and fails to raise the spirits of a cult drama that just hangs there like an ethereal mist.",
+        "url": "https://www.austinchronicle.com/screens/film-review/pendulum-review-is-there-anyone-there-probably-not/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-30T20:04:07+00:00",
+        "confidence": "medium",
+        "critic": "Turki Almalki",
+        "outlet": "Film Obsessive",
+        "rating": "",
+        "summary": "A suffocatingly tense, razor-sharp psychological thriller, strongly recommended despite some murky narrative stumbles.",
+        "url": "https://filmobsessive.com/film/new-releases/pendulum-a-suffocating-psychological-thriller-caught-in-its-own-fog/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-30T20:04:07+00:00",
+        "confidence": "high",
+        "critic": "Bob Foster",
+        "outlet": "Cinema Crazed",
+        "rating": "",
+        "summary": "A dull film that doesn't work; a sad start to 2027.",
+        "url": "https://www.cinema-crazed.com/blog/2026/12/30/pendulum-2027/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-30T20:04:07+00:00",
+        "confidence": "high",
+        "critic": "Matt Konopka",
+        "outlet": "Dread Central",
+        "rating": "2.5/5",
+        "summary": "A tiresome, trope-ridden cult horror bore carried by a few heart-wrenching performances that deserved a better script.",
+        "url": "https://www.dreadcentral.com/reviews/602441/pendulum-review-a-spiritually-frustrating-swing-and-a-miss/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-30T20:04:07+00:00",
+        "confidence": "low",
+        "critic": "Luna Gray",
+        "outlet": "iHorror",
+        "rating": "3.5/5",
+        "summary": "Disappointing and slow but well made and not a bad film; Gordon-Levitt and Dynevor are worth the ticket.",
+        "url": "https://ihorror.com/pendulum-review-mark-heyman-reveals-the-personal-history-behind-his-cult-horror-film-exclusive-interview/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-30T20:04:07+00:00",
+        "confidence": "high",
+        "critic": "Sebastian Zavala",
+        "outlet": "Loud and Clear Reviews",
+        "rating": "",
+        "summary": "Strong performances, but a tired, predictable and frustratingly tedious film without an original bone in its body.",
+        "url": "https://loudandclearreviews.com/pendulum-movie-review/",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -34160,6 +34230,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "pendulum|2027|https://filmobsessive.com/film/new-releases/pendulum-a-suffocating-psychological-thriller-caught-in-its-own-fog/": {
+      "at": "2026-12-30T20:04:07+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "pendulum|2027|https://horror-fix.com/pendulum-movie-review/": {
       "at": "2026-12-28T12:50:57+00:00",
       "status": "duplicate"
@@ -34167,6 +34242,16 @@
     "pendulum|2027|https://horrorobsessive.com/2026/12/27/pendulum-healing-scariest-word-new-year/": {
       "at": "2026-12-28T12:51:00+00:00",
       "status": "not_review"
+    },
+    "pendulum|2027|https://ihorror.com/pendulum-review-mark-heyman-reveals-the-personal-history-behind-his-cult-horror-film-exclusive-interview/": {
+      "at": "2026-12-30T20:04:07+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "pendulum|2027|https://loudandclearreviews.com/pendulum-movie-review/": {
+      "at": "2026-12-30T20:04:07+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "pendulum|2027|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-12-28T12:50:52+00:00",
@@ -34234,8 +34319,23 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "pendulum|2027|https://www.austinchronicle.com/screens/film-review/pendulum-review-is-there-anyone-there-probably-not/": {
+      "at": "2026-12-30T20:04:07+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "pendulum|2027|https://www.avclub.com/pendulum-review-joesph-gordon-levitt-cult-horror-phoebe-dynevor-mark-heyman": {
       "at": "2026-12-30T16:29:26+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "pendulum|2027|https://www.cinema-crazed.com/blog/2026/12/30/pendulum-2027/": {
+      "at": "2026-12-30T20:04:07+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "pendulum|2027|https://www.dreadcentral.com/reviews/602441/pendulum-review-a-spiritually-frustrating-swing-and-a-miss/": {
+      "at": "2026-12-30T20:04:07+00:00",
       "status": "review",
       "verdict": "rotten"
     },
@@ -34251,6 +34351,11 @@
     },
     "pendulum|2027|https://www.slantmagazine.com/film/pendulum-review-joseph-gordon-levitt/": {
       "at": "2026-12-30T17:28:55+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "pendulum|2027|https://www.thewrap.com/creative-content/movies/pendulum-review-joseph-gordon-levitt-phoebe-dynevor/": {
+      "at": "2026-12-30T20:04:07+00:00",
       "status": "review",
       "verdict": "rotten"
     },
