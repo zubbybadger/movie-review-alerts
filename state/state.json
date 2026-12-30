@@ -33,12 +33,12 @@
       },
       {
         "at": "2026-11-30T16:29:33+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Andrew Auger",
         "outlet": "Cinefied",
-        "rating": "",
-        "summary": "Only the headline loaded, so the critic's opinion of the film cannot be determined.",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5obGNOb1c3c1FXUFcwRUE1MFpaLURtUUJoQVpqXzdlek9kUzNuNzVvTnY1MTktR3ZIOFRVYnBIanVYTDAtQ2VYYzZBdDRGUWpHVmJoTE90bWRmVVE?oc=5",
+        "rating": "Must-See",
+        "summary": "A must-see; Garfield is frequently funny and always disconcerting as Altman.",
+        "url": "https://www.cinefied.com/post/artificial-review",
         "verdict": "fresh"
       },
       {
@@ -1073,22 +1073,32 @@
       },
       {
         "at": "2026-12-30T21:34:20+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Roberto Tyler Ortiz",
         "outlet": "Geek Vibes Nation",
-        "rating": "",
-        "summary": "Only the headline is available; calling it 'the scariest film of 2026' suggests praise, possibly for its unsettling themes.",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yVlU2NllOM3dWWHltaUhNWXBIRkZFa3dYbW1MUWpsdXZBakYxSFg3VUhFa3Rwc0QtM3N5QklOZ09JaVJhU1drLWdCZTRDbzdYV3RkeWczRlJhdw?oc=5",
+        "rating": "8/10",
+        "summary": "Its cynicism is one of its greatest strengths, with one of the most compelling performances of Garfield's career.",
+        "url": "https://geekvibesnation.com/artificial-review/",
         "verdict": "fresh"
       },
       {
         "at": "2026-12-30T21:34:35+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Nadine J.",
         "outlet": "Absolute Geeks",
+        "rating": "4/5",
+        "summary": "Messy at both ends, but smart, funny and hard to shake.",
+        "url": "https://www.absolutegeeks.com/tv-2/artificial-review-andrew-garfields-smile-is-scarier-than-any-killer-robot/",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-30T21:34:35+00:00",
+        "confidence": "medium",
+        "critic": "Sandie Angulo Chen",
+        "outlet": "Common Sense Media",
         "rating": "",
-        "summary": "Only the headline is available; it praises Andrew Garfield's unsettling performance as scarier than any killer robot.",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNV1pPdTFhTllSWTNPSWg3OXNtOFZWZm5ZU2ZxbF9xb3NGQXlyRUxGdFh6QzllcDBQdmZsclVMQWZCZ0d4ZW9acVZRWGEtUjVvQXQzbEVSSkFkVm0zV0RqbUU5TE5xNHFPMnhQdVNCT1FLMGtIT3JSdnJiWFlJX3lIUktkbFQ5VVNtYnpCczFuTG1KNGxyZ0ZoMmZIS3hZaEtYZFdPZHdOclFET2g4R3c?oc=5",
+        "summary": "A well-acted, timely docudrama with a standout lead performance.",
+        "url": "https://www.commonsensemedia.org/movie-reviews/artificial",
         "verdict": "fresh"
       }
     ],
@@ -10442,6 +10452,16 @@
         "summary": "A tiresome, exhausting look at cults that fails to deliver on its own interesting ideas despite strong acting.",
         "url": "https://butwhytho.net/2026/12/pendulum-review-joseph-gordon-levitt/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-30T21:34:35+00:00",
+        "confidence": "high",
+        "critic": "Michael Petrey",
+        "outlet": "Cinefied",
+        "rating": "Must-See",
+        "summary": "A well-crafted psychological horror with effective visual storytelling and standout performances.",
+        "url": "https://www.cinefied.com/post/pendulum-review",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -18281,6 +18301,11 @@
     "artificial|2026|https://www.comingsoon.net/movies/news/2252045-andrew-garfield-luca-guadagnino-artificial-theaters-today": {
       "at": "2026-12-25T17:29:03+00:00",
       "status": "not_review"
+    },
+    "artificial|2026|https://www.commonsensemedia.org/movie-reviews/artificial": {
+      "at": "2026-12-30T21:34:35+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www.deccanherald.com/science/in-2026-scientists-came-the-closest-yet-to-creating-artificial-life-2-4266531": {
       "at": "2026-12-24T13:28:55+00:00",
@@ -34469,6 +34494,11 @@
       "at": "2026-12-30T16:29:26+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "pendulum|2027|https://www.cinefied.com/post/pendulum-review": {
+      "at": "2026-12-30T21:34:35+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "pendulum|2027|https://www.cinema-crazed.com/blog/2026/12/30/pendulum-2027/": {
       "at": "2026-12-30T20:04:07+00:00",
