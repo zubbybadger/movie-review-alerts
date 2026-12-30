@@ -10302,6 +10302,16 @@
         "summary": "Predictable cult horror with shallow treatment of trauma, tepid performances, and murky visuals that leave everything feeling flat.",
         "url": "https://www.avclub.com/pendulum-review-joesph-gordon-levitt-cult-horror-phoebe-dynevor-mark-heyman",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-30T17:28:55+00:00",
+        "confidence": "high",
+        "critic": "",
+        "outlet": "Slant Magazine",
+        "rating": "",
+        "summary": "A derivative, toothless Midsommar knockoff with flat characters; only Jena Malone's performance briefly brings it to life.",
+        "url": "https://www.slantmagazine.com/film/pendulum-review-joseph-gordon-levitt/",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -17444,6 +17454,10 @@
       "at": "2026-12-02T17:05:34+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMipAFBVV95cUxQU25CTmZ6bWtRRlNydTA2cEkwMkNfNldndl9PMFg0MUo2d01IanpURnhPaTJtUUg2V0x1VHhBYnE4dW8zUlBvZXRJNEdrU3FwREtxZjlnaE01V0pxZHNBSkVRQzhZclFGaV9NeWxXbDN1WE5sUGlCQWVqQXhyUFVoM0JnOWFPTE5FSU44Q2tDMHl4OWVwZWRPbVcxa0R4Qjdtc1Zsbw?oc=5": {
+      "at": "2026-12-30T17:29:03+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMipgFBVV95cUxOcFQ2SDE2RWpqLTd0S3k2RlpOVXJLaGRaRXdvM0NZTVd6eU45Q2V4WEpPU3lQR29vMENSVXhhbjZhZE5KVWptZWlQZktqa282S0FPQXJ2ZmhGOEZ2T25DQnF1RXQ1TjAwSXAxQ2ZfQUMyLWhZZE9SVy1lSzctQ3lYLTQ0eXdyRVA0bEh5SXBfNHBDVU55QnNkekE1QVRIZ25OMXcwWWlB?oc=5": {
       "at": "2026-12-28T18:30:09+00:00",
       "status": "review",
@@ -18328,6 +18342,10 @@
       "at": "2026-12-10T06:28:51+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.independent.co.uk/news/nashville-the-new-york-times-facebook-instagram-mark-zuckerberg-b3110202.html": {
+      "at": "2026-12-30T17:28:58+00:00",
+      "status": "not_review"
+    },
     "artificial|2026|https://www.independent.co.uk/news/northern-california-los-angeles-nurses-b3106772.html": {
       "at": "2026-12-22T02:29:08+00:00",
       "status": "not_review"
@@ -18922,6 +18940,10 @@
     },
     "artificial|2026|https://www.vox.com/podcasts/507844/blue-mms-artificial-dye-kennedy-maha": {
       "at": "2026-11-30T15:58:57+00:00",
+      "status": "not_review"
+    },
+    "artificial|2026|https://www.vox.com/videos/516014/2026-in-7-minutes": {
+      "at": "2026-12-30T17:28:57+00:00",
       "status": "not_review"
     },
     "artificial|2026|https://www.vulture.com/article/the-artificial-trailer-isnt-subtle-about-sam-altman.html": {
@@ -34165,6 +34187,11 @@
       "at": "2026-12-29T20:43:01+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "pendulum|2027|https://www.slantmagazine.com/film/pendulum-review-joseph-gordon-levitt/": {
+      "at": "2026-12-30T17:28:55+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "the angry birds movie 3||http://www.markreviewsmovies.com/reviews/A/angrybirdsmovie3.htm": {
       "at": "2026-12-23T15:29:43+00:00",
