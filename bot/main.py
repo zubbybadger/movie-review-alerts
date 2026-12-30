@@ -271,6 +271,16 @@ def run_test() -> int:
 
 def run_probe() -> int:
     """Report which sites can be read and how many links each lists. Changes nothing."""
+    from urllib.parse import quote_plus as q
+    with make_client() as http:
+        for d in ("butwhytho.net","loudandclearreviews.com","filmobsessive.com","austinchronicle.com","cinema-crazed.com","dreadcentral.com","ihorror.com","thewrap.com","crypticrock.com","dailydead.com"):
+            for name, extra in (("plain",""),("when7d"," when:7d"),("title",' "Pendulum"'),("titles7d",' ("Pendulum" OR "Artificial") when:7d')):
+                try:
+                    e = fetch_entries(http, "https://news.google.com/rss/search?q="+q("site:"+d+extra)+"&hl=en-US&gl=US&ceid=US:en")
+                    log.info("CMP %s %s n=%d hits=%s", d, name, len(e), [x[1][:80] for x in e if "endulum" in " ".join(map(str,x))][:4])
+                except httpx.HTTPError as exc:
+                    log.info("CMP %s %s ERR %s", d, name, exc)
+    return 0
     _, sites = load_watchlist()
     rows = []
     with make_client() as http:
