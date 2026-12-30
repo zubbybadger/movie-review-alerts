@@ -209,8 +209,8 @@ def run() -> int:
                     continue
 
                 if not v.is_review:
-                    state["seen"][key] = {"status": "not_review", "at": now}
-                    log.info("not a review of %s: %s", cand.movie.label, cand.url)
+                    state["seen"][key] = {"status": "not_review", "at": now, "title": cand.title[:200]}
+                    log.info("not a review of %s: %s (%s)", cand.movie.label, cand.title, cand.url)
                     continue
                 if is_duplicate(state, cand.movie, v):
                     state["seen"][key] = {"status": "duplicate", "at": now}
