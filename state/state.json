@@ -1050,6 +1050,16 @@
         "summary": "A compelling must-see with strong performances; timely and unsettling.",
         "url": "https://moviesandshakers.com/artificial/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-30T04:28:52+00:00",
+        "confidence": "high",
+        "critic": "Chuck",
+        "outlet": "Reel Talk with Chuck and Pam",
+        "rating": "3.5/4",
+        "summary": "A compelling, sobering expos\u00e9 of AI tech titans, with a convincingly slimy Andrew Garfield and a cohesive, dread-filled narrative.",
+        "url": "https://reeltalkwithchuckandpam.com/artificial-chuck-recommends/",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -17485,6 +17495,11 @@
       "at": "2026-12-24T20:45:00+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "artificial|2026|https://reeltalkwithchuckandpam.com/artificial-chuck-recommends/": {
+      "at": "2026-12-30T04:28:52+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://screenanarchy.com/2026/12/artificial-review-based-on-its-own-version-of-reality.html": {
       "at": "2026-12-22T18:29:37+00:00",
