@@ -34400,6 +34400,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiWEFVX3lxTFBqaXoxRWhoTEV1eEx4bE11aHB0MDhZMFp4anhOUDI1NUlmUDd4T3RxaDhCRDI1MkRKNktYRDMxREFiZTBHWks3eHlQbHBHMVIzRWNpMFduVzQ?oc=5": {
+      "at": "2026-12-30T22:28:56+00:00",
+      "status": "duplicate"
+    },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zelA3ZXR2N0lVOXpzSjlGWU1BQlhfakFTWVJsbFBGMHR6MVFjRF81YVRRTVVJZ2NKeWxKWTNmdFpxcTNLN2cxOFNkdGFLQlpVd0lRWGFvVW9xdw?oc=5": {
       "at": "2026-12-30T21:35:04+00:00",
       "status": "duplicate"
@@ -34417,9 +34421,18 @@
       "at": "2026-12-28T12:50:50+00:00",
       "status": "not_review"
     },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMibEFVX3lxTFByZmtXZHByNklxVzgyc1Q2aC1LT3dtdFBPR2FuYk00WFB2MzlSSFE5YUNsNy0xck5Ma25JNk5NUXAyQ0RLQTR4UGZvWHJWS09ib29HajBnUFRPM3BUN2VlbTg0eWt5M2RaVG9IZg?oc=5": {
+      "at": "2026-12-30T22:29:00+00:00",
+      "status": "duplicate"
+    },
     "pendulum|2027|https://news.google.com/rss/articles/CBMidkFVX3lxTE1PYUx4b2Z4aTNqalZVdGxNaFFUaW1oY3NUUDEwc00tQ1lvR2ZHV3QyOWg0ak55VUpKalhjd28xM0FOVFl5RUNIYzZ1aWZkUm1EYXdDemR2d0lsbU5DUzZQcDJzRXhHOVlXc2lGejRiU2R5YkoyQUE?oc=5": {
       "at": "2026-12-30T21:34:10+00:00",
       "status": "duplicate"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiekFVX3lxTE5GcEpOM3lzc0pPYk42b2RuODhHQlpmeVdsaEk1YmZadTE2d3gweXZkeXhSeGZSejVmLXRXSHp2LVNiNlNrYTBxQW1yN1lOTGc1aWdCRXFnYVJaYnFrY0lmV2U1UTlHZFVpWmJOZEVBVG41bkRRbjREOEJR?oc=5": {
+      "at": "2026-12-30T22:28:59+00:00",
+      "status": "not_review",
+      "title": "Pendulum - The Austin Chronicle"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiekFVX3lxTE9ISWYyQWtLd0JfN3dzX2o0VzNqV0ZENnB1X1NQQXR2eWFsd3ZMRkJpZkVLcWY2Vmdab1pKMld3WFdVb1U5ZURObVlsdXBfd0xfSHNrLVFjc29IdnQ1a1AyVXdfbDZadnNRRXprNUNrak1zNTlkYmJUblNB?oc=5": {
       "at": "2026-12-28T12:50:47+00:00",
