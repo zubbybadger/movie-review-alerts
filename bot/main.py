@@ -30,6 +30,8 @@ ROOT = Path(__file__).resolve().parent.parent
 WATCHLIST = ROOT / "watchlist.yaml"
 STATE = ROOT / "state" / "state.json"
 
+GOOGLE_NEWS_SITE_SEARCH = "https://news.google.com/rss/search?q=site:"
+
 # Keeps one run (and its cost) bounded; anything left over is picked up next run.
 MAX_ANALYSES_PER_RUN = int(os.environ.get("MAX_ANALYSES_PER_RUN", "40"))
 # Pages that keep failing to analyze are given up on after this many tries.
@@ -49,11 +51,16 @@ def load_watchlist(path: Path = WATCHLIST) -> tuple[list[Movie], list[str]]:
         for m in data.get("movies") or []
         if m.get("title")
     ]
-    # {movies} in a site's address becomes a search for any watched title, for outlets
-    # whose plain feed is too crowded to show their reviews.
+    # A plain Google News site search returns 100 mostly old articles, so new reviews are
+    # often missing from it. Asking for the watched titles in the past week finds them.
     names = " OR ".join(f'"{n}"' for m in movies for n in (m.title, *m.aliases))
-    sites = [str(s).strip().replace("{movies}", quote_plus(f"({names})"))
-             for s in data.get("sites") or [] if str(s).strip()]
+    sites = [str(s).strip() for s in data.get("sites") or [] if str(s).strip()]
+    if names:
+        sites = [s.replace("&", "+{movies}+when:7d&", 1)
+                 if s.startswith(GOOGLE_NEWS_SITE_SEARCH) and "{movies}" not in s else s
+                 for s in sites]
+    # {movies} in a site's address becomes a search for any watched title.
+    sites = [s.replace("{movies}", quote_plus(f"({names})")) for s in sites]
     return movies, sites
 
 

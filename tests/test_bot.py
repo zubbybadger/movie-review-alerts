@@ -272,3 +272,21 @@ def test_link_matched_by_url_slug_when_headline_skips_title():
     c = client({"https://ex.com/arts/": (page, "text/html")})
     found = sources.find_candidates(c, "https://ex.com/arts/", [Movie("I Play Rocky")])
     assert [f.url for f in found] == ["https://ex.com/2026/11/10/arts/i-play-rocky-review/"]
+
+
+def test_google_news_site_searches_ask_for_watched_titles(tmp_path):
+    wl = tmp_path / "watchlist.yaml"
+    wl.write_text(
+        "movies:\n  - title: Pendulum\n  - title: Artificial\n"
+        "sites:\n"
+        "  - https://news.google.com/rss/search?q=site:a.com&hl=en-US\n"
+        "  - https://news.google.com/rss/search?q=site:b.com+{movies}&hl=en-US\n"
+        "  - https://c.com/feed?x=1&y=2\n"
+    )
+    _, sites = main.load_watchlist(wl)
+    names = "%28%22Pendulum%22+OR+%22Artificial%22%29"
+    assert sites == [
+        f"https://news.google.com/rss/search?q=site:a.com+{names}+when:7d&hl=en-US",
+        f"https://news.google.com/rss/search?q=site:b.com+{names}&hl=en-US",
+        "https://c.com/feed?x=1&y=2",
+    ]
