@@ -10412,6 +10412,16 @@
         "summary": "Strong performances, but a tired, predictable and frustratingly tedious film without an original bone in its body.",
         "url": "https://loudandclearreviews.com/pendulum-movie-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-30T20:04:07+00:00",
+        "confidence": "high",
+        "critic": "Mike BC",
+        "outlet": "But Why Tho?",
+        "rating": "3.5/10",
+        "summary": "A tiresome, exhausting look at cults that fails to deliver on its own interesting ideas despite strong acting.",
+        "url": "https://butwhytho.net/2026/12/pendulum-review-joseph-gordon-levitt/",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -34236,6 +34246,11 @@
       "at": "2026-12-22T22:29:39+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "pendulum|2027|https://butwhytho.net/2026/12/pendulum-review-joseph-gordon-levitt/": {
+      "at": "2026-12-30T20:04:07+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "pendulum|2027|https://crypticrock.com/pendulum-movie-review/": {
       "at": "2026-12-29T20:43:00+00:00",
