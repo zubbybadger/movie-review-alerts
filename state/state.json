@@ -17043,6 +17043,11 @@
       "at": "2026-12-27T18:29:17+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://deadline.com/2026/12/indie-film-preview-werwulf-the-debut-artifiical-pendulum-look-back-1237259980/": {
+      "at": "2026-12-31T00:28:42+00:00",
+      "status": "not_review",
+      "title": "Indie Releases Ride Year-End Buzz Into 2027 \u2013 Specialty Box Office Preview"
+    },
     "artificial|2026|https://deadline.com/2026/12/indie-films-opening-artificial-werwulf-coward-1237258246/": {
       "at": "2026-12-24T23:29:00+00:00",
       "status": "not_review"
@@ -34364,6 +34369,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "pendulum|2027|https://deadline.com/2026/12/indie-film-preview-werwulf-the-debut-artifiical-pendulum-look-back-1237259980/": {
+      "at": "2026-12-31T00:28:39+00:00",
+      "status": "not_review",
+      "title": "Indie Releases Ride Year-End Buzz Into 2027 \u2013 Specialty Box Office Preview"
+    },
     "pendulum|2027|https://filmobsessive.com/film/new-releases/pendulum-a-suffocating-psychological-thriller-caught-in-its-own-fog/": {
       "at": "2026-12-30T20:04:07+00:00",
       "status": "review",
@@ -34492,6 +34502,11 @@
       "at": "2026-12-30T11:29:18+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "pendulum|2027|https://variety.com/2026/film/news/variety-10-directors-to-watch-curry-barker-sophy-romvari-27-1236986550/": {
+      "at": "2026-12-31T00:28:37+00:00",
+      "status": "not_review",
+      "title": "Variety\u2019s 10 Directors to Watch for 2027: Curry Barker, Stephanie Ahn, Sophy Romvari, Kane Parsons Among Honorees"
     },
     "pendulum|2027|https://variety.com/2026/film/reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynover-1236985892/": {
       "at": "2026-12-30T20:04:02+00:00",
