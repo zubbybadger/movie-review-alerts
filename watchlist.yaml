@@ -484,5 +484,6 @@ sites:
   - https://news.google.com/rss/search?q=site:filmobsessive.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:cinema-crazed.com&hl=en-US&gl=US&ceid=US:en
   # Added 2026-12-31: Maitland McDonagh's Substack (from Jonathan) and Film Yap's.
-  - https://maitlandonmovies.substack.com/feed
-  - https://filmyap.substack.com/feed
+  # Substack returns 403 to the bot, so watch them through Google News.
+  - https://news.google.com/rss/search?q=site:maitlandonmovies.substack.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:filmyap.substack.com&hl=en-US&gl=US&ceid=US:en

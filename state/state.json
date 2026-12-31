@@ -10537,6 +10537,26 @@
         "summary": "Despite committed actors, the plot never amounts to more than a series of creepy-cult clich\u00e9s.",
         "url": "https://www.nytimes.com/2026/12/31/movies/pendulum-review-swung-along.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-31T19:55:00+00:00",
+        "confidence": "low",
+        "critic": "Maitland McDonagh",
+        "outlet": "Maitland on Movies",
+        "rating": "",
+        "summary": "Praises Dynevor and the eerie imagery, but finds the story confusing with a mixed message and a WTF finale.",
+        "url": "https://maitlandonmovies.substack.com/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-31T19:55:01+00:00",
+        "confidence": "high",
+        "critic": "Alec Toombs",
+        "outlet": "Film Yap",
+        "rating": "",
+        "summary": "Talented cast, but the film is predictable, repetitive and a bit boring, and swings toward tedium.",
+        "url": "https://filmyap.substack.com/p/pendulum",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -34514,6 +34534,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "pendulum|2027|https://filmyap.substack.com/p/pendulum": {
+      "at": "2026-12-31T19:55:01+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "pendulum|2027|https://horror-fix.com/pendulum-movie-review/": {
       "at": "2026-12-28T12:50:57+00:00",
       "status": "duplicate"
@@ -34529,6 +34554,11 @@
     },
     "pendulum|2027|https://loudandclearreviews.com/pendulum-movie-review/": {
       "at": "2026-12-30T20:04:07+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "pendulum|2027|https://maitlandonmovies.substack.com/": {
+      "at": "2026-12-31T19:55:00+00:00",
       "status": "review",
       "verdict": "rotten"
     },
