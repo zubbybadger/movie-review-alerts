@@ -10568,6 +10568,16 @@
         "summary": "Capable cast and eerie locale can't save a thin, half-baked script whose big reveal falls flat.",
         "url": "https://reeltalkwithchuckandpam.com/pendulum-chuck-skip-it/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-31T20:45:00+00:00",
+        "confidence": "high",
+        "critic": "Brian Eggert",
+        "outlet": "Deep Focus Review",
+        "rating": "1/4",
+        "summary": "Has the craft and cast of a good movie but not the script; relentless in its tedium.",
+        "url": "https://www.deepfocusreview.com/reviews/pendulum/",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -34758,6 +34768,11 @@
     },
     "pendulum|2027|https://www.cinema-crazed.com/blog/2026/12/30/pendulum-2027/": {
       "at": "2026-12-30T20:04:07+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "pendulum|2027|https://www.deepfocusreview.com/reviews/pendulum/": {
+      "at": "2026-12-31T20:45:00+00:00",
       "status": "review",
       "verdict": "rotten"
     },
