@@ -10557,6 +10557,17 @@
         "summary": "Talented cast, but the film is predictable, repetitive and a bit boring, and swings toward tedium.",
         "url": "https://filmyap.substack.com/p/pendulum",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-31T20:28:56+00:00",
+        "confidence": "high",
+        "critic": "Chuck Koplinski",
+        "headline": "Pendulum \u2013 Chuck: Skip it",
+        "outlet": "Reel Talk with Chuck and Pam",
+        "rating": "2 Stars",
+        "summary": "Capable cast and eerie locale can't save a thin, half-baked script whose big reveal falls flat.",
+        "url": "https://reeltalkwithchuckandpam.com/pendulum-chuck-skip-it/",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -34570,6 +34581,11 @@
       "at": "2026-12-31T06:29:42+00:00",
       "status": "duplicate"
     },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiUEFVX3lxTE9EMnhCVXE3R1ktNkFxYWhKNkpBbHE2ZGtxY1l4bThramFGanZZZWJ5VXJMblN1WG9WTkdVVmxkeXM3bFk5SWVzWlc4WmJqYlh4?oc=5": {
+      "at": "2026-12-31T20:29:03+00:00",
+      "status": "not_review",
+      "title": "Pendulum - Film Yap"
+    },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nWHA2MnZPU1R2cVJwUzRhQmY1Z2c1eUZXYWtCU2h2SFI0TXN3SEhlYTVjT3pHOXpsS0ZXRkE0b3JiV3RzUWM1aEJBeV8yWHE4X05aSnpLY9IBXEFVX3lxTE9TR1g5cUN2N2Jxbk1CR1AxNUZ0anpJUUJFencwNEtDbW9YTEozYXZuWk1qOTRwdG1QZFdHVVY0bzBjY3NPWDFRLWtIUXFhb3ZFRDBLR0VVd3lqZmhm?oc=5": {
       "at": "2026-12-31T15:28:50+00:00",
       "status": "review",
@@ -34595,6 +34611,10 @@
     "pendulum|2027|https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yWFZ1LThZZkhhQXNWdXJ3ZzdqLVJXTWUtbERORFhOYTA4SmNBVVByNnZnUjhNM0NfdHpVZ0VWY1JIaTRBVktqdXJZamsxNUQxSnpLQjZ2cm4yaVpq?oc=5": {
       "at": "2026-12-30T21:34:15+00:00",
       "status": "not_review"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiXEFVX3lxTE52WmlnREV3N2FIakE3dFdBMGpObU1tdW96WmNoNkNrWEZHblRqSC12cmtsR2NZQzNRRGdUelNlUnlGUkt3OEJFMUxYck1sWGRTMGo5MEplNHgtcjFn?oc=5": {
+      "at": "2026-12-31T20:28:58+00:00",
+      "status": "duplicate"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiYEFVX3lxTE80b2xKenVWU1ZSWUNycFhkYkJ2cWwwZ19lQm0tbEtYbGlHdWJWd01PX2h3LU9hbnIwazdiZWN4czkweC1FekxTYlF0VlotcWo4WDZDRkhYRDVoMk9ZbjRTYw?oc=5": {
       "at": "2026-12-29T21:29:05+00:00",
@@ -34679,6 +34699,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "pendulum|2027|https://reeltalkwithchuckandpam.com/pendulum-chuck-skip-it/": {
+      "at": "2026-12-31T20:28:56+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "pendulum|2027|https://screenanarchy.com/2026/12/opening-this-week-look-back-pendulum-un-flic.html": {
       "at": "2026-12-28T16:28:58+00:00",
       "status": "not_review"
@@ -34745,6 +34770,16 @@
       "at": "2026-12-30T20:04:07+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "pendulum|2027|https://www.hollywoodreporter.com/movies/movie-features/pendulum-mark-heyman-horror-movie-1236787434/": {
+      "at": "2026-12-31T20:28:54+00:00",
+      "status": "not_review",
+      "title": "\u2018Pendulum\u2019 Director Mark Heyman Turned His New Age Cult Upbringing Into Psychological Horror"
+    },
+    "pendulum|2027|https://www.indiewire.com/features/interviews/mark-heyman-pendulum-cults-aronofsky-ai-1235240308/": {
+      "at": "2026-12-31T20:28:51+00:00",
+      "status": "not_review",
+      "title": "Filmmaker Mark Heyman Knows Plenty About Cults \u2014 That\u2019s Why His Directorial Debut Is About One"
     },
     "pendulum|2027|https://www.nytimes.com/2026/12/31/movies/pendulum-review-swung-along.html": {
       "at": "2026-12-31T16:29:00+00:00",
