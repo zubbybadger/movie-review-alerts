@@ -18119,6 +18119,11 @@
       "at": "2026-12-30T07:16:03+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://www.bollywoodhungama.com/news/features/john-abraham-has-no-problem-with-ai-in-filmmaking-says-a-rs-100-crore-film-can-be-made-for-rs-30-35-crore/": {
+      "at": "2026-12-31T06:29:40+00:00",
+      "status": "not_review",
+      "title": "John Abraham has no problem with AI in filmmaking, says a Rs 100 crore film can be made for Rs 30-35 crore"
+    },
     "artificial|2026|https://www.bollywoodhungama.com/news/features/karan-johar-rejects-idea-of-artificial-intelligence-taking-over-the-joy-of-pure-storytelling-what-i-cant-bear-is-natural-stupidity/": {
       "at": "2026-12-14T05:28:51+00:00",
       "status": "not_review"
@@ -34420,6 +34425,10 @@
     "pendulum|2027|https://metacritichelp.zendesk.com/hc/en-us": {
       "at": "2026-12-28T12:50:52+00:00",
       "status": "not_review"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KX2R1VFlBcWtTSWhueGVhU0VMWUlNT0t3bzVPZ1BIdmY2czhPZ2dSVGhyLTZoMmI0Y2cxSHFadmE2RVVXOFFfLVhEVQ?oc=5": {
+      "at": "2026-12-31T06:29:42+00:00",
+      "status": "duplicate"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wbUJCYjlpc0g1eUM3Rk53ZHFKeWEzSUh0YmdZSm1KZmUxWC1BWW9hLTd5VDV0ZUtROGZVMEozenFxVzF0RWJQWXVGWlZtWW9xdEZVQTUtR29Cakk?oc=5": {
       "at": "2026-12-29T21:29:09+00:00",
