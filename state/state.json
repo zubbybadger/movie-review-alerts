@@ -10493,6 +10493,17 @@
         "summary": "Only the headline is available; its enthusiastic tone suggests a positive take on Mark Heyman's thriller, but the verdict is uncertain.",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVp3cG85UnRkTVpzeHpUcUxueGQ4VTJVY2tscVZoenVlVWZjM2VCdkxKcU5OeDNDM04ybkpyUi1SOUV3LUtyS1Rpc2piZjJBdlBUZlN0cUgxYkN1N3ZYbjRZV1paM21hNEwtaUVxZ3AwMlYwdy1vTVpCN1BnZ184OHByVFpxUHlCUENTaU9BdFpZNDBs0gGUAUFVX3lxTFBBWndwbzlSdGRNWnN4elRxTG54ZDhVMlVja2xxVmh6dWVVZmMzZUJ2TEpxTk54M0MzTjJuSnJSLVI5RXctS3JLVGlzamJmMkF2UFRmU3RxSDFiQ3U3dlhuNFlXWlozbWE0TC1pRXFncDAyVjB3LW9NWkI3UGdnXzg4cHJUWnFQeUJQQ1NpT0F0Wlk0MGw?oc=5",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-31T15:28:50+00:00",
+        "confidence": "low",
+        "critic": "",
+        "headline": "Pendulum Review: A Promising Cult Thriller Falls Into Familiar Traps - JoBlo",
+        "outlet": "JoBlo",
+        "rating": "",
+        "summary": "Headline suggests a promising cult thriller undermined by familiar genre traps; full text unavailable.",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nWHA2MnZPU1R2cVJwUzRhQmY1Z2c1eUZXYWtCU2h2SFI0TXN3SEhlYTVjT3pHOXpsS0ZXRkE0b3JiV3RzUWM1aEJBeV8yWHE4X05aSnpLY9IBXEFVX3lxTE9TR1g5cUN2N2Jxbk1CR1AxNUZ0anpJUUJFencwNEtDbW9YTEozYXZuWk1qOTRwdG1QZFdHVVY0bzBjY3NPWDFRLWtIUXFhb3ZFRDBLR0VVd3lqZmhm?oc=5",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -34490,6 +34501,11 @@
     "pendulum|2027|https://news.google.com/rss/articles/CBMiS0FVX3lxTE5KX2R1VFlBcWtTSWhueGVhU0VMWUlNT0t3bzVPZ1BIdmY2czhPZ2dSVGhyLTZoMmI0Y2cxSHFadmE2RVVXOFFfLVhEVQ?oc=5": {
       "at": "2026-12-31T06:29:42+00:00",
       "status": "duplicate"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiV0FVX3lxTE5nWHA2MnZPU1R2cVJwUzRhQmY1Z2c1eUZXYWtCU2h2SFI0TXN3SEhlYTVjT3pHOXpsS0ZXRkE0b3JiV3RzUWM1aEJBeV8yWHE4X05aSnpLY9IBXEFVX3lxTE9TR1g5cUN2N2Jxbk1CR1AxNUZ0anpJUUJFencwNEtDbW9YTEozYXZuWk1qOTRwdG1QZFdHVVY0bzBjY3NPWDFRLWtIUXFhb3ZFRDBLR0VVd3lqZmhm?oc=5": {
+      "at": "2026-12-31T15:28:50+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiW0FVX3lxTE4wbUJCYjlpc0g1eUM3Rk53ZHFKeWEzSUh0YmdZSm1KZmUxWC1BWW9hLTd5VDV0ZUtROGZVMEozenFxVzF0RWJQWXVGWlZtWW9xdEZVQTUtR29Cakk?oc=5": {
       "at": "2026-12-29T21:29:09+00:00",
