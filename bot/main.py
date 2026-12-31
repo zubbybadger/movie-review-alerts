@@ -219,10 +219,11 @@ def run() -> int:
                 state["seen"][key] = {"status": "review", "at": now, "verdict": v.verdict}
                 state["reviews"].setdefault(cand.movie.key, []).append(
                     {"url": cand.url, "verdict": v.verdict, "critic": v.critic, "outlet": v.outlet,
-                     "rating": v.rating, "summary": v.summary, "confidence": v.confidence, "at": now}
+                     "rating": v.rating, "summary": v.summary, "confidence": v.confidence, "at": now,
+                     "headline": cand.title[:200]}
                 )
                 new_by_movie[cand.movie.key].append((v, cand.url))
-                log.info("%s -> %s (%s)", cand.url, v.verdict, v.confidence)
+                log.info("%s (%s) -> %s (%s)", cand.title, cand.url, v.verdict, v.confidence)
         finally:
             save_state(state)
 
