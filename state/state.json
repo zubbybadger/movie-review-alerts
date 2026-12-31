@@ -10504,6 +10504,39 @@
         "summary": "An intriguing story about grief devolves into generic horror tropes that fail to elicit any scares.",
         "url": "https://www.joblo.com/pendulum-movie-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-31T16:28:55+00:00",
+        "confidence": "high",
+        "critic": "Mark Dujsik",
+        "headline": "Pendulum",
+        "outlet": "Mark Reviews Movies",
+        "rating": "",
+        "summary": "An empty, predictable cult horror that avoids its grief theme, offers a bland cult, and leans on tired dream fake-outs.",
+        "url": "http://www.markreviewsmovies.com/reviews/P/pendulum-2027.htm",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-31T16:28:57+00:00",
+        "confidence": "medium",
+        "critic": "Laura Clifford",
+        "headline": "Pendulum",
+        "outlet": "Reeling Reviews",
+        "rating": "C",
+        "summary": "A predictable, dreary assemblage of red herrings that gives Joseph Gordon-Levitt little to work with and builds to an obvious ending.",
+        "url": "https://www.reelingreviews.com/reviews/pendulum/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2026-12-31T16:29:00+00:00",
+        "confidence": "low",
+        "critic": "",
+        "headline": "\u2018Pendulum\u2019 Review: Swung Along",
+        "outlet": "The New York Times",
+        "rating": "",
+        "summary": "The critic suggests the leads merely bounce through familiar creepy-cult clich\u00e9s, implying a derivative film.",
+        "url": "https://www.nytimes.com/2026/12/31/movies/pendulum-review-swung-along.html",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -34456,6 +34489,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "pendulum|2027|http://www.markreviewsmovies.com/reviews/P/pendulum-2027.htm": {
+      "at": "2026-12-31T16:28:55+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "pendulum|2027|https://butwhytho.net/2026/12/pendulum-review-joseph-gordon-levitt/": {
       "at": "2026-12-30T20:04:07+00:00",
       "status": "review",
@@ -34532,6 +34570,10 @@
       "at": "2026-12-29T21:29:05+00:00",
       "status": "duplicate",
       "verdict": "fresh"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiZEFVX3lxTE9MUXpldjNKRS1UWDVCMk9jZDc0SW5zczZhVmJZTEM3NWhJeGYzRVNmVXYxVlVtN2M2SGNtUVVtRGNmZ0VlbFIzWnpwb3Q0ZlNraVFleU1VcEhBb1V2YVZKM2FwQU0?oc=5": {
+      "at": "2026-12-31T16:29:02+00:00",
+      "status": "duplicate"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiZkFVX3lxTE1WVU16WW1xUlQwaUZlelZuWU9lemJ2LVo3MjRjRWJtckJIT3dSd0F1MXFJVThqRm14X21pTjhoM0xCM0lEZXpOMmVueXl5WTY5cll5Z2ZwZFNYSy1rdDB0aW5waUJHUdIBa0FVX3lxTE1sVlFNVndxQ013V2N5QzRTdWp0Y092NkpkTkhoMDliOXNrZXo5dlRuanZlaVhUUF90S0VlTGVTS280RDZCXzRQZmVPaFE0RXRIdG5CRzEwMjZ5MFhGZ21WTlpRVk5Rbkd4V0Jr?oc=5": {
       "at": "2026-12-31T04:29:00+00:00",
@@ -34661,6 +34703,16 @@
     },
     "pendulum|2027|https://www.highonfilms.com/pendulum-2027-movie-review/": {
       "at": "2026-12-30T20:04:07+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "pendulum|2027|https://www.nytimes.com/2026/12/31/movies/pendulum-review-swung-along.html": {
+      "at": "2026-12-31T16:29:00+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "pendulum|2027|https://www.reelingreviews.com/reviews/pendulum/": {
+      "at": "2026-12-31T16:28:57+00:00",
       "status": "review",
       "verdict": "rotten"
     },
