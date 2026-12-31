@@ -323,11 +323,11 @@
       },
       {
         "at": "2026-11-30T16:54:10+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Thomas Duffy",
         "outlet": "Film-Book",
-        "rating": "",
-        "summary": "Only the headline is available: it calls the film an Oscar contender that packs a wallop, though it leaves a sour taste.",
+        "rating": "8/10",
+        "summary": "The most interesting film of the year even though it misses the mark for greatness.",
         "url": "https://film-book.com/film-review-artificial-2026-an-oscar-contender-that-packs-a-wallop-yet-also-leaves-a-sour-taste-behind/",
         "verdict": "fresh"
       },
@@ -383,11 +383,11 @@
       },
       {
         "at": "2026-11-30T16:54:26+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Jason Adams",
         "outlet": "Pajiba",
         "rating": "",
-        "summary": "Only the URL is available; it suggests the film exposes the inner workings of Sam Altman's OpenAI, implying a possibly favorable take.",
+        "summary": "A bright and brilliant farce of necrotic adolescence.",
         "url": "https://www.pajiba.com/film_reviews/review-artificial-spills-the-guts-of-techcreep-sam-altmans-openai.php",
         "verdict": "fresh"
       },
@@ -413,13 +413,13 @@
       },
       {
         "at": "2026-11-30T16:54:34+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "medium",
+        "critic": "David Katz",
         "outlet": "Cineuropa",
         "rating": "",
-        "summary": "Page content unavailable; headline indicates a Cineuropa review of Artificial, but the critic's stance cannot be determined.",
-        "url": "https://cineuropa.org/en/newsdetail/496546/",
-        "verdict": "fresh"
+        "summary": "A disappointingly surface-level experience with a functional, unremarkable script.",
+        "url": "https://cineuropa.org/496546",
+        "verdict": "rotten"
       },
       {
         "at": "2026-12-03T21:29:12+00:00",
@@ -693,12 +693,12 @@
       },
       {
         "at": "2026-12-22T06:29:14+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Robert Kojder",
         "outlet": "Flickering Myth",
-        "rating": "",
-        "summary": "Only the headline was available, so the critic's opinion of the film cannot be determined from the page.",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1yNURacHRLMHBSeEVSQ1hjV2dzS09ISFRnbTVfNVVsSHl4NjB3a08xeGRIUXJUMW9aLWtKRlJxMzFkY0FxY1g1ZUd1eGlWem9pSHJJckw5Q01IOFFWelVmNlpZUXBzM3gtQVFhSQ?oc=5",
+        "rating": "4 stars",
+        "summary": "Bleak, essential viewing that instills a sense of doom.",
+        "url": "https://www.flickeringmyth.com/movie-review-artificial-2026/",
         "verdict": "fresh"
       },
       {
@@ -773,12 +773,12 @@
       },
       {
         "at": "2026-12-23T06:29:18+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Hoai-Tran Bui",
         "outlet": "Inverse",
         "rating": "",
-        "summary": "Only the headline was available; calling the film 'Humanity's Last Laugh' suggests a positive take on its humor and themes.",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM2lrbDhiNWU2azk3bl81blBMWUo2WnNRXzQ3V0JlUGIyMEduWkV1NFprMlVCVlZFYmxqVDdLb05DRU93MW9WdFk0MFoyb2Fad0RLMzVFZHYwWnZ3MFBaeW1YeC1zQU5lS2hPME50ckEwa0d3R2FoYk1QUDF0YVR1QzZWMkx0RTlxbXJRWkVtbV8?oc=5",
+        "summary": "A terrifying and darkly funny tech thriller about the rise of OpenAI.",
+        "url": "https://www.inverse.com/entertainment/artificial-review-luca-guadagnino-andrew-garfield",
         "verdict": "fresh"
       },
       {
@@ -10475,13 +10475,13 @@
       },
       {
         "at": "2026-12-31T11:28:56+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Robert Kojder",
         "outlet": "Flickering Myth",
-        "rating": "",
-        "summary": "Only the headline loaded, so the critic's opinion and score are unknown; the 2026 vs. 2027 year mismatch likely reflects release timing.",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HLV9taV83NjF4SXpad0t1ZGJTa3lZczRPbnRhMkdES1cxYWktcENGWTRNdzBCS29PR01PVEh0bFg5bEVpMTBndExWM0JBLWVmbkxKaXZDUXJjSzRCN3ZmdWQ4b3BmcVJLcVE?oc=5",
-        "verdict": "fresh"
+        "rating": "2 stars",
+        "summary": "A slog that is among the least ambitious and stimulating of the recent grief-horror films.",
+        "url": "https://www.flickeringmyth.com/movie-review-pendulum-2026/",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -16979,7 +16979,7 @@
     "artificial|2026|https://cineuropa.org/en/newsdetail/496546/": {
       "at": "2026-11-30T16:54:34+00:00",
       "status": "review",
-      "verdict": "fresh"
+      "verdict": "rotten"
     },
     "artificial|2026|https://cocalecas.net/2026/12/artificial-critica-luca-guadagnino/": {
       "at": "2026-12-24T17:29:23+00:00",
@@ -34488,7 +34488,7 @@
     "pendulum|2027|https://news.google.com/rss/articles/CBMiakFVX3lxTE5HLV9taV83NjF4SXpad0t1ZGJTa3lZczRPbnRhMkdES1cxYWktcENGWTRNdzBCS29PR01PVEh0bFg5bEVpMTBndExWM0JBLWVmbkxKaXZDUXJjSzRCN3ZmdWQ4b3BmcVJLcVE?oc=5": {
       "at": "2026-12-31T11:28:56+00:00",
       "status": "review",
-      "verdict": "fresh"
+      "verdict": "rotten"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMibEFVX3lxTFByZmtXZHByNklxVzgyc1Q2aC1LT3dtdFBPR2FuYk00WFB2MzlSSFE5YUNsNy0xck5Ma25JNk5NUXAyQ0RLQTR4UGZvWHJWS09ib29HajBnUFRPM3BUN2VlbTg0eWt5M2RaVG9IZg?oc=5": {
       "at": "2026-12-30T22:29:00+00:00",
