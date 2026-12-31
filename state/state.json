@@ -10529,12 +10529,12 @@
       },
       {
         "at": "2026-12-31T16:29:00+00:00",
-        "confidence": "low",
+        "confidence": "high",
         "critic": "",
         "headline": "\u2018Pendulum\u2019 Review: Swung Along",
         "outlet": "The New York Times",
         "rating": "",
-        "summary": "The critic suggests the leads merely bounce through familiar creepy-cult clich\u00e9s, implying a derivative film.",
+        "summary": "Despite committed actors, the plot never amounts to more than a series of creepy-cult clich\u00e9s.",
         "url": "https://www.nytimes.com/2026/12/31/movies/pendulum-review-swung-along.html",
         "verdict": "rotten"
       }
