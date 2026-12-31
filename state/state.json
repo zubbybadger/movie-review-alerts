@@ -10472,6 +10472,16 @@
         "summary": "Predictable and it drags at times, but still enjoyable and a decent start to the year for horror.",
         "url": "https://movies.mxdwn.com/reviews/movie-review-pendulum/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2026-12-31T11:28:56+00:00",
+        "confidence": "low",
+        "critic": "",
+        "outlet": "Flickering Myth",
+        "rating": "",
+        "summary": "Only the headline loaded, so the critic's opinion and score are unknown; the 2026 vs. 2027 year mismatch likely reflects release timing.",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5HLV9taV83NjF4SXpad0t1ZGJTa3lZczRPbnRhMkdES1cxYWktcENGWTRNdzBCS29PR01PVEh0bFg5bEVpMTBndExWM0JBLWVmbkxKaXZDUXJjSzRCN3ZmdWQ4b3BmcVJLcVE?oc=5",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -34474,6 +34484,11 @@
     "pendulum|2027|https://news.google.com/rss/articles/CBMia0FVX3lxTE14Z09GZ1FOVzlIZE0tOVFLQ0ZpSnAydHFVNE5neE82cTNhNHRzRktYemZUZGMtUmMxSGlmc21lVHhkUE9scXl0bDVKMl9CUTlFYXdKRXR5NjJkeHlENnA0azFJTk5WWkV2V3Fr?oc=5": {
       "at": "2026-12-28T12:50:50+00:00",
       "status": "not_review"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiakFVX3lxTE5HLV9taV83NjF4SXpad0t1ZGJTa3lZczRPbnRhMkdES1cxYWktcENGWTRNdzBCS29PR01PVEh0bFg5bEVpMTBndExWM0JBLWVmbkxKaXZDUXJjSzRCN3ZmdWQ4b3BmcVJLcVE?oc=5": {
+      "at": "2026-12-31T11:28:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMibEFVX3lxTFByZmtXZHByNklxVzgyc1Q2aC1LT3dtdFBPR2FuYk00WFB2MzlSSFE5YUNsNy0xck5Ma25JNk5NUXAyQ0RLQTR4UGZvWHJWS09ib29HajBnUFRPM3BUN2VlbTg0eWt5M2RaVG9IZg?oc=5": {
       "at": "2026-12-30T22:29:00+00:00",
