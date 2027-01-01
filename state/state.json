@@ -1196,6 +1196,16 @@
         "unscored": true,
         "url": "https://www.youtube.com/watch?v=u6ok0smCO2Y",
         "verdict": "fresh"
+      },
+      {
+        "at": "2027-01-01T20:45:02+00:00",
+        "confidence": "high",
+        "critic": "Karen Benardello",
+        "outlet": "Cinema Daily US",
+        "rating": "A-",
+        "summary": "A sharp, ambitious and surprisingly funny exploration of artificial intelligence.",
+        "url": "https://cinemadailyus.com/?p=36104",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -10799,6 +10809,26 @@
         "unscored": true,
         "url": "https://www.youtube.com/watch?v=ExSqnutVaJg",
         "verdict": "fresh"
+      },
+      {
+        "at": "2027-01-01T20:45:00+00:00",
+        "confidence": "high",
+        "critic": "Joe Botten",
+        "outlet": "The MN Movie Man",
+        "rating": "3/10",
+        "summary": "Unimaginative cult horror: the pendulum swings, misses, and finally stops.",
+        "url": "https://joethemnmovieman.com/2027/01/01/pendulum-review-2027/",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2027-01-01T20:45:01+00:00",
+        "confidence": "high",
+        "critic": "Todd Jorgenson",
+        "outlet": "Cinemalogue",
+        "rating": "",
+        "summary": "Silly and cartoonish rather than menacing, without the emotional investment it needs.",
+        "url": "https://cinemalogue.com/2027/01/01/pendulum/",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -17283,6 +17313,11 @@
       "at": "2026-12-05T01:22:16+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "artificial|2026|https://cinemadailyus.com/?p=36104": {
+      "at": "2027-01-01T20:45:02+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://cinemascholars.com/artificial-review-the-artifice-of-greed/": {
       "at": "2026-12-21T21:29:36+00:00",
@@ -34875,6 +34910,11 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "pendulum|2027|https://cinemalogue.com/2027/01/01/pendulum/": {
+      "at": "2027-01-01T20:45:01+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
     "pendulum|2027|https://crypticrock.com/pendulum-movie-review/": {
       "at": "2026-12-29T20:43:00+00:00",
       "status": "review",
@@ -34907,6 +34947,11 @@
       "at": "2026-12-30T20:04:07+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "pendulum|2027|https://joethemnmovieman.com/2027/01/01/pendulum-review-2027/": {
+      "at": "2027-01-01T20:45:00+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "pendulum|2027|https://loudandclearreviews.com/pendulum-movie-review/": {
       "at": "2026-12-30T20:04:07+00:00",

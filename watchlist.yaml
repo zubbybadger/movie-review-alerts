@@ -533,3 +533,7 @@ sites:
   - https://www.youtube.com/feeds/videos.xml?channel_id=UCxLVH-X6AirCyeCw3N2IW3g  # We're Watching What
   - https://www.youtube.com/feeds/videos.xml?channel_id=UC1Z2jisccqsM68Cwr9_9lrg  # Andrew Parker
   - https://www.youtube.com/feeds/videos.xml?channel_id=UCqD7CXlHe1jNemKzFjkOUlQ  # Movie Files (Elliott Collins)
+  # Added 2027-01-01 by the daily sweep.
+  - https://news.google.com/rss/search?q=site:joethemnmovieman.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:cinemalogue.com&hl=en-US&gl=US&ceid=US:en
+  - https://news.google.com/rss/search?q=site:cinemadailyus.com&hl=en-US&gl=US&ceid=US:en
