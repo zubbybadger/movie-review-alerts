@@ -10633,6 +10633,17 @@
         "summary": "Headline calls it the first uninspired horror film of 2027, signaling a negative take; full text unavailable.",
         "url": "https://nexuspointnews.com/review-pendulum/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2027-01-01T06:28:44+00:00",
+        "confidence": "high",
+        "critic": "",
+        "headline": "\u2018Pendulum\u2019 Review: Joseph Gordon-Levitt and Phoebe Dynevor in a Sincere if Schlocky New Age Horror Flick",
+        "outlet": "The Hollywood Reporter",
+        "rating": "",
+        "summary": "Sincere grief portrait with solid leads, but schlocky, heavy-handed horror never delivers scares and slides into hokum by the end.",
+        "url": "https://www.hollywoodreporter.com/movies/movie-reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynevor-1236787724/",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -34895,6 +34906,11 @@
       "at": "2026-12-31T20:28:54+00:00",
       "status": "not_review",
       "title": "\u2018Pendulum\u2019 Director Mark Heyman Turned His New Age Cult Upbringing Into Psychological Horror"
+    },
+    "pendulum|2027|https://www.hollywoodreporter.com/movies/movie-reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynevor-1236787724/": {
+      "at": "2027-01-01T06:28:44+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "pendulum|2027|https://www.indiewire.com/features/interviews/mark-heyman-pendulum-cults-aronofsky-ai-1235240308/": {
       "at": "2026-12-31T20:28:51+00:00",
