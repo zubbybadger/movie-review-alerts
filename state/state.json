@@ -10669,25 +10669,25 @@
       },
       {
         "at": "2027-01-01T16:28:54+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Simon Abrams",
         "headline": "Pendulum",
         "outlet": "RogerEbert.com",
-        "rating": "",
-        "summary": "The critic finds it promising but ultimately disappointing, wishing it were better than it is.",
+        "rating": "2/4",
+        "summary": "A by-the-numbers psychodrama that cannot justify its big swings, though promising enough to make you wish it were better.",
         "url": "https://www.rogerebert.com/reviews/pendulum-joseph-gordon-levitt-horror-movie-review-2027",
         "verdict": "rotten"
       },
       {
         "at": "2027-01-01T16:28:56+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "high",
+        "critic": "Katie Contino",
         "headline": "PENDULUM Review - Movieguide",
         "outlet": "Movieguide",
-        "rating": "",
-        "summary": "Only the headline loaded; the review's content and the critic's stance cannot be determined.",
-        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAydlY0MllJU29CSmJvUU9Hd0xyYTFSa04yNWFwNmY3WGJTakwwMkdlMlhUelp4LVg4RXJNQnd5aWNTZXVQQ0VxODBuNHlhWXFFNWFrYW1BQzlRQkRp?oc=5",
-        "verdict": "fresh"
+        "rating": "2/4",
+        "summary": "Strong performances and atmosphere, but confusing time jumps, sluggish pacing and an underwhelming conclusion.",
+        "url": "https://www.movieguide.org/reviews/pendulum.html",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -34804,7 +34804,7 @@
     "pendulum|2027|https://news.google.com/rss/articles/CBMiXEFVX3lxTFAydlY0MllJU29CSmJvUU9Hd0xyYTFSa04yNWFwNmY3WGJTakwwMkdlMlhUelp4LVg4RXJNQnd5aWNTZXVQQ0VxODBuNHlhWXFFNWFrYW1BQzlRQkRp?oc=5": {
       "at": "2027-01-01T16:28:56+00:00",
       "status": "review",
-      "verdict": "fresh"
+      "verdict": "rotten"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4UlVXdEJDbVVCa29kOFdhOGpabWpCTFVRb0dPZnBDT2U4dXd6Ml9tMTJRNGdISklWalBibDg3eGZSeWh0NGgxOS1ENGZGNTNFTFhteVBqd1g4N19WNS03UGtSVQ?oc=5": {
       "at": "2027-01-01T10:39:27+00:00",
