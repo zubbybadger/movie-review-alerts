@@ -10644,6 +10644,17 @@
         "summary": "Sincere grief portrait with solid leads, but schlocky, heavy-handed horror never delivers scares and slides into hokum by the end.",
         "url": "https://www.hollywoodreporter.com/movies/movie-reviews/pendulum-review-joseph-gordon-levitt-phoebe-dynevor-1236787724/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2027-01-01T10:29:02+00:00",
+        "confidence": "high",
+        "critic": "",
+        "headline": "Pendulum (2026)",
+        "outlet": "MovieFreak",
+        "rating": "2/4",
+        "summary": "Boring, predictable cult thriller with thin protagonists and a thudding finale, despite strong moments from Jacki Weaver and Jena Malone.",
+        "url": "http://moviefreak.com/pendulum-2026-movie-review/",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -34635,6 +34646,11 @@
       "at": "2026-12-22T22:29:39+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "pendulum|2027|http://moviefreak.com/pendulum-2026-movie-review/": {
+      "at": "2027-01-01T10:29:02+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "pendulum|2027|http://www.markreviewsmovies.com/reviews/P/pendulum-2027.htm": {
       "at": "2026-12-31T16:28:55+00:00",
