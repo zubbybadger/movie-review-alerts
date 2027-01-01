@@ -10655,6 +10655,17 @@
         "summary": "Boring, predictable cult thriller with thin protagonists and a thudding finale, despite strong moments from Jacki Weaver and Jena Malone.",
         "url": "http://moviefreak.com/pendulum-2026-movie-review/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2027-01-01T10:39:27+00:00",
+        "confidence": "low",
+        "critic": "",
+        "headline": "Review: PENDULUM - Punch Drunk Critics",
+        "outlet": "Punch Drunk Critics",
+        "rating": "",
+        "summary": "Only the headline is available, so the critic's opinion of the film cannot be determined from the page.",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4UlVXdEJDbVVCa29kOFdhOGpabWpCTFVRb0dPZnBDT2U4dXd6Ml9tMTJRNGdISklWalBibDg3eGZSeWh0NGgxOS1ENGZGNTNFTFhteVBqd1g4N19WNS03UGtSVQ?oc=5",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -34757,6 +34768,11 @@
     "pendulum|2027|https://news.google.com/rss/articles/CBMiXEFVX3lxTE52WmlnREV3N2FIakE3dFdBMGpObU1tdW96WmNoNkNrWEZHblRqSC12cmtsR2NZQzNRRGdUelNlUnlGUkt3OEJFMUxYck1sWGRTMGo5MEplNHgtcjFn?oc=5": {
       "at": "2026-12-31T20:28:58+00:00",
       "status": "duplicate"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4UlVXdEJDbVVCa29kOFdhOGpabWpCTFVRb0dPZnBDT2U4dXd6Ml9tMTJRNGdISklWalBibDg3eGZSeWh0NGgxOS1ENGZGNTNFTFhteVBqd1g4N19WNS03UGtSVQ?oc=5": {
+      "at": "2027-01-01T10:39:27+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiYEFVX3lxTE80b2xKenVWU1ZSWUNycFhkYkJ2cWwwZ19lQm0tbEtYbGlHdWJWd01PX2h3LU9hbnIwazdiZWN4czkweC1FekxTYlF0VlotcWo4WDZDRkhYRDVoMk9ZbjRTYw?oc=5": {
       "at": "2026-12-29T21:29:05+00:00",
