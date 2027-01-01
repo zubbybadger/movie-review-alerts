@@ -1184,18 +1184,6 @@
         "summary": "The headline calls it a fascinating look at a terrifying future, praising its exploration of AI.",
         "url": "https://www.youtube.com/shorts/FdKGHyrCvKc",
         "verdict": "fresh"
-      },
-      {
-        "at": "2027-01-01T18:29:05+00:00",
-        "confidence": "low",
-        "critic": "",
-        "headline": "Artificial - The Austin Chronicle",
-        "outlet": "The Austin Chronicle",
-        "rating": "",
-        "summary": "Only the title and outlet are available; the critic's opinion cannot be determined.",
-        "unscored": true,
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03YmF2YXNHMnF0Q3dUR0dFYU5tWjB6S3JRUE9hVmZLS0JvMnlvTkpoeDV1T3pfOEYwcC1VQXN5cmxMNkFMeWZqTnN3d2dtQnhkN3BFRXFfR3dnMEtWSFByUklRNkZZMHF1ZVd3VlpCVHVuNkhrVHFOVzVkNGE?oc=5",
-        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -17942,8 +17930,8 @@
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMifEFVX3lxTE03YmF2YXNHMnF0Q3dUR0dFYU5tWjB6S3JRUE9hVmZLS0JvMnlvTkpoeDV1T3pfOEYwcC1VQXN5cmxMNkFMeWZqTnN3d2dtQnhkN3BFRXFfR3dnMEtWSFByUklRNkZZMHF1ZVd3VlpCVHVuNkhrVHFOVzVkNGE?oc=5": {
       "at": "2027-01-01T18:29:05+00:00",
-      "status": "review",
-      "verdict": "fresh"
+      "status": "not_review",
+      "title": "Artificial - The Austin Chronicle"
     },
     "artificial|2026|https://news.google.com/rss/articles/CBMifEFVX3lxTE1sZ3BZVm12cjg1MFJaZDlyQ2t6WDlneEU0VGxhZ3dNRFRYWm9kMHNXYWtJYVNLS2JnZExRdHRkdC1xRVk2WWx4ZmI3aE1JX1d4WEtzZlk3VnZEXy1SUXoxZm9WbEpJWmVST3ZFS3Q2TG5hS0E2VDFZNUpVRnE?oc=5": {
       "at": "2026-12-22T14:28:59+00:00",
