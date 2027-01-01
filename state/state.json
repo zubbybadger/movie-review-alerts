@@ -10666,6 +10666,28 @@
         "summary": "Praises the performances and tone, but the film loses its way into cliche and falls short of its potential.",
         "url": "https://punchdrunkcritics.com/2027/01/pendulum-69494/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2027-01-01T16:28:54+00:00",
+        "confidence": "low",
+        "critic": "",
+        "headline": "Pendulum",
+        "outlet": "RogerEbert.com",
+        "rating": "",
+        "summary": "The critic finds it promising but ultimately disappointing, wishing it were better than it is.",
+        "url": "https://www.rogerebert.com/reviews/pendulum-joseph-gordon-levitt-horror-movie-review-2027",
+        "verdict": "rotten"
+      },
+      {
+        "at": "2027-01-01T16:28:56+00:00",
+        "confidence": "low",
+        "critic": "",
+        "headline": "PENDULUM Review - Movieguide",
+        "outlet": "Movieguide",
+        "rating": "",
+        "summary": "Only the headline loaded; the review's content and the critic's stance cannot be determined.",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAydlY0MllJU29CSmJvUU9Hd0xyYTFSa04yNWFwNmY3WGJTakwwMkdlMlhUelp4LVg4RXJNQnd5aWNTZXVQQ0VxODBuNHlhWXFFNWFrYW1BQzlRQkRp?oc=5",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -34779,6 +34801,11 @@
       "at": "2026-12-31T20:28:58+00:00",
       "status": "duplicate"
     },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiXEFVX3lxTFAydlY0MllJU29CSmJvUU9Hd0xyYTFSa04yNWFwNmY3WGJTakwwMkdlMlhUelp4LVg4RXJNQnd5aWNTZXVQQ0VxODBuNHlhWXFFNWFrYW1BQzlRQkRp?oc=5": {
+      "at": "2027-01-01T16:28:56+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4UlVXdEJDbVVCa29kOFdhOGpabWpCTFVRb0dPZnBDT2U4dXd6Ml9tMTJRNGdISklWalBibDg3eGZSeWh0NGgxOS1ENGZGNTNFTFhteVBqd1g4N19WNS03UGtSVQ?oc=5": {
       "at": "2027-01-01T10:39:27+00:00",
       "status": "review",
@@ -34998,6 +35025,11 @@
       "at": "2026-12-29T20:43:01+00:00",
       "status": "review",
       "verdict": "fresh"
+    },
+    "pendulum|2027|https://www.rogerebert.com/reviews/pendulum-joseph-gordon-levitt-horror-movie-review-2027": {
+      "at": "2027-01-01T16:28:54+00:00",
+      "status": "review",
+      "verdict": "rotten"
     },
     "pendulum|2027|https://www.slantmagazine.com/film/pendulum-review-joseph-gordon-levitt/": {
       "at": "2026-12-30T17:28:55+00:00",
