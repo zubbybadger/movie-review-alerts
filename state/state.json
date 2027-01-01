@@ -10658,14 +10658,14 @@
       },
       {
         "at": "2027-01-01T10:39:27+00:00",
-        "confidence": "low",
-        "critic": "",
+        "confidence": "medium",
+        "critic": "Travis Hopson",
         "headline": "Review: PENDULUM - Punch Drunk Critics",
         "outlet": "Punch Drunk Critics",
-        "rating": "",
-        "summary": "Only the headline is available, so the critic's opinion of the film cannot be determined from the page.",
-        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4UlVXdEJDbVVCa29kOFdhOGpabWpCTFVRb0dPZnBDT2U4dXd6Ml9tMTJRNGdISklWalBibDg3eGZSeWh0NGgxOS1ENGZGNTNFTFhteVBqd1g4N19WNS03UGtSVQ?oc=5",
-        "verdict": "fresh"
+        "rating": "2.5/5",
+        "summary": "Praises the performances and tone, but the film loses its way into cliche and falls short of its potential.",
+        "url": "https://punchdrunkcritics.com/2027/01/pendulum-69494/",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -34777,7 +34777,7 @@
     "pendulum|2027|https://news.google.com/rss/articles/CBMiY0FVX3lxTFA4UlVXdEJDbVVCa29kOFdhOGpabWpCTFVRb0dPZnBDT2U4dXd6Ml9tMTJRNGdISklWalBibDg3eGZSeWh0NGgxOS1ENGZGNTNFTFhteVBqd1g4N19WNS03UGtSVQ?oc=5": {
       "at": "2027-01-01T10:39:27+00:00",
       "status": "review",
-      "verdict": "fresh"
+      "verdict": "rotten"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiYEFVX3lxTE80b2xKenVWU1ZSWUNycFhkYkJ2cWwwZ19lQm0tbEtYbGlHdWJWd01PX2h3LU9hbnIwazdiZWN4czkweC1FekxTYlF0VlotcWo4WDZDRkhYRDVoMk9ZbjRTYw?oc=5": {
       "at": "2026-12-29T21:29:05+00:00",
