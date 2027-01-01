@@ -1114,6 +1114,76 @@
         "summary": "Guadagnino's sharp, humorous yet horrifying direction, Rich's detailed script and a superb cast make this expos\u00e9 of Sam Altman essential viewing.",
         "url": "https://www.reelingreviews.com/reviews/artificial/",
         "verdict": "fresh"
+      },
+      {
+        "at": "2027-01-01T18:19:08+00:00",
+        "confidence": "low",
+        "critic": "Grace Randolph",
+        "headline": "Artificial Movie REVIEW - Andrew Garfield as Sam Altman 2026",
+        "outlet": "Beyond The Trailer (YouTube)",
+        "rating": "",
+        "summary": "Video review; the title, description and chapter titles don't reveal the critic's overall opinion.",
+        "unscored": true,
+        "url": "https://www.youtube.com/watch?v=OXd7UdlDeTA",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2027-01-01T18:19:09+00:00",
+        "confidence": "low",
+        "critic": "Chris Gore",
+        "headline": "ARTIFICIAL REVIEW | Film Threat",
+        "outlet": "Film Threat (YouTube)",
+        "rating": "",
+        "summary": "Video review by Chris Gore and Alan Ng; the description does not reveal their opinion.",
+        "unscored": true,
+        "url": "https://www.youtube.com/watch?v=gFghUKCD7Lc",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2027-01-01T18:19:10+00:00",
+        "confidence": "low",
+        "critic": "Patrick Beatty",
+        "headline": "Utah Film Critics Review Artificial, The Debut, Ray Gunn & More!",
+        "outlet": "See It or Skip It (YouTube)",
+        "rating": "",
+        "summary": "Video reviews Artificial among other films, but the title and description don't reveal the critic's opinion.",
+        "unscored": true,
+        "url": "https://www.youtube.com/watch?v=6M0Z5Vqnlho",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2027-01-01T18:19:16+00:00",
+        "confidence": "low",
+        "critic": "LadyJenevia",
+        "headline": "Artificial Movie Review ~ Yura Borisov + Simon Rich Interview",
+        "outlet": "LadyJenevia (YouTube)",
+        "rating": "",
+        "summary": "Video review plus interviews; the description reveals no opinion of the film.",
+        "unscored": true,
+        "url": "https://www.youtube.com/watch?v=ohuy4LCqpCY",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2027-01-01T18:19:21+00:00",
+        "confidence": "high",
+        "critic": "",
+        "headline": "ARTIFICIAL Review: Is Luca Guadagnino's Al Drama Actually Pure Horror?",
+        "outlet": "Flickering Myth (YouTube)",
+        "rating": "",
+        "summary": "Wickedly entertaining and provocative, with some of the year's sleekest direction and Andrew Garfield's career-best performance.",
+        "url": "https://www.youtube.com/watch?v=4MmGyAAt-AM",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2027-01-01T18:19:22+00:00",
+        "confidence": "medium",
+        "critic": "",
+        "headline": "ARTIFICIAL Is a Fascinating Look at a Terrifying Future | Review",
+        "outlet": "Movie Files (YouTube)",
+        "rating": "",
+        "summary": "The headline calls it a fascinating look at a terrifying future, praising its exploration of AI.",
+        "url": "https://www.youtube.com/shorts/FdKGHyrCvKc",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -10693,6 +10763,30 @@
         "summary": "Strong performances and atmosphere, but confusing time jumps, sluggish pacing and an underwhelming conclusion.",
         "url": "https://www.movieguide.org/reviews/pendulum.html",
         "verdict": "rotten"
+      },
+      {
+        "at": "2027-01-01T18:19:06+00:00",
+        "confidence": "low",
+        "critic": "Nicholas Bell and Joseph Robinson",
+        "headline": "PENDULUM Movie Review **SPOILER ALERT**",
+        "outlet": "Fish Jelly Film Reviews (YouTube)",
+        "rating": "",
+        "summary": "The title and description only name and summarize the film, so the critics' opinion is not revealed.",
+        "unscored": true,
+        "url": "https://www.youtube.com/watch?v=jTQTEKipMUI",
+        "verdict": "fresh"
+      },
+      {
+        "at": "2027-01-01T18:19:15+00:00",
+        "confidence": "low",
+        "critic": "",
+        "headline": "Pendulum (2026) Movie Review",
+        "outlet": "Movies And Munchies (YouTube)",
+        "rating": "",
+        "summary": "The description only sets up the premise and asks whether to buy a ticket, without revealing the critic's opinion.",
+        "unscored": true,
+        "url": "https://www.youtube.com/watch?v=ExSqnutVaJg",
+        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -19563,6 +19657,60 @@
       "at": "2026-12-31T07:28:51+00:00",
       "status": "not_review",
       "title": "Are scientists becoming gig workers for AI?"
+    },
+    "artificial|2026|https://www.youtube.com/shorts/FdKGHyrCvKc": {
+      "at": "2027-01-01T18:19:22+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.youtube.com/shorts/Oo2Dda8BZMk": {
+      "at": "2027-01-01T18:19:17+00:00",
+      "status": "not_review",
+      "title": "#Artificial screenwriter #SimonRich on wealth inequality of the Big Tech industry!"
+    },
+    "artificial|2026|https://www.youtube.com/shorts/VJGLsW3xtj8": {
+      "at": "2027-01-01T18:19:18+00:00",
+      "status": "not_review",
+      "title": "#YuraBorisov on #Artificial ending between Sam and Ilya! #AndrewGarfield #LucaGuadagnino"
+    },
+    "artificial|2026|https://www.youtube.com/watch?v=4MmGyAAt-AM": {
+      "at": "2027-01-01T18:19:21+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.youtube.com/watch?v=6M0Z5Vqnlho": {
+      "at": "2027-01-01T18:19:10+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.youtube.com/watch?v=LEdrE5ZN8LE": {
+      "at": "2027-01-01T18:19:12+00:00",
+      "status": "not_review",
+      "title": "Andrew Garfield on Humanity v/s AI - Artificial Interview with Sucharita"
+    },
+    "artificial|2026|https://www.youtube.com/watch?v=OXd7UdlDeTA": {
+      "at": "2027-01-01T18:19:08+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.youtube.com/watch?v=dL4Njousl9E": {
+      "at": "2027-01-01T18:19:11+00:00",
+      "status": "duplicate"
+    },
+    "artificial|2026|https://www.youtube.com/watch?v=gFghUKCD7Lc": {
+      "at": "2027-01-01T18:19:09+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "artificial|2026|https://www.youtube.com/watch?v=nRuF9oZR9SA": {
+      "at": "2027-01-01T18:19:14+00:00",
+      "status": "not_review",
+      "title": "React-A-Thon #14 | Avengers Doomsday Final Trailer | Kpop The Debut| Artificial | Gatto"
+    },
+    "artificial|2026|https://www.youtube.com/watch?v=ohuy4LCqpCY": {
+      "at": "2027-01-01T18:19:16+00:00",
+      "status": "review",
+      "verdict": "fresh"
     },
     "artificial|2026|https://www2.thedailybeast.com/obsessed/artificial-sam-altman-is-going-to-absolutely-hate-this-movie-about-him": {
       "at": "2026-11-30T16:41:14+00:00",
@@ -35021,6 +35169,10 @@
       "status": "review",
       "verdict": "rotten"
     },
+    "pendulum|2027|https://www.nytimes.com/2026/12/31/movies/pendulum-review-swung-along.html?eafs_enabled=false": {
+      "at": "2027-01-01T18:19:23+00:00",
+      "status": "duplicate"
+    },
     "pendulum|2027|https://www.reelingreviews.com/reviews/pendulum/": {
       "at": "2026-12-31T16:28:57+00:00",
       "status": "review",
@@ -35045,6 +35197,21 @@
       "at": "2026-12-30T20:04:07+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "pendulum|2027|https://www.youtube.com/watch?v=ExSqnutVaJg": {
+      "at": "2027-01-01T18:19:15+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "pendulum|2027|https://www.youtube.com/watch?v=jTQTEKipMUI": {
+      "at": "2027-01-01T18:19:06+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
+    "pendulum|2027|https://www.youtube.com/watch?v=vMtNZXKQALM": {
+      "at": "2027-01-01T18:19:20+00:00",
+      "status": "not_review",
+      "title": "PENDULUM director Mark Heyman on Joseph Gordon Levitt going horror & new age cults - Interview"
     },
     "the angry birds movie 3||http://www.markreviewsmovies.com/reviews/A/angrybirdsmovie3.htm": {
       "at": "2026-12-23T15:29:43+00:00",
