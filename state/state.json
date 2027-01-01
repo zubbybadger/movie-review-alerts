@@ -10829,6 +10829,17 @@
         "summary": "Silly and cartoonish rather than menacing, without the emotional investment it needs.",
         "url": "https://cinemalogue.com/2027/01/01/pendulum/",
         "verdict": "rotten"
+      },
+      {
+        "at": "2027-01-01T23:28:56+00:00",
+        "confidence": "high",
+        "critic": "",
+        "headline": "Pendulum (2027)",
+        "outlet": "Should I See It?",
+        "rating": "",
+        "summary": "A dismal misfire relying on predictable cult-horror tropes, thin characters, and overwrought visuals that leave the audience indifferent.",
+        "url": "https://www.shouldiseeit.net/reviews/2027/pendulum-2027",
+        "verdict": "rotten"
       }
     ],
     "the angry birds movie 3|": [
@@ -34999,6 +35010,11 @@
       "at": "2027-01-01T21:28:50+00:00",
       "status": "duplicate"
     },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiVkFVX3lxTE03V3czM2poTHRSZklIczJITkhqc2QweHNvMGhBVUVzQ0RXb01BelJZdHNUVWYwTU9qakI5N05hQk0zbE45dDIxeDNTMFBlNnlIMG5JZzN3?oc=5": {
+      "at": "2027-01-01T23:28:59+00:00",
+      "status": "not_review",
+      "title": "Pendulum Archives - Punch Drunk Critics"
+    },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MTTRMUXZFWFllSXlMRWpmY2xHWjZVaWhlNW5qZlk5Ym9nM1pvU1hZUDQzS3V6SV91VXNqa1dlM1FzMlhsWm4wSGhzMEdKRjF5b1hIRkNB?oc=5": {
       "at": "2027-01-01T00:28:42+00:00",
       "status": "review",
@@ -35069,6 +35085,10 @@
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMibEFVX3lxTFByZmtXZHByNklxVzgyc1Q2aC1LT3dtdFBPR2FuYk00WFB2MzlSSFE5YUNsNy0xck5Ma25JNk5NUXAyQ0RLQTR4UGZvWHJWS09ib29HajBnUFRPM3BUN2VlbTg0eWt5M2RaVG9IZg?oc=5": {
       "at": "2026-12-30T22:29:00+00:00",
+      "status": "duplicate"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMibkFVX3lxTE9RLTdLU1JSM08yYlRPeEFtVWlBYmRDelRXWnNHMDRzcjR4TFNfSldDSGUwS0c5SllTamlvUnNBOVJ6U1NlRkF6WWhIVjZMQ0lsQXFEZll2dF8tUG5nYmxIbld2cW5lc3o3b0dkeTdR?oc=5": {
+      "at": "2027-01-01T23:29:01+00:00",
       "status": "duplicate"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMidkFVX3lxTE1PYUx4b2Z4aTNqalZVdGxNaFFUaW1oY3NUUDEwc00tQ1lvR2ZHV3QyOWg0ak55VUpKalhjd28xM0FOVFl5RUNIYzZ1aWZkUm1EYXdDemR2d0lsbU5DUzZQcDJzRXhHOVlXc2lGejRiU2R5YkoyQUE?oc=5": {
@@ -35267,6 +35287,16 @@
       "at": "2027-01-01T16:28:54+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "pendulum|2027|https://www.shouldiseeit.net/reviews/2027/pendulum-2027": {
+      "at": "2027-01-01T23:28:56+00:00",
+      "status": "review",
+      "verdict": "rotten"
+    },
+    "pendulum|2027|https://www.shouldiseeit.net/reviews/tag/Pendulum": {
+      "at": "2027-01-01T23:28:58+00:00",
+      "status": "not_review",
+      "title": "Pendulum"
     },
     "pendulum|2027|https://www.slantmagazine.com/film/pendulum-review-joseph-gordon-levitt/": {
       "at": "2026-12-30T17:28:55+00:00",
