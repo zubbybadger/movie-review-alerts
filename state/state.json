@@ -1184,6 +1184,18 @@
         "summary": "The headline calls it a fascinating look at a terrifying future, praising its exploration of AI.",
         "url": "https://www.youtube.com/shorts/FdKGHyrCvKc",
         "verdict": "fresh"
+      },
+      {
+        "at": "2027-01-01T20:28:54+00:00",
+        "confidence": "low",
+        "critic": "Dana Han-Klein",
+        "headline": "Review: Artificial - Dana Han-Klein",
+        "outlet": "We're Watching What (YouTube)",
+        "rating": "",
+        "summary": "The description only summarizes the premise and does not reveal the critic's opinion of the film.",
+        "unscored": true,
+        "url": "https://www.youtube.com/watch?v=u6ok0smCO2Y",
+        "verdict": "fresh"
       }
     ],
     "avengers doomsday|2026": [
@@ -19717,6 +19729,11 @@
       "status": "review",
       "verdict": "fresh"
     },
+    "artificial|2026|https://www.youtube.com/watch?v=u6ok0smCO2Y": {
+      "at": "2027-01-01T20:28:54+00:00",
+      "status": "review",
+      "verdict": "fresh"
+    },
     "artificial|2026|https://www2.thedailybeast.com/obsessed/artificial-sam-altman-is-going-to-absolutely-hate-this-movie-about-him": {
       "at": "2026-11-30T16:41:14+00:00",
       "status": "review",
@@ -35057,6 +35074,11 @@
     "pendulum|2027|https://news.google.com/rss/articles/CBMiswFBVV95cUxPUHQ3cXpCQkJHdFZFeVhmYWZpQkRFQlpIM3k2MDl1TlVLMjZiUl9BcUlSWG1VY2o1NWFMcWxyTG82a01FRUt2SW9ERjBVQUVpQUZtRk1IUVI2cjRLUTRwajFjakdhdnUwUjVoRWZXNTM3dHB5aTdFTHhlU1F0R1p4akVhWkVDQ1hJQUJLV3dubXBiY195TVhxWEdzWFdaZGc3UUNENXBlMk11c0NLQmJ3NXJFY9IBuAFBVV95cUxNTHNBQ0FMZUcxZTRJTno3OENYWGhhXzJIZzBMU1BNVGdmX0R1Nlo5SHByTE1IYlhkYmpacmpwV2xaT1pHVF9DdFRuUW5XMDBrQnFOOXZhWHRONjZ3NmNEZ1AwN0FyUm50cjNHZmpOMDB4bndjVTZQSHQyMzFVZTB2dlQ3cmVYOW43SnE1WjB1VkVmNWtjTDZFZ21hZ00tSWZNSmt5RWNnWjNmejRVWVpGel9LZjJWYjNu?oc=5": {
       "at": "2026-12-30T21:34:09+00:00",
       "status": "not_review"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiugFBVV95cUxQRnE2S05CckVPaTA0b0hYTG9Pd3BYUk92RXRiQUp0YlBnTmVvd1hWN05LYVRpOE4zNXZ6TjJENExIRGd4QVNZc0MzN0Z3amZIZldjRlE0dXJOeW5kdmVQTDh1NGJSUjZfZjB3aXhsN3hpRTg2VHM1MjJJT2YzOGhYYldfTTdXbWtKYmJOMmhQdmRUcGtqbzBpa3prQUprVlMyQXQ2XzloZ0pkUHFJdFRpUjIzX3VmTGNpLWfSAb8BQVVfeXFMTm9JQ0lmc2xweTRKcnNuWE9HWWJyMno1eTVVZzNhZGZyZzlTTksybTItZFZkLXRmaFdrVl9NLWpPMGRoYUxNOWVkaXlCQVZoTk1lVGpoWU9ZTGdMcTNfTVFpYjlwc3lGT0VBUE1RZlR6SXBoU2N5YWZUWHJUX2dVcWVXc3VIVWJsQWNoMFNBU0FOdG9DYlU2UDRiUFZwNzVrWXF3bDB1WkZZZXYtR3NBYzJxWGtlZFVkUkFhcmJLTzA?oc=5": {
+      "at": "2027-01-01T20:28:52+00:00",
+      "status": "not_review",
+      "title": "The Bottom Line: January 1, 2027: The First Horror Movie of the Year, Pendulum, Swings into Theaters - Film-Book.com"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiwwFBVV95cUxPVDByQWdVM3lzQmZUZGxKLXNtNmhPM0dJUGI1Q1A2NmRBc3hHQmlPUDJha1VpSDAwekV1a0dOM1dWaVZ4SlFidjRIYkZpLVY3LUVRa05BaTFSOU5LZE1oNDJHcnZoZFBGdS16cG1RZkI4RlNGNk52Zldma2s4MGIzSm00eUdiaVBRcXU2Nm4yUjVyUG5na0VxWkk1Q0Iwa2tmNURGRDFrWUVLMWVHZ1VmWTMzV2xGY1ZDa1VfdWIxUGRsWkk?oc=5": {
       "at": "2026-12-30T20:04:10+00:00",
