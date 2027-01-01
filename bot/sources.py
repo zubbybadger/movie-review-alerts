@@ -60,7 +60,11 @@ class Candidate:
     # Set for sites that print their reviews right on the page instead of
     # linking to them: the stretch of page text around the movie's title.
     inline_text: str | None = None
+    # Set for YouTube videos: the channel's name. Only the title and description can be read.
+    channel: str | None = None
 
+
+YOUTUBE_FEED = "https://www.youtube.com/feeds/videos.xml"
 
 # Marks the pseudo-entry for a page whose reviews are written on the page itself.
 INLINE_PAGE = "\x00inline-page"
@@ -234,6 +238,21 @@ def fetch_entries(client: httpx.Client, site: str) -> list[tuple[str, str, str]]
     return entries
 
 
+def _youtube_candidates(client: httpx.Client, site: str, movies: list[Movie]) -> list[Candidate]:
+    """New videos on a YouTube channel whose title names a watched movie.
+
+    Descriptions are not searched: they are full of other films, hashtags and ads.
+    """
+    parsed = feedparser.parse(_get(client, site).text)
+    channel = parsed.feed.get("title") or "YouTube"
+    log.info("%s (%s): %d videos listed", site, channel, len(parsed.entries))
+    return [
+        Candidate(movie, e.link, e.get("title", ""), e.get("summary", ""), site, channel=channel)
+        for e in parsed.entries if e.get("link")
+        for movie in movies if mentions(movie, e.get("title", ""))
+    ]
+
+
 def _slug(url: str) -> str:
     """The URL path as words, e.g. /2026/11/10/arts/i-play-rocky-review/ -> "2026 11 10 arts i play rocky review".
 
@@ -253,6 +272,8 @@ def _window(movie: Movie, text: str) -> str:
 
 
 def find_candidates(client: httpx.Client, site: str, movies: list[Movie]) -> list[Candidate]:
+    if site.startswith(YOUTUBE_FEED):
+        return _youtube_candidates(client, site, movies)
     found: dict[tuple[str, str], Candidate] = {}
     entries = fetch_entries(client, site)
     log.info("%s: %d links listed", site, len(entries))

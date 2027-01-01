@@ -148,6 +148,7 @@
         "outlet": "Washington Square News",
         "rating": "",
         "summary": "Page content unavailable; the URL indicates an NYFF review of Artificial, but the critic's stance cannot be determined.",
+        "unscored": true,
         "url": "https://nyunews.com/arts/filmtv/2026/10/16/nyff-artificial-film-review/",
         "verdict": "fresh"
       },
@@ -448,6 +449,7 @@
         "outlet": "CultureCues",
         "rating": "",
         "summary": "Only the headline is available; calling the OpenAI story 'chilling' with Garfield leading suggests a positive take.",
+        "unscored": true,
         "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAydlpNSkpybVB6dGlnd04wTkZ2aTliVU1LWHNmUzJQcm5TMG9LTWhIay1NZ3ZEM2JURWd0N3JLODlaWWR4X3lYcUxYZjZOSHBzMjY1U3NiOFRZUGVUUlpTR21NQ0k4eW1WSEZHcVJ5LXBYZw?oc=5",
         "verdict": "fresh"
       },
@@ -568,6 +570,7 @@
         "outlet": "Miss Flicks",
         "rating": "",
         "summary": "Only the headline is available; the critic's opinion of Guadagnino's ChatGPT drama cannot be determined, so this verdict is a guess.",
+        "unscored": true,
         "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wdDZKYXJPRlBZMXQ3UWxsLUJVVHhyZjlxT1hWbGlJVTdYcHlPYTZZYWhFV0RUSEZmRFRRV3k3cS1RaXA5VkE2b0ZkWFBoQzQ?oc=5",
         "verdict": "fresh"
       },
@@ -10502,6 +10505,7 @@
         "outlet": "Cinema Scholars",
         "rating": "",
         "summary": "Only the headline is available; its enthusiastic tone suggests a positive take on Mark Heyman's thriller, but the verdict is uncertain.",
+        "unscored": true,
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQVp3cG85UnRkTVpzeHpUcUxueGQ4VTJVY2tscVZoenVlVWZjM2VCdkxKcU5OeDNDM04ybkpyUi1SOUV3LUtyS1Rpc2piZjJBdlBUZlN0cUgxYkN1N3ZYbjRZV1paM21hNEwtaUVxZ3AwMlYwdy1vTVpCN1BnZ184OHByVFpxUHlCUENTaU9BdFpZNDBs0gGUAUFVX3lxTFBBWndwbzlSdGRNWnN4elRxTG54ZDhVMlVja2xxVmh6dWVVZmMzZUJ2TEpxTk54M0MzTjJuSnJSLVI5RXctS3JLVGlzamJmMkF2UFRmU3RxSDFiQ3U3dlhuNFlXWlozbWE0TC1pRXFncDAyVjB3LW9NWkI3UGdnXzg4cHJUWnFQeUJQQ1NpT0F0Wlk0MGw?oc=5",
         "verdict": "fresh"
       },
@@ -10609,6 +10613,7 @@
         "outlet": "Plugged In",
         "rating": "",
         "summary": "Only the listing text was available, so the critic's opinion cannot be determined; the verdict is a low-confidence guess.",
+        "unscored": true,
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0ySDE4UTlKczU0M2x0TFBlNnhTUllrZXF0M3A5cndBNWVtVi03OGExX2tzZGlXYi03Tm0tX1V2Y0ppVXNKNS1HTl80Y2hILXl0cDV5SUpsMnBBU1hwR0FlLS1hS1c?oc=5",
         "verdict": "fresh"
       },

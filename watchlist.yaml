@@ -487,3 +487,49 @@ sites:
   # Substack returns 403 to the bot, so watch them through Google News.
   - https://news.google.com/rss/search?q=site:maitlandonmovies.substack.com&hl=en-US&gl=US&ceid=US:en
   - https://news.google.com/rss/search?q=site:filmyap.substack.com&hl=en-US&gl=US&ceid=US:en
+  # YouTube channels added 2027-01-01 by Jonathan. The bot reads video titles and
+  # descriptions only; videos that do not show a verdict there are posted as unscored.
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UC7v3-2K1N84V67IF-WTRG-Q  # Jeremy Jahns
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UChVV6ezEYnPv9XaLZtUlZdw  # Fish Jelly Film Reviews
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCQxTL5uhg3jYRakna8CvJ5g  # Sean Chandler Talks About
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCcrkZ_zDZPRwDj--qoxm9cw  # Cody Leach
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCqGjEbwn6wGz1QYCtKV2yig  # Austin Burke
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UC6ltQGirXiCPRtiHmjy8rHQ  # Rachel's Reviews (Rachel Wagner)
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCfAbP-5o1PfYwbUqdX-ay1w  # Perri Nemiroff
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCp4cuWZKxR5ZNbcWrP1DozA  # Double Toasted
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCAXR2zenCwvRIyQd9ydtfaA  # Beyond The Trailer
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCTRVvNebe--lFOjVBKU6GFQ  # Film Threat
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCmuP70--NYoqgyo3N0ZwDCA  # Adam Does Movies
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCErmMCK1sHF-kCtyHpuSXtQ  # Kermode and Mayo's Take
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCkFbAywlXz4W0BCle2eFyUw  # 3C Films
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCYyDbdaja1UDNdFSwUrYVGA  # John Campea
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCGWDGMuWeng-tctRbgrQwYg  # See It or Skip It
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCiH828EtgQjTyNIMH6YiOSw  # Channel Awesome
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCUKMwyc8Rz8Blh8E2y8caXg  # Sucharita Tyagi
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UC5YNyxGZfPMiKPcviMlOkeA  # Reel James
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCaMqwFfNvaTUAZs0ElFuiPg  # The Movie Couple
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCgZxH5cl_o4iFQRF1CLD9yA  # Nestor Cine
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCDAkAbi2tibM15i-zN_tU2g  # Just My Opinion Reviews (Brandon Avery)
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCijvgktEbDs79vIrUEOqm7A  # Zach Pope
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCqRFRxmLQmdrdn-57MPmsTg  # Deep Dive Movie Reviews
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCtvu0f5wRLBRYISBw_3NDsg  # Fuera de Foco
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCTgYcHW-FS7-bKXjTOc0ZXg  # Syntell
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCc98I_anDmaYOQzU6tcfklw  # spookyastronauts
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCQhHCq1Xyj3pVEx1ebf49HQ  # Movies And Munchies
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCeuVLVR8ZUZcg74jphom64g  # CineXpress
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UC6rd9ukQBgUmitCbL92ooHw  # The MontyVerse
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCuV3w9n6qGdxq9KSvRjJtJQ  # EskimoTV
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCldI9ZDAxb5DiJ95JV7561A  # Tait's Take
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCOj6U0RSKCsZIat7NAvKBeQ  # The Movie Podcast
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UC_JKmf0kCRfwANyGvoqc5nw  # The Wandering Screen
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCaxG3CXWj-9t8CasqITmqJw  # Gotham Geek Girl
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCj9qgtnGQ01FQIKBJu4xS5Q  # Eric Goldman's Cultured Pop
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCTD8DtdOyVQ8XqADuixvH_g  # The Flick Pick
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCFVRMQwqk-B7yVJMDR6pq4g  # LadyJenevia
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCXmRiMxGbQNdGZxNus5NpBw  # Flickering Myth
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCNRY95EJXYBNK9KaouJ5nsg  # Team JVS (JVS Media and Productions)
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UC0nZBYWzlM6CAMI0QX4DcmQ  # Big Gold Belt Media
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCMtD0-xLX339z-dD3yan8cg  # Alachia Queen
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCxLVH-X6AirCyeCw3N2IW3g  # We're Watching What
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UC1Z2jisccqsM68Cwr9_9lrg  # Andrew Parker
+  - https://www.youtube.com/feeds/videos.xml?channel_id=UCqD7CXlHe1jNemKzFjkOUlQ  # Movie Files (Elliott Collins)

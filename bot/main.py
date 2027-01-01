@@ -80,13 +80,16 @@ def seen_key(cand: Candidate) -> str:
 
 
 def tally(state: dict, movie: Movie) -> tuple[int, int]:
-    reviews = state["reviews"].get(movie.key, [])
+    """Fresh and total reviews, leaving out the ones whose verdict isn't known."""
+    reviews = [r for r in state["reviews"].get(movie.key, []) if not r.get("unscored")]
     fresh = sum(r["verdict"] == "fresh" for r in reviews)
     return fresh, len(reviews)
 
 
 def tally_line(state: dict, movie: Movie) -> str:
     fresh, total = tally(state, movie)
+    if not total:
+        return "Score so far: none scored yet"
     return f"Score so far: {fresh}/{total} fresh ({round(100 * fresh / total)}%)"
 
 
@@ -116,9 +119,24 @@ def is_duplicate(state: dict, movie: Movie, v: Verdict) -> bool:
     return False
 
 
+def replace_unscored(state: dict, movie: Movie, v: Verdict) -> None:
+    """Drop this outlet's unscored entry once a page or video shows its verdict."""
+    if v.verdict_known and v.outlet:
+        outlet = normalize(v.outlet).replace(" ", "")
+        kept = [r for r in state["reviews"].get(movie.key, [])
+                if not (r.get("unscored") and normalize(r["outlet"]).replace(" ", "") == outlet)]
+        state["reviews"][movie.key] = kept
+
+
+def verdict_label(v: Verdict) -> str:
+    if not v.verdict_known:
+        return "❔ UNSCORED"
+    return "🍅 FRESH" if v.verdict == "fresh" else "🤢 ROTTEN"
+
+
 def alert_single(http: httpx.Client, state: dict, movie: Movie, v: Verdict, url: str) -> None:
     fresh = v.verdict == "fresh"
-    title = f"{'🍅 FRESH' if fresh else '🤢 ROTTEN'}: {movie.title}"
+    title = f"{verdict_label(v)}: {movie.title}"
     body = f"{byline(v)}: {v.summary}"
     if v.confidence == "low":
         body += " (low confidence: mixed review or partial text)"
@@ -127,9 +145,10 @@ def alert_single(http: httpx.Client, state: dict, movie: Movie, v: Verdict, url:
 
 
 def alert_digest(http: httpx.Client, state: dict, movie: Movie, items: list[tuple[Verdict, str]]) -> None:
-    n_fresh = sum(v.verdict == "fresh" for v, _ in items)
-    title = f"{len(items)} new reviews: {movie.title} ({n_fresh} fresh, {len(items) - n_fresh} rotten)"
-    lines = [f"{'🍅' if v.verdict == 'fresh' else '🤢'} {byline(v)}: {v.summary}" for v, _ in items]
+    known = [v for v, _ in items if v.verdict_known]
+    n_fresh = sum(v.verdict == "fresh" for v in known)
+    title = f"{len(items)} new reviews: {movie.title} ({n_fresh} fresh, {len(known) - n_fresh} rotten)"
+    lines = [f"{verdict_label(v)[0]} {byline(v)}: {v.summary}" for v, _ in items]
     lines.append(tally_line(state, movie))
     notify.send(http, title, "\n".join(lines), tags="tomato")
 
@@ -212,6 +231,7 @@ def run() -> int:
                     state["seen"][key] = {"status": "not_review", "at": now, "title": cand.title[:200]}
                     log.info("not a review of %s: %s (%s)", cand.movie.label, cand.title, cand.url)
                     continue
+                replace_unscored(state, cand.movie, v)
                 if is_duplicate(state, cand.movie, v):
                     state["seen"][key] = {"status": "duplicate", "at": now}
                     continue
@@ -220,10 +240,10 @@ def run() -> int:
                 state["reviews"].setdefault(cand.movie.key, []).append(
                     {"url": cand.url, "verdict": v.verdict, "critic": v.critic, "outlet": v.outlet,
                      "rating": v.rating, "summary": v.summary, "confidence": v.confidence, "at": now,
-                     "headline": cand.title[:200]}
+                     "headline": cand.title[:200], **({} if v.verdict_known else {"unscored": True})}
                 )
                 new_by_movie[cand.movie.key].append((v, cand.url))
-                log.info("%s (%s) -> %s (%s)", cand.title, cand.url, v.verdict, v.confidence)
+                log.info("%s (%s) -> %s (%s)", cand.title, cand.url, v.verdict if v.verdict_known else "unscored", v.confidence)
         finally:
             save_state(state)
 

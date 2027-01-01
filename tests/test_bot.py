@@ -290,3 +290,44 @@ def test_google_news_site_searches_ask_for_watched_titles(tmp_path):
         f"https://news.google.com/rss/search?q=site:b.com+{names}&hl=en-US",
         "https://c.com/feed?x=1&y=2",
     ]
+
+
+YOUTUBE = """<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns:yt="http://www.youtube.com/xml/schemas/2015" xmlns:media="http://search.yahoo.com/mrss/"
+ xmlns="http://www.w3.org/2005/Atom"><title>Movie Channel</title>
+<entry><title>Pendulum - Movie Review</title><link rel="alternate" href="https://www.youtube.com/watch?v=aaa"/>
+<media:group><media:description>My thoughts. Also see Artificial.</media:description></media:group></entry>
+<entry><title>Werwulf - Movie Review</title><link rel="alternate" href="https://www.youtube.com/watch?v=bbb"/>
+<media:group><media:description>Better than Pendulum? #artificial</media:description></media:group></entry>
+</feed>"""
+YOUTUBE_URL = "https://www.youtube.com/feeds/videos.xml?channel_id=UC1"
+
+
+def test_youtube_channel_matches_titles_only():
+    c = client({YOUTUBE_URL: (YOUTUBE, "text/xml")})
+    found = sources.find_candidates(c, YOUTUBE_URL, [Movie("Pendulum"), Movie("Artificial")])
+    assert [(f.movie.title, f.url, f.channel) for f in found] == [
+        ("Pendulum", "https://www.youtube.com/watch?v=aaa", "Movie Channel")]
+    assert "My thoughts" in found[0].summary
+
+
+def test_unscored_reviews_stay_out_of_the_score(bot_env, monkeypatch):
+    state_path, sent = bot_env
+    monkeypatch.setattr(main, "analyze", lambda *a: verdict(verdict_known=False))
+    main.run()
+    assert sent[0][0] == "❔ UNSCORED: Dune Part Three"
+    state = json.loads(state_path.read_text())
+    assert state["reviews"]["dune part three|2026"][0]["unscored"] is True
+    assert main.tally(state, Movie("Dune Part Three", 2026)) == (0, 0)
+
+
+def test_known_verdict_replaces_the_outlets_unscored_entry():
+    m = Movie("M")
+    state = {"reviews": {"m|": [{"outlet": "Chan (YouTube)", "critic": "", "verdict": "fresh", "unscored": True},
+                                 {"outlet": "Other", "critic": "", "verdict": "fresh"}]}, "seen": {}}
+    v = verdict(outlet="Chan (YouTube)", critic="")
+    main.replace_unscored(state, m, verdict(outlet="Chan (YouTube)", critic="", verdict_known=False))
+    assert len(state["reviews"]["m|"]) == 2
+    main.replace_unscored(state, m, v)
+    assert [r["outlet"] for r in state["reviews"]["m|"]] == ["Other"]
+    assert not main.is_duplicate(state, m, v)
