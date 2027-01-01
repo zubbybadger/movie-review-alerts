@@ -17846,6 +17846,10 @@
       "at": "2026-12-16T15:29:21+00:00",
       "status": "not_review"
     },
+    "artificial|2026|https://news.google.com/rss/articles/CBMiSkFVX3lxTE9zNFFKWUl3RWNoN3k3c0hUVUV6VzduSjZhT3RMTmh4dlNLNDN0Z24yUVpqMTV0ZjRNNVNtN3AwdFFxQkUtOGlla0RR?oc=5": {
+      "at": "2027-01-01T21:28:51+00:00",
+      "status": "duplicate"
+    },
     "artificial|2026|https://news.google.com/rss/articles/CBMiT0FVX3lxTE0wdDZKYXJPRlBZMXQ3UWxsLUJVVHhyZjlxT1hWbGlJVTdYcHlPYTZZYWhFV0RUSEZmRFRRV3k3cS1RaXA5VkE2b0ZkWFBoQzQ?oc=5": {
       "at": "2026-12-15T07:40:22+00:00",
       "status": "review",
@@ -34990,6 +34994,10 @@
       "at": "2026-12-31T15:28:50+00:00",
       "status": "review",
       "verdict": "rotten"
+    },
+    "pendulum|2027|https://news.google.com/rss/articles/CBMiV0FVX3lxTE9QX2R3RXNLLXBoQU9WbFdGRUhmcWFhWjR6LVA1ZnJqTG44TE9lWW9yWnBvaTk2RFd3V2dNVVRGdDlnYS1rRUc2SE1BRDVZQkllU0JXc2VaVQ?oc=5": {
+      "at": "2027-01-01T21:28:50+00:00",
+      "status": "duplicate"
     },
     "pendulum|2027|https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MTTRMUXZFWFllSXlMRWpmY2xHWjZVaWhlNW5qZlk5Ym9nM1pvU1hZUDQzS3V6SV91VXNqa1dlM1FzMlhsWm4wSGhzMEdKRjF5b1hIRkNB?oc=5": {
       "at": "2027-01-01T00:28:42+00:00",
