@@ -10840,30 +10840,6 @@
         "summary": "A dismal misfire relying on predictable cult-horror tropes, thin characters, and overwrought visuals that leave the audience indifferent.",
         "url": "https://www.shouldiseeit.net/reviews/2027/pendulum-2027",
         "verdict": "rotten"
-      },
-      {
-        "at": "2027-01-02T01:29:11+00:00",
-        "confidence": "low",
-        "critic": "Joseph",
-        "headline": "What does Joseph think of Pendulum? #newage #mantra #griefandloss #crunchy #spiritualculture",
-        "outlet": "Fish Jelly Film Reviews (YouTube)",
-        "rating": "",
-        "summary": "Only the title and hashtags are available; the critic's opinion of the film is not revealed.",
-        "unscored": true,
-        "url": "https://www.youtube.com/shorts/XBlT4CWO0FA",
-        "verdict": "fresh"
-      },
-      {
-        "at": "2027-01-02T01:29:12+00:00",
-        "confidence": "low",
-        "critic": "Nick",
-        "headline": "What does Nick think of Pendulum? #sleepyvoid #blackhole #sigourneyweaver #baldandbearded",
-        "outlet": "Fish Jelly Film Reviews (YouTube)",
-        "rating": "",
-        "summary": "Only the title is available; the critic's opinion of the film is not revealed.",
-        "unscored": true,
-        "url": "https://www.youtube.com/shorts/4TMUH1zyDDE",
-        "verdict": "fresh"
       }
     ],
     "the angry birds movie 3|": [
@@ -35334,12 +35310,12 @@
     },
     "pendulum|2027|https://www.youtube.com/shorts/4TMUH1zyDDE": {
       "at": "2027-01-02T01:29:12+00:00",
-      "status": "review",
+      "status": "duplicate",
       "verdict": "fresh"
     },
     "pendulum|2027|https://www.youtube.com/shorts/XBlT4CWO0FA": {
       "at": "2027-01-02T01:29:11+00:00",
-      "status": "review",
+      "status": "duplicate",
       "verdict": "fresh"
     },
     "pendulum|2027|https://www.youtube.com/watch?v=ExSqnutVaJg": {
